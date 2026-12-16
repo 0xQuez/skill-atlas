@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A has the more distinctive editorial voice (dark about block, stat rail, portrait, marquee), but it ships no explicit focus styling or skip link, uses an aria-label that masks each card's actual content, and sets small accent text at ~4.1:1 on paper. B delivers the same warm editorial direction with slightly less flair but complete accessibility and semantics (skip link, focus-visible rings, aria-labelledby landmarks, dl facts, 44px targets, darker accent-ink for small text) and cleaner token-based CSS, which the rubric weights more heavily than decorative polish.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A has the more distinctive editorial voice (dark about block, stat rail, portrait, marquee), but it ships no explicit focus styling or skip link, uses an aria-label that masks each card's actual content, and sets small accent text at ~4.1:1 on paper. B delivers the same warm editorial direction with slightly less flair but complete accessibility and semantics (skip link, focus-visible rings, aria-labelledby landmarks, dl facts, 44px targets, darker accent-ink for small text) and cleaner token-based CSS, which the rubric weights more heavily than decorative polish.\"}"
+}

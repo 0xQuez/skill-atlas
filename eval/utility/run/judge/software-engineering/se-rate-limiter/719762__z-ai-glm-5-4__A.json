@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver a correct, lock-protected lazy-refill bucket with injected clocks and sleep-free pytest tests; A adds an initially_full option while B adds slightly broader edge-case tests (backwards clock, parametrized validation), making them equivalent in quality.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver a correct, lock-protected lazy-refill bucket with injected clocks and sleep-free pytest tests; A adds an initially_full option while B adds slightly broader edge-case tests (backwards clock, parametrized validation), making them equivalent in quality.\"}"
+}

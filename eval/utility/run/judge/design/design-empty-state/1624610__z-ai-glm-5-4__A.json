@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (focus-visible styles, aria-pressed toggles, proper buttons, progressbar semantics) and cleaner maintainable CSS, while B relies on inline styles, clickable li elements without button semantics, and lacks visible focus states. Both meet the brief, but A's polish and interaction wiring (collapse, celebration modal, keyboard shortcut) are more complete.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (focus-visible styles, aria-pressed toggles, proper buttons, progressbar semantics) and cleaner maintainable CSS, while B relies on inline styles, clickable li elements without button semantics, and lacks visible focus states. Both meet the brief, but A's polish and interaction wiring (collapse, celebration modal, keyboard shortcut) are more complete.\"}"
+}

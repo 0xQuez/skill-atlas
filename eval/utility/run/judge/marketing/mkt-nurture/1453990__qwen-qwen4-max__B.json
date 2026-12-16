@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is the only one that defines measurement (per-email invite-dialog opens, invites sent, trial-to-paid, with first invite as primary KPI) plus suppression and deep-link requirements, and it names concrete Frame mechanics (pinned comments, version compare, @mentions) rather than generic collaboration talk. A is coherent and empathetic but ships no metrics and blurs the teammate-invite goal into guest links, weakening both measurability and strategic focus.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is the only one that defines measurement (per-email invite-dialog opens, invites sent, trial-to-paid, with first invite as primary KPI) plus suppression and deep-link requirements, and it names concrete Frame mechanics (pinned comments, version compare, @mentions) rather than generic collaboration talk. A is coherent and empathetic but ships no metrics and blurs the teammate-invite goal into guest links, weakening both measurability and strategic focus.\"}"
+}

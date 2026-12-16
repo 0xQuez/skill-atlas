@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers a distinct, consistent anti-guilt voice with a sharper, more specific differentiator (minimum days) and concrete audience framing, while A is competent but more generic feature-listing. Both follow all length constraints.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers a distinct, consistent anti-guilt voice with a sharper, more specific differentiator (minimum days) and concrete audience framing, while A is competent but more generic feature-listing. Both follow all length constraints.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more product-specific, actionable detail (concrete copy examples, pricing tiers, week-by-week sequencing, kill/scale criteria, and explicit assumptions to verify) while covering the same funnel diagnosis. B is sharper on statistical caution (n=9) and activation-first prioritization, but is thinner on execution specifics and timelines.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more product-specific, actionable detail (concrete copy examples, pricing tiers, week-by-week sequencing, kill/scale criteria, and explicit assumptions to verify) while covering the same funnel diagnosis. B is sharper on statistical caution (n=9) and activation-first prioritization, but is thinner on execution specifics and timelines.\"}"
+}

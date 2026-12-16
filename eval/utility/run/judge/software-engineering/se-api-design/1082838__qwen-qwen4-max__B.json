@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's double-borrow guard is actually sound (partial index on the stored 'open' status, with 'overdue' explicitly derived), and it covers the edge cases A misses \u2014 ready-hold ownership checks at checkout, hold promotion/expiry on check-in, idempotency-key reuse conflicts, copy withdrawal while on loan \u2014 plus genuine RFC 9457 problem+json and explicit trade-off reasoning; A's index on status='active' silently stops protecting copies once a loan flips to 'overdue', its conditional UPDATE depends on an expectedVersion never plumbed through the request schema or spec, and it uses 3.0-only 'nullable' under a declared 3.1.0 document. B is not flawless (OAuth scopes on an http bearer scheme, page.filters absent from PageInfo), but its defects are cosmetic where A's touch the core invariant.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's double-borrow guard is actually sound (partial index on the stored 'open' status, with 'overdue' explicitly derived), and it covers the edge cases A misses \\u2014 ready-hold ownership checks at checkout, hold promotion/expiry on check-in, idempotency-key reuse conflicts, copy withdrawal while on loan \\u2014 plus genuine RFC 9457 problem+json and explicit trade-off reasoning; A's index on status='active' silently stops protecting copies once a loan flips to 'overdue', its conditional UPDATE depends on an expectedVersion never plumbed through the request schema or spec, and it uses 3.0-only 'nullable' under a declared 3.1.0 document. B is not flawless (OAuth scopes on an http bearer scheme, page.filters absent from PageInfo), but its defects are cosmetic where A's touch the core invariant.\"}"
+}

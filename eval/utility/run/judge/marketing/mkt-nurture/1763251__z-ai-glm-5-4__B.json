@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more concretely actionable (deep-linked CTAs, numbered 5-minute exercise, send times, suppression rules, activity-based personalization) and handles the sharpest objection (Figma/Slack overlap) with product-specific positioning. A is strong and coherent but slightly less operationally specified; neither includes explicit metrics, so B's edge is in actionable detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more concretely actionable (deep-linked CTAs, numbered 5-minute exercise, send times, suppression rules, activity-based personalization) and handles the sharpest objection (Figma/Slack overlap) with product-specific positioning. A is strong and coherent but slightly less operationally specified; neither includes explicit metrics, so B's edge is in actionable detail.\"}"
+}

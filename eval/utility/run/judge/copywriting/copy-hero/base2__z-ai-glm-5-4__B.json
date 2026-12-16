@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "B's headlines are punchier and more distinct in voice ('Stop budgeting like you have a salary'), while A counters with more specific claims like automatic tax set-asides. Both are clear, concise, and on-brief, making this nearly a tie, with B edging out on headline craft.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"B's headlines are punchier and more distinct in voice ('Stop budgeting like you have a salary'), while A counters with more specific claims like automatic tax set-asides. Both are clear, concise, and on-brief, making this nearly a tie, with B edging out on headline craft.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both hit injection, mutable default, and division-by-zero with sound fixes, but A is more accurate and internally consistent (correct driver-placeholder caveat, Decimal-aware money handling, explicit dict-row conversion, preserves the return contract while offering options), whereas B misstates psycopg placeholders, coerces money to float, and its rewrite still indexes tuple rows it warned about while silently breaking the API. B's pagination/unbounded-result point is a genuine gap in A, and neither supplies tests, so the margin is modest.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both hit injection, mutable default, and division-by-zero with sound fixes, but A is more accurate and internally consistent (correct driver-placeholder caveat, Decimal-aware money handling, explicit dict-row conversion, preserves the return contract while offering options), whereas B misstates psycopg placeholders, coerces money to float, and its rewrite still indexes tuple rows it warned about while silently breaking the API. B's pagination/unbounded-result point is a genuine gap in A, and neither supplies tests, so the margin is modest.\"}"
+}

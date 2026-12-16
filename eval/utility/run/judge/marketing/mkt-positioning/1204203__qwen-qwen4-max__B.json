@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's competitive wedge is factually correct (Bill.com serves the SMB long tail, leaving a mid-market gap) and its proof points are concretely tied to 50\u2013500 person finance stacks (multi-entity, PO matching, NetSuite/Intacct, named buyer), whereas B builds its entire differentiation on the false premise that Bill.com is an enterprise product with quarters-long implementations \u2014 a battlecard error that would collapse in front of any real buyer. Both fall short of the rubric's owners/timelines and measurable goals, and A's unverified 99%/SOC 2 claims need substantiation, but B's strategic incoherence is the more damaging flaw.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's competitive wedge is factually correct (Bill.com serves the SMB long tail, leaving a mid-market gap) and its proof points are concretely tied to 50\u2013500 person finance stacks (multi-entity, PO matching, NetSuite/Intacct, named buyer), whereas B builds its entire differentiation on the false premise that Bill.com is an enterprise product with quarters-long implementations \u2014 a battlecard error that would collapse in front of any real buyer. Both fall short of the rubric's owners/timelines and measurable goals, and A's unverified 99%/SOC 2 claims need substantiation, but B's strategic incoherence is the more damaging flaw.\"}"
+}

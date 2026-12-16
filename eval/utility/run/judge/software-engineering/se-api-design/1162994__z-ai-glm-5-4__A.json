@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A is more complete and rigorous: required Idempotency-Key and If-Match with 428 handling, hold-queue promotion inside the return transaction, explicit reasoning about why read-then-write fails, and a standards-compliant application/problem+json error format (B wraps problem details in a nonstandard 'error' envelope and makes idempotency/concurrency optional). B is solid but slightly weaker on edge cases and failure-mode reasoning.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A is more complete and rigorous: required Idempotency-Key and If-Match with 428 handling, hold-queue promotion inside the return transaction, explicit reasoning about why read-then-write fails, and a standards-compliant application/problem+json error format (B wraps problem details in a nonstandard 'error' envelope and makes idempotency/concurrency optional). B is solid but slightly weaker on edge cases and failure-mode reasoning.\"}"
+}

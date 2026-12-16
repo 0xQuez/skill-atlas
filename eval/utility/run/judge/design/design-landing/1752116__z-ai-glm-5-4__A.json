@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more cohesive, distinctive night-time aesthetic with richer purpose-built visuals (phone recovery ring, rota rows, wind-down steps, animated chart) and stronger accessibility touches (aria-labels, reduced-motion handling, semantic structure). B is close \u2014 its working email form with inline validation and aria-live is a genuine plus \u2014 but its mixed light/dark sections feel slightly less intentional and its visuals are less detailed.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more cohesive, distinctive night-time aesthetic with richer purpose-built visuals (phone recovery ring, rota rows, wind-down steps, animated chart) and stronger accessibility touches (aria-labels, reduced-motion handling, semantic structure). B is close \u2014 its working email form with inline validation and aria-live is a genuine plus \u2014 but its mixed light/dark sections feel slightly less intentional and its visuals are less detailed.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A commits to a single defensible wedge (processing layer, payments stay yours) that every pillar reinforces, defines its metric operationally (zero-touch invoice rate), sequences pillars by buyer, and explicitly flags unvalidated numbers as targets \u2014 realistic for a startup. B has good mid-market AP insight but asserts unearned proof (99%+ accuracy, SOC 2 Type II, multi-currency, virtual cards, fraud detection) as fact and undercuts its own differentiation by having Remit run payments, putting it in a feature war with Bill.com it can't resource.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A commits to a single defensible wedge (processing layer, payments stay yours) that every pillar reinforces, defines its metric operationally (zero-touch invoice rate), sequences pillars by buyer, and explicitly flags unvalidated numbers as targets \\u2014 realistic for a startup. B has good mid-market AP insight but asserts unearned proof (99%+ accuracy, SOC 2 Type II, multi-currency, virtual cards, fraud detection) as fact and undercuts its own differentiation by having Remit run payments, putting it in a feature war with Bill.com it can't resource.\"}"
+}

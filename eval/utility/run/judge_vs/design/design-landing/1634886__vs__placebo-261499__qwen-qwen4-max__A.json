@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, information-dense design (shift clock, sleep-window chart, wind-down stack, recovery log) with alternating feature rows, explicit focus-visible styling, sensible mobile stacking, and a CTA that survives the mobile nav collapse; B leans on the canonical phone-mock + three-icon-card template, ships no focus states, hides its entire nav including the CTA under 640px, and pushes the hero copy below a decorative phone on mobile. A's flaws (a few sub-4.5 contrast micro-labels, an unpositioned ring label, an FAQ anchor pointing at the footer) are narrower than B's structural and accessibility gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, information-dense design (shift clock, sleep-window chart, wind-down stack, recovery log) with alternating feature rows, explicit focus-visible styling, sensible mobile stacking, and a CTA that survives the mobile nav collapse; B leans on the canonical phone-mock + three-icon-card template, ships no focus states, hides its entire nav including the CTA under 640px, and pushes the hero copy below a decorative phone on mobile. A's flaws (a few sub-4.5 contrast micro-labels, an unpositioned ring label, an FAQ anchor pointing at the footer) are narrower than B's structural and accessibility gaps.\"}"
+}

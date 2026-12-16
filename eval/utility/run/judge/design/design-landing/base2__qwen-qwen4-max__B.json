@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional day-paper/night-navy system with three genuinely distinct feature visuals (curve, roster, recovery ring), plus a working validated email capture with aria-live feedback and a prefers-reduced-motion fallback; B is a competent but more generic all-dark lavender SaaS template whose infinite twinkle/float/pulse animations have no reduced-motion guard and whose CTAs are dead '#' links. Both omit :focus-visible styling and a mobile nav, and A's small lavender kicker text and B's disclaimer text fall short on contrast, so neither is clean on accessibility.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional day-paper/night-navy system with three genuinely distinct feature visuals (curve, roster, recovery ring), plus a working validated email capture with aria-live feedback and a prefers-reduced-motion fallback; B is a competent but more generic all-dark lavender SaaS template whose infinite twinkle/float/pulse animations have no reduced-motion guard and whose CTAs are dead '#' links. Both omit :focus-visible styling and a mobile nav, and A's small lavender kicker text and B's disclaimer text fall short on contrast, so neither is clean on accessibility.\"}"
+}

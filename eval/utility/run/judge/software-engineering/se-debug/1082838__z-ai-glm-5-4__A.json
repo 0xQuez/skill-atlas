@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's fixed Cache rejects ttl < 0 in put(), yet its own tests call put(..., ttl=-1), so those tests would fail against its implementation \u2014 an internal inconsistency. A's fix and tests are consistent and correct, with only minor over-explanation of intermittency.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's fixed Cache rejects ttl < 0 in put(), yet its own tests call put(..., ttl=-1), so those tests would fail against its implementation \u2014 an internal inconsistency. A's fix and tests are consistent and correct, with only minor over-explanation of intermittency.\"}"
+}

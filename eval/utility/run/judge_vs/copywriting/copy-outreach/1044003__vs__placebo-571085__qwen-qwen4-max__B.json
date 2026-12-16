@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B ties its pitch to a quantified customer outcome (61% fewer overdraft fees, 3\u20135 day shortfall warning, 40,000 accounts), shows it actually engaged with a specific episode, and carries a blunt, consistent voice with a low-friction next step; A is competent but leans on a shaky 40% stat, a presumptuous subject line, and boilerplate ('no pitch, just practical tactics,' 'happy to work around your schedule') with only a vague 'forecasting habit' as the listener benefit.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B ties its pitch to a quantified customer outcome (61% fewer overdraft fees, 3\u20135 day shortfall warning, 40,000 accounts), shows it actually engaged with a specific episode, and carries a blunt, consistent voice with a low-friction next step; A is competent but leans on a shaky 40% stat, a presumptuous subject line, and boilerplate ('no pitch, just practical tactics,' 'happy to work around your schedule') with only a vague 'forecasting habit' as the listener benefit.\"}"
+}

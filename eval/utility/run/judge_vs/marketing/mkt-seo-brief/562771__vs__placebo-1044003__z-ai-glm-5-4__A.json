@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more actionable execution detail (pre-write checklist, 30/90/180-day review cadence, kill/iterate triggers, inbound-link planning) and more accurate technical guidance, whereas B's schema advice (FAQPage/Product/Review) is outdated and risky. Both are well-grounded in agency audience insight, but A edges out on measurability and realism for a small-brand startup.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more actionable execution detail (pre-write checklist, 30/90/180-day review cadence, kill/iterate triggers, inbound-link planning) and more accurate technical guidance, whereas B's schema advice (FAQPage/Product/Review) is outdated and risky. Both are well-grounded in agency audience insight, but A edges out on measurability and realism for a small-brand startup.\"}"
+}

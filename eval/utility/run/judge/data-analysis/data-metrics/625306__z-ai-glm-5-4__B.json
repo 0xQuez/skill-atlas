@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are correct, well-reconciled, and decision-relevant with sound methodology. B adds extra depth (net growth rates, cohort SQL, chart code, revenue-churn and seasonality considerations) without errors, giving it a slight edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are correct, well-reconciled, and decision-relevant with sound methodology. B adds extra depth (net growth rates, cohort SQL, chart code, revenue-churn and seasonality considerations) without errors, giving it a slight edge.\"}"
+}

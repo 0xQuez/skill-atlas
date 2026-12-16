@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer, more varied feature sections (alternating layouts with distinct data visuals), a trust strip and stats, plus explicit :focus-visible styles that A lacks. A is polished but its features are three near-identical cards and it omits focus-state styling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer, more varied feature sections (alternating layouts with distinct data visuals), a trust strip and stats, plus explicit :focus-visible styles that A lacks. A is polished but its features are three near-identical cards and it omits focus-state styling.\"}"
+}

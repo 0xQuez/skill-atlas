@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B adds explicit :focus-visible styles, labeled SVG images, a stylized portrait, and a high-contrast dark contact panel, giving it stronger accessibility and a more distinctive composition. A is polished and complete but relies on default focus outlines and a more conventional layout.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B adds explicit :focus-visible styles, labeled SVG images, a stylized portrait, and a high-contrast dark contact panel, giving it stronger accessibility and a more distinctive composition. A is polished and complete but relies on default focus outlines and a more conventional layout.\"}"
+}

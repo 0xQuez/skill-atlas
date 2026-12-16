@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers stronger semantics and accessibility (real toggle buttons with aria-pressed and dynamic labels, labeled progressbar, global :focus-visible, section/labelledby structure) plus a tokenized, handler-free stylesheet and IIFE-scoped state, whereas A relies on clickable <li> elements with no role/state, inline onclick handlers, and a brittle style-string querySelector to count cards. A is cleaner in layout (dedicated checklist column, real card insertion) and B loses points for the fixed panel occluding board columns and 'add task' never rendering a card, but B's overall craft and maintainability edge it ahead.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers stronger semantics and accessibility (real toggle buttons with aria-pressed and dynamic labels, labeled progressbar, global :focus-visible, section/labelledby structure) plus a tokenized, handler-free stylesheet and IIFE-scoped state, whereas A relies on clickable <li> elements with no role/state, inline onclick handlers, and a brittle style-string querySelector to count cards. A is cleaner in layout (dedicated checklist column, real card insertion) and B loses points for the fixed panel occluding board columns and 'add task' never rendering a card, but B's overall craft and maintainability edge it ahead.\"}"
+}

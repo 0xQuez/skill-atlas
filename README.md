@@ -17,6 +17,40 @@ Skill Atlas helps an AI agent choose which skills (`SKILL.md` files) to use. It 
 
 The caveats matter. There is one AI judge, not people, and 24 judged tasks give wide intervals. Popularity is part of the API's ranking, and popularity isn't utility. That is why the next step is a **with-vs-without utility eval**: run an agent on real tasks with and without each candidate skill, judge the outputs blind, and only call a skill `proven` when it wins. The full write-up is in [`eval/README.md`](eval/README.md).
 
+### Utility pilot: with vs without the skill
+
+The atlas now measures utility directly ([eval/utility](eval/utility/README.md)). It runs the same agent on realistic
+tasks with and without a skill, and blind judges compare the outputs in both orders. Every skill also has to beat
+an off-topic skill. On a 40-skill pilot, three design skills were **proven**: frontend-design, web-design-guidelines
+and a long-tail dsn-design-system that the atlas ranked 1.1M. Outside design, most of the apparent lift came from
+having *any* long system prompt; the off-topic placebo won 55–90% of the time. Leaderboards and screenshots:
+[eval/utility/REPORT.md](eval/utility/REPORT.md).
+
+**What the pilot cost.** The task agent was DeepSeek V4.1 Flash (`deepseek/deepseek-v4.1-flash-1017`). Two judge models,
+Qwen4 Max and GLM-5.4, compared the outputs, all through Nous Portal's OpenAI-compatible API. The 40-skill pilot used
+**1,576 calls, 11.1M tokens, and about $17.00** at the provider's reported prices (from
+[`eval/utility/run/ledger.jsonl`](eval/utility/run/ledger.jsonl)):
+
+| Role | Model | Calls | Prompt tokens | Completion tokens | Cost |
+|---|---|---:|---:|---:|---:|
+| Task agent | `deepseek/deepseek-v4.1-flash-1017` | 275 | 0.45M | 0.90M | $0.50 |
+| Judge | `qwen/qwen4-max` | 651 | 4.56M | 1.03M | $10.33 |
+| Judge | `z-ai/glm-5.4` | 650 | 4.10M | 0.10M | $6.16 |
+| **Total** | | **1,576** | **9.11M** | **2.03M** | **$17.00** |
+
+Doing the work is cheap. Judging it costs about 33 times as much, because every judgment reads both full outputs, in
+both orders, with two judges. That's why measured utility can't run on all 1.9M skills. The atlas filters
+cheaply first, and pays for with-vs-without evidence only on the shortlist an agent will actually choose from. Halving
+judge cost (one strong judge, or a cheaper second judge) is the main lever for scaling to more categories.
+
+### This is a pilot. Help scale it
+
+The utility results above come from **5 tasks per category**, which is enough to start a conversation and too few
+to settle much. Only large effects show up, which is why just three skills are `proven` and none is confirmed `slop`.
+The next step is **50 to 100 tasks per category, judged by frontier-class models**. If you have cheaper access to
+strong models, fork the repo and run it. The harness takes any OpenAI-compatible endpoint, has hard budget caps,
+and resumes where it stopped. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Tiers
 
 Each skill gets a **tier**. The tier says what an agent should do with it:

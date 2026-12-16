@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver essentially the same correct lock-guarded lazy-refill bucket with injectable clocks, deterministic refill/burst/fractional-token tests, validation tests, and barrier-driven contention tests asserting exact burst issuance; neither has a real correctness defect. Trade-offs cancel out: A matches the requested 'burst' naming, adds an atomic allow_n and a thread-safe fake clock but permits a useless burst<1 and overclaims that a test 'proves' over-issuance impossible, while B enforces capacity>=1 and adds a steady-state rate test but reaches into the fake clock's private field and renames burst to capacity.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver essentially the same correct lock-guarded lazy-refill bucket with injectable clocks, deterministic refill/burst/fractional-token tests, validation tests, and barrier-driven contention tests asserting exact burst issuance; neither has a real correctness defect. Trade-offs cancel out: A matches the requested 'burst' naming, adds an atomic allow_n and a thread-safe fake clock but permits a useless burst<1 and overclaims that a test 'proves' over-issuance impossible, while B enforces capacity>=1 and adds a steady-state rate test but reaches into the fake clock's private field and renames burst to capacity.\"}"
+}

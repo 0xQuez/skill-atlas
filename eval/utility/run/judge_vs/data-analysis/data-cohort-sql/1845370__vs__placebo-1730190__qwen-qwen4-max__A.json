@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 3,
+ "reason": "B's activity CTE does SELECT DISTINCT (cohort_week, week_index) without user_id, collapsing all users into one row per cohort-week so active_users is always 1 and every retention cell is 100/cohort_size \u2014 a fatal, silently wrong result its prose explicitly mis-describes; its epoch/604800 week math is also DST-fragile. A's query actually counts distinct active users per week correctly (date-based week arithmetic, dense user\u00d7week grid), with only the disclosed, reversible choice of forcing week 0 to 100% deviating from the stated 'any event' definition.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 3, \"reason\": \"B's activity CTE does SELECT DISTINCT (cohort_week, week_index) without user_id, collapsing all users into one row per cohort-week so active_users is always 1 and every retention cell is 100/cohort_size \u2014 a fatal, silently wrong result its prose explicitly mis-describes; its epoch/604800 week math is also DST-fragile. A's query actually counts distinct active users per week correctly (date-based week arithmetic, dense user\u00d7week grid), with only the disclosed, reversible choice of forcing week 0 to 100% deviating from the stated 'any event' definition.\"}"
+}

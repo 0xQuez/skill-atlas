@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both correctly identify the del-during-iteration root cause, the concurrency race, and the latent get()/boundary issues, and both give a locked fix with a reproducing test; both share the same flaw of rejecting negative ttl in the fix while using ttl=-1 in their own tests. Quality of reasoning, code, and verification is essentially equivalent.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both correctly identify the del-during-iteration root cause, the concurrency race, and the latent get()/boundary issues, and both give a locked fix with a reproducing test; both share the same flaw of rejecting negative ttl in the fix while using ttl=-1 in their own tests. Quality of reasoning, code, and verification is essentially equivalent.\"}"
+}

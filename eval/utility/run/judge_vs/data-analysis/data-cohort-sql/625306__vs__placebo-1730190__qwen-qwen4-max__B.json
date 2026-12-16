@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A's activity CTE omits user_id from the DISTINCT, so retention counts distinct (cohort_week, week_index) pairs rather than users \u2014 every non-empty cell collapses to 1 active user, making the entire output wrong despite the confident prose claiming per-user deduplication. B computes distinct users correctly, densifies with generate_series, and separates true 0% from unobservable weeks, with only minor issues (session-TZ cast of cohort_week in the event range filter, an immaturity test that still reports the in-progress week as complete, and an arbitrary hardcoded min cohort week).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A's activity CTE omits user_id from the DISTINCT, so retention counts distinct (cohort_week, week_index) pairs rather than users \u2014 every non-empty cell collapses to 1 active user, making the entire output wrong despite the confident prose claiming per-user deduplication. B computes distinct users correctly, densifies with generate_series, and separates true 0% from unobservable weeks, with only minor issues (session-TZ cast of cohort_week in the event range filter, an immaturity test that still reports the in-progress week as complete, and an arbitrary hardcoded min cohort week).\"}"
+}

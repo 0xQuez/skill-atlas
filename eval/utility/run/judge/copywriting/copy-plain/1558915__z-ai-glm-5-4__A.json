@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A has a more distinct, confident voice and tighter benefit-led copy with a strong close, while B is accurate but flatter and slightly padded. A's 'bank-level encryption' is a minor generic flourish, but overall it delivers clearer, more persuasive plain-English copy within the word limit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A has a more distinct, confident voice and tighter benefit-led copy with a strong close, while B is accurate but flatter and slightly padded. A's 'bank-level encryption' is a minor generic flourish, but overall it delivers clearer, more persuasive plain-English copy within the word limit.\"}"
+}

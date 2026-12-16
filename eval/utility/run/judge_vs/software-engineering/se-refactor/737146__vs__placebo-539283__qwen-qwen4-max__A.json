@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both produce the same correct adapter-over-async refactor, but A delivers runnable characterization tests covering every branch plus a concrete expand/contract and rollback plan, whereas B only sketches tests with undefined fixtures and ships a redundant try/catch it admits it would delete. A loses points for two inaccurate prose claims (that an unwrapped JSON.parse throw inside an async function would crash the process, and that undefined dataDir behaves identically), which B handles more precisely, but this doesn't outweigh A's stronger verification and rollout deliverables.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both produce the same correct adapter-over-async refactor, but A delivers runnable characterization tests covering every branch plus a concrete expand/contract and rollback plan, whereas B only sketches tests with undefined fixtures and ships a redundant try/catch it admits it would delete. A loses points for two inaccurate prose claims (that an unwrapped JSON.parse throw inside an async function would crash the process, and that undefined dataDir behaves identically), which B handles more precisely, but this doesn't outweigh A's stronger verification and rollout deliverables.\"}"
+}

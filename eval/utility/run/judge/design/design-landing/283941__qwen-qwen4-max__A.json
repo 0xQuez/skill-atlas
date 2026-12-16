@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a cohesive night-shift aesthetic with fluid responsive visuals and materially better accessibility (skip link, global :focus-visible, main landmark, reduced-motion handling in both CSS and JS, and no sub-4.5:1 body text), whereas B omits <main>, a skip link, and custom focus states, uses ~3.3:1 lavender for small kickers/eyebrows, and clips its fixed 300px phone on narrow screens. B's working validated email capture and more varied feature visuals are real advantages, but A's self-linking final CTA is a smaller defect than B's accumulated accessibility and overflow issues.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a cohesive night-shift aesthetic with fluid responsive visuals and materially better accessibility (skip link, global :focus-visible, main landmark, reduced-motion handling in both CSS and JS, and no sub-4.5:1 body text), whereas B omits <main>, a skip link, and custom focus states, uses ~3.3:1 lavender for small kickers/eyebrows, and clips its fixed 300px phone on narrow screens. B's working validated email capture and more varied feature visuals are real advantages, but A's self-linking final CTA is a smaller defect than B's accumulated accessibility and overflow issues.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a warmer, more distinct voice with concrete benefits and a strong close, while staying plain and concise. B is clear and specific (retaining SOC 2), but reads more like a checklist with less personality.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a warmer, more distinct voice with concrete benefits and a strong close, while staying plain and concise. B is clear and specific (retaining SOC 2), but reads more like a checklist with less personality.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1398784",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct and cover the same edge cases, but A delivers fully working code (complete wide pivot plus a NULL-for-immature-weeks variant) while B's wide-format query is left as an incomplete sketch. A also gives a fully worked numeric example verifying the week-offset math.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct and cover the same edge cases, but A delivers fully working code (complete wide pivot plus a NULL-for-immature-weeks variant) while B's wide-format query is left as an incomplete sketch. A also gives a fully worked numeric example verifying the week-offset math.\"}"
+}

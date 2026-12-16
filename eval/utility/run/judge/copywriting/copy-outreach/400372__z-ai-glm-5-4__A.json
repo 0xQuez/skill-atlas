@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers a specific, contrarian angle with concrete claims (rent, car, mortgage without a FICO score) and a distinct voice, while A leans on placeholders and a vaguer 'what keeps users engaged' pitch. Both follow the constraints, but B is more persuasive and specific.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers a specific, contrarian angle with concrete claims (rent, car, mortgage without a FICO score) and a distinct voice, while A leans on placeholders and a vaguer 'what keeps users engaged' pitch. Both follow the constraints, but B is more persuasive and specific.\"}"
+}

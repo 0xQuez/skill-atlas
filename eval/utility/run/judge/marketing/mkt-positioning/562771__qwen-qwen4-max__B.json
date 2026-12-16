@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers sharper segment insight (intake/re-keying as the real pain, one overworked AP clerk plus controller), maps pillars to economic vs. daily buyer, and adds concrete validation and measurement steps (10\u201315 interviews, measure onboarding on first 5 customers, A/B test the lead pillar) while flagging unproven claims like SOC 2 rather than asserting them. A is tighter, more usable copy but states fabricated proof points (99%+ accuracy, SOC 2 Type II, two-week go-live) as fact, makes shaky Bill.com contrasts, and offers no validation, metrics, or next actions; B's stray schema disclaimer is irrelevant noise but minor by comparison.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers sharper segment insight (intake/re-keying as the real pain, one overworked AP clerk plus controller), maps pillars to economic vs. daily buyer, and adds concrete validation and measurement steps (10\u201315 interviews, measure onboarding on first 5 customers, A/B test the lead pillar) while flagging unproven claims like SOC 2 rather than asserting them. A is tighter, more usable copy but states fabricated proof points (99%+ accuracy, SOC 2 Type II, two-week go-live) as fact, makes shaky Bill.com contrasts, and offers no validation, metrics, or next actions; B's stray schema disclaimer is irrelevant noise but minor by comparison.\"}"
+}

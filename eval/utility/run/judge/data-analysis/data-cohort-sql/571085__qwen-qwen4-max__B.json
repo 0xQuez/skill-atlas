@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a complete, runnable query producing exactly the requested wide cohort table and frames the statistics well (full-cohort vs rolling denominator, right-censoring guard, the pre-signup vs signup-week cutoff tradeoff), whereas A's pivot is unfinished placeholder code and its claim that week_n >= 0 excludes pre-signup events is imprecise. A's implemented timezone pinning and broader edge-case list (partial week-0 exposure, orphan events, Sunday weeks) are genuine strengths, but B's minor NULL-exclusion misstatement is outweighed by delivering the actual artifact asked for.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a complete, runnable query producing exactly the requested wide cohort table and frames the statistics well (full-cohort vs rolling denominator, right-censoring guard, the pre-signup vs signup-week cutoff tradeoff), whereas A's pivot is unfinished placeholder code and its claim that week_n >= 0 excludes pre-signup events is imprecise. A's implemented timezone pinning and broader edge-case list (partial week-0 exposure, orphan events, Sunday weeks) are genuine strengths, but B's minor NULL-exclusion misstatement is outweighed by delivering the actual artifact asked for.\"}"
+}

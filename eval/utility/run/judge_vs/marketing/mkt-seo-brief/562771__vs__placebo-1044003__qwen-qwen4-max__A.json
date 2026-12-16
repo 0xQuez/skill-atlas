@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a sharper, harder-to-copy angle (worked pricing math at real seat counts, named competitor weaknesses, a 'when we're the wrong choice' section), assigns owners, and sets numeric targets tied to that angle (scorecard conversion, trial-to-paid quality, wrong-choice engagement), whereas A lists metric categories without goals and no owner. A's pre-write checklist, kill/iterate trigger and accurate schema guidance are real strengths, but leaked internal tool handoffs and a generic unnamed tool set make it less executable than B; B's schema advice and 90-day top-10 promise are its main flaws.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a sharper, harder-to-copy angle (worked pricing math at real seat counts, named competitor weaknesses, a 'when we're the wrong choice' section), assigns owners, and sets numeric targets tied to that angle (scorecard conversion, trial-to-paid quality, wrong-choice engagement), whereas A lists metric categories without goals and no owner. A's pre-write checklist, kill/iterate trigger and accurate schema guidance are real strengths, but leaked internal tool handoffs and a generic unnamed tool set make it less executable than B; B's schema advice and 90-day top-10 promise are its main flaws.\"}"
+}

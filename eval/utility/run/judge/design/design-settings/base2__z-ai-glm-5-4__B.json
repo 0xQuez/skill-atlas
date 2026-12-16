@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer working behavior (dirty-state save bar, two-step revoke confirmation, keyboard-operable switches with visible ON/OFF state) and a slightly more distinctive, cohesive aesthetic. A is also strong and arguably has simpler toggle semantics, but B's extra functional depth and detail give it the edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer working behavior (dirty-state save bar, two-step revoke confirmation, keyboard-operable switches with visible ON/OFF state) and a slightly more distinctive, cohesive aesthetic. A is also strong and arguably has simpler toggle semantics, but B's extra functional depth and detail give it the edge.\"}"
+}

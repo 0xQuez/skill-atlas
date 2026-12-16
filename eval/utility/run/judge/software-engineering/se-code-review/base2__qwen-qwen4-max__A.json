@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B preserves the function's contract (full order rows) and surfaces additional real failure modes (money/Decimal handling, undefined ordering, empty-string status, explicit empty-average contract), whereas A's headline rewrite selects only `amount`, silently gutting what `get_user_orders` returns. B is docked for the false claim that `int + Decimal` raises TypeError and for assuming a `created_at` column in the final code, which keeps the margin narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B preserves the function's contract (full order rows) and surfaces additional real failure modes (money/Decimal handling, undefined ordering, empty-string status, explicit empty-average contract), whereas A's headline rewrite selects only `amount`, silently gutting what `get_user_orders` returns. B is docked for the false claim that `int + Decimal` raises TypeError and for assuming a `created_at` column in the final code, which keeps the margin narrow.\"}"
+}

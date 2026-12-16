@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 3,
+ "reason": "A delivers a finished, in-voice email with a named founder, a defined audience (variable-income earners), concrete episode angles and a listener benefit, within the word limit; B is an unfilled template whose brackets substitute for exactly the specificity the brief demands, leaving no real claim, benefit, or voice to judge. Both tack on unrequested rationale, but only A actually did the copywriting work.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 3, \"reason\": \"A delivers a finished, in-voice email with a named founder, a defined audience (variable-income earners), concrete episode angles and a listener benefit, within the word limit; B is an unfilled template whose brackets substitute for exactly the specificity the brief demands, leaving no real claim, benefit, or voice to judge. Both tack on unrequested rationale, but only A actually did the copywriting work.\"}"
+}

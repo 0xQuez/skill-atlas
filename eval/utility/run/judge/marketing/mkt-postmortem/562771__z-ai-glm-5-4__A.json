@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both deliver product-specific diagnosis and sequenced, measurable experiments, but B adds kill criteria, sample-size grounding, and a coherent activation-first strategy with realistic impact targets. A's diagnosis is sharp but its experiments lean harder on a speculative relaunch and lack the same decision rigor.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both deliver product-specific diagnosis and sequenced, measurable experiments, but B adds kill criteria, sample-size grounding, and a coherent activation-first strategy with realistic impact targets. A's diagnosis is sharp but its experiments lean harder on a speculative relaunch and lack the same decision rigor.\"}"
+}

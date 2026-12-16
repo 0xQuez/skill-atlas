@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is smoother and more consistent in voice, weaving all required specs naturally into persuasive copy. A invents 'wide, comfortable handles' on a dripper, an implausible specific that undermines credibility.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is smoother and more consistent in voice, weaving all required specs naturally into persuasive copy. A invents 'wide, comfortable handles' on a dripper, an implausible specific that undermines credibility.\"}"
+}

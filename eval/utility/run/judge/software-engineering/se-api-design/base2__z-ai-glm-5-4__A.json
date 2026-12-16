@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's partial unique index covers both 'active' and 'overdue' loans, correctly preserving the one-active-loan invariant, whereas B's index only covers status='active', leaving overdue loans unprotected against double-borrow. A also handles hold-shelf checkout conflicts and idempotency more thoroughly; B's extras (fines, security scheme) don't offset that correctness gap.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's partial unique index covers both 'active' and 'overdue' loans, correctly preserving the one-active-loan invariant, whereas B's index only covers status='active', leaving overdue loans unprotected against double-borrow. A also handles hold-shelf checkout conflicts and idempotency more thoroughly; B's extras (fines, security scheme) don't offset that correctness gap.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a coherent product, a clearly defined listener segment, a concrete takeaway, and guest credibility (20+ interviews, clips) with a genuinely low-friction close, while A's premise is muddled (a savings app founder who builds underwriting models) and its headline claim\u2014mortgages and car loans without a FICO score\u2014is dubious, plus the dig at the host's past episode and the 30-minute call ask raise friction. A has the more distinctive voice, but B wins on clarity, credible specificity, and benefit tied to a real audience problem; both tack on unrequested meta-commentary.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a coherent product, a clearly defined listener segment, a concrete takeaway, and guest credibility (20+ interviews, clips) with a genuinely low-friction close, while A's premise is muddled (a savings app founder who builds underwriting models) and its headline claim\u2014mortgages and car loans without a FICO score\u2014is dubious, plus the dig at the host's past episode and the 30-minute call ask raise friction. A has the more distinctive voice, but B wins on clarity, credible specificity, and benefit tied to a real audience problem; both tack on unrequested meta-commentary.\"}"
+}

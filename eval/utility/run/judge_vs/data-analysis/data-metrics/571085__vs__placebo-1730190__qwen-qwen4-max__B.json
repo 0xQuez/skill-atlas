@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A miscalculates May (9690+1000\u22121010 = 9680, net \u221210, not 0) and builds its headline 'growth is exactly flat' on that error, while also framing the 40% acquisition collapse as secondary; B gets every figure right, explicitly reconciles the flow identity, and adds real pitfall coverage (denominator effects, five-month baseline, definitional change, involuntary churn). B's clumsy self-correction and the '\u2014' in its May row are presentation blemishes, not substantive errors.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A miscalculates May (9690+1000\u22121010 = 9680, net \u221210, not 0) and builds its headline 'growth is exactly flat' on that error, while also framing the 40% acquisition collapse as secondary; B gets every figure right, explicitly reconciles the flow identity, and adds real pitfall coverage (denominator effects, five-month baseline, definitional change, involuntary churn). B's clumsy self-correction and the '\u2014' in its May row are presentation blemishes, not substantive errors.\"}"
+}

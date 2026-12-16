@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B earns the listen with a concrete episode detail ($35 on a $4 coffee), hard numbers (40,000 users, $12M saved), a listener payoff, and one low-friction ask in ~110 words; its voice is crisp and consistent throughout. A's angle is interesting but its proof is hand-wavy (\"models that prove it works,\" unnamed \"three numbers\"), its value prop muddles savings with credit-free underwriting, and the jab that the host's episode \"never landed\" risks alienating the very person it's courting.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B earns the listen with a concrete episode detail ($35 on a $4 coffee), hard numbers (40,000 users, $12M saved), a listener payoff, and one low-friction ask in ~110 words; its voice is crisp and consistent throughout. A's angle is interesting but its proof is hand-wavy (\\\"models that prove it works,\\\" unnamed \\\"three numbers\\\"), its value prop muddles savings with credit-free underwriting, and the jab that the host's episode \\\"never landed\\\" risks alienating the very person it's courting.\"}"
+}

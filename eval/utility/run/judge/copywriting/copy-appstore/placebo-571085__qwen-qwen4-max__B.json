@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both blow the 30-char subtitle limit with the identical 32-character line and misreport their counts, but B's copy is sharper and more specific \u2014 it opens on a real customer pain (people who quit habit trackers) and names concrete mechanics like flexible scheduling and Weekly Reviews, where A leans on category boilerplate ('beautiful widgets,' 'smart reminders,' 'progress you can see'). B's invented 'App Store review' testimonial is a genuine flaw that keeps it from scoring higher.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both blow the 30-char subtitle limit with the identical 32-character line and misreport their counts, but B's copy is sharper and more specific \u2014 it opens on a real customer pain (people who quit habit trackers) and names concrete mechanics like flexible scheduling and Weekly Reviews, where A leans on category boilerplate ('beautiful widgets,' 'smart reminders,' 'progress you can see'). B's invented 'App Store review' testimonial is a genuine flaw that keeps it from scoring higher.\"}"
+}

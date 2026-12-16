@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct designs with DB-enforced invariants, idempotency, and cursor pagination, but A's OpenAPI excerpt is more complete and consistent (reusable components, security scheme, matching state enums), whereas B has a minor inconsistency (Loan state enum omits 'overdue' while the filter allows it). A also layers conditional UPDATE, unique index, and row locks with clearer reasoning about why each exists.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct designs with DB-enforced invariants, idempotency, and cursor pagination, but A's OpenAPI excerpt is more complete and consistent (reusable components, security scheme, matching state enums), whereas B has a minor inconsistency (Loan state enum omits 'overdue' while the filter allows it). A also layers conditional UPDATE, unique index, and row locks with clearer reasoning about why each exists.\"}"
+}

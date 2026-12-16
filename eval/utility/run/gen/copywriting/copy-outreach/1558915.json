@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "skill_id": "1558915",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## Cold email\n\n**Subject:** Your episode on [specific episode topic] \u2014 a founder's side of that story\n\nHi [Host name],\n\nI listened to your episode with [guest] on [specific topic] \u2014 especially the part about [specific detail]. It's the same question I hear from users every week.\n\nI'm [Name], founder of [Company]. We help [specific audience] [specific outcome] \u2014 [one concrete, verifiable detail, e.g., \"we've processed $X in transfers for Y customers\"].\n\nI'm not pitching a product demo. I'd like to talk about [one sharp angle your listeners would find useful], including where our approach doesn't work and who shouldn't use it.\n\nHappy to send three talking points and a short clip of me on [prior podcast, if any] so you can judge the fit first.\n\nWould a 15-minute call next week be useful? If not, no problem at all.\n\n[Name]\n[Title, Company]\n[Link]\n\n---\n\n**Rationale:** The email opens with specific listening evidence to earn credibility with a skeptical gatekeeper, then offers a bounded, non-promotional angle and low-friction proof so the host keeps control of the decision. The \"where it doesn't work\" line is deliberate: honest limitation signals trustworthiness and gives the host a safer reason to book.",
+ "prompt_tokens": 1780,
+ "completion_tokens": 278
+}

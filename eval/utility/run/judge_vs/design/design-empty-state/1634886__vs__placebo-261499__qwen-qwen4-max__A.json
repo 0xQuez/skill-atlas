@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a genuinely distinctive, cohesive aesthetic (warm paper/moss/clay palette, Bricolage + Instrument + mono micro-labels, ghost cards and a hand-built floating illustration) with deliberate responsive breakpoints, explicit focus-visible rings, a labeled progressbar, and reduced-motion support; B is a competent but archetypal indigo-gradient SaaS template with no focus styling, no reduced-motion guard for its confetti, and a hero/topbar that will cramp or overflow on small screens. B's board actually populating with tasks is a real functional edge, but A's empty state, checklist, progress, and keyboard interactions all work and its craft is markedly higher (A's flaws: icon-only mobile buttons lose their accessible names, and a button nested inside role=\"button\").",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a genuinely distinctive, cohesive aesthetic (warm paper/moss/clay palette, Bricolage + Instrument + mono micro-labels, ghost cards and a hand-built floating illustration) with deliberate responsive breakpoints, explicit focus-visible rings, a labeled progressbar, and reduced-motion support; B is a competent but archetypal indigo-gradient SaaS template with no focus styling, no reduced-motion guard for its confetti, and a hero/topbar that will cramp or overflow on small screens. B's board actually populating with tasks is a real functional edge, but A's empty state, checklist, progress, and keyboard interactions all work and its craft is markedly higher (A's flaws: icon-only mobile buttons lose their accessible names, and a button nested inside role=\\\"button\\\").\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A's arithmetic is correct throughout (May end-active 9,680, net \u221210) and it verifies the month-to-month reconciliation with an assertion; B miscomputes May as active_end 9,690 / net 0 and builds its headline conclusion (\"adding zero\") on that error, contradicting its own code. B's investigation section is slightly richer (March cohort-quality hypothesis, revenue churn), but a core calculation error on the requested metric outweighs that.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A's arithmetic is correct throughout (May end-active 9,680, net \u221210) and it verifies the month-to-month reconciliation with an assertion; B miscomputes May as active_end 9,690 / net 0 and builds its headline conclusion (\\\"adding zero\\\") on that error, contradicting its own code. B's investigation section is slightly richer (March cohort-quality hypothesis, revenue churn), but a core calculation error on the requested metric outweighs that.\"}"
+}

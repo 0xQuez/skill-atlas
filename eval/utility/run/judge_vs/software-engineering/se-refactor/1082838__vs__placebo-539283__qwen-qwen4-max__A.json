@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B honors the explicit constraint by keeping the exported callback signature intact over an internal async implementation, with branch-level tests, error-identity checks, and correct patch/minor/major versioning; A's primary deliverable changes the public signature and then falsely claims its dual-export step is 'non-breaking' when existing loadConfig(p, cb) callers would silently get an ignored callback and an unhandled rejection. A's caveats and null-config edge case are valuable, but they don't offset violating the stated requirement and the incorrect compatibility claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B honors the explicit constraint by keeping the exported callback signature intact over an internal async implementation, with branch-level tests, error-identity checks, and correct patch/minor/major versioning; A's primary deliverable changes the public signature and then falsely claims its dual-export step is 'non-breaking' when existing loadConfig(p, cb) callers would silently get an ignored callback and an unhandled rejection. A's caveats and null-config edge case are valuable, but they don't offset violating the stated requirement and the incorrect compatibility claim.\"}"
+}

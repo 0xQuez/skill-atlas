@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both correctly identify and fix the SQL injection, mutable default, and ZeroDivisionError with parameterized queries and clear prioritization. A is more internally consistent (Decimal handling, ORDER BY, whitelist), while B adds broader coverage (dict-row assumption, pagination, SQL AVG) but its own rewrite still assumes dict-style rows without configuring a row factory.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both correctly identify and fix the SQL injection, mutable default, and ZeroDivisionError with parameterized queries and clear prioritization. A is more internally consistent (Decimal handling, ORDER BY, whitelist), while B adds broader coverage (dict-row assumption, pagination, SQL AVG) but its own rewrite still assumes dict-style rows without configuring a row factory.\"}"
+}

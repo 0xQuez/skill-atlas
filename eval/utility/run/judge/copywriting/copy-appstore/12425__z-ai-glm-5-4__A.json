@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more distinct, consistent voice with benefits tied to real customer psychology (guilt-free consistency, streak motivation) while meeting all constraints. B is specific and scannable but reads more like a feature list, with a muddled 'No subscriptions to start' claim.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more distinct, consistent voice with benefits tied to real customer psychology (guilt-free consistency, streak motivation) while meeting all constraints. B is specific and scannable but reads more like a feature list, with a muddled 'No subscriptions to start' claim.\"}"
+}

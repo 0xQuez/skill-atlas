@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's plan stays coherent with its own diagnosis (signup/visibility is the constraint, n=9 too small to test pricing) and is feasible at the stated volumes, with sharper habit-audience positioning (ADHD/day-4 quitters, no streak-shaming), win-back of the 131 non-payers, and payer interviews; B adds useful kill criteria and relaunch mechanics but contradicts itself by devoting weeks 3\u20134 to a three-variant paywall test needing n\u2265200 paywall views and a 3,000-visitor A/B test when only 1,900 visitors and 140 signups exist.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's plan stays coherent with its own diagnosis (signup/visibility is the constraint, n=9 too small to test pricing) and is feasible at the stated volumes, with sharper habit-audience positioning (ADHD/day-4 quitters, no streak-shaming), win-back of the 131 non-payers, and payer interviews; B adds useful kill criteria and relaunch mechanics but contradicts itself by devoting weeks 3\u20134 to a three-variant paywall test needing n\u2265200 paywall views and a 3,000-visitor A/B test when only 1,900 visitors and 140 signups exist.\"}"
+}

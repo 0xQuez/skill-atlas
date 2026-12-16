@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are specific, well-diagnosed, and strategically coherent; B edges out with kill criteria, sample-size thresholds, a week-by-week sequencing table, and quantified expected impact, while A's 'stop doing' section is a comparable strength. Nearly a tie, but B's experiments are marginally more measurable and realistic.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are specific, well-diagnosed, and strategically coherent; B edges out with kill criteria, sample-size thresholds, a week-by-week sequencing table, and quantified expected impact, while A's 'stop doing' section is a comparable strength. Nearly a tie, but B's experiments are marginally more measurable and realistic.\"}"
+}

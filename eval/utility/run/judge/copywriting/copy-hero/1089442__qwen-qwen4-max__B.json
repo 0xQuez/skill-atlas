@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's headlines are tighter and its subheads name concrete mechanics (splits every payment as it arrives, true take-home pay, one clear number), giving a consistent punchy voice; A is wordier, repeats the safe-to-spend/tax promise across two options, and stumbles on the vague CTA 'Start your first Tally' plus 'paychecks' framing that fits employees better than freelancers. Both tack on unrequested rationale and both have one soft CTA, so the margin is narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's headlines are tighter and its subheads name concrete mechanics (splits every payment as it arrives, true take-home pay, one clear number), giving a consistent punchy voice; A is wordier, repeats the safe-to-spend/tax promise across two options, and stumbles on the vague CTA 'Start your first Tally' plus 'paychecks' framing that fits employees better than freelancers. Both tack on unrequested rationale and both have one soft CTA, so the margin is narrow.\"}"
+}

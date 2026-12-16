@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 3,
+ "reason": "B's activity CTE does SELECT DISTINCT on (cohort_week, week_index) without user_id, collapsing every user in a cohort into one row so count(*) yields 1 active user per week \u2014 retention is wrong for every cell, and the prose repeats the error. A's query is correct and runnable end-to-end (dedup per user-week, exact integer week offsets, dense grid, pinned timezone), with only minor gaps: an elided pivot snippet and immature-cohort censoring left as a note rather than implemented.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 3, \"reason\": \"B's activity CTE does SELECT DISTINCT on (cohort_week, week_index) without user_id, collapsing every user in a cohort into one row so count(*) yields 1 active user per week \u2014 retention is wrong for every cell, and the prose repeats the error. A's query is correct and runnable end-to-end (dedup per user-week, exact integer week offsets, dense grid, pinned timezone), with only minor gaps: an elided pivot snippet and immature-cohort censoring left as a note rather than implemented.\"}"
+}

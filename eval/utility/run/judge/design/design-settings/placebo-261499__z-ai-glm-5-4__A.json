@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more complete, working functionality (key creation with one-time reveal banner, revoke confirmation, dynamic avatar initials, scroll-synced side nav, reduced-motion support) with equally polished visuals and accessibility. B is solid but uses inline onclick handlers, lacks key creation flow, and has slightly weaker maintainability.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more complete, working functionality (key creation with one-time reveal banner, revoke confirmation, dynamic avatar initials, scroll-synced side nav, reduced-motion support) with equally polished visuals and accessibility. B is solid but uses inline onclick handlers, lacks key creation flow, and has slightly weaker maintainability.\"}"
+}

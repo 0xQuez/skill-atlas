@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A opens with a genuinely distinctive line and sustains a specific, unsentimental voice ('built to be used daily, not saved for guests'), tying stoneware thickness and mug/filter fit to concrete benefits within the word range. B covers the same specs but dilutes them with catalog clich\u00e9s ('whether you're a seasoned pour-over devotee...', 'a thoughtful gift for the coffee lover in your life') and a muddled care claim, leaving a blander, less consistent voice.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A opens with a genuinely distinctive line and sustains a specific, unsentimental voice ('built to be used daily, not saved for guests'), tying stoneware thickness and mug/filter fit to concrete benefits within the word range. B covers the same specs but dilutes them with catalog clich\u00e9s ('whether you're a seasoned pour-over devotee...', 'a thoughtful gift for the coffee lover in your life') and a muddled care claim, leaving a blander, less consistent voice.\"}"
+}

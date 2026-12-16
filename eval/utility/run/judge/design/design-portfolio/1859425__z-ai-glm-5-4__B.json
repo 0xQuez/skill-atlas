@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with a distinctive warm editorial aesthetic, solid responsive grids, and reduced-motion handling; B adds a working validated contact form and richer hero composition, while A counters with better card aria-labels and cleaner semantics, making them essentially equal in quality.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with a distinctive warm editorial aesthetic, solid responsive grids, and reduced-motion handling; B adds a working validated contact form and richer hero composition, while A counters with better card aria-labels and cleaner semantics, making them essentially equal in quality.\"}"
+}

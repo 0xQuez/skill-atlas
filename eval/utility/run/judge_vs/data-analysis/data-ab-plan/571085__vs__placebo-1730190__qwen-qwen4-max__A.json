@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the same correct ~194.5k/arm (389k total) with verified arithmetic, but A delivers a complete, concrete plan with a useful MDE/duration sensitivity table and a coherent decision table, whereas B leaves bracketed placeholders in the core hypothesis and evidence, states an inconsistent one-sided H\u2080 while testing two-sided, and builds its 21-day recommendation on an invented 60% eligibility assumption that conflicts with keeping the 3.2% baseline. A's own flaws (implicit assumption that all 40k sessions are checkout-eligible, and the \u00a77.11 'CI lower bound must clear 5%' rule contradicting its 80%-power design) keep it from scoring higher.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the same correct ~194.5k/arm (389k total) with verified arithmetic, but A delivers a complete, concrete plan with a useful MDE/duration sensitivity table and a coherent decision table, whereas B leaves bracketed placeholders in the core hypothesis and evidence, states an inconsistent one-sided H\u2080 while testing two-sided, and builds its 21-day recommendation on an invented 60% eligibility assumption that conflicts with keeping the 3.2% baseline. A's own flaws (implicit assumption that all 40k sessions are checkout-eligible, and the \u00a77.11 'CI lower bound must clear 5%' rule contradicting its 80%-power design) keep it from scoring higher.\"}"
+}

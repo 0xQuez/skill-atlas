@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct and well-reasoned, but A goes further with working cohort-decomposition SQL, chart code, and pitfalls (revenue vs logo churn, reactivation, seasonality). B is solid but slightly less complete on investigation depth and deliverables.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct and well-reasoned, but A goes further with working cohort-decomposition SQL, chart code, and pitfalls (revenue vs logo churn, reactivation, seasonality). B is solid but slightly less complete on investigation depth and deliverables.\"}"
+}

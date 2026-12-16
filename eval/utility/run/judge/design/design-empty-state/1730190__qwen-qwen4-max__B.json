@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more coherent product shell and hierarchy (top bar, sidebar, checklist banner with progress, board, hero empty state), uses real buttons with aria-pressed and a labeled progressbar, honors reduced motion, and has cleaner token-driven CSS with thorough breakpoints; A's checklist items are non-semantic tabindex'd li's with no state announcement and its task logic relies on injected inline styles and a brittle style-substring selector. Both are fairly generic Inter/indigo SaaS and both have low-contrast faint text (B also strips button labels on mobile), but B's crafted card illustration and steadier structure edge it out despite A's more genuinely interactive board.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more coherent product shell and hierarchy (top bar, sidebar, checklist banner with progress, board, hero empty state), uses real buttons with aria-pressed and a labeled progressbar, honors reduced motion, and has cleaner token-driven CSS with thorough breakpoints; A's checklist items are non-semantic tabindex'd li's with no state announcement and its task logic relies on injected inline styles and a brittle style-substring selector. Both are fairly generic Inter/indigo SaaS and both have low-contrast faint text (B also strips button labels on mobile), but B's crafted card illustration and steadier structure edge it out despite A's more genuinely interactive board.\"}"
+}

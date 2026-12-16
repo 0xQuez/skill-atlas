@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both compute the sample size correctly (~194.5k/arm) and cover peeking, SRM, novelty, and multiple comparisons, but A silently breaks the calculation-to-analysis chain: it powers on session-level 3.2% conversion yet its SQL analyzes distinct users with a 7-day order window, invalidating the n and the 40k-sessions/day duration, while B keeps the session unit consistent and explicitly flags user-clustered variance and the MDE/duration tradeoff. B's own flaws (a decision rule demanding point-estimate \u22655% plus p<0.05, which quietly halves power, a dead illustrative MDE snippet, and SQL alias errors) are real but less fundamental than A's unit mismatch.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both compute the sample size correctly (~194.5k/arm) and cover peeking, SRM, novelty, and multiple comparisons, but A silently breaks the calculation-to-analysis chain: it powers on session-level 3.2% conversion yet its SQL analyzes distinct users with a 7-day order window, invalidating the n and the 40k-sessions/day duration, while B keeps the session unit consistent and explicitly flags user-clustered variance and the MDE/duration tradeoff. B's own flaws (a decision rule demanding point-estimate \u22655% plus p<0.05, which quietly halves power, a dead illustrative MDE snippet, and SQL alias errors) are real but less fundamental than A's unit mismatch.\"}"
+}

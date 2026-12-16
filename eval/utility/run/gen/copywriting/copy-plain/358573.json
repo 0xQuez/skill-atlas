@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "358573",
+ "skill_id": "358573",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your data is safe, always available, and never slows you down.**\n\nOur platform keeps your business information private with bank-level encryption, so only the right people see it. It's independently audited (SOC 2 Type II) to prove we handle data responsibly. And because it's built to grow, it stays fast and reliable whether you have two employees or two hundred\u2014no IT team required.\n\nWe swapped technical terms like \"multi-tenant\" and \"heterogeneous workloads\" for plain benefits, and led with what owners care about: security, reliability, and simplicity. The audit reference stays because it's a trust signal worth keeping.",
+ "prompt_tokens": 1293,
+ "completion_tokens": 130
+}

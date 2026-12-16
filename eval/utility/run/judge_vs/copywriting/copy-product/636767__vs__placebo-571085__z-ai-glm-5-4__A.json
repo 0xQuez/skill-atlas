@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A has a more distinct, consistent voice and tighter, more specific claims (heat retention through the brew, handles, glazed inside and out) with no filler. B is solid but leans on generic phrases like 'holds heat beautifully' and a boilerplate gift close.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A has a more distinct, consistent voice and tighter, more specific claims (heat retention through the brew, handles, glazed inside and out) with no filler. B is solid but leans on generic phrases like 'holds heat beautifully' and a boilerplate gift close.\"}"
+}

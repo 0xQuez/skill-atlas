@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "Both are methodologically sound, but A delivers a fully working wide-format query with a worked example and thorough edge-case handling, while B's wide pivot is left as an incomplete stub and its long format deviates from the requested table shape.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"Both are methodologically sound, but A delivers a fully working wide-format query with a worked example and thorough edge-case handling, while B's wide pivot is left as an incomplete stub and its long format deviates from the requested table shape.\"}"
+}

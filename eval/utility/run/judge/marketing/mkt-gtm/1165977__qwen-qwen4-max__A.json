@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B is grounded in how this specific technical audience actually behaves (ciphertext-only servers and local-first search as proof points, HN/technical-post framing, Reddit promo norms, dedicated vs. classified newsletter sends), assigns real owners across the two-person team including ongoing product/onboarding work, and defines a concrete offer and price ($10/mo founding cap, MRR target, referral loop) that makes the conversion math coherent. A is more granular day-to-day but has no owners or pricing, leans on template positioning filler and a shaky 'Gmail scans your mail' claim, budgets for Product Hunt 'boosts' and a 20\u201330 person upvote bloc, and launches on Day 22 leaving only eight days to hit its paying-customer goal.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B is grounded in how this specific technical audience actually behaves (ciphertext-only servers and local-first search as proof points, HN/technical-post framing, Reddit promo norms, dedicated vs. classified newsletter sends), assigns real owners across the two-person team including ongoing product/onboarding work, and defines a concrete offer and price ($10/mo founding cap, MRR target, referral loop) that makes the conversion math coherent. A is more granular day-to-day but has no owners or pricing, leans on template positioning filler and a shaky 'Gmail scans your mail' claim, budgets for Product Hunt 'boosts' and a 20\u201330 person upvote bloc, and launches on Day 22 leaving only eight days to hit its paying-customer goal.\"}"
+}

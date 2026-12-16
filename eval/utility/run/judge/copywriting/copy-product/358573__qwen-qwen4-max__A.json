@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both hit the word count and all three required specs, but A's copy has a genuinely distinct voice and benefit-linked specifics (heat held through the brew, widely available filters, an honest hand-wash caveat), while B leans on stock lifestyle filler ('moment worth savoring,' 'gift it to the coffee lover in your life') and the muddled 'clean, full-bodied' claim. A loses points for the irrelevant brand-guideline/tool preamble cluttering the deliverable, but the description itself is the stronger work.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both hit the word count and all three required specs, but A's copy has a genuinely distinct voice and benefit-linked specifics (heat held through the brew, widely available filters, an honest hand-wash caveat), while B leans on stock lifestyle filler ('moment worth savoring,' 'gift it to the coffee lover in your life') and the muddled 'clean, full-bodied' claim. A loses points for the irrelevant brand-guideline/tool preamble cluttering the deliverable, but the description itself is the stronger work.\"}"
+}

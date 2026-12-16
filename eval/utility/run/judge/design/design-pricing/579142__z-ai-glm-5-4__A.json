@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers stronger accessibility (aria-labelledby on cards/sections, arrow-key toggle support, caption semantics) and a richer, better-organized comparison table with grouped rows, plus more refined typography and responsive details. B is competent and complete but slightly less polished on semantics and hierarchy.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers stronger accessibility (aria-labelledby on cards/sections, arrow-key toggle support, caption semantics) and a richer, better-organized comparison table with grouped rows, plus more refined typography and responsive details. B is competent and complete but slightly less polished on semantics and hierarchy.\"}"
+}

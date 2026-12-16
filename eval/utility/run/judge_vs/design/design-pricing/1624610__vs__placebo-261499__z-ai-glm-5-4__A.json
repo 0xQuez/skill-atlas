@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A has stronger semantics and accessibility (row-header th scopes, aria-live price updates, visible focus styles, verified savings math) while B uses td-only table rows, lacks focus-visible styles, and its sticky thead is defeated by the overflow:hidden shell. Both deliver all requested elements with a polished, intentional aesthetic, but A is more rigorous.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A has stronger semantics and accessibility (row-header th scopes, aria-live price updates, visible focus styles, verified savings math) while B uses td-only table rows, lacks focus-visible styles, and its sticky thead is defeated by the overflow:hidden shell. Both deliver all requested elements with a polished, intentional aesthetic, but A is more rigorous.\"}"
+}

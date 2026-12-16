@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with comparable polish; A edges out with a grouped comparison table, sticky nav, and an animated price swap, while B counters with native details and prefers-reduced-motion, making them nearly equal.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with comparable polish; A edges out with a grouped comparison table, sticky nav, and an animated price swap, while B counters with native details and prefers-reduced-motion, making them nearly equal.\"}"
+}

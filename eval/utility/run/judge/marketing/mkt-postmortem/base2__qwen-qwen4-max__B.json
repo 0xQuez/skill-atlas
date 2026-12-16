@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B is more disciplined and realistic: it correctly refuses to test pricing/paywall on n=9, prescribes feasible ship-and-measure changes plus interviews with the 9 payers to generate real insight, and offers genuinely category-specific positioning (ADHD/day-4 quitters, streak-shaming, named competitors), whereas A's plan demands ~3,000 A/B visitors and 200 paywall views across three variants that this traffic base cannot supply in six weeks, contradicting its own 'don't fix paid first' conclusion. A's kill criteria and numeric targets are a real strength, and B's 6-month relaunch rule versus a week-3 relaunch is a genuine coherence flaw, but A's statistical infeasibility is the larger rubric failure.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B is more disciplined and realistic: it correctly refuses to test pricing/paywall on n=9, prescribes feasible ship-and-measure changes plus interviews with the 9 payers to generate real insight, and offers genuinely category-specific positioning (ADHD/day-4 quitters, streak-shaming, named competitors), whereas A's plan demands ~3,000 A/B visitors and 200 paywall views across three variants that this traffic base cannot supply in six weeks, contradicting its own 'don't fix paid first' conclusion. A's kill criteria and numeric targets are a real strength, and B's 6-month relaunch rule versus a week-3 relaunch is a genuine coherence flaw, but A's statistical infeasibility is the larger rubric failure.\"}"
+}

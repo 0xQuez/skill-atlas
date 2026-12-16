@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, on-brief night aesthetic (CSS crescent moon, starfield, conic recovery ring, coach-thread mock) and is clearly stronger on accessibility and semantics \u2014 global :focus-visible ring, <main>, labeled nav, aria-hidden decorative visuals, a described phone mockup, and reduced-motion coverage of all animations \u2014 plus finer small-screen breakpoints; A's lavender kickers/eyebrows/ticks sit around 3.3:1 on the paper background and it relies on default focus rings and div-based structure. A's working validated email capture is a genuine advantage over B's dead '#' CTA, but it doesn't outweigh the contrast and semantic gaps.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional, on-brief night aesthetic (CSS crescent moon, starfield, conic recovery ring, coach-thread mock) and is clearly stronger on accessibility and semantics \u2014 global :focus-visible ring, <main>, labeled nav, aria-hidden decorative visuals, a described phone mockup, and reduced-motion coverage of all animations \u2014 plus finer small-screen breakpoints; A's lavender kickers/eyebrows/ticks sit around 3.3:1 on the paper background and it relies on default focus rings and div-based structure. A's working validated email capture is a genuine advantage over B's dead '#' CTA, but it doesn't outweigh the contrast and semantic gaps.\"}"
+}

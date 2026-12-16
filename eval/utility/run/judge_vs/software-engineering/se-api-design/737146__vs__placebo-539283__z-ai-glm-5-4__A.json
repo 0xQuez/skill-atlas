@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct designs with DB-level partial unique indexes, idempotency, and cursor pagination, but A is more internally consistent (B references a COPY_RESERVED code absent from its error table and mixes status/state terminology) and covers more edge cases such as hold-shelf fulfillment, ETag/If-Match on all mutations, and a more complete OpenAPI excerpt with reusable components.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct designs with DB-level partial unique indexes, idempotency, and cursor pagination, but A is more internally consistent (B references a COPY_RESERVED code absent from its error table and mixes status/state terminology) and covers more edge cases such as hold-shelf fulfillment, ETag/If-Match on all mutations, and a more complete OpenAPI excerpt with reusable components.\"}"
+}

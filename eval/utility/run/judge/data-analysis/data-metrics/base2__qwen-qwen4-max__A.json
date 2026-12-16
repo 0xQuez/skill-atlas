@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both compute identical, correct churn/net-growth figures and reconcile the base, but A's narrative contains factual slips (calls churn 'climbing every month since February' despite the March dip, and states a '~2.7 pp' March\u2192April jump when it is 2.3 pp), while B's summary deltas are accurate and it adds a data-integrity/definition-change check and trial-conversion and tracking hypotheses. A's small-sample caveat and revenue-churn point are genuine strengths, but B's cleaner accuracy and equally decision-relevant investigation list edge it ahead; B's 'not noise' claim is its main weakness.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both compute identical, correct churn/net-growth figures and reconcile the base, but A's narrative contains factual slips (calls churn 'climbing every month since February' despite the March dip, and states a '~2.7 pp' March\u2192April jump when it is 2.3 pp), while B's summary deltas are accurate and it adds a data-integrity/definition-change check and trial-conversion and tracking hypotheses. A's small-sample caveat and revenue-churn point are genuine strengths, but B's cleaner accuracy and equally decision-relevant investigation list edge it ahead; B's 'not noise' claim is its main weakness.\"}"
+}

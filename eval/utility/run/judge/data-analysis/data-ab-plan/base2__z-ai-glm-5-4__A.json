@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both give the correct sample size (~194.5k/arm) with shown work, sound 14-day duration rationale, guardrails, SRM checks, and thorough pitfall coverage. A has cleaner working code and a CI-based decision rule; B adds valuable session-vs-user randomization and MDE-scaling insights but includes a partially broken illustrative snippet, balancing out.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both give the correct sample size (~194.5k/arm) with shown work, sound 14-day duration rationale, guardrails, SRM checks, and thorough pitfall coverage. A has cleaner working code and a CI-based decision rule; B adds valuable session-vs-user randomization and MDE-scaling insights but includes a partially broken illustrative snippet, balancing out.\"}"
+}

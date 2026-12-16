@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are clear, on-voice, and within limits, but B is more specific and scannable (Streak Shields, widgets, iCloud sync) with a stronger keyword-driven name and call to action. A has a slightly warmer, more consistent voice, making this close, but B's concrete benefits edge it out.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are clear, on-voice, and within limits, but B is more specific and scannable (Streak Shields, widgets, iCloud sync) with a stronger keyword-driven name and call to action. A has a slightly warmer, more consistent voice, making this close, but B's concrete benefits edge it out.\"}"
+}

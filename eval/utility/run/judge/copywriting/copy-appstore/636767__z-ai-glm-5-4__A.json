@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A has a distinct, consistent voice with a specific, differentiated benefit (minimum days) woven through every element, while B is competent but more generic App Store boilerplate. Both follow all constraints, but A is more persuasive and specific.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A has a distinct, consistent voice with a specific, differentiated benefit (minimum days) woven through every element, while B is competent but more generic App Store boilerplate. Both follow all constraints, but A is more persuasive and specific.\"}"
+}

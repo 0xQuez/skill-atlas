@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is tighter and more executable: a published weighted rubric, per-section word budgets, a 5-tool scope a startup can actually test, and a worked 15-seat cost example that concretely delivers the anti-listicle angle, with staged 30/60/90-day targets. B has sharper agency criteria and better business-KPI attribution, but undermines coherence and feasibility by saying '6\u20138 tools max,' heading the section '7 Best,' then listing eight (including Harvest/Forecast, which isn't a PM tool) while promising first-hand trials of all of them.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is tighter and more executable: a published weighted rubric, per-section word budgets, a 5-tool scope a startup can actually test, and a worked 15-seat cost example that concretely delivers the anti-listicle angle, with staged 30/60/90-day targets. B has sharper agency criteria and better business-KPI attribution, but undermines coherence and feasibility by saying '6\u20138 tools max,' heading the section '7 Best,' then listing eight (including Harvest/Forecast, which isn't a PM tool) while promising first-hand trials of all of them.\"}"
+}

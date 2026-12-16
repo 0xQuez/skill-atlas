@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1222030",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A covers more failure modes and root causes (return-path transaction, check constraint, hold-queue race inside the checkout transaction, cursor integrity) with equally correct concurrency handling and a complete OpenAPI excerpt. B is solid and correct but slightly less thorough on edge cases and trade-off reasoning.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A covers more failure modes and root causes (return-path transaction, check constraint, hold-queue race inside the checkout transaction, cursor integrity) with equally correct concurrency handling and a complete OpenAPI excerpt. B is solid and correct but slightly less thorough on edge cases and trade-off reasoning.\"}"
+}

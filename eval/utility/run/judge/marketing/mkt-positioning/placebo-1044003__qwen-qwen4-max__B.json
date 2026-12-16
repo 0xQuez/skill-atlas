@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B grounds the audience in concrete operational reality (500\u20135,000 invoices/month band, controller who can't take vacation, vendor status calls) and commits to measurable outcomes (close 10\u21923 days, 70\u201380% touch-time reduction, 5% exception rate) plus a real strategic wedge against Bill.com's per-transaction pricing, whereas A's pillars are largely feature-parity claims with only one unverifiable metric (99% extraction). A is marginally cleaner and more internally consistent \u2014 B contradicts itself by calling Bill.com enterprise-built in the positioning while listing it as SMB/enterprise in the table \u2014 but that flaw doesn't outweigh B's superior insight and measurability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B grounds the audience in concrete operational reality (500\u20135,000 invoices/month band, controller who can't take vacation, vendor status calls) and commits to measurable outcomes (close 10\u21923 days, 70\u201380% touch-time reduction, 5% exception rate) plus a real strategic wedge against Bill.com's per-transaction pricing, whereas A's pillars are largely feature-parity claims with only one unverifiable metric (99% extraction). A is marginally cleaner and more internally consistent \u2014 B contradicts itself by calling Bill.com enterprise-built in the positioning while listing it as SMB/enterprise in the table \u2014 but that flaw doesn't outweigh B's superior insight and measurability.\"}"
+}

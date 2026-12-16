@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more robust, explicit handling (ordered date formats with ISO fast-path, nullable Float64, dedupe key priority, non-mutation test, invalid-email rejection) with equally sound explanations. B is solid and adds a useful audit report, but its phone handling keeps a spurious leading zero on UK national numbers and its dedupe/validation is slightly less defensive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more robust, explicit handling (ordered date formats with ISO fast-path, nullable Float64, dedupe key priority, non-mutation test, invalid-email rejection) with equally sound explanations. B is solid and adds a useful audit report, but its phone handling keeps a spurious leading zero on UK national numbers and its dedupe/validation is slightly less defensive.\"}"
+}

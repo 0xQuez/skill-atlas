@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's headlines are tighter and sharper (\"Your income is unpredictable. Your budget shouldn't be.\"), and its subheads land concrete mechanics like splitting each payment to reveal true take-home pay, whereas B's headlines run long and lean on softer phrasing (\"a plan you can count on\") plus an awkward CTA (\"Start your first Tally\"). Both hit the brief and the freelancer pain point, but A delivers more punch per word.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's headlines are tighter and sharper (\\\"Your income is unpredictable. Your budget shouldn't be.\\\"), and its subheads land concrete mechanics like splitting each payment to reveal true take-home pay, whereas B's headlines run long and lean on softer phrasing (\\\"a plan you can count on\\\") plus an awkward CTA (\\\"Start your first Tally\\\"). Both hit the brief and the freelancer pain point, but A delivers more punch per word.\"}"
+}

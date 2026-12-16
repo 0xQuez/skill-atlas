@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A builds the whole plan around a product-specific trust mechanic (versioned network-call 'receipts', inbox-audit research calls, decoding competitors' privacy claims) with day-level owners, a spend-gating rule, and an explicit cut list, whereas B is a competent but more templated multi-channel launch playbook whose privacy proof points and tactics could apply to almost any indie tool. B's funnel math is more internally honest (500\u2192150\u219230) than A's implausible 300 signups\u219260\u201390 paying, but that flaw doesn't outweigh A's sharper audience insight and strategic coherence.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A builds the whole plan around a product-specific trust mechanic (versioned network-call 'receipts', inbox-audit research calls, decoding competitors' privacy claims) with day-level owners, a spend-gating rule, and an explicit cut list, whereas B is a competent but more templated multi-channel launch playbook whose privacy proof points and tactics could apply to almost any indie tool. B's funnel math is more internally honest (500\u2192150\u219230) than A's implausible 300 signups\u219260\u201390 paying, but that flaw doesn't outweigh A's sharper audience insight and strategic coherence.\"}"
+}

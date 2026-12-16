@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A's activity CTE omits user_id from the DISTINCT, collapsing every user into one row per (cohort, week) so count(*) yields active_users = 1 and every retention cell becomes 100/cohort_size \u2014 a fatal, silent calculation error that also invalidates its long-format variant. B's query is correct end-to-end (per-user dedup, full-cohort denominator, proper pivot and zero-fill) and states its denominator/rolling-retention assumptions clearly, with only minor slips (NULL signup_at actually forms a junk cohort, and week 0 is not immune to partial-week exposure).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A's activity CTE omits user_id from the DISTINCT, collapsing every user into one row per (cohort, week) so count(*) yields active_users = 1 and every retention cell becomes 100/cohort_size \u2014 a fatal, silent calculation error that also invalidates its long-format variant. B's query is correct end-to-end (per-user dedup, full-cohort denominator, proper pivot and zero-fill) and states its denominator/rolling-retention assumptions clearly, with only minor slips (NULL signup_at actually forms a junk cohort, and week 0 is not immune to partial-week exposure).\"}"
+}

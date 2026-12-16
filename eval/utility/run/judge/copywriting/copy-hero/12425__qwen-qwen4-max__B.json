@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's headlines are sharper and more concrete (\"Your income is irregular. Your bills aren't.\"), each option stakes out a genuinely different benefit, and the CTAs promise a specific first outcome rather than A's vague \"Start your first Tally\" or feature-ish \"Get your flexible budget.\" B loses points for unverifiable proof points (4,000+ users, 10-minute setup, no bank login) that would need substantiation, while A is safer but flatter and more interchangeable across options.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's headlines are sharper and more concrete (\\\"Your income is irregular. Your bills aren't.\\\"), each option stakes out a genuinely different benefit, and the CTAs promise a specific first outcome rather than A's vague \\\"Start your first Tally\\\" or feature-ish \\\"Get your flexible budget.\\\" B loses points for unverifiable proof points (4,000+ users, 10-minute setup, no bank login) that would need substantiation, while A is safer but flatter and more interchangeable across options.\"}"
+}

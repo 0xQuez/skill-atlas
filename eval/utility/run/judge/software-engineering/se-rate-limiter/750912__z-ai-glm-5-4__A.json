@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, thread-safe, and sleep-free with solid tests, but A additionally handles weighted costs, the cost>burst failure mode without draining the bucket, and verifies atomicity of failed spends. B adds a nice backwards-clock guard, but A's edge-case coverage and reasoning are slightly stronger.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, thread-safe, and sleep-free with solid tests, but A additionally handles weighted costs, the cost>burst failure mode without draining the bucket, and verifies atomicity of failed spends. B adds a nice backwards-clock guard, but A's edge-case coverage and reasoning are slightly stronger.\"}"
+}

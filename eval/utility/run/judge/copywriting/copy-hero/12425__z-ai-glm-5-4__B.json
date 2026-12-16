@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers sharper, more concrete copy with distinct angles and benefit-driven CTAs, while A is clear but blander and more generic. B loses a point for inventing unverified claims (e.g., '4,000+ freelancers', '10 minutes') not in the brief.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers sharper, more concrete copy with distinct angles and benefit-driven CTAs, while A is clear but blander and more generic. B loses a point for inventing unverified claims (e.g., '4,000+ freelancers', '10 minutes') not in the brief.\"}"
+}

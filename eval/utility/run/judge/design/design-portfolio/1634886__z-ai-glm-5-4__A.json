@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, intentional aesthetic (specimen card, mono utility type, hard-shadow cards) and stronger accessibility with explicit focus-visible styles and reduced-motion-safe reveals, while B is a more generic warm-editorial template that hides its nav on mobile with no alternative and lacks focus styles.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, intentional aesthetic (specimen card, mono utility type, hard-shadow cards) and stronger accessibility with explicit focus-visible styles and reduced-motion-safe reveals, while B is a more generic warm-editorial template that hides its nav on mobile with no alternative and lacks focus styles.\"}"
+}

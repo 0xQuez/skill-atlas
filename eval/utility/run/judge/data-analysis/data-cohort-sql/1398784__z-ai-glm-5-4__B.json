@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1398784",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both are correct and thorough, but B delivers a complete working wide-format query with NULLIF division protection, a concrete censoring fix in code, and a statistical interpretation note, while A's wide pivot is left as an incomplete stub.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both are correct and thorough, but B delivers a complete working wide-format query with NULLIF division protection, a concrete censoring fix in code, and a statistical interpretation note, while A's wide pivot is left as an incomplete stub.\"}"
+}

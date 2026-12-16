@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both compute churn and net growth correctly with reconciliation checks, sound investigation plans, and reasonable CEO charts; B adds a shared-cause insight and denominator caveat but muddies its presentation with a self-contradictory data-integrity note, while A is cleaner but slightly less analytically deep.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both compute churn and net growth correctly with reconciliation checks, sound investigation plans, and reasonable CEO charts; B adds a shared-cause insight and denominator caveat but muddies its presentation with a self-contradictory data-integrity note, while A is cleaner but slightly less analytically deep.\"}"
+}

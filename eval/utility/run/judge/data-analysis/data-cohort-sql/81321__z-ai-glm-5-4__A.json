@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers fully working wide and long queries with a correct per-user week index, a worked example, and a validation query, while B's wide pivot is left as incomplete pseudocode and its calendar-week bucketing makes week 0 a partial week for late-week signups. Both handle the key pitfalls (dedup, censoring, timezones), but A is more complete and methodologically cleaner.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers fully working wide and long queries with a correct per-user week index, a worked example, and a validation query, while B's wide pivot is left as incomplete pseudocode and its calendar-week bucketing makes week 0 a partial week for late-week signups. Both handle the key pitfalls (dedup, censoring, timezones), but A is more complete and methodologically cleaner.\"}"
+}

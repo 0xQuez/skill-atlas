@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both compute churn and net growth correctly and reconcile the series, but A adds net-growth/signup rates, quantifies the churn step in pp and relative terms, and covers more decision-relevant confounders (revenue vs logo churn, seasonality, reactivation) plus a concrete cohort query and CEO chart code. B is cleaner and its assert-based check actually works (A's shift(-1) reconciliation column is buggy) and it flags definitional-change risk, but it mis-attributes the April swing to churn as the 'bigger effect' when the 600-signup drop outweighs the 290 churn increase.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both compute churn and net growth correctly and reconcile the series, but A adds net-growth/signup rates, quantifies the churn step in pp and relative terms, and covers more decision-relevant confounders (revenue vs logo churn, seasonality, reactivation) plus a concrete cohort query and CEO chart code. B is cleaner and its assert-based check actually works (A's shift(-1) reconciliation column is buggy) and it flags definitional-change risk, but it mis-attributes the April swing to churn as the 'bigger effect' when the 600-signup drop outweighs the 290 churn increase.\"}"
+}

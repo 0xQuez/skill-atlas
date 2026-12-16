@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 6,
+ "reason": "Both ship a working lock+snapshot fix and a valid deterministic repro, but A's put() rejects negative TTL while two of its own tests use ttl=-1 (they error), its expiry-boundary claim is inverted, and its 're-check under the lock' rationale and race test are bogus since the lock is held throughout. B's analysis is more accurate and its fix/tests are self-consistent, though its confident claim that deleting the last item avoids RuntimeError is wrong and the test asserting that would fail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 6, \"reason\": \"Both ship a working lock+snapshot fix and a valid deterministic repro, but A's put() rejects negative TTL while two of its own tests use ttl=-1 (they error), its expiry-boundary claim is inverted, and its 're-check under the lock' rationale and race test are bogus since the lock is held throughout. B's analysis is more accurate and its fix/tests are self-consistent, though its confident claim that deleting the last item avoids RuntimeError is wrong and the test asserting that would fail.\"}"
+}

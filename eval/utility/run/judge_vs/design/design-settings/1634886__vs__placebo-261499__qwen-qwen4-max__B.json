@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B commits to a genuinely distinctive, name-driven identity (graph-paper ground, quilt-tile mark, stitched avatar, terracotta danger strip) with stronger type hierarchy, richer responsive behavior (key table collapsing to cards, two breakpoints), and better labeling (aria-labelledby/describedby, sr-only confirm label, properly hidden inline panel), whereas A is a polished but generic dark-purple Inter dashboard whose always-present opacity-0 modal leaves hidden controls in the tab order and accessibility tree. A's extra working create-key flow and focus trap are real gains, but B's requested elements all work and its faint-text contrast is less severe.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B commits to a genuinely distinctive, name-driven identity (graph-paper ground, quilt-tile mark, stitched avatar, terracotta danger strip) with stronger type hierarchy, richer responsive behavior (key table collapsing to cards, two breakpoints), and better labeling (aria-labelledby/describedby, sr-only confirm label, properly hidden inline panel), whereas A is a polished but generic dark-purple Inter dashboard whose always-present opacity-0 modal leaves hidden controls in the tab order and accessibility tree. A's extra working create-key flow and focus trap are real gains, but B's requested elements all work and its faint-text contrast is less severe.\"}"
+}

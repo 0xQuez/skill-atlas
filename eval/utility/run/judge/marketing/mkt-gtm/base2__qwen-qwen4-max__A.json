@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is internally coherent and more product-specific: it defines activation concretely (inbox connected + first email sent), assigns owners via a credible two-person daily rhythm, commits ~80% of the budget to concrete lines, and its proof points (ciphertext-only bodies, local-first search, no AI training) are technically defensible for an email client. A's day-by-day detail and retention metric are real strengths, but its funnel contradicts itself (300\u2013500 'activated' in the header vs 100+ in Week 2, >40% activation target vs ~25% implied), it budgets a $400 ads test after explicitly ruling out paid ads, parks 45% of spend vaguely, and never defines activation or assigns owners.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is internally coherent and more product-specific: it defines activation concretely (inbox connected + first email sent), assigns owners via a credible two-person daily rhythm, commits ~80% of the budget to concrete lines, and its proof points (ciphertext-only bodies, local-first search, no AI training) are technically defensible for an email client. A's day-by-day detail and retention metric are real strengths, but its funnel contradicts itself (300\u2013500 'activated' in the header vs 100+ in Week 2, >40% activation target vs ~25% implied), it budgets a $400 ads test after explicitly ruling out paid ads, parks 45% of spend vaguely, and never defines activation or assigns owners.\"}"
+}

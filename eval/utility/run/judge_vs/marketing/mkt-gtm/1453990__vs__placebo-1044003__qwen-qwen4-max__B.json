@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers product-specific trust assets (versioned network-call 'receipts' page, export demo, honest-limitation emails), audience-native voice rules, clear owner split, kill criteria and a cut-priority list, though its 60\u201390 paid from ~120 activated is optimistic. B is a competent but more templated plan whose retargeting pixels and X/LinkedIn ads contradict the privacy-first positioning for this skeptical audience, and its budget table sums to $2,700 against a stated $3,000.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers product-specific trust assets (versioned network-call 'receipts' page, export demo, honest-limitation emails), audience-native voice rules, clear owner split, kill criteria and a cut-priority list, though its 60\u201390 paid from ~120 activated is optimistic. B is a competent but more templated plan whose retargeting pixels and X/LinkedIn ads contradict the privacy-first positioning for this skeptical audience, and its budget table sums to $2,700 against a stated $3,000.\"}"
+}

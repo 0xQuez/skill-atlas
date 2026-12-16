@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both correctly identify the live-view iteration bug and provide sound locked fixes with reproducing tests, but A makes a false claim that concurrent put() cannot cause the RuntimeError (it can, by mutating the dict during cleanup's iteration), while B correctly identifies that race and adds an injectable clock and ttl validation for more deterministic, thorough testing.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both correctly identify the live-view iteration bug and provide sound locked fixes with reproducing tests, but A makes a false claim that concurrent put() cannot cause the RuntimeError (it can, by mutating the dict during cleanup's iteration), while B correctly identifies that race and adds an injectable clock and ttl validation for more deterministic, thorough testing.\"}"
+}

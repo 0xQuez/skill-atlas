@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more cohesive, subject-specific night aesthetic (moon-gold reserved for emotional beats, Fraunces italics, purpose-built shift timeline/coach visuals) plus stronger accessibility scaffolding: main landmark, explicit :focus-visible ring, aria-labeled phone mockup, and reduced-motion handling of every animation. B is cleanly built and its validated email capture with aria-live is genuinely working, but the light-paper SaaS pattern (blob gradients, logo strip, pill eyebrow) reads more templated, it omits main and custom focus states, and its feature alternation relies on fragile nth-child counting; A's own flaws (no-op .reverse class, dead '#' CTA, moon pseudo-element risking text overlap on narrow screens) keep the margin small.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more cohesive, subject-specific night aesthetic (moon-gold reserved for emotional beats, Fraunces italics, purpose-built shift timeline/coach visuals) plus stronger accessibility scaffolding: main landmark, explicit :focus-visible ring, aria-labeled phone mockup, and reduced-motion handling of every animation. B is cleanly built and its validated email capture with aria-live is genuinely working, but the light-paper SaaS pattern (blob gradients, logo strip, pill eyebrow) reads more templated, it omits main and custom focus states, and its feature alternation relies on fragile nth-child counting; A's own flaws (no-op .reverse class, dead '#' CTA, moon pseudo-element risking text overlap on narrow screens) keep the margin small.\"}"
+}

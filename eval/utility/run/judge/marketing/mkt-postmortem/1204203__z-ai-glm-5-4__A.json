@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers sharper, more defensible diagnosis (activation vs. pricing insight, sample-size caveats, device/source segmentation diagnostics) and each experiment includes a kill criterion, making it more rigorous and realistic. A is strong but slightly more generic in its landing-page/relaunch framing and less quantified on internal funnel instrumentation.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers sharper, more defensible diagnosis (activation vs. pricing insight, sample-size caveats, device/source segmentation diagnostics) and each experiment includes a kill criterion, making it more rigorous and realistic. A is strong but slightly more generic in its landing-page/relaunch framing and less quantified on internal funnel instrumentation.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's copy has a sharper, more consistent voice with concrete, benefit-tied details (heat through the brew, weight in the hand) and no filler, while B leans on generic retail phrases like 'treat yourself or gift it.' Both meet the word count and cover all required specs.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's copy has a sharper, more consistent voice with concrete, benefit-tied details (heat through the brew, weight in the hand) and no filler, while B leans on generic retail phrases like 'treat yourself or gift it.' Both meet the word count and cover all required specs.\"}"
+}

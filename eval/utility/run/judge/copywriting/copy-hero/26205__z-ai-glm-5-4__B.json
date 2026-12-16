@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B's headlines are punchier and more specific ('Your income is irregular. Your rent isn't.'), with concrete mechanics (12 months of income, one safe-to-spend number) and outcome-driven CTAs. A is solid but slightly more generic and its CTAs are weaker.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B's headlines are punchier and more specific ('Your income is irregular. Your rent isn't.'), with concrete mechanics (12 months of income, one safe-to-spend number) and outcome-driven CTAs. A is solid but slightly more generic and its CTAs are weaker.\"}"
+}

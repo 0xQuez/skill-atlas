@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are strong, specific, and metric-driven, but B's weighted scoring rubric, 15-seat cost worked example, and self-diagnostic framework offer slightly sharper differentiation from listicles. A is nearly equal with a broader tool roster and solid internal-link plan.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are strong, specific, and metric-driven, but B's weighted scoring rubric, 15-seat cost worked example, and self-diagnostic framework offer slightly sharper differentiation from listicles. A is nearly equal with a broader tool roster and solid internal-link plan.\"}"
+}

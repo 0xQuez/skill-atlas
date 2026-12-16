@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers genuinely working behavior (tasks actually appear on the board, empty state clears, steps auto-complete from real actions) while B's 'add task' only fires a toast and never changes the board. B has stronger accessibility polish (focus-visible, reduced-motion, aria-pressed), but A's more complete, functional delivery edges it out.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers genuinely working behavior (tasks actually appear on the board, empty state clears, steps auto-complete from real actions) while B's 'add task' only fires a toast and never changes the board. B has stronger accessibility polish (focus-visible, reduced-motion, aria-pressed), but A's more complete, functional delivery edges it out.\"}"
+}

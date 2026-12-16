@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a genuinely distinctive editorial aesthetic (warm paper/moss/clay, Bricolage + Instrument + mono eyebrows) with designed focus-visible rings, prefers-reduced-motion, labeled progressbar, dynamic step aria-labels, and three thoughtful breakpoints that promote the checklist on mobile; A is a competent but generic Inter/indigo SaaS template with no focus styling, no reduced-motion guard, and faint 10\u201312px text failing contrast. A's board actually populating with cards is a nice functional touch, but B's overall craft and accessibility outweigh it (B's main flaws: icon-only mobile buttons lose their accessible name via display:none, and nested buttons inside role=button rows).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a genuinely distinctive editorial aesthetic (warm paper/moss/clay, Bricolage + Instrument + mono eyebrows) with designed focus-visible rings, prefers-reduced-motion, labeled progressbar, dynamic step aria-labels, and three thoughtful breakpoints that promote the checklist on mobile; A is a competent but generic Inter/indigo SaaS template with no focus styling, no reduced-motion guard, and faint 10\u201312px text failing contrast. A's board actually populating with cards is a nice functional touch, but B's overall craft and accessibility outweigh it (B's main flaws: icon-only mobile buttons lose their accessible name via display:none, and nested buttons inside role=button rows).\"}"
+}

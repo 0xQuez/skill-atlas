@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A delivers finished copy with a concrete contrarian hook, a named company, a real credential, and a specific listener payoff (the three numbers lenders care about) in ~130 words; B is a template whose substance \u2014 company, product, credential, episode detail \u2014 is left in brackets, so it neither makes specific claims nor establishes a voice. A's only weaknesses are a slightly risky jab at the host's episode and an overreaching mortgage claim, both minor next to B's unfilled core.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A delivers finished copy with a concrete contrarian hook, a named company, a real credential, and a specific listener payoff (the three numbers lenders care about) in ~130 words; B is a template whose substance \u2014 company, product, credential, episode detail \u2014 is left in brackets, so it neither makes specific claims nor establishes a voice. A's only weaknesses are a slightly risky jab at the host's episode and an overreaching mortgage claim, both minor next to B's unfilled core.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers richer, more polished interactions (dirty-state save bar, two-step revoke confirmation, ON/OFF state labels) with equally strong accessibility and hierarchy. B is solid but slightly more conventional, with inline handlers and a less distinctive layout.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers richer, more polished interactions (dirty-state save bar, two-step revoke confirmation, ON/OFF state labels) with equally strong accessibility and hierarchy. B is solid but slightly more conventional, with inline handlers and a less distinctive layout.\"}"
+}

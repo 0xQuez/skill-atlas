@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers what A omits: explicit success metrics (invite sent within 10 days, first comment received, open rate as diagnostic only), a subject-line A/B test, build constraints (word counts, one image, monitored reply inbox), and pre-ship assumption checks on whether no-invite is truly the activation blocker and whether reviewers really need no account. B's audience insight is also sharper and more product-specific (the 'asking a favor' blocker, share the messy frame, ask one named question because 'thoughts?' gets silence), whereas A leans on softer marketing phrasing and never states how it would be measured.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers what A omits: explicit success metrics (invite sent within 10 days, first comment received, open rate as diagnostic only), a subject-line A/B test, build constraints (word counts, one image, monitored reply inbox), and pre-ship assumption checks on whether no-invite is truly the activation blocker and whether reviewers really need no account. B's audience insight is also sharper and more product-specific (the 'asking a favor' blocker, share the messy frame, ask one named question because 'thoughts?' gets silence), whereas A leans on softer marketing phrasing and never states how it would be measured.\"}"
+}

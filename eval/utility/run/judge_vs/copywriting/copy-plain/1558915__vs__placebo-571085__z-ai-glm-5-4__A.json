@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A has a stronger, more distinct voice with a bolded benefit headline and a customer-focused close, while staying under 90 words and specific (SOC 2, bank-level encryption). B is clear and accurate but flatter and slightly less persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A has a stronger, more distinct voice with a bolded benefit headline and a customer-focused close, while staying under 90 words and specific (SOC 2, bank-level encryption). B is clear and accurate but flatter and slightly less persuasive.\"}"
+}

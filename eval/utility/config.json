@@ -1,0 +1,43 @@
+{
+  "_comment": "Pilot config for the with-vs-without utility eval. Every output is cached on disk, so re-running only makes calls for missing (task, arm) generations and (comparison, judge, order) judgments.",
+  "api_base": "https://inference-api.nousresearch.com/v1",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "agent_model": "deepseek/deepseek-v4.1-flash-1017",
+  "judge_models": [
+    "qwen/qwen4-max",
+    "z-ai/glm-5.4"
+  ],
+  "agent_max_tokens": 14000,
+  "agent_temperature": 0.7,
+  "judge_max_tokens": 6000,
+  "judge_temperature": 0,
+  "skill_max_chars": 24000,
+  "judge_response_max_chars": 40000,
+  "budget": {
+    "max_calls": 1700,
+    "max_total_tokens": 15000000
+  },
+  "concurrency": 8,
+  "candidates": {
+    "top_n": 5,
+    "long_tail_n": 3,
+    "long_tail_skip_top": 50,
+    "seed": 20261216,
+    "min_quality": 60
+  },
+  "proven_interval": 0.9,
+  "proven_lower_bound": 0.5,
+  "out_dir": "eval/utility/run",
+  "agent_extra": {
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "judge_extra": {
+    "reasoning": {
+      "effort": "low"
+    }
+  },
+  "_comment_reasoning": "The agent model reasons by default and spent its whole token budget thinking about long HTML pages, returning no content. Reasoning is off for the agent (both arms alike) and low for judges.",
+  "vs_placebo_top_k": 3
+}

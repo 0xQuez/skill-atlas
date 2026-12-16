@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 8,
+ "reason": "Response A's SQL does not run \u2014 the `activity` CTE references `u.signup_at` with no `u` alias in scope \u2014 and its worked example is internally inconsistent (an event on 2024-03-04 would be excluded by its own pre-signup filter). Response B's query is executable and correct (day-difference filter 0\u201356 maps exactly to weeks 0\u20138), pins the timezone explicitly, guarantees a full cohort\u00d7week grid, and adds real pitfalls (orphan events, partial week-0, integer division, immature cohorts), with only a stubbed pivot snippet and a mislabeled comment as flaws.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 8, \"reason\": \"Response A's SQL does not run \u2014 the `activity` CTE references `u.signup_at` with no `u` alias in scope \u2014 and its worked example is internally inconsistent (an event on 2024-03-04 would be excluded by its own pre-signup filter). Response B's query is executable and correct (day-difference filter 0\u201356 maps exactly to weeks 0\u20138), pins the timezone explicitly, guarantees a full cohort\u00d7week grid, and adds real pitfalls (orphan events, partial week-0, integer division, immature cohorts), with only a stubbed pivot snippet and a mislabeled comment as flaws.\"}"
+}

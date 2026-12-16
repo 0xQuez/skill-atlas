@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B shows stronger methodology (flagging ambiguous MM/DD dates instead of guessing, required country-code parameter, idempotence testing, richer audit reporting), while A's test suite is internally broken \u2014 several tests index rows by pre-dedup positions that no longer exist after deduplication. B has one flawed assertion (dates_parsed==0 on re-run) but its core code and tests are otherwise correct.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B shows stronger methodology (flagging ambiguous MM/DD dates instead of guessing, required country-code parameter, idempotence testing, richer audit reporting), while A's test suite is internally broken \u2014 several tests index rows by pre-dedup positions that no longer exist after deduplication. B has one flawed assertion (dates_parsed==0 on re-run) but its core code and tests are otherwise correct.\"}"
+}

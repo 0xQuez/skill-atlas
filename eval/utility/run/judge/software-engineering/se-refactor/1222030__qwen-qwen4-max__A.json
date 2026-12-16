@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A keeps the exported callback signature and error/callback-once semantics intact (the explicit constraint), adds the promise API additively, and gives concrete characterization/once-only tests plus a low-risk revert path; its only flaws are a redundant try/rethrow and slightly hand-wavy double-callback reasoning. B silently changes the public signature to promise-only, acknowledges it's breaking, and its rollout snippet references an undefined loadConfigCallback, so it fails the core requirement despite decent migration advice.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A keeps the exported callback signature and error/callback-once semantics intact (the explicit constraint), adds the promise API additively, and gives concrete characterization/once-only tests plus a low-risk revert path; its only flaws are a redundant try/rethrow and slightly hand-wavy double-callback reasoning. B silently changes the public signature to promise-only, acknowledges it's breaking, and its rollout snippet references an undefined loadConfigCallback, so it fails the core requirement despite decent migration advice.\"}"
+}

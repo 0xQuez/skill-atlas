@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, thread-safe, and sleep-free, but A adds weighted costs with atomic failure semantics, more edge-case coverage (fractional burst, cost > burst, invalid cost), and a contention test asserting the token invariant. B's optional acquire() busy-wait helper adds complexity without clear benefit and its backwards-clock test only verifies a guard both implementations share.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, thread-safe, and sleep-free, but A adds weighted costs with atomic failure semantics, more edge-case coverage (fractional burst, cost > burst, invalid cost), and a contention test asserting the token invariant. B's optional acquire() busy-wait helper adds complexity without clear benefit and its backwards-clock test only verifies a guard both implementations share.\"}"
+}

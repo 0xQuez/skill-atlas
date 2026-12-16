@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's copy is sharper and more concrete \u2014 \"Your income is unpredictable. Your rent isn't.\" and \"a slow month never means a panic month\" carry a distinct voice and a felt benefit, and its CTAs (\"See my baseline number\") are specific rather than A's vague \"Start your first Tally\" and \"Get your flexible budget.\" Both invent product details (A's automatic tax set-aside, B's \"no bank login needed\"), so that flaw cancels out, but A leans on generic phrasing like \"a plan you can count on\" where B earns attention.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's copy is sharper and more concrete \u2014 \\\"Your income is unpredictable. Your rent isn't.\\\" and \\\"a slow month never means a panic month\\\" carry a distinct voice and a felt benefit, and its CTAs (\\\"See my baseline number\\\") are specific rather than A's vague \\\"Start your first Tally\\\" and \\\"Get your flexible budget.\\\" Both invent product details (A's automatic tax set-aside, B's \\\"no bank login needed\\\"), so that flaw cancels out, but A leans on generic phrasing like \\\"a plan you can count on\\\" where B earns attention.\"}"
+}

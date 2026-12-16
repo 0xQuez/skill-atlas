@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both compute the sample size correctly (~194.5k/arm) with sound methodology and pitfalls, but A is more complete and rigorous (90% power variant, rule-of-thumb sanity check, non-inferiority guardrail logic, fuller timeline), while B includes an incomplete/illustrative MDE code block. A's extra depth is substantive rather than padding.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both compute the sample size correctly (~194.5k/arm) with sound methodology and pitfalls, but A is more complete and rigorous (90% power variant, rule-of-thumb sanity check, non-inferiority guardrail logic, fuller timeline), while B includes an incomplete/illustrative MDE code block. A's extra depth is substantive rather than padding.\"}"
+}

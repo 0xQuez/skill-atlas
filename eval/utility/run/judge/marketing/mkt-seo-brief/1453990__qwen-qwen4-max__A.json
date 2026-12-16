@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a usable brief: it names the actual agency-relevant competitors to test, handles the startup's own-product inclusion and bias disclosure explicitly, adds title/meta/URL/schema specs, and sets targets (500 sessions/mo by month 3, 3 referring domains, UTM + self-reported attribution) that fit a startup's resources. A has a sharper profitability angle and better hub-and-spoke linking rules, but leaves every tool as a [Tool] placeholder and stacks a 50\u2013100-person survey, per-tool video walkthroughs, an interactive matrix, and 2,000 sessions/300 downloads per month onto one writer in 6\u20138 weeks, which is neither actionable nor realistic.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a usable brief: it names the actual agency-relevant competitors to test, handles the startup's own-product inclusion and bias disclosure explicitly, adds title/meta/URL/schema specs, and sets targets (500 sessions/mo by month 3, 3 referring domains, UTM + self-reported attribution) that fit a startup's resources. A has a sharper profitability angle and better hub-and-spoke linking rules, but leaves every tool as a [Tool] placeholder and stacks a 50\u2013100-person survey, per-tool video walkthroughs, an interactive matrix, and 2,000 sessions/300 downloads per month onto one writer in 6\u20138 weeks, which is neither actionable nor realistic.\"}"
+}

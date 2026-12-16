@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more specific and actionable, with concrete proof points (accuracy rates, SOC 2, payment methods), a named primary buyer, and a clear wedge, while A is strong but slightly less grounded. Neither fully delivers owners/timelines or measurable goals, but B comes closer on specificity and strategic coherence.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more specific and actionable, with concrete proof points (accuracy rates, SOC 2, payment methods), a named primary buyer, and a clear wedge, while A is strong but slightly less grounded. Neither fully delivers owners/timelines or measurable goals, but B comes closer on specificity and strategic coherence.\"}"
+}

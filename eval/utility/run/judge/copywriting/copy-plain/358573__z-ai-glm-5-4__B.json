@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is tighter, more specific (two employees or two hundred), and has a stronger consistent voice, while A is slightly wordier and vaguer. Both follow the word limit and plain-language brief.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is tighter, more specific (two employees or two hundred), and has a stronger consistent voice, while A is slightly wordier and vaguer. Both follow the word limit and plain-language brief.\"}"
+}

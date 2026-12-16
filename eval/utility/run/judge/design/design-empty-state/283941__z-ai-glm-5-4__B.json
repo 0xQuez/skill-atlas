@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are polished and comparable, but A's interactions are more genuinely working (tasks actually appear on the board, steps are keyboard-operable with Enter/Space), while B's 'Add task' only fires a toast without changing the board. B counters with focus-visible and reduced-motion handling, but A edges ahead on delivered functionality.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are polished and comparable, but A's interactions are more genuinely working (tasks actually appear on the board, steps are keyboard-operable with Enter/Space), while B's 'Add task' only fires a toast without changing the board. B counters with focus-visible and reduced-motion handling, but A edges ahead on delivered functionality.\"}"
+}

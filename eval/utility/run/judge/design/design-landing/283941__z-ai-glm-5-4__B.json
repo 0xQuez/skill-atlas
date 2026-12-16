@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers richer, more varied feature visuals (sleep curve, schedule card, recovery ring), a working email-capture CTA with validation, and a stronger day/night aesthetic with quantified testimonial stats. B is solid and slightly better on some accessibility details (skip link, focus-visible), but its CTA is a dead anchor and its feature panels are more repetitive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers richer, more varied feature visuals (sleep curve, schedule card, recovery ring), a working email-capture CTA with validation, and a stronger day/night aesthetic with quantified testimonial stats. B is solid and slightly better on some accessibility details (skip link, focus-visible), but its CTA is a dead anchor and its feature panels are more repetitive.\"}"
+}

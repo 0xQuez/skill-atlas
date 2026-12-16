@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B stays within the 120-160 word limit while covering all required specs with a consistent, sensory voice; A's body runs slightly over 160 words and leans on generic urgency ('add to cart today'). Both are specific and clear, but B is tighter and more disciplined.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B stays within the 120-160 word limit while covering all required specs with a consistent, sensory voice; A's body runs slightly over 160 words and leans on generic urgency ('add to cart today'). Both are specific and clear, but B is tighter and more disciplined.\"}"
+}

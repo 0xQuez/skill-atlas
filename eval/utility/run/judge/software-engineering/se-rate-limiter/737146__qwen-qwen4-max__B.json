@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both implementations are essentially the same correct lock-guarded lazy-refill bucket with sleep-free fake-clock tests, but A covers more meaningful edge cases (fractional accrual over multiple steps, steady-state rate, non-monotonic clock, fractional-capacity validation) and both of its concurrency tests assert the real over-admission invariant. B silently truncates a float burst via int(), and its 'never_exceeds_burst' test only issues 20 attempts against a 50-token bucket, so it doesn't test what its name and the summary table claim.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both implementations are essentially the same correct lock-guarded lazy-refill bucket with sleep-free fake-clock tests, but A covers more meaningful edge cases (fractional accrual over multiple steps, steady-state rate, non-monotonic clock, fractional-capacity validation) and both of its concurrency tests assert the real over-admission invariant. B silently truncates a float burst via int(), and its 'never_exceeds_burst' test only issues 20 attempts against a 50-token bucket, so it doesn't test what its name and the summary table claim.\"}"
+}

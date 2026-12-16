@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more distinctive, intentional identity (oversized Fraunces name, mono spec-sheet aside, hard-edged offset shadows, diagram-style card art) and covers accessibility basics A omits \u2014 visible :focus-visible outlines, labeled nav, aria-hidden decorative art, and reduced-motion handled in JS as well as CSS. A is cleanly built and has finer breakpoint granularity, but it ships no focus states, hides all nav links on mobile, and reads as a more conventional editorial template; B's only notable flaws are a dead #top footer anchor and a 3\u21921 card jump.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more distinctive, intentional identity (oversized Fraunces name, mono spec-sheet aside, hard-edged offset shadows, diagram-style card art) and covers accessibility basics A omits \u2014 visible :focus-visible outlines, labeled nav, aria-hidden decorative art, and reduced-motion handled in JS as well as CSS. A is cleanly built and has finer breakpoint granularity, but it ships no focus states, hides all nav links on mobile, and reads as a more conventional editorial template; B's only notable flaws are a dead #top footer anchor and a 3\u21921 card jump.\"}"
+}

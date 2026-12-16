@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A ties the pitch to a concrete listener benefit with verifiable-style stats (40,000 users, 18% savings) and a sharp hook drawn from the host's own episode. B has a distinct contrarian angle but leans on vaguer claims ('prove it works') and a heavier ask.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A ties the pitch to a concrete listener benefit with verifiable-style stats (40,000 users, 18% savings) and a sharp hook drawn from the host's own episode. B has a distinct contrarian angle but leans on vaguer claims ('prove it works') and a heavier ask.\"}"
+}

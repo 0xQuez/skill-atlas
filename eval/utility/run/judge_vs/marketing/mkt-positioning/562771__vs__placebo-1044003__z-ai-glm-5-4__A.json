@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers stronger strategic coherence with buyer-to-pillar mapping, explicit validation steps with sample sizes and timelines, and measurable targets, while B is solid but leans on unverified customer metrics and lacks actionable next steps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers stronger strategic coherence with buyer-to-pillar mapping, explicit validation steps with sample sizes and timelines, and measurable targets, while B is solid but leans on unverified customer metrics and lacks actionable next steps.\"}"
+}

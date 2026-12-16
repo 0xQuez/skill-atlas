@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's core query is not executable: `DATE_PART('day', date - date)` passes an integer to date_part, which has no matching signature in PostgreSQL, and its stated 0.00% behavior contradicts the NULLs its LEFT JOINs actually produce (its 'rolling' variant is also anchored to the cohort Monday, not signup). B's main query runs correctly (day-diff 0\u201356 = weeks 0\u20138, exact integer division on aligned Mondays, generate_series grid giving true zeros, pinned timezone), with sound edge-case coverage including immature-cohort suppression, though its wide-pivot snippet is left as an ellipsis stub.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's core query is not executable: `DATE_PART('day', date - date)` passes an integer to date_part, which has no matching signature in PostgreSQL, and its stated 0.00% behavior contradicts the NULLs its LEFT JOINs actually produce (its 'rolling' variant is also anchored to the cohort Monday, not signup). B's main query runs correctly (day-diff 0\u201356 = weeks 0\u20138, exact integer division on aligned Mondays, generate_series grid giving true zeros, pinned timezone), with sound edge-case coverage including immature-cohort suppression, though its wide-pivot snippet is left as an ellipsis stub.\"}"
+}

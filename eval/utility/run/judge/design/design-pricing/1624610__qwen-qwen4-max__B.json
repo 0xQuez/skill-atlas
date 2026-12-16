@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers more precise, verifiable pricing math ($82.50 effective, strike-through plus computed savings), a measured toggle thumb with resize/font-load handling and arrow-key support, and materially better table semantics (caption, row/rowgroup headers, labeled check/dash glyphs) within a coherent token system and a ledger-appropriate mono/tabular numeral treatment. A is competent and complete but leans on a generic dark-gradient SaaS look, rounds annual to $83 against a $990 total, uses td-only comparison rows with no caption, and its fixed 50% toggle pill won't align to unequal button widths.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers more precise, verifiable pricing math ($82.50 effective, strike-through plus computed savings), a measured toggle thumb with resize/font-load handling and arrow-key support, and materially better table semantics (caption, row/rowgroup headers, labeled check/dash glyphs) within a coherent token system and a ledger-appropriate mono/tabular numeral treatment. A is competent and complete but leans on a generic dark-gradient SaaS look, rounds annual to $83 against a $990 total, uses td-only comparison rows with no caption, and its fixed 50% toggle pill won't align to unequal button widths.\"}"
+}

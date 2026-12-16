@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers richer, more distinctive feature sections with custom visuals (timeline, chart, coach chat), explicit :focus-visible styles, and labeled decorative elements, while B is polished but has generic card features and no visible focus-state styling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers richer, more distinctive feature sections with custom visuals (timeline, chart, coach chat), explicit :focus-visible styles, and labeled decorative elements, while B is polished but has generic card features and no visible focus-state styling.\"}"
+}

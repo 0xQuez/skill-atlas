@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A holds one warm, ritual-centered voice throughout, stays inside the word range, and ties every concrete detail (mug fit, #2 filters, heat retention) to a felt benefit without inventing product specs. B is also in range but drifts into catalog boilerplate ('a thoughtful gift for the coffee lover in your life,' 'whether you're a seasoned... or just starting') and asserts unverified facts\u2014dishwasher safe, unglazed foot, wipes clean in seconds\u2014that the brief never supplied.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A holds one warm, ritual-centered voice throughout, stays inside the word range, and ties every concrete detail (mug fit, #2 filters, heat retention) to a felt benefit without inventing product specs. B is also in range but drifts into catalog boilerplate ('a thoughtful gift for the coffee lover in your life,' 'whether you're a seasoned... or just starting') and asserts unverified facts\u2014dishwasher safe, unglazed foot, wipes clean in seconds\u2014that the brief never supplied.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both deliver solid endpoint sets, cursor pagination, a consistent error envelope, and a correct copy-level claim (conditional UPDATE/FOR UPDATE plus partial unique index), but A declares OpenAPI 3.1 while using the removed `nullable` keyword throughout (contradicting its own null examples), whereas B's 3.0.3 excerpt is valid. B also reasons better about root causes and edge cases (overdue derived rather than stored, stale availability listings, return\u2192hold-queue handoff and claim races), offsetting its sloppy auxiliary index on a non-existent `holds.copy_id` and A's more complete member/book/copy payload examples.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both deliver solid endpoint sets, cursor pagination, a consistent error envelope, and a correct copy-level claim (conditional UPDATE/FOR UPDATE plus partial unique index), but A declares OpenAPI 3.1 while using the removed `nullable` keyword throughout (contradicting its own null examples), whereas B's 3.0.3 excerpt is valid. B also reasons better about root causes and edge cases (overdue derived rather than stored, stale availability listings, return\u2192hold-queue handoff and claim races), offsetting its sloppy auxiliary index on a non-existent `holds.copy_id` and A's more complete member/book/copy payload examples.\"}"
+}

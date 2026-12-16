@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A correctly distinguishes immature (future) weeks as NULL from observed zero-activity weeks, while B reports misleading 0% for not-yet-elapsed weeks despite noting the issue. Both have sound deduplication, week bucketing, and timezone handling, but A's implementation is more correct end-to-end.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A correctly distinguishes immature (future) weeks as NULL from observed zero-activity weeks, while B reports misleading 0% for not-yet-elapsed weeks despite noting the issue. Both have sound deduplication, week bucketing, and timezone handling, but A's implementation is more correct end-to-end.\"}"
+}

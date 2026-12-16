@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B catches a real crash A misses (dict-style row access fails with default sqlite3 tuples), demonstrates the mutable-default leak concretely, and addresses unbounded result sets, while A builds a P1 finding and its rewrite on a false claim (int + Decimal raises TypeError) and misstates MySQL placeholder syntax. A's money-precision and ORDER BY points are genuine advantages, but they don't outweigh the incorrect root-cause reasoning.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B catches a real crash A misses (dict-style row access fails with default sqlite3 tuples), demonstrates the mutable-default leak concretely, and addresses unbounded result sets, while A builds a P1 finding and its rewrite on a false claim (int + Decimal raises TypeError) and misstates MySQL placeholder syntax. A's money-precision and ORDER BY points are genuine advantages, but they don't outweigh the incorrect root-cause reasoning.\"}"
+}

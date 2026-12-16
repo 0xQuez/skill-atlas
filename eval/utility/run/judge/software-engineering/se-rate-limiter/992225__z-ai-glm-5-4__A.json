@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "992225",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are correct, idiomatic, and well-tested with injected clocks; B adds explicit backwards-clock handling with a test, parametrized validation tests, and a steady-state rate test, giving it marginally better edge-case coverage.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are correct, idiomatic, and well-tested with injected clocks; B adds explicit backwards-clock handling with a test, parametrized validation tests, and a steady-state rate test, giving it marginally better edge-case coverage.\"}"
+}

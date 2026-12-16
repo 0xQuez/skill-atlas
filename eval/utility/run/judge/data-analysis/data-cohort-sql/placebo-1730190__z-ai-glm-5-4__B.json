@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "B's activity CTE selects DISTINCT (cohort_week, week_index) without user_id, collapsing all users in a cohort into one row per week, so active_users is at most 1 and all retention percentages are wrong. A's query is correct, handles dedup, zero-fill, timezone, and censoring properly.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"B's activity CTE selects DISTINCT (cohort_week, week_index) without user_id, collapsing all users in a cohort into one row per week, so active_users is at most 1 and all retention percentages are wrong. A's query is correct, handles dedup, zero-fill, timezone, and censoring properly.\"}"
+}

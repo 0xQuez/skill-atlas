@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's concurrency story is internally consistent (partial unique index as the real guarantee, optional If-Match, idempotency with a conflict code) and it covers hold/checkout interplay and hold promotion on return, plus an explicit trade-offs section; its OpenAPI 3.0.3 correctly uses `nullable`. B's primary mechanism keys on an `expectedVersion` that its POST /loans schema (additionalProperties: false, no If-Match header) never supplies, and it declares OpenAPI 3.1 while using the removed `nullable` keyword; neither response offers tests, and both share the overdue-status/index blind spot.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's concurrency story is internally consistent (partial unique index as the real guarantee, optional If-Match, idempotency with a conflict code) and it covers hold/checkout interplay and hold promotion on return, plus an explicit trade-offs section; its OpenAPI 3.0.3 correctly uses `nullable`. B's primary mechanism keys on an `expectedVersion` that its POST /loans schema (additionalProperties: false, no If-Match header) never supplies, and it declares OpenAPI 3.1 while using the removed `nullable` keyword; neither response offers tests, and both share the overdue-status/index blind spot.\"}"
+}

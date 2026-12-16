@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B adds explicit focus-visible states, grouped comparison rows, sticky table headers, and clearer savings affordances (strikethrough prices, per-plan save amounts), while A lacks defined focus styles. Both deliver all requested elements with working toggles and clean code, but B is more polished on accessibility and detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B adds explicit focus-visible states, grouped comparison rows, sticky table headers, and clearer savings affordances (strikethrough prices, per-plan save amounts), while A lacks defined focus styles. Both deliver all requested elements with working toggles and clean code, but B is more polished on accessibility and detail.\"}"
+}

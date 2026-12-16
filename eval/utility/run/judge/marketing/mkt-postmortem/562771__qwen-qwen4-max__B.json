@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B's funnel read is more defensible (7.4% signup and 6.4% paid are not the leak), it names the decisive missing metric for a habit app (D7/D30 retention and churn of the 9), and its plan \u2014 instrument, strip signup friction, build a 150\u2013300 person warm list, relaunch \u2014 carries explicit numeric success bars and fits a 1,900-visitor, 140-signup base. A is well-structured with kill criteria, but its core experiments demand ~3,000 A/B visitors and n\u2265200 paywall views per variant that this one-off traffic cannot supply, and a referral loop over ~140 users is premature; B's meta/handoff filler and unsupported 'listing was clearly adequate' claim keep it from scoring higher.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B's funnel read is more defensible (7.4% signup and 6.4% paid are not the leak), it names the decisive missing metric for a habit app (D7/D30 retention and churn of the 9), and its plan \u2014 instrument, strip signup friction, build a 150\u2013300 person warm list, relaunch \u2014 carries explicit numeric success bars and fits a 1,900-visitor, 140-signup base. A is well-structured with kill criteria, but its core experiments demand ~3,000 A/B visitors and n\u2265200 paywall views per variant that this one-off traffic cannot supply, and a referral loop over ~140 users is premature; B's meta/handoff filler and unsupported 'listing was clearly adequate' claim keep it from scoring higher.\"}"
+}

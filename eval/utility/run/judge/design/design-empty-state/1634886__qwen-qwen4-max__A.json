@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a genuinely distinctive warm-paper/moss identity with a considered type pairing, ghost-card empty columns, explicit focus-visible rings, aria-pressed step state, a labeled progressbar, and reduced-motion support, all in token-driven CSS; B is a generic Inter/indigo SaaS template with no focus styling, no announced step state, low-contrast micro text, inline-styled JS-injected cards and a fragile style-attribute selector for counts, plus 'skip' that falsely marks everything complete. A's weaknesses (faint-gray small text, a button nested in a role=button row, tasks that never actually populate the board) are real but less severe than B's accessibility and maintainability gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers a genuinely distinctive warm-paper/moss identity with a considered type pairing, ghost-card empty columns, explicit focus-visible rings, aria-pressed step state, a labeled progressbar, and reduced-motion support, all in token-driven CSS; B is a generic Inter/indigo SaaS template with no focus styling, no announced step state, low-contrast micro text, inline-styled JS-injected cards and a fragile style-attribute selector for counts, plus 'skip' that falsely marks everything complete. A's weaknesses (faint-gray small text, a button nested in a role=button row, tasks that never actually populate the board) are real but less severe than B's accessibility and maintainability gaps.\"}"
+}

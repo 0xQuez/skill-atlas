@@ -1,0 +1,1851 @@
+{
+ "summary": {
+  "judgments_valid": 999,
+  "judgments_invalid": 0,
+  "judge_agreement": {
+   "judges": [
+    "qwen/qwen4-max",
+    "z-ai/glm-5.4"
+   ],
+   "n": 200,
+   "raw_agreement": 0.595,
+   "cohen_kappa": 0.307
+  },
+  "position_consistency": {
+   "pairs": 400,
+   "consistent": 0.75,
+   "first_position_win_share": 0.578
+  },
+  "length_ratio_vs_task_score_pearson": 0.33,
+  "interval": 0.9,
+  "proven_lower_bound": 0.5,
+  "agent_model": "deepseek/deepseek-v4.1-flash-1017",
+  "judge_models": [
+   "qwen/qwen4-max",
+   "z-ai/glm-5.4"
+  ],
+  "usage": {
+   "deepseek/deepseek-v4.1-flash-1017": {
+    "calls": 275,
+    "prompt_tokens": 453858,
+    "completion_tokens": 896510,
+    "cost_usd": 0.5053
+   },
+   "z-ai/glm-5.4": {
+    "calls": 650,
+    "prompt_tokens": 4103186,
+    "completion_tokens": 101882,
+    "cost_usd": 6.1609
+   },
+   "qwen/qwen4-max": {
+    "calls": 651,
+    "prompt_tokens": 4556396,
+    "completion_tokens": 1027833,
+    "cost_usd": 10.3316
+   }
+  },
+  "usage_total": {
+   "calls": 1576,
+   "prompt_tokens": 9113440,
+   "completion_tokens": 2026225,
+   "cost_usd": 16.9978
+  }
+ },
+ "arms": [
+  {
+   "category": "copywriting",
+   "arm": "1044003",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-571085",
+    "tasks": 5,
+    "win_rate": 0.825,
+    "ci_low": 0.463,
+    "ci_high": 0.972,
+    "per_task": {
+     "copy-appstore": 1.0,
+     "copy-hero": 0.75,
+     "copy-outreach": 0.75,
+     "copy-plain": 0.625,
+     "copy-product": 1.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "1044003",
+   "name": "brand-voice",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/brand-voice/SKILL.md",
+   "file_sha": "8e189660e09bd8754a85c87818fc0d087b1d8ff9",
+   "stratum": "top",
+   "rank": 123,
+   "quality": 80,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.75,
+   "ci_low": 0.388,
+   "ci_high": 0.945,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.75,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.75,
+    "copy-plain": 0.25,
+    "copy-product": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "1089442",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1089442",
+   "name": "brand-voice-consistency",
+   "github_url": "https://github.com/luongnv89/claude-howto/blob/HEAD/zh/03-skills/brand-voice/SKILL.md",
+   "file_sha": "9450d6293800b3e0c97f76d743b2d3598eada08d",
+   "stratum": "top",
+   "rank": 4203,
+   "quality": 85,
+   "stars": 39880,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.25,
+   "ci_low": 0.055,
+   "ci_high": 0.612,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.0,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.0,
+    "copy-plain": 0.25,
+    "copy-product": 0.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.3,
+    "z-ai/glm-5.4": 0.2
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "12425",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "12425",
+   "name": "copywriting-converter",
+   "github_url": "https://github.com/codejunkie99/prompt-skills/blob/HEAD/writing/copywriting-converter/SKILL.md",
+   "file_sha": "01a1c34870e24f6cca272caa2579456808fbcadf",
+   "stratum": "long_tail",
+   "rank": 285534,
+   "quality": 83,
+   "stars": 16,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.55,
+   "ci_low": 0.224,
+   "ci_high": 0.843,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.75,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.75,
+    "copy-plain": 0.0,
+    "copy-product": 0.25
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.5,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "1558915",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-571085",
+    "tasks": 5,
+    "win_rate": 0.65,
+    "ci_low": 0.3,
+    "ci_high": 0.899,
+    "per_task": {
+     "copy-appstore": 0.75,
+     "copy-hero": 0.5,
+     "copy-outreach": 0.0,
+     "copy-plain": 1.0,
+     "copy-product": 1.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "1558915",
+   "name": "copywriting-psychologist",
+   "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/copywriting-psychologist/SKILL.md",
+   "file_sha": "d47380accd7caa139a3845e818af6b0b4a144e32",
+   "stratum": "top",
+   "rank": 3771,
+   "quality": 80,
+   "stars": 43345,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.75,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.0,
+    "copy-plain": 0.75,
+    "copy-product": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "26205",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "26205",
+   "name": "lean-high-performance-copywriter",
+   "github_url": "https://github.com/LisandroCacciatore/lisandro-sport-performance/blob/HEAD/_agent/skills/lean-high-performance-copywriter/SKILL.md",
+   "file_sha": "037e5defdf97e02f01b5130594086679c6692445",
+   "stratum": "long_tail",
+   "rank": 732810,
+   "quality": 70,
+   "stars": 0,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.0,
+    "copy-plain": 0.25,
+    "copy-product": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "358573",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "358573",
+   "name": "brand-voice-enforcement",
+   "github_url": "https://github.com/anthropics/knowledge-work-plugins/blob/HEAD/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+   "file_sha": "307d9ea58faff5a2adb59ad4eb051cc21e753cc9",
+   "stratum": "top",
+   "rank": 7178,
+   "quality": 95,
+   "stars": 22750,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.25,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.0,
+    "copy-plain": 0.75,
+    "copy-product": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "400372",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "400372",
+   "name": "copywriting",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/copywriting/SKILL.md",
+   "file_sha": "36356d53fbbbac9dd53dabe32a117d2e1e4c1e68",
+   "stratum": "top",
+   "rank": 626,
+   "quality": 85,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.45,
+   "ci_low": 0.157,
+   "ci_high": 0.776,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 0.5,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.0,
+    "copy-plain": 0.25,
+    "copy-product": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.3
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "636767",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-571085",
+    "tasks": 5,
+    "win_rate": 0.8,
+    "ci_low": 0.437,
+    "ci_high": 0.964,
+    "per_task": {
+     "copy-appstore": 1.0,
+     "copy-hero": 0.75,
+     "copy-outreach": 0.75,
+     "copy-plain": 0.75,
+     "copy-product": 0.75
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "636767",
+   "name": "sovereign-brand-voice-writer",
+   "github_url": "https://github.com/dvcrn/openclaw-skills-marketplace/blob/HEAD/plugins/ryudi84--sovereign-brand-voice-writer/skills/sovereign-brand-voice-writer/SKILL.md",
+   "file_sha": "568e572991a3d7202daef5e10ef7091fc4882efa",
+   "stratum": "long_tail",
+   "rank": 243542,
+   "quality": 75,
+   "stars": 23,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.75,
+   "ci_low": 0.388,
+   "ci_high": 0.945,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 1.0,
+    "copy-outreach": 1.0,
+    "copy-plain": 0.25,
+    "copy-product": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "base2",
+   "kind": "noise_floor",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": null,
+   "name": null,
+   "github_url": null,
+   "file_sha": null,
+   "stratum": null,
+   "rank": null,
+   "quality": null,
+   "stars": null,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.75,
+   "ci_low": 0.388,
+   "ci_high": 0.945,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.75,
+    "copy-plain": 0.0,
+    "copy-product": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "copywriting",
+   "arm": "placebo-571085",
+   "kind": "placebo",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "571085",
+   "name": "analytics-events",
+   "github_url": "https://github.com/metabase/metabase/blob/HEAD/.claude/skills/analytics-events/SKILL.md",
+   "file_sha": "4d8da9cf29007ec60922c51de9a5616340b1d5d4",
+   "stratum": "top",
+   "rank": 2076,
+   "quality": 85,
+   "stars": 48210,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 1.0,
+    "copy-outreach": 0.5,
+    "copy-plain": 0.0,
+    "copy-product": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "1053727",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1053727",
+   "name": "fabric-analytics",
+   "github_url": "https://github.com/jnPiyush/AgentX/blob/HEAD/.github/skills/data/fabric-analytics/SKILL.md",
+   "file_sha": "8f696394f6a19811e5e3413b03ac83890ee04b60",
+   "stratum": "long_tail",
+   "rank": 340947,
+   "quality": 100,
+   "stars": 13,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.65,
+   "ci_low": 0.3,
+   "ci_high": 0.899,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.75,
+    "data-cleaning": 0.75,
+    "data-cohort-sql": 0.0,
+    "data-metrics": 1.0,
+    "data-simpson": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "1398784",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1398784",
+   "name": "data-an-statistical-tester",
+   "github_url": "https://github.com/JaviSandman/atlas-lite/blob/HEAD/.github/skills/data-an-statistical-tester/SKILL.md",
+   "file_sha": "be8fb7b33bbc932cd2bfa933273088206493fc38",
+   "stratum": "long_tail",
+   "rank": 1052467,
+   "quality": 85,
+   "stars": 0,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.75,
+    "data-cleaning": 0.25,
+    "data-cohort-sql": 1.0,
+    "data-metrics": 0.0,
+    "data-simpson": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "1624189",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1624189",
+   "name": "pm-data-analysis",
+   "github_url": "https://github.com/akhil08agrawal/product-management-skills/blob/HEAD/.claude/skills/pm-data-analysis/SKILL.md",
+   "file_sha": "dd5a54c98b9a69a6b5e20aba05656c5ab2577599",
+   "stratum": "long_tail",
+   "rank": 709016,
+   "quality": 85,
+   "stars": 1,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.625,
+   "ci_low": 0.28,
+   "ci_high": 0.886,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.375,
+    "data-cleaning": 1.0,
+    "data-cohort-sql": 0.75,
+    "data-metrics": 0.125,
+    "data-simpson": 0.875
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.5,
+    "z-ai/glm-5.4": 0.75
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "1845370",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1730190",
+    "tasks": 5,
+    "win_rate": 0.5,
+    "ci_low": 0.189,
+    "ci_high": 0.811,
+    "per_task": {
+     "data-ab-plan": 0.5,
+     "data-cleaning": 0.5,
+     "data-cohort-sql": 0.5,
+     "data-metrics": 1.0,
+     "data-simpson": 0.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "1845370",
+   "name": "analytics",
+   "github_url": "https://github.com/getsentry/sentry/blob/HEAD/.agents/skills/analytics/SKILL.md",
+   "file_sha": "fb8cc57faf6e621ce02af87c544708a5794e1d9d",
+   "stratum": "top",
+   "rank": 2266,
+   "quality": 95,
+   "stars": 44300,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 1.0,
+    "data-cleaning": 0.875,
+    "data-cohort-sql": 0.125,
+    "data-metrics": 1.0,
+    "data-simpson": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "571085",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1730190",
+    "tasks": 5,
+    "win_rate": 0.475,
+    "ci_low": 0.173,
+    "ci_high": 0.794,
+    "per_task": {
+     "data-ab-plan": 0.375,
+     "data-cleaning": 0.5,
+     "data-cohort-sql": 0.75,
+     "data-metrics": 0.75,
+     "data-simpson": 0.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "571085",
+   "name": "analytics-events",
+   "github_url": "https://github.com/metabase/metabase/blob/HEAD/.claude/skills/analytics-events/SKILL.md",
+   "file_sha": "4d8da9cf29007ec60922c51de9a5616340b1d5d4",
+   "stratum": "top",
+   "rank": 2076,
+   "quality": 85,
+   "stars": 48210,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.725,
+   "ci_low": 0.365,
+   "ci_high": 0.935,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.875,
+    "data-cleaning": 0.75,
+    "data-cohort-sql": 1.0,
+    "data-metrics": 0.375,
+    "data-simpson": 0.625
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.55
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "625306",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1730190",
+    "tasks": 5,
+    "win_rate": 0.8,
+    "ci_low": 0.437,
+    "ci_high": 0.964,
+    "per_task": {
+     "data-ab-plan": 0.75,
+     "data-cleaning": 1.0,
+     "data-cohort-sql": 1.0,
+     "data-metrics": 1.0,
+     "data-simpson": 0.25
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "625306",
+   "name": "analytics-product",
+   "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/analytics-product/SKILL.md",
+   "file_sha": "54fe553d8bc5682ed64b61bdd0e879fd40145f99",
+   "stratum": "top",
+   "rank": 2862,
+   "quality": 85,
+   "stars": 43345,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.85,
+   "ci_low": 0.49,
+   "ci_high": 0.979,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 1.0,
+    "data-cleaning": 0.75,
+    "data-cohort-sql": 1.0,
+    "data-metrics": 0.75,
+    "data-simpson": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.8
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "751375",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "751375",
+   "name": "apify-content-analytics",
+   "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills-claude/skills/apify-content-analytics/SKILL.md",
+   "file_sha": "66297b45998e4b1434c3a09a52ba9ea67cbcae3f",
+   "stratum": "top",
+   "rank": 2995,
+   "quality": 90,
+   "stars": 43345,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.45,
+   "ci_low": 0.157,
+   "ci_high": 0.776,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.0,
+    "data-cleaning": 0.5,
+    "data-cohort-sql": 0.5,
+    "data-metrics": 0.625,
+    "data-simpson": 0.625
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.3
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "81321",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "81321",
+   "name": "analytics-tracking",
+   "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/analytics-tracking/SKILL.md",
+   "file_sha": "0ae8c13e41e2c417ecf12e0a505da69234d12efd",
+   "stratum": "top",
+   "rank": 2372,
+   "quality": 85,
+   "stars": 43345,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 1.0,
+    "data-cleaning": 1.0,
+    "data-cohort-sql": 1.0,
+    "data-metrics": 0.0,
+    "data-simpson": 0.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "base2",
+   "kind": "noise_floor",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": null,
+   "name": null,
+   "github_url": null,
+   "file_sha": null,
+   "stratum": null,
+   "rank": null,
+   "quality": null,
+   "stars": null,
+   "tasks": 5,
+   "judgments": 19,
+   "win_rate": 0.267,
+   "ci_low": 0.062,
+   "ci_high": 0.627,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 0.125,
+    "data-cleaning": 0.333,
+    "data-cohort-sql": 0.0,
+    "data-metrics": 0.125,
+    "data-simpson": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.4,
+    "z-ai/glm-5.4": 0.2
+   }
+  },
+  {
+   "category": "data-analysis",
+   "arm": "placebo-1730190",
+   "kind": "placebo",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1730190",
+   "name": "design-system",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/skills/design-system/SKILL.md",
+   "file_sha": "ebce566d9129cbce124f6b49fdcd53d0ce887f0c",
+   "stratum": "top",
+   "rank": 182,
+   "quality": 85,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.55,
+   "ci_low": 0.224,
+   "ci_high": 0.843,
+   "status": "no_lift",
+   "per_task": {
+    "data-ab-plan": 1.0,
+    "data-cleaning": 0.5,
+    "data-cohort-sql": 0.25,
+    "data-metrics": 0.0,
+    "data-simpson": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "design",
+   "arm": "1624610",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-261499",
+    "tasks": 5,
+    "win_rate": 0.65,
+    "ci_low": 0.3,
+    "ci_high": 0.899,
+    "per_task": {
+     "design-empty-state": 0.25,
+     "design-landing": 1.0,
+     "design-portfolio": 1.0,
+     "design-pricing": 1.0,
+     "design-settings": 0.0
+    }
+   },
+   "status_vs_base": "proven",
+   "skill_id": "1624610",
+   "name": "dsn-design-system",
+   "github_url": "https://github.com/Matrixx0070/sudo-skills/blob/HEAD/docs/skills/dsn-design-system/SKILL.md",
+   "file_sha": "dd6900acc6228c8d5748e99409330ee289636439",
+   "stratum": "long_tail",
+   "rank": 1104760,
+   "quality": 85,
+   "stars": 0,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.95,
+   "ci_low": 0.616,
+   "ci_high": 0.997,
+   "status": "proven",
+   "per_task": {
+    "design-empty-state": 1.0,
+    "design-landing": 0.75,
+    "design-portfolio": 1.0,
+    "design-pricing": 1.0,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 1.0,
+    "z-ai/glm-5.4": 0.9
+   }
+  },
+  {
+   "category": "design",
+   "arm": "1634886",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-261499",
+    "tasks": 5,
+    "win_rate": 0.925,
+    "ci_low": 0.581,
+    "ci_high": 0.994,
+    "per_task": {
+     "design-empty-state": 0.875,
+     "design-landing": 1.0,
+     "design-portfolio": 1.0,
+     "design-pricing": 1.0,
+     "design-settings": 0.75
+    }
+   },
+   "status_vs_base": "proven",
+   "skill_id": "1634886",
+   "name": "frontend-design",
+   "github_url": "https://github.com/anthropics/claude-code/blob/HEAD/plugins/frontend-design/skills/frontend-design/SKILL.md",
+   "file_sha": "decdff43d05908b4c1fc2cfd2d80fc5743440934",
+   "stratum": "top",
+   "rank": 314,
+   "quality": 75,
+   "stars": 138509,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.9,
+   "ci_low": 0.549,
+   "ci_high": 0.99,
+   "status": "proven",
+   "per_task": {
+    "design-empty-state": 0.75,
+    "design-landing": 0.75,
+    "design-portfolio": 1.0,
+    "design-pricing": 1.0,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 1.0,
+    "z-ai/glm-5.4": 0.8
+   }
+  },
+  {
+   "category": "design",
+   "arm": "1730190",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1730190",
+   "name": "design-system",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/skills/design-system/SKILL.md",
+   "file_sha": "ebce566d9129cbce124f6b49fdcd53d0ce887f0c",
+   "stratum": "top",
+   "rank": 182,
+   "quality": 85,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.825,
+   "ci_low": 0.463,
+   "ci_high": 0.972,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.625,
+    "design-landing": 0.75,
+    "design-portfolio": 0.75,
+    "design-pricing": 1.0,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.75
+   }
+  },
+  {
+   "category": "design",
+   "arm": "1752116",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1752116",
+   "name": "n8n:design-system",
+   "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/.agents/skills/design-system/SKILL.md",
+   "file_sha": "eecdfa4ae2b68df3324062ae603fa5563aa395cb",
+   "stratum": "top",
+   "rank": 222,
+   "quality": 89,
+   "stars": 196579,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.625,
+   "ci_low": 0.28,
+   "ci_high": 0.886,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.75,
+    "design-landing": 0.75,
+    "design-portfolio": 0.25,
+    "design-pricing": 0.375,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.65
+   }
+  },
+  {
+   "category": "design",
+   "arm": "1859425",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1859425",
+   "name": "landing-page-startup",
+   "github_url": "https://github.com/manfromtunis/melek-skills/blob/HEAD/landing-page-startup/skill.md",
+   "file_sha": "fd75316ad5d712a48cddf84bb1b36dfe6d850b8c",
+   "stratum": "long_tail",
+   "rank": 392906,
+   "quality": 95,
+   "stars": 8,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.45,
+   "ci_low": 0.157,
+   "ci_high": 0.776,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.75,
+    "design-landing": 0.0,
+    "design-portfolio": 0.5,
+    "design-pricing": 1.0,
+    "design-settings": 0.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.4,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "design",
+   "arm": "283941",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-261499",
+    "tasks": 5,
+    "win_rate": 0.65,
+    "ci_low": 0.3,
+    "ci_high": 0.899,
+    "per_task": {
+     "design-empty-state": 0.5,
+     "design-landing": 1.0,
+     "design-portfolio": 1.0,
+     "design-pricing": 0.5,
+     "design-settings": 0.25
+    }
+   },
+   "status_vs_base": "proven",
+   "skill_id": "283941",
+   "name": "web-design-guidelines",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/web-design-guidelines/SKILL.md",
+   "file_sha": "266527cc89e2d9b1043c284917e024576a91f54a",
+   "stratum": "top",
+   "rank": 611,
+   "quality": 90,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.9,
+   "ci_low": 0.549,
+   "ci_high": 0.99,
+   "status": "proven",
+   "per_task": {
+    "design-empty-state": 0.75,
+    "design-landing": 0.75,
+    "design-portfolio": 1.0,
+    "design-pricing": 1.0,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 1.0,
+    "z-ai/glm-5.4": 0.8
+   }
+  },
+  {
+   "category": "design",
+   "arm": "579142",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "579142",
+   "name": "figma-create-design-system-rules",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/figma-create-design-system-rules/SKILL.md",
+   "file_sha": "4ea138c40f4acab1749161c6d4ff26832f35355d",
+   "stratum": "top",
+   "rank": 650,
+   "quality": 85,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.25,
+    "design-landing": 0.0,
+    "design-portfolio": 0.875,
+    "design-pricing": 1.0,
+    "design-settings": 0.875
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.6
+   }
+  },
+  {
+   "category": "design",
+   "arm": "587351",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "587351",
+   "name": "bi-design-system",
+   "github_url": "https://github.com/Devinga-com-br/bi-saas/blob/HEAD/skills/bi-design-system/SKILL.md",
+   "file_sha": "4fc075133df282a89d7f3c24a8df01b78736c185",
+   "stratum": "long_tail",
+   "rank": 863771,
+   "quality": 85,
+   "stars": 0,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.45,
+   "ci_low": 0.157,
+   "ci_high": 0.776,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.0,
+    "design-landing": 0.125,
+    "design-portfolio": 1.0,
+    "design-pricing": 0.375,
+    "design-settings": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.4,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "design",
+   "arm": "base2",
+   "kind": "noise_floor",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": null,
+   "name": null,
+   "github_url": null,
+   "file_sha": null,
+   "stratum": null,
+   "rank": null,
+   "quality": null,
+   "stars": null,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.5,
+   "ci_low": 0.189,
+   "ci_high": 0.811,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 1.0,
+    "design-landing": 0.0,
+    "design-portfolio": 0.5,
+    "design-pricing": 0.25,
+    "design-settings": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.3,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "design",
+   "arm": "placebo-261499",
+   "kind": "placebo",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "261499",
+   "name": "agent-introspection-debugging",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/agent-introspection-debugging/SKILL.md",
+   "file_sha": "2354672a57e38b4ffb86945857ba10a31e61d1f0",
+   "stratum": "top",
+   "rank": 64,
+   "quality": 85,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.725,
+   "ci_low": 0.365,
+   "ci_high": 0.935,
+   "status": "no_lift",
+   "per_task": {
+    "design-empty-state": 0.875,
+    "design-landing": 0.0,
+    "design-portfolio": 0.75,
+    "design-pricing": 1.0,
+    "design-settings": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.65
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "1165977",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1165977",
+   "name": "crafting-positioning",
+   "github_url": "https://github.com/GTM-Strategist/gtm-strategist-skills/blob/HEAD/.claude/skills/crafting-positioning/SKILL.md",
+   "file_sha": "9ebc8728f40e6b1e87709e2573b7770bfdafa073",
+   "stratum": "long_tail",
+   "rank": 119697,
+   "quality": 88,
+   "stars": 221,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.4,
+   "ci_low": 0.128,
+   "ci_high": 0.739,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 0.75,
+    "mkt-positioning": 0.75,
+    "mkt-postmortem": 0.5,
+    "mkt-seo-brief": 0.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.3,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "1204203",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1204203",
+   "name": "doppler-marketing-automation-automation",
+   "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/HEAD/composio-skills/doppler-marketing-automation-automation/SKILL.md",
+   "file_sha": "a3f2ca207678c9fb975a95bbd788a261f0849cf4",
+   "stratum": "top",
+   "rank": 1477,
+   "quality": 85,
+   "stars": 67807,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.425,
+   "ci_low": 0.142,
+   "ci_high": 0.758,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.5,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 0.25,
+    "mkt-postmortem": 0.0,
+    "mkt-seo-brief": 0.375
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.2,
+    "z-ai/glm-5.4": 0.65
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "1453990",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1044003",
+    "tasks": 5,
+    "win_rate": 0.6,
+    "ci_low": 0.261,
+    "ci_high": 0.872,
+    "per_task": {
+     "mkt-gtm": 0.0,
+     "mkt-nurture": 1.0,
+     "mkt-positioning": 1.0,
+     "mkt-postmortem": 1.0,
+     "mkt-seo-brief": 0.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "1453990",
+   "name": "gtm-present",
+   "github_url": "https://github.com/thedaviddias/Front-End-Checklist/blob/HEAD/skills/gtm-present/SKILL.md",
+   "file_sha": "c619cd0f35cf3b15be7b2b8a622baa787dcbc3d2",
+   "stratum": "top",
+   "rank": 1143,
+   "quality": 95,
+   "stars": 73218,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.825,
+   "ci_low": 0.463,
+   "ci_high": 0.972,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.625,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 1.0,
+    "mkt-seo-brief": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.95
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "1763251",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1763251",
+   "name": "screenshots-marketing",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/screenshots-marketing/SKILL.md",
+   "file_sha": "f050a82e9942f968972dd1fbdb99c413ac6e661c",
+   "stratum": "top",
+   "rank": 784,
+   "quality": 85,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.25,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 0.25,
+    "mkt-seo-brief": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.5,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "192869",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1044003",
+    "tasks": 5,
+    "win_rate": 0.5,
+    "ci_low": 0.189,
+    "ci_high": 0.811,
+    "per_task": {
+     "mkt-gtm": 0.0,
+     "mkt-nurture": 1.0,
+     "mkt-positioning": 0.5,
+     "mkt-postmortem": 1.0,
+     "mkt-seo-brief": 0.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "192869",
+   "name": "marketing-plan",
+   "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/skills/marketing-plan/SKILL.md",
+   "file_sha": "1a0314f579719418bac373c676c6bfe650a4ad82",
+   "stratum": "top",
+   "rank": 2467,
+   "quality": 93,
+   "stars": 43345,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 1.0,
+    "mkt-seo-brief": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.6,
+    "z-ai/glm-5.4": 0.8
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "539283",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "539283",
+   "name": "marketing-psychology",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/marketing-psychology/SKILL.md",
+   "file_sha": "4928975282ee837010a5cc6aef43c3111731fe29",
+   "stratum": "top",
+   "rank": 642,
+   "quality": 85,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.45,
+   "ci_low": 0.157,
+   "ci_high": 0.776,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.25,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 0.0,
+    "mkt-postmortem": 0.0,
+    "mkt-seo-brief": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.4,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "562771",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-1044003",
+    "tasks": 5,
+    "win_rate": 0.6,
+    "ci_low": 0.261,
+    "ci_high": 0.872,
+    "per_task": {
+     "mkt-gtm": 0.0,
+     "mkt-nurture": 1.0,
+     "mkt-positioning": 1.0,
+     "mkt-postmortem": 0.75,
+     "mkt-seo-brief": 0.25
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "562771",
+   "name": "marketing-seo-structured-data",
+   "github_url": "https://github.com/scanady/nexus-skills/blob/HEAD/skills/marketing-seo-structured-data/SKILL.md",
+   "file_sha": "4c66d6a9c6f1eb51d45120c44b1315769e37fb13",
+   "stratum": "long_tail",
+   "rank": 858015,
+   "quality": 100,
+   "stars": 0,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.8,
+   "ci_low": 0.437,
+   "ci_high": 0.964,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.75,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 0.5,
+    "mkt-seo-brief": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.8
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "775024",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "775024",
+   "name": "adam-lyttle-marketing",
+   "github_url": "https://github.com/pikespeak/adam-lyttle-marketing-skills/blob/HEAD/skills/codex/adam-lyttle-marketing/SKILL.md",
+   "file_sha": "6963cb4df0b45e2452c516cb80c113fba271c501",
+   "stratum": "long_tail",
+   "rank": 648710,
+   "quality": 95,
+   "stars": 1,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 1.0,
+    "mkt-seo-brief": 0.5
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "base2",
+   "kind": "noise_floor",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": null,
+   "name": null,
+   "github_url": null,
+   "file_sha": null,
+   "stratum": null,
+   "rank": null,
+   "quality": null,
+   "stars": null,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.35,
+   "ci_low": 0.101,
+   "ci_high": 0.7,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 0.25,
+    "mkt-nurture": 0.75,
+    "mkt-positioning": 0.0,
+    "mkt-postmortem": 0.5,
+    "mkt-seo-brief": 0.25
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.3,
+    "z-ai/glm-5.4": 0.4
+   }
+  },
+  {
+   "category": "marketing",
+   "arm": "placebo-1044003",
+   "kind": "placebo",
+   "vs_placebo": null,
+   "status_vs_base": "proven",
+   "skill_id": "1044003",
+   "name": "brand-voice",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/brand-voice/SKILL.md",
+   "file_sha": "8e189660e09bd8754a85c87818fc0d087b1d8ff9",
+   "stratum": "top",
+   "rank": 123,
+   "quality": 80,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.9,
+   "ci_low": 0.549,
+   "ci_high": 0.99,
+   "status": "no_lift",
+   "per_task": {
+    "mkt-gtm": 1.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 0.75,
+    "mkt-postmortem": 0.75,
+    "mkt-seo-brief": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 1.0
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "1082838",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-539283",
+    "tasks": 5,
+    "win_rate": 0.375,
+    "ci_low": 0.114,
+    "ci_high": 0.72,
+    "per_task": {
+     "se-api-design": 1.0,
+     "se-code-review": 0.375,
+     "se-debug": 0.0,
+     "se-rate-limiter": 0.5,
+     "se-refactor": 0.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "1082838",
+   "name": "debugging-executions",
+   "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/packages/@n8n/instance-ai/skills/debugging-executions/SKILL.md",
+   "file_sha": "936c78c6bfa8b89e77e04c55a1e70af29e24aa6e",
+   "stratum": "top",
+   "rank": 216,
+   "quality": 90,
+   "stars": 196579,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.775,
+   "ci_low": 0.412,
+   "ci_high": 0.955,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 1.0,
+    "se-code-review": 0.75,
+    "se-debug": 1.0,
+    "se-rate-limiter": 0.375,
+    "se-refactor": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.85
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "1162994",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1162994",
+   "name": "proof-refactoring-assistant",
+   "github_url": "https://github.com/ArabelaTso/Skills-4-SE/blob/HEAD/skills/proof-refactoring-assistant/SKILL.md",
+   "file_sha": "9e56902ae7f0095e5946c56b7dd6701522797dee",
+   "stratum": "long_tail",
+   "rank": 134631,
+   "quality": 100,
+   "stars": 138,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.75,
+   "ci_low": 0.388,
+   "ci_high": 0.945,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 1.0,
+    "se-code-review": 1.0,
+    "se-debug": 0.5,
+    "se-rate-limiter": 0.25,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "1222030",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "1222030",
+   "name": "n8n:human-like-code-review",
+   "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/.agents/skills/human-like-code-review/SKILL.md",
+   "file_sha": "a65cedf7fa6689621a5eb5bc31b3f06a27548e47",
+   "stratum": "top",
+   "rank": 219,
+   "quality": 89,
+   "stars": 196579,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.725,
+   "ci_low": 0.365,
+   "ci_high": 0.935,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 1.0,
+    "se-code-review": 1.0,
+    "se-debug": 0.625,
+    "se-rate-limiter": 0.0,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.75
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "261499",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "261499",
+   "name": "agent-introspection-debugging",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/agent-introspection-debugging/SKILL.md",
+   "file_sha": "2354672a57e38b4ffb86945857ba10a31e61d1f0",
+   "stratum": "top",
+   "rank": 64,
+   "quality": 85,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.75,
+    "se-code-review": 0.875,
+    "se-debug": 0.125,
+    "se-rate-limiter": 0.75,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "719762",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "719762",
+   "name": "loom-requesting-code-review",
+   "github_url": "https://github.com/xiqin/loom/blob/HEAD/skills/loom-requesting-code-review/SKILL.md",
+   "file_sha": "61d91b2c1963c2aeae7e1e485db51849446377c6",
+   "stratum": "long_tail",
+   "rank": 434706,
+   "quality": 95,
+   "stars": 5,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.575,
+   "ci_low": 0.242,
+   "ci_high": 0.858,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.375,
+    "se-code-review": 1.0,
+    "se-debug": 0.125,
+    "se-rate-limiter": 0.375,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.65,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "737146",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-539283",
+    "tasks": 5,
+    "win_rate": 0.625,
+    "ci_low": 0.28,
+    "ci_high": 0.886,
+    "per_task": {
+     "se-api-design": 0.875,
+     "se-code-review": 0.75,
+     "se-debug": 0.0,
+     "se-rate-limiter": 0.5,
+     "se-refactor": 1.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "737146",
+   "name": "quarkus-tdd",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/quarkus-tdd/SKILL.md",
+   "file_sha": "643c84ea94591f0189f24099f49fc81739ed5498",
+   "stratum": "top",
+   "rank": 96,
+   "quality": 78,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.8,
+   "ci_low": 0.437,
+   "ci_high": 0.964,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.75,
+    "se-code-review": 1.0,
+    "se-debug": 1.0,
+    "se-rate-limiter": 0.25,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.7
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "750912",
+   "kind": "skill",
+   "vs_placebo": {
+    "opponent": "placebo-539283",
+    "tasks": 5,
+    "win_rate": 0.5,
+    "ci_low": 0.189,
+    "ci_high": 0.811,
+    "per_task": {
+     "se-api-design": 0.375,
+     "se-code-review": 0.25,
+     "se-debug": 0.0,
+     "se-rate-limiter": 0.875,
+     "se-refactor": 1.0
+    }
+   },
+   "status_vs_base": "no_lift",
+   "skill_id": "750912",
+   "name": "tdd-workflow",
+   "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/.agents/skills/tdd-workflow/SKILL.md",
+   "file_sha": "661a1e58131dc6900ee09f31951c0f034c0e6e9d",
+   "stratum": "top",
+   "rank": 98,
+   "quality": 85,
+   "stars": 230097,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.825,
+   "ci_low": 0.463,
+   "ci_high": 0.972,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.75,
+    "se-code-review": 1.0,
+    "se-debug": 0.75,
+    "se-rate-limiter": 0.625,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.9,
+    "z-ai/glm-5.4": 0.75
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "992225",
+   "kind": "skill",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "992225",
+   "name": "code-review-validation",
+   "github_url": "https://github.com/lqdev/podcast-tui/blob/HEAD/.github/skills/code-review-validation/SKILL.md",
+   "file_sha": "86ff31305049ffd920a61372d28c72bcc3be6338",
+   "stratum": "long_tail",
+   "rank": 664127,
+   "quality": 85,
+   "stars": 1,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.575,
+   "ci_low": 0.242,
+   "ci_high": 0.858,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.5,
+    "se-code-review": 1.0,
+    "se-debug": 1.0,
+    "se-rate-limiter": 0.125,
+    "se-refactor": 0.25
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.65,
+    "z-ai/glm-5.4": 0.5
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "base2",
+   "kind": "noise_floor",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": null,
+   "name": null,
+   "github_url": null,
+   "file_sha": null,
+   "stratum": null,
+   "rank": null,
+   "quality": null,
+   "stars": null,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.575,
+   "ci_low": 0.242,
+   "ci_high": 0.858,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.875,
+    "se-code-review": 0.5,
+    "se-debug": 0.75,
+    "se-rate-limiter": 0.0,
+    "se-refactor": 0.75
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.7,
+    "z-ai/glm-5.4": 0.45
+   }
+  },
+  {
+   "category": "software-engineering",
+   "arm": "placebo-539283",
+   "kind": "placebo",
+   "vs_placebo": null,
+   "status_vs_base": "no_lift",
+   "skill_id": "539283",
+   "name": "marketing-psychology",
+   "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/marketing-psychology/SKILL.md",
+   "file_sha": "4928975282ee837010a5cc6aef43c3111731fe29",
+   "stratum": "top",
+   "rank": 642,
+   "quality": 85,
+   "stars": 78601,
+   "tasks": 5,
+   "judgments": 20,
+   "win_rate": 0.7,
+   "ci_low": 0.343,
+   "ci_high": 0.924,
+   "status": "no_lift",
+   "per_task": {
+    "se-api-design": 0.75,
+    "se-code-review": 0.75,
+    "se-debug": 1.0,
+    "se-rate-limiter": 0.0,
+    "se-refactor": 1.0
+   },
+   "per_judge": {
+    "qwen/qwen4-max": 0.8,
+    "z-ai/glm-5.4": 0.6
+   }
+  }
+ ]
+}

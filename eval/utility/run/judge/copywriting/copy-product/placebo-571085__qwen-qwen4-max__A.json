@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both hit the word range and required specs, but A earns its claims with more concrete, buyer-useful detail (glazed interior wipes clean, unglazed foot, plastic-free brew, hand-wash caveat) while B leans on generic ritual filler (\"moment worth savoring,\" \"quietly beautiful,\" \"built to last\") and the muddled \"clean, full-bodied cup.\" A's voice is steadier and its persuasion rests on a real differentiator rather than mood.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both hit the word range and required specs, but A earns its claims with more concrete, buyer-useful detail (glazed interior wipes clean, unglazed foot, plastic-free brew, hand-wash caveat) while B leans on generic ritual filler (\\\"moment worth savoring,\\\" \\\"quietly beautiful,\\\" \\\"built to last\\\") and the muddled \\\"clean, full-bodied cup.\\\" A's voice is steadier and its persuasion rests on a real differentiator rather than mood.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are thorough and correct on the core concurrency invariant; A contains an internal inconsistency (a unique index on holds.copy_id though holds are per-title), while B's OpenAPI is slightly more complete with examples and stricter schemas, though its version-guarded checkout could cause spurious conflicts.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are thorough and correct on the core concurrency invariant; A contains an internal inconsistency (a unique index on holds.copy_id though holds are per-title), while B's OpenAPI is slightly more complete with examples and stricter schemas, though its version-guarded checkout could cause spurious conflicts.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a genuinely distinctive warm-paper/moss aesthetic with considered type pairing, ghost-card empty states, explicit focus-visible rings, aria-pressed/label state updates, reduced-motion support, and thoughtful mobile reordering, whereas A is a competent but generic Inter/indigo SaaS template with no focus styling, unlabeled tabindex list items, and fragile inline-style-based task counting. A's advantage is that its 'create task' actually mutates the board while B's only marks a checklist step, and both share low-contrast faint text, but B wins on hierarchy, craft, and accessibility overall.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a genuinely distinctive warm-paper/moss aesthetic with considered type pairing, ghost-card empty states, explicit focus-visible rings, aria-pressed/label state updates, reduced-motion support, and thoughtful mobile reordering, whereas A is a competent but generic Inter/indigo SaaS template with no focus styling, unlabeled tabindex list items, and fragile inline-style-based task counting. A's advantage is that its 'create task' actually mutates the board while B's only marks a checklist step, and both share low-contrast faint text, but B wins on hierarchy, craft, and accessibility overall.\"}"
+}

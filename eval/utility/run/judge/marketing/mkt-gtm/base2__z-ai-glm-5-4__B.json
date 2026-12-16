@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are specific, audience-grounded, and realistic, but A delivers clearer ownership (role split for the two founders), a fully allocated budget with contingency logic, and per-channel tactics, while B leaves $1,350 of budget vaguely reserved. A's metrics and timeline are equally measurable and its plan is more immediately executable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are specific, audience-grounded, and realistic, but A delivers clearer ownership (role split for the two founders), a fully allocated budget with contingency logic, and per-channel tactics, while B leaves $1,350 of budget vaguely reserved. A's metrics and timeline are equally measurable and its plan is more immediately executable.\"}"
+}

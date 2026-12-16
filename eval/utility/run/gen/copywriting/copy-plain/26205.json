@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "26205",
+ "skill_id": "26205",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your data stays safe, private, and available whenever you need it.**\n\nWe built our platform so your business can grow without slowdowns\u2014even on your busiest days. Your information is encrypted from start to finish, so only the right people see it. And we've passed independent security audits trusted by large companies, so you don't have to take our word for it. Whether you're a team of two or two hundred, everything keeps running reliably in the background, so you can focus on running your business.\n\n*Rationale: The rewrite swaps technical architecture language for plain benefits (safety, reliability, growth) that non-technical owners care about. The SOC 2 audit becomes \"independent security audits trusted by large companies,\" keeping credibility without jargon.*",
+ "prompt_tokens": 4067,
+ "completion_tokens": 154
+}

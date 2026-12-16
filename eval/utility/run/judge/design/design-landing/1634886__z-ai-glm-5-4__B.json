@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete package: a working validated email capture with aria-live feedback, richer purpose-built feature visuals, and consistent responsive behavior, while B hides nav links on mobile with no replacement and mislabels its footer as #faq. Both have distinctive aesthetics and solid typography, but A edges out on functionality and accessibility details.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete package: a working validated email capture with aria-live feedback, richer purpose-built feature visuals, and consistent responsive behavior, while B hides nav links on mobile with no replacement and mislabels its footer as #faq. Both have distinctive aesthetics and solid typography, but A edges out on functionality and accessibility details.\"}"
+}

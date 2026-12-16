@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both nail the core power calculation (~194.5k/arm, ~9.7 days, 14-day recommendation) and cover pitfalls well, but A delivers a more decision-ready plan (ramp/exclusion of ramp days, session-budget margin, server-side instrumentation, A/A, attribution-safe join, working extraction SQL, explicit ship/iterate/kill rule). A's flaws (chi2_contingency on a 1\u00d72 table for SRM, a misstated Cohen's h in 'expected output', post-treatment <1s exclusion) are offset by B's outright broken SQL (references session_start absent from the CTE, alias in WHERE), an abandoned non-functional MDE snippet, and no ramp/contamination plan.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both nail the core power calculation (~194.5k/arm, ~9.7 days, 14-day recommendation) and cover pitfalls well, but A delivers a more decision-ready plan (ramp/exclusion of ramp days, session-budget margin, server-side instrumentation, A/A, attribution-safe join, working extraction SQL, explicit ship/iterate/kill rule). A's flaws (chi2_contingency on a 1\u00d72 table for SRM, a misstated Cohen's h in 'expected output', post-treatment <1s exclusion) are offset by B's outright broken SQL (references session_start absent from the CTE, alias in WHERE), an abandoned non-functional MDE snippet, and no ramp/contamination plan.\"}"
+}

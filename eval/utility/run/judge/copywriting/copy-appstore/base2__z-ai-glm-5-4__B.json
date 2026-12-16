@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A's subtitle 'Build habits that actually stick' is 31 characters, violating the 30-char limit, while B caught and fixed the same issue. Both are otherwise clear and specific, but B follows every constraint.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A's subtitle 'Build habits that actually stick' is 31 characters, violating the 30-char limit, while B caught and fixed the same issue. Both are otherwise clear and specific, but B follows every constraint.\"}"
+}

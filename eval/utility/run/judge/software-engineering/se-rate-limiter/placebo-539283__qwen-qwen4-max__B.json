@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both cores are essentially the same correct lock-guarded lazy-refill bucket, but A delivers broader, genuinely deterministic coverage (fractional accumulation, steady-state rate, parametrized validation, capacity cap) and keeps state encapsulated, whereas B exposes mutable public rate/capacity and bolts on an untested blocking acquire() that mixes an injected clock with real time.sleep (can spin forever with a fake clock, plus a dead rate<=0 branch). A's only notable weaknesses are resetting _last on a backwards clock (B's ignore is safer) and a second concurrency test mislabeled as exercising refill \u2014 a flaw B shares.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both cores are essentially the same correct lock-guarded lazy-refill bucket, but A delivers broader, genuinely deterministic coverage (fractional accumulation, steady-state rate, parametrized validation, capacity cap) and keeps state encapsulated, whereas B exposes mutable public rate/capacity and bolts on an untested blocking acquire() that mixes an injected clock with real time.sleep (can spin forever with a fake clock, plus a dead rate<=0 branch). A's only notable weaknesses are resetting _last on a backwards clock (B's ignore is safer) and a second concurrency test mislabeled as exercising refill \u2014 a flaw B shares.\"}"
+}

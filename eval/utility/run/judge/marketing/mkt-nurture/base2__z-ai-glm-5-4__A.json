@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers measurable goals per email, A/B candidates, exit rules, and a coherent escalation arc with concrete product-specific detail, while B is strong but lighter on metrics and measurement. Both are well-grounded, but A better satisfies the measurable-goals and strategic-coherence criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers measurable goals per email, A/B candidates, exit rules, and a coherent escalation arc with concrete product-specific detail, while B is strong but lighter on metrics and measurement. Both are well-grounded, but A better satisfies the measurable-goals and strategic-coherence criteria.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A's fixed code and tests are internally consistent and actually runnable (injectable clock used for the fixed cache, negative-TTL rejection tested correctly), while B's own tests call put(ttl=-1) on the fixed cache that raises ValueError, so two of its tests error out. B also inverts the boundary analysis (cleanup's `exp < now` keeps exp==now, get's `> now` rejects it) and advertises a 're-check under the lock' guard against a race that cannot occur while the lock is held, with a test that doesn't exercise concurrency at all.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A's fixed code and tests are internally consistent and actually runnable (injectable clock used for the fixed cache, negative-TTL rejection tested correctly), while B's own tests call put(ttl=-1) on the fixed cache that raises ValueError, so two of its tests error out. B also inverts the boundary analysis (cleanup's `exp < now` keeps exp==now, get's `> now` rejects it) and advertises a 're-check under the lock' guard against a race that cannot occur while the lock is held, with a test that doesn't exercise concurrency at all.\"}"
+}

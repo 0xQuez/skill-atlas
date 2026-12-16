@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a draft-ready brief \u2014 named competitor set with honest positioning, a scored 5-criteria test backed by required hands-on trials/screenshots, mapped internal-link anchors and URLs, title/meta/URL/schema, and numeric targets (500 sessions/mo by month 3, CTA CTR >3%, 3+ referring domains) \u2014 whereas B leaves the core execution decisions open (placeholder 'Tool 2/3', unmapped link targets, traffic goal set as 'X% later') and omits on-page metadata. B's segmentation, seat-economics insight, and SERP-validation/gating caveats are genuinely sharper strategy, but they don't compensate for the unspecified deliverables a writer would have to invent.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a draft-ready brief \u2014 named competitor set with honest positioning, a scored 5-criteria test backed by required hands-on trials/screenshots, mapped internal-link anchors and URLs, title/meta/URL/schema, and numeric targets (500 sessions/mo by month 3, CTA CTR >3%, 3+ referring domains) \u2014 whereas B leaves the core execution decisions open (placeholder 'Tool 2/3', unmapped link targets, traffic goal set as 'X% later') and omits on-page metadata. B's segmentation, seat-economics insight, and SERP-validation/gating caveats are genuinely sharper strategy, but they don't compensate for the unspecified deliverables a writer would have to invent.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B is grounded in the actual blockers to a first invite (solo freelancers, no team on Frame, fear of spamming colleagues) and resolves them with product-native workarounds (guest link, external reviewer, no seat), keeps one escalating ask, sets a cadence that sensibly reserves Day 14 for expiry, and handles the no-frame-created edge case; A leans on placeholders and inventions (a fabricated ~40% stat, an unapproved 21-day trial extension, unnamed 'team-only features'), contradicts itself on whether frames are lost at trial end, and burns Day 1 on a welcome-collision while leaving a 4-day dead zone. A earns partial credit for per-email invite-rate tracking and A/B candidates that B omits entirely, but neither assigns owners or sets targets, so that edge doesn't outweigh B's stronger insight and coherence.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B is grounded in the actual blockers to a first invite (solo freelancers, no team on Frame, fear of spamming colleagues) and resolves them with product-native workarounds (guest link, external reviewer, no seat), keeps one escalating ask, sets a cadence that sensibly reserves Day 14 for expiry, and handles the no-frame-created edge case; A leans on placeholders and inventions (a fabricated ~40% stat, an unapproved 21-day trial extension, unnamed 'team-only features'), contradicts itself on whether frames are lost at trial end, and burns Day 1 on a welcome-collision while leaving a 4-day dead zone. A earns partial credit for per-email invite-rate tracking and A/B candidates that B omits entirely, but neither assigns owners or sets targets, so that edge doesn't outweigh B's stronger insight and coherence.\"}"
+}

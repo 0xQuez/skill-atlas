@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers genuinely working behavior (task cards render, counts update, empty state dismisses, real actions auto-complete steps) plus better semantics \u2014 h1/h2 hierarchy, role=progressbar with live aria-valuenow, aria-live toast, keyboard-operable steps \u2014 while A's board buttons only fire misleading toasts and its steps are mouse-only with no ARIA. A's hand-built card-stack illustration is more crafted than B's generic gradient icon tile, and B's inline-style card injection with a style-substring count selector is a maintainability smell, but neither offsets B's functional and accessibility edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers genuinely working behavior (task cards render, counts update, empty state dismisses, real actions auto-complete steps) plus better semantics \u2014 h1/h2 hierarchy, role=progressbar with live aria-valuenow, aria-live toast, keyboard-operable steps \u2014 while A's board buttons only fire misleading toasts and its steps are mouse-only with no ARIA. A's hand-built card-stack illustration is more crafted than B's generic gradient icon tile, and B's inline-style card injection with a style-substring count selector is a maintainability smell, but neither offsets B's functional and accessibility edge.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more concretely actionable (specific UI paths, copy-paste invite template, objection table, branching and A/B plans) while matching A on insight and coherence. A is strong but slightly less operationalized; neither defines explicit numeric metrics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more concretely actionable (specific UI paths, copy-paste invite template, objection table, branching and A/B plans) while matching A on insight and coherence. A is strong but slightly less operationalized; neither defines explicit numeric metrics.\"}"
+}

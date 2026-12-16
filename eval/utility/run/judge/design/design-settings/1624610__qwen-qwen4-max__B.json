@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers stronger structure and semantics (header/nav/main, scoped key table, role=switch with aria-labelledby), a real token system, and genuine responsive work (nav collapse, table reflow, reduced-motion), while A's dark aesthetic is slightly more distinctive but its closed modal stays tabbable and its responsive handling is minimal. Both meet the required elements; B's missing focus trap is outweighed by A's hidden-modal focus leak and thinner layout system.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers stronger structure and semantics (header/nav/main, scoped key table, role=switch with aria-labelledby), a real token system, and genuine responsive work (nav collapse, table reflow, reduced-motion), while A's dark aesthetic is slightly more distinctive but its closed modal stays tabbable and its responsive handling is minimal. Both meet the required elements; B's missing focus trap is outweighed by A's hidden-modal focus leak and thinner layout system.\"}"
+}

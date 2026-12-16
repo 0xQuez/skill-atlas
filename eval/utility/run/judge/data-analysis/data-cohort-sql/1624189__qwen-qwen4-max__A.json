@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a complete, runnable wide weeks-0\u20138 table with correct arithmetic, safer NULL (vs fabricated 0%) semantics for unelapsed weeks, explicit partial-week/maturity conventions, and a correct Sunday-week alternative; B's default output prints misleading 0% for immature cohorts (acknowledged but unfixed), its wide pivot is left as an ellipsis stub, and its Sunday-week formula is wrong (shifts Saturdays into the next week). B's generate_series grid is a genuine advantage for true-zero weeks, but it doesn't outweigh the incomplete code and incorrect default reporting.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a complete, runnable wide weeks-0\u20138 table with correct arithmetic, safer NULL (vs fabricated 0%) semantics for unelapsed weeks, explicit partial-week/maturity conventions, and a correct Sunday-week alternative; B's default output prints misleading 0% for immature cohorts (acknowledged but unfixed), its wide pivot is left as an ellipsis stub, and its Sunday-week formula is wrong (shifts Saturdays into the next week). B's generate_series grid is a genuine advantage for true-zero weeks, but it doesn't outweigh the incomplete code and incorrect default reporting.\"}"
+}

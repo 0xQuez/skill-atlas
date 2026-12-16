@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B ties its pitch to a concrete listener benefit backed by hard, checkable specifics (40k users, 18% savings lift, 70% churn) and closes with one low-friction ask, while A's central claim \u2014 renting, buying a car, and getting a mortgage on cash reserves instead of FICO \u2014 overreaches, its 'six years of models that prove it works' is vague self-credentialing, and 'circled but never landed' needlessly insults the host's episode. Both undercut concision by appending unrequested self-commentary, and B's '#1' subject superlative is unsupported, but B's delivered email is the more persuasive, credible piece.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B ties its pitch to a concrete listener benefit backed by hard, checkable specifics (40k users, 18% savings lift, 70% churn) and closes with one low-friction ask, while A's central claim \u2014 renting, buying a car, and getting a mortgage on cash reserves instead of FICO \u2014 overreaches, its 'six years of models that prove it works' is vague self-credentialing, and 'circled but never landed' needlessly insults the host's episode. Both undercut concision by appending unrequested self-commentary, and B's '#1' subject superlative is unsupported, but B's delivered email is the more persuasive, credible piece.\"}"
+}

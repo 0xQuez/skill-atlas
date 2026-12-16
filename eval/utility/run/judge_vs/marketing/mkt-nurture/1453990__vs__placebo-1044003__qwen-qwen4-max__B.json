@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B gives each send a distinct job (friction \u2192 aha loop \u2192 objection handling \u2192 deadline) and pairs it with a real measurement funnel (invite-dialog opens \u2192 invites sent \u2192 trial-to-paid) plus implementation specifics like deep-linking the share dialog, behavior-based tokens, and full suppression rules; A's emails 1 and 3 largely restate the same 'you're missing collaboration' point and its metric is a single invite-rate line. A is cleaner in tone discipline and avoids B's clich\u00e9 hook and placeholder 40% stat, but that doesn't outweigh B's tighter strategic escalation and actionability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B gives each send a distinct job (friction \u2192 aha loop \u2192 objection handling \u2192 deadline) and pairs it with a real measurement funnel (invite-dialog opens \u2192 invites sent \u2192 trial-to-paid) plus implementation specifics like deep-linking the share dialog, behavior-based tokens, and full suppression rules; A's emails 1 and 3 largely restate the same 'you're missing collaboration' point and its metric is a single invite-rate line. A is cleaner in tone discipline and avoids B's clich\u00e9 hook and placeholder 40% stat, but that doesn't outweigh B's tighter strategic escalation and actionability.\"}"
+}

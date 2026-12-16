@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, subject-specific aesthetic (indigo/apricot, Fraunces + mono labels, shift-clock and handoff-log visuals) with better semantics and accessibility scaffolding \u2014 main landmark, aria-hidden decorative visuals, and a global :focus-visible ring \u2014 whereas A is a competent but familiar light-SaaS template with no focus styling, no main landmark, and low-contrast lavender micro-text. A's working validated signup form is a real advantage over B's circular anchor CTAs, and B has a genuine defect (the absolutely positioned '62%' label escapes its non-positioned ring) plus several sub-4.5:1 dim mono labels, which keeps the margin narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional, subject-specific aesthetic (indigo/apricot, Fraunces + mono labels, shift-clock and handoff-log visuals) with better semantics and accessibility scaffolding \u2014 main landmark, aria-hidden decorative visuals, and a global :focus-visible ring \u2014 whereas A is a competent but familiar light-SaaS template with no focus styling, no main landmark, and low-contrast lavender micro-text. A's working validated signup form is a real advantage over B's circular anchor CTAs, and B has a genuine defect (the absolutely positioned '62%' label escapes its non-positioned ring) plus several sub-4.5:1 dim mono labels, which keeps the margin narrow.\"}"
+}

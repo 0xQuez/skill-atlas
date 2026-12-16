@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more intentional aesthetic (dark palette, mono numerals, grain, glow-accented drop zone), uses real <button> steps with aria-pressed, honors prefers-reduced-motion, and has cleaner state-driven CSS/JS with finer responsive breakpoints; A is a generic light indigo SaaS template with clickable <li> steps lacking role/state, inline-styled JS-injected cards, and a fragile style-string count selector. A's task creation actually mutates the board (a genuine functional edge over B's toast-only stub), but B's nested role=button/keyboard gap and both files' low-contrast muted text don't outweigh its stronger hierarchy, semantics, and maintainability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more intentional aesthetic (dark palette, mono numerals, grain, glow-accented drop zone), uses real <button> steps with aria-pressed, honors prefers-reduced-motion, and has cleaner state-driven CSS/JS with finer responsive breakpoints; A is a generic light indigo SaaS template with clickable <li> steps lacking role/state, inline-styled JS-injected cards, and a fragile style-string count selector. A's task creation actually mutates the board (a genuine functional edge over B's toast-only stub), but B's nested role=button/keyboard gap and both files' low-contrast muted text don't outweigh its stronger hierarchy, semantics, and maintainability.\"}"
+}

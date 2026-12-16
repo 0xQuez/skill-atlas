@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete and executable plan: day-by-day timeline with owner assignments, a full budget breakdown with guardrails, a launch-day runbook, and target/stretch metrics. B is strong and realistic but slightly less granular on ownership and budget discipline.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete and executable plan: day-by-day timeline with owner assignments, a full budget breakdown with guardrails, a launch-day runbook, and target/stretch metrics. B is strong and realistic but slightly less granular on ownership and budget discipline.\"}"
+}

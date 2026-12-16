@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "A's tests are broken: they index rows 0-4 on the post-dedup frame (only 3 rows remain), so test_unparseable_date_becomes_nat raises KeyError and test_dates_parse_all_formats asserts the wrong row. B's code and tests are internally consistent, its date parser resolves ambiguity more carefully (arithmetic disambiguation before falling back to dayfirst), and it handles currency strings like '$1,000' that A silently coerces to NaN.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"A's tests are broken: they index rows 0-4 on the post-dedup frame (only 3 rows remain), so test_unparseable_date_becomes_nat raises KeyError and test_dates_parse_all_formats asserts the wrong row. B's code and tests are internally consistent, its date parser resolves ambiguity more carefully (arithmetic disambiguation before falling back to dayfirst), and it handles currency strings like '$1,000' that A silently coerces to NaN.\"}"
+}

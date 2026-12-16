@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "skill_id": "636767",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your business data stays safe, private, and always available.**\n\nWe built our platform to handle the real world: busy days, sudden growth spurts, and everything in between. Your information is encrypted from start to finish, so only you and the people you choose can see it. And because we're independently audited to strict security standards, you can trust that your data is protected and your business keeps running\u2014even when things get hectic. No IT team required. We handle the technical stuff so you can focus on your customers.\n\n*Rationale:* The original packs jargon (\"multi-tenant,\" \"heterogeneous workloads,\" \"SOC 2 Type II\") into one sentence; the rewrite translates each into a plain benefit\u2014reliability, privacy, and outside verification\u2014and ends on reassurance instead of technical proof. Short sentences and everyday words keep it readable for owners without a tech background.",
+ "prompt_tokens": 974,
+ "completion_tokens": 180
+}

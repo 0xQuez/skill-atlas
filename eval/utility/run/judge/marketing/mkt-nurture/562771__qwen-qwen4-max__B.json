@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both are product-specific and strategically coherent around the single low-friction invite, but B adds the rubric's missing measurement layer (invite rate per email, cohort trial-to-paid, secondary-link CTR to diagnose objections), explicit cadence rationale, alt subject lines, and a caveat to validate seat/guest claims. A's day-13 timing and conditional CTA for users with no frame are nice touches, but it offers no metrics or success criteria and leans on an unvalidated 'we'll be your reviewer' offer.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both are product-specific and strategically coherent around the single low-friction invite, but B adds the rubric's missing measurement layer (invite rate per email, cohort trial-to-paid, secondary-link CTR to diagnose objections), explicit cadence rationale, alt subject lines, and a caveat to validate seat/guest claims. A's day-13 timing and conditional CTA for users with no frame are nice touches, but it offers no metrics or success criteria and leans on an unvalidated 'we'll be your reviewer' offer.\"}"
+}

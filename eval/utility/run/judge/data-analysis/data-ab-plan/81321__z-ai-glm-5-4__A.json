@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both show correct sample-size math (~194.5k/arm) and sound methodology, but A additionally flags the critical ambiguity of whether 3.2% is site-wide vs checkout-page rate (up to 30\u00d7 impact on n), gives an honest underpowered/MDE fallback, and a more complete decision rule. B's MDE code snippet is buggy/illustrative and its session-level unit choice is less rigorous than A's user-level assignment with exposure logging.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both show correct sample-size math (~194.5k/arm) and sound methodology, but A additionally flags the critical ambiguity of whether 3.2% is site-wide vs checkout-page rate (up to 30\u00d7 impact on n), gives an honest underpowered/MDE fallback, and a more complete decision rule. B's MDE code snippet is buggy/illustrative and its session-level unit choice is less rigorous than A's user-level assignment with exposure logging.\"}"
+}

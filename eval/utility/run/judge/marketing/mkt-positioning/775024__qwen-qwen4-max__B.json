@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers more of what the rubric asks: persona-to-pillar mapping, objection handling, an ROI metric framework, and explicit validation/test steps that flag unverified pricing, volume, and integration claims \u2014 whereas A asserts fabricated proof points (SOC 2 Type II, 99%+ accuracy) as fact with no metrics, next steps, or realism checks. A's competitive read on Bill.com is sharper and its copy tighter, but that doesn't offset B's stronger grounding and actionability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers more of what the rubric asks: persona-to-pillar mapping, objection handling, an ROI metric framework, and explicit validation/test steps that flag unverified pricing, volume, and integration claims \u2014 whereas A asserts fabricated proof points (SOC 2 Type II, 99%+ accuracy) as fact with no metrics, next steps, or realism checks. A's competitive read on Bill.com is sharper and its copy tighter, but that doesn't offset B's stronger grounding and actionability.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B translates all four source claims (including cross-system reliability) and keeps the audit's specific name while explaining it plainly, giving concrete owner-facing benefits like staying fast when you're busy; A has the warmer voice but drops the heterogeneous-workloads claim and reduces the audit to a generic 'independent auditors verified our security.' Both undercut the brief by appending unrequested meta-commentary, and B's 'always available' is a mild overclaim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B translates all four source claims (including cross-system reliability) and keeps the audit's specific name while explaining it plainly, giving concrete owner-facing benefits like staying fast when you're busy; A has the warmer voice but drops the heterogeneous-workloads claim and reduces the audit to a generic 'independent auditors verified our security.' Both undercut the brief by appending unrequested meta-commentary, and B's 'always available' is a mild overclaim.\"}"
+}

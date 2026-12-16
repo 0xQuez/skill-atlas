@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a sharper, more defensible wedge against listicles \u2014 six agency-specific jobs including retainer burn-down and account\u2192creative\u2192delivery handoff, a worked pricing example with client/contractor seats, a dedicated 'when our product is wrong' section, migration timelines, and link-placement plus pre-publish dependency checks \u2014 all tied to grounded intent layers (validation, migration anxiety). B is competent and adds a useful title/meta/URL/schema checklist and firmer numeric targets, but its five-criteria framework, generic tool blurbs, and 'verify pricing before publishing' hand-waving leave the actual differentiation thinner.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a sharper, more defensible wedge against listicles \\u2014 six agency-specific jobs including retainer burn-down and account\\u2192creative\\u2192delivery handoff, a worked pricing example with client/contractor seats, a dedicated 'when our product is wrong' section, migration timelines, and link-placement plus pre-publish dependency checks \\u2014 all tied to grounded intent layers (validation, migration anxiety). B is competent and adds a useful title/meta/URL/schema checklist and firmer numeric targets, but its five-criteria framework, generic tool blurbs, and 'verify pricing before publishing' hand-waving leave the actual differentiation thinner.\"}"
+}

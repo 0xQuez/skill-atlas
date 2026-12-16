@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "A is more visually distinctive, but its empty state is a flex sibling of three fixed 288px columns, so the hero gets squeezed/clipped into horizontal overflow at typical laptop and mobile widths, never hides after a task is added, and its toast lacks a live region. B composes the empty state as a full-width focal card above the columns with a sticky checklist, real breakpoints, aria-live status, keyboard-operable steps, and correct state transitions, despite hacky card-count selectors and missing reduced-motion support.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"A is more visually distinctive, but its empty state is a flex sibling of three fixed 288px columns, so the hero gets squeezed/clipped into horizontal overflow at typical laptop and mobile widths, never hides after a task is added, and its toast lacks a live region. B composes the empty state as a full-width focal card above the columns with a sticky checklist, real breakpoints, aria-live status, keyboard-operable steps, and correct state transitions, despite hacky card-count selectors and missing reduced-motion support.\"}"
+}

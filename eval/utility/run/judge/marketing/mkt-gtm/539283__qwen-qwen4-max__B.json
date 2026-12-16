@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A commits to a concrete, defensible product story (ciphertext-only servers, local-first search, no AI training) and carries it through channel-specific tactics, a coherent $10/mo founding-member model with MRR targets, and a realistic two-person operating rhythm; B hedges on what the product even is ('local-first or E2EE'), leans on a generic behavioral-levers list, and undermines coherence with $49 lifetime pricing for a recurring-cost service, 25\u201340 payers against only 60 activated users, and PH upvote-rallying/'boost tools'. B's kill-switch CAC thresholds and per-day owners are genuinely better, but A wins on specificity, strategic coherence, and resource realism.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A commits to a concrete, defensible product story (ciphertext-only servers, local-first search, no AI training) and carries it through channel-specific tactics, a coherent $10/mo founding-member model with MRR targets, and a realistic two-person operating rhythm; B hedges on what the product even is ('local-first or E2EE'), leans on a generic behavioral-levers list, and undermines coherence with $49 lifetime pricing for a recurring-cost service, 25\u201340 payers against only 60 activated users, and PH upvote-rallying/'boost tools'. B's kill-switch CAC thresholds and per-day owners are genuinely better, but A wins on specificity, strategic coherence, and resource realism.\"}"
+}

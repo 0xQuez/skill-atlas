@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A handles international numbers and the date ambiguity as a configurable policy with an audit report, while B hardcodes a US +1 assumption that silently discards all non-US phone numbers. Both have working code and tests, but A's methodology is more robust and its assumptions more defensible.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A handles international numbers and the date ambiguity as a configurable policy with an audit report, while B hardcodes a US +1 assumption that silently discards all non-US phone numbers. Both have working code and tests, but A's methodology is more robust and its assumptions more defensible.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers five genuine experiments with effort sizing, dependency logic (don't test paywall before activation), a retention guardrail, cohort instrumentation as a prerequisite, and a coherent diagnosis; B pads the five with instrumentation, proposes a 2,000-visitor 50/50 A/B test that post-launch traffic can't support, asserts the implausible claim that landing-page signup rate drove the #11 rank, and contradicts itself by calling it a 'traffic problem' after stating traffic was fine. B's habit-loop email copy and tagline example are sharper, but A wins on strategic coherence, benchmark plausibility, and resource realism.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers five genuine experiments with effort sizing, dependency logic (don't test paywall before activation), a retention guardrail, cohort instrumentation as a prerequisite, and a coherent diagnosis; B pads the five with instrumentation, proposes a 2,000-visitor 50/50 A/B test that post-launch traffic can't support, asserts the implausible claim that landing-page signup rate drove the #11 rank, and contradicts itself by calling it a 'traffic problem' after stating traffic was fine. B's habit-loop email copy and tagline example are sharper, but A wins on strategic coherence, benchmark plausibility, and resource realism.\"}"
+}

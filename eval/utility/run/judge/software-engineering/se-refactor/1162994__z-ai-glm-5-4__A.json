@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A preserves the callback public API via a thin adapter (as the task requires), with concrete behavior-preservation tests and a staged rollout. B changes the exported signature to a promise API, which violates the 'without changing its public behavior' constraint, and its rollout snippet references an undefined loadConfigCallback.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A preserves the callback public API via a thin adapter (as the task requires), with concrete behavior-preservation tests and a staged rollout. B changes the exported signature to a promise API, which violates the 'without changing its public behavior' constraint, and its rollout snippet references an undefined loadConfigCallback.\"}"
+}

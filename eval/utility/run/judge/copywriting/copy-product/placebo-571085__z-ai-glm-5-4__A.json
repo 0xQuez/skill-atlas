@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is tighter and stays comfortably within the word limit while covering all required specs with a consistent, warm voice. A is strong but runs slightly long and pads with generic gifting language.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is tighter and stays comfortably within the word limit while covering all required specs with a consistent, warm voice. A is strong but runs slightly long and pads with generic gifting language.\"}"
+}

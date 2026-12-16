@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers more audience-native, product-specific work \u2014 a versioned 'privacy receipts' page enumerating every network call, 15-minute inbox audits as research, quote-their-post outreach, an explicit non-fit segment, day-level dates, and a cut-list for slippage \u2014 which beats A's more templated foundation/soft-launch/loud-launch scaffolding and its irrelevant SEO handoff footnote. A's funnel math and channel-level signup projections reconcile better (B's 120 activated trials yielding 60\u201390 paid is implausible, and its $800 tests appear to double-count the buffer), but that flaw doesn't outweigh B's stronger grounded insight and resource realism.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers more audience-native, product-specific work \u2014 a versioned 'privacy receipts' page enumerating every network call, 15-minute inbox audits as research, quote-their-post outreach, an explicit non-fit segment, day-level dates, and a cut-list for slippage \u2014 which beats A's more templated foundation/soft-launch/loud-launch scaffolding and its irrelevant SEO handoff footnote. A's funnel math and channel-level signup projections reconcile better (B's 120 activated trials yielding 60\u201390 paid is implausible, and its $800 tests appear to double-count the buffer), but that flaw doesn't outweigh B's stronger grounded insight and resource realism.\"}"
+}

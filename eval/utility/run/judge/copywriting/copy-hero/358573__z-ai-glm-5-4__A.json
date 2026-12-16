@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's headlines are tighter and more distinct in voice ('Your income isn't steady. Your budget should be.'), with consistent first-person CTAs across all three options. B is specific (taxes, income patterns) but its headlines are wordier and its CTAs less consistent in perspective.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's headlines are tighter and more distinct in voice ('Your income isn't steady. Your budget should be.'), with consistent first-person CTAs across all three options. B is specific (taxes, income patterns) but its headlines are wordier and its CTAs less consistent in perspective.\"}"
+}

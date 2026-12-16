@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver a distinctive, well-structured editorial aesthetic with all required elements, but A is stronger on accessibility (skip link, :focus-visible styles, semantic nav list, aria-live copy-email feedback, reduced-motion checks in JS) which B omits. B's marquee and portrait add flair, but its missing focus states and skip link cost it under the rubric.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver a distinctive, well-structured editorial aesthetic with all required elements, but A is stronger on accessibility (skip link, :focus-visible styles, semantic nav list, aria-live copy-email feedback, reduced-motion checks in JS) which B omits. B's marquee and portrait add flair, but its missing focus states and skip link cost it under the rubric.\"}"
+}

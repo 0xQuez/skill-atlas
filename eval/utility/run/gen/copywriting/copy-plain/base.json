@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "base",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Plain-English rewrite (under 90 words):**\n\n> Our platform keeps your business data safe and always available. It's built to grow with you, so it stays fast even when you're busy. Your information is encrypted from start to finish, so only you and the people you choose can see it. And we've passed an independent security audit (SOC 2 Type II), so you don't have to take our word for it. It works reliably across all your tools and systems, with no technical know-how needed on your end.\n\nThe original leans on jargon like \"multi-tenant\" and \"heterogeneous workloads,\" so I replaced each term with the benefit it delivers (growth, reliability, security). I kept the audit name but explained it in plain words so it still reassures without confusing.",
+ "prompt_tokens": 107,
+ "completion_tokens": 163
+}

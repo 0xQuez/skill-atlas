@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are specific, well-budgeted, and strategically coherent, but A's targets (500 signups, 30 paying) are more realistic for a two-person team and its daily team rhythm and channel playbook are more concretely actionable. B is strong but its 1,500 signups/120 paying goals and heavier launch-week workload strain the stated resources.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are specific, well-budgeted, and strategically coherent, but A's targets (500 signups, 30 paying) are more realistic for a two-person team and its daily team rhythm and channel playbook are more concretely actionable. B is strong but its 1,500 signups/120 paying goals and heavier launch-week workload strain the stated resources.\"}"
+}

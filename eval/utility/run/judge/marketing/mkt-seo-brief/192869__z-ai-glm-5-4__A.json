@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers deeper audience insight (segmented recommendations by agency type/size, per-tool gotchas, linkable scoring rubric) and more complete success metrics with review cadence and conversion tracking. B is strong and more concrete on named tools and on-page SEO, but A's strategic coherence and decision-usefulness are slightly better.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers deeper audience insight (segmented recommendations by agency type/size, per-tool gotchas, linkable scoring rubric) and more complete success metrics with review cadence and conversion tracking. B is strong and more concrete on named tools and on-page SEO, but A's strategic coherence and decision-usefulness are slightly better.\"}"
+}

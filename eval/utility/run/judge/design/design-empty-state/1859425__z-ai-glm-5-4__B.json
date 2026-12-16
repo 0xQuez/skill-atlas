@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers genuinely working behavior (tasks actually appear, actions auto-complete checklist steps) with cleaner semantics and no nested-interactive a11y flaws, while B's actions only fire toasts and its placeholder cards muddy the 'empty board' brief. B has a more distinctive dark aesthetic and reduced-motion support, but A is stronger on functionality and accessibility.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers genuinely working behavior (tasks actually appear, actions auto-complete checklist steps) with cleaner semantics and no nested-interactive a11y flaws, while B's actions only fire toasts and its placeholder cards muddy the 'empty board' brief. B has a more distinctive dark aesthetic and reduced-motion support, but A is stronger on functionality and accessibility.\"}"
+}

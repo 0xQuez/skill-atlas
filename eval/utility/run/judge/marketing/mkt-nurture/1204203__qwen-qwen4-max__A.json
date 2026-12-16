@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both share the same core insight and cadence and both omit success metrics/owners, but A delivers more executable detail (exact invite path, copy-paste invite script, objection\u2192answer table, suppression of upgraders, engagement-based branching of Email 4, A/B tests) while keeping the teammate-invite activation goal intact. B's freelancer/guest-link angle is a genuinely sharper audience insight, yet it redefines conversion as any guest share and exits users who still haven't invited a teammate, and it asserts unverified product mechanics as fact where A flags them for verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both share the same core insight and cadence and both omit success metrics/owners, but A delivers more executable detail (exact invite path, copy-paste invite script, objection\u2192answer table, suppression of upgraders, engagement-based branching of Email 4, A/B tests) while keeping the teammate-invite activation goal intact. B's freelancer/guest-link angle is a genuinely sharper audience insight, yet it redefines conversion as any guest share and exits users who still haven't invited a teammate, and it asserts unverified product mechanics as fact where A flags them for verification.\"}"
+}

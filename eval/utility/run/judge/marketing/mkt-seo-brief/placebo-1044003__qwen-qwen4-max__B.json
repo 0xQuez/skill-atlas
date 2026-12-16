@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a sharper, harder-to-copy wedge (annualized pricing math at a defined agency size, weighted agency jobs, an explicit 'when we're the wrong choice' section) grounded in real searcher psychology (validation, migration anxiety, 2\u20136 week buying window), and ties it coherently to internal links and business metrics like scorecard conversion and trial-to-paid quality. A is cleaner on SEO execution (title/meta/URL, concrete traffic and link targets) but its angle and audience read are more conventional, and its metrics stop short of proving lead quality.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a sharper, harder-to-copy wedge (annualized pricing math at a defined agency size, weighted agency jobs, an explicit 'when we're the wrong choice' section) grounded in real searcher psychology (validation, migration anxiety, 2\u20136 week buying window), and ties it coherently to internal links and business metrics like scorecard conversion and trial-to-paid quality. A is cleaner on SEO execution (title/meta/URL, concrete traffic and link targets) but its angle and audience read are more conventional, and its metrics stop short of proving lead quality.\"}"
+}

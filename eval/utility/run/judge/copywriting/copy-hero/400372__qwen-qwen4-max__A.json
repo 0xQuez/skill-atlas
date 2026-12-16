@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers sharper, shorter headlines with a consistent second-person voice and CTAs that name a concrete payoff (\"See my baseline number\"), plus a specific mechanism (baseline from real earnings history); B's headlines run long and generic and its CTAs are vaguer or awkward (\"Start your first Tally\"). Both invent unverified features, but A's copy is more concise and distinctive overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers sharper, shorter headlines with a consistent second-person voice and CTAs that name a concrete payoff (\\\"See my baseline number\\\"), plus a specific mechanism (baseline from real earnings history); B's headlines run long and generic and its CTAs are vaguer or awkward (\\\"Start your first Tally\\\"). Both invent unverified features, but A's copy is more concise and distinctive overall.\"}"
+}

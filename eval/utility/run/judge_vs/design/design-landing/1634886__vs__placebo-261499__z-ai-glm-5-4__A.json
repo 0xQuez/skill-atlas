@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers richer, more distinctive feature visuals (shift clock, wind-down stack, recovery log), explicit :focus-visible styles, and stronger semantic structure, while B's three feature cards are more generic and lack custom focus states. Both are responsive, accessible in contrast, and complete, but A's craft and intentionality edge it out.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers richer, more distinctive feature visuals (shift clock, wind-down stack, recovery log), explicit :focus-visible styles, and stronger semantic structure, while B's three feature cards are more generic and lack custom focus states. Both are responsive, accessible in contrast, and complete, but A's craft and intentionality edge it out.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "B's subtitle \"Build habits that actually stick\" is 32 characters, breaking the 30-char limit while falsely labeling it 28/30, and it invents an attributed App Store testimonial as social proof; A meets every constraint and sustains a calmer, more distinctive voice with concrete, honest specifics (history survives a reset, on-device data, \"calling your mom\"). B's feature density is persuasive but the constraint breach and fabricated quote outweigh it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"B's subtitle \\\"Build habits that actually stick\\\" is 32 characters, breaking the 30-char limit while falsely labeling it 28/30, and it invents an attributed App Store testimonial as social proof; A meets every constraint and sustains a calmer, more distinctive voice with concrete, honest specifics (history survives a reset, on-device data, \\\"calling your mom\\\"). B's feature density is persuasive but the constraint breach and fabricated quote outweigh it.\"}"
+}

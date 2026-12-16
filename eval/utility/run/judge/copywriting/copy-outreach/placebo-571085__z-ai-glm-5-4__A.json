@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a clear, specific listener benefit (variable-income budgeting) with a concrete stat and a distinct voice, staying under 150 words. B's claims are vaguer and its premise (mortgages without credit scores) strains credibility, weakening persuasiveness despite a good low-friction ask.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a clear, specific listener benefit (variable-income budgeting) with a concrete stat and a distinct voice, staying under 150 words. B's claims are vaguer and its premise (mortgages without credit scores) strains credibility, weakening persuasiveness despite a good low-friction ask.\"}"
+}

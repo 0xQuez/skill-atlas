@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more cohesive and more carefully built: proper main/nav landmarks, aria-hidden decorative SVGs, a described phone mock, a moonlight-on-midnight palette that fits the brief, and accent text that clears contrast \u2014 whereas A's lavender kickers/eyebrows/feature numbers sit around 3.3:1 on the paper background and its glyph icons are read aloud as noise. A's working validated signup form and fully resolving anchors are real advantages over B's dead #science link and self-referential CTA, but they don't outweigh B's stronger semantics, contrast, and small-screen fit (A's fixed 300px phone clips below ~348px).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more cohesive and more carefully built: proper main/nav landmarks, aria-hidden decorative SVGs, a described phone mock, a moonlight-on-midnight palette that fits the brief, and accent text that clears contrast \u2014 whereas A's lavender kickers/eyebrows/feature numbers sit around 3.3:1 on the paper background and its glyph icons are read aloud as noise. A's working validated signup form and fully resolving anchors are real advantages over B's dead #science link and self-referential CTA, but they don't outweigh B's stronger semantics, contrast, and small-screen fit (A's fixed 300px phone clips below ~348px).\"}"
+}

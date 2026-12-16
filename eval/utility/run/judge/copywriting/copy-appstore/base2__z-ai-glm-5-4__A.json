@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Response A correctly trimmed its subtitle to fit the 30-character limit, while B's subtitle ('Build habits that actually stick') is 32 characters and violates the brief. Both are clear and persuasive with consistent voice, but A's full constraint compliance and slightly more specific copy give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Response A correctly trimmed its subtitle to fit the 30-character limit, while B's subtitle ('Build habits that actually stick') is 32 characters and violates the brief. Both are clear and persuasive with consistent voice, but A's full constraint compliance and slightly more specific copy give it the edge.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A opens on the host's own episode rather than the founder's company, carries a sharper, more distinctive voice, tighter word count, harder proof points ($35 on a $4 coffee, 40,000 users, $12M), and a crisp ask; B is competent and listener-relevant but opens with credentials, uses generic cold-email phrasing, a softer close, and a subject line about 'apps lying' that doesn't quite match its variable-income body. A's sender/company placeholders are a real ding on finished-ness, but not enough to offset its stronger hook and concision.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A opens on the host's own episode rather than the founder's company, carries a sharper, more distinctive voice, tighter word count, harder proof points ($35 on a $4 coffee, 40,000 users, $12M), and a crisp ask; B is competent and listener-relevant but opens with credentials, uses generic cold-email phrasing, a softer close, and a subject line about 'apps lying' that doesn't quite match its variable-income body. A's sender/company placeholders are a real ding on finished-ness, but not enough to offset its stronger hook and concision.\"}"
+}

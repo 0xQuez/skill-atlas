@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A has a warmer, more consistent voice with concrete, grounded details, while B pads with invented claims (dishwasher-safe, wheel-thrown) not supported by the brief. Both meet length and spec requirements, but A's specificity feels earned rather than generic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A has a warmer, more consistent voice with concrete, grounded details, while B pads with invented claims (dishwasher-safe, wheel-thrown) not supported by the brief. Both meet length and spec requirements, but A's specificity feels earned rather than generic.\"}"
+}

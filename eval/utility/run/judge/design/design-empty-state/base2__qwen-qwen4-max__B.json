@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a more complete, intentional app shell with a hand-built CSS illustration, proper checkbox semantics (role/aria-checked), explicit focus-visible rings, a state-driven render function, reset control, and thoughtful breakpoints that reorder the checklist above the board on mobile. A's layout and checklist work, but it lacks any focus styling or step semantics, and its task-adding logic relies on inline-style strings and a brittle `div[style*=\"border-radius:9px\"]` count query, which undercuts maintainability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a more complete, intentional app shell with a hand-built CSS illustration, proper checkbox semantics (role/aria-checked), explicit focus-visible rings, a state-driven render function, reset control, and thoughtful breakpoints that reorder the checklist above the board on mobile. A's layout and checklist work, but it lacks any focus styling or step semantics, and its task-adding logic relies on inline-style strings and a brittle `div[style*=\\\"border-radius:9px\\\"]` count query, which undercuts maintainability.\"}"
+}

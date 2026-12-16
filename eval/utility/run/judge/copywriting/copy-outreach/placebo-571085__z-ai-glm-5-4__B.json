@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A offers a sharper, more distinct contrarian angle tied directly to the host's prior content, with concrete specifics (rent, mortgage, three numbers lenders care about) and a low-friction ask. B is solid and listener-focused but its claims are somewhat more generic despite the stat.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A offers a sharper, more distinct contrarian angle tied directly to the host's prior content, with concrete specifics (rent, mortgage, three numbers lenders care about) and a low-friction ask. B is solid and listener-focused but its claims are somewhat more generic despite the stat.\"}"
+}

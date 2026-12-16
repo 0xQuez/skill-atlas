@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B computes net growth correctly per month (Apr \u221280, May \u221210), reconciles end-active to next-month start, and correctly identifies April as the first negative month, with working code and solid confounder/data-integrity checks. A shifts net change by one month (labeling Apr +810 and May \u221280), then contradicts itself by calling May the first loss month and March the 'first bad churn month' (March churn was the lowest at 7.70%), plus an opening claim that the data doesn't reconcile immediately followed by proof that it does.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B computes net growth correctly per month (Apr \u221280, May \u221210), reconciles end-active to next-month start, and correctly identifies April as the first negative month, with working code and solid confounder/data-integrity checks. A shifts net change by one month (labeling Apr +810 and May \u221280), then contradicts itself by calling May the first loss month and March the 'first bad churn month' (March churn was the lowest at 7.70%), plus an opening claim that the data doesn't reconcile immediately followed by proof that it does.\"}"
+}

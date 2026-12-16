@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers comparable audience insight plus the rubric's harder requirements \u2014 buyer-to-pillar mapping, a concrete validation plan (10\u201315 AP-manager interviews, measuring onboarding on the first five customers, SOC 2 claim discipline), and a testable next step \u2014 while honestly labeling proof points as targets rather than facts. B's copy is sharper and more product-specific, but it invents customer results ('customers report 70\u201380% reduction') for an unproven startup, asserts a four-ERP two-way sync and multi-entity support as givens, offers no validation or next actions, and buries the positioning in a single run-on sentence; A's stray 'no markup generated' scope note is a real defect but doesn't outweigh B's fabricated proof and missing actionability.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers comparable audience insight plus the rubric's harder requirements \u2014 buyer-to-pillar mapping, a concrete validation plan (10\u201315 AP-manager interviews, measuring onboarding on the first five customers, SOC 2 claim discipline), and a testable next step \u2014 while honestly labeling proof points as targets rather than facts. B's copy is sharper and more product-specific, but it invents customer results ('customers report 70\u201380% reduction') for an unproven startup, asserts a four-ERP two-way sync and multi-entity support as givens, offers no validation or next actions, and buries the positioning in a single run-on sentence; A's stray 'no markup generated' scope note is a real defect but doesn't outweigh B's fabricated proof and missing actionability.\"}"
+}

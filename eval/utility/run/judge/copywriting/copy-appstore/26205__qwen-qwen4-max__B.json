@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both breach a limit while claiming verified counts (A's subtitle is 32 chars, B's promo text is 177), so neither is clean; B still wins on a sharper, consistent voice and concrete claims (schedules, undo, offline, one-time unlock, Watch logging) aimed at a real buyer pain, whereas A leans on generic habit-app filler like \"beautiful widgets,\" \"smart reminders,\" and \"Day one is the best day.\"",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both breach a limit while claiming verified counts (A's subtitle is 32 chars, B's promo text is 177), so neither is clean; B still wins on a sharper, consistent voice and concrete claims (schedules, undo, offline, one-time unlock, Watch logging) aimed at a real buyer pain, whereas A leans on generic habit-app filler like \\\"beautiful widgets,\\\" \\\"smart reminders,\\\" and \\\"Day one is the best day.\\\"\"}"
+}

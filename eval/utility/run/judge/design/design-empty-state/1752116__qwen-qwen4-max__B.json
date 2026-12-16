@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more intentional aesthetic (warm dotted canvas, ghost-column illustration, kbd hints) with a single clear focal point, plus real accessibility work \u2014 focus-visible rings, aria-pressed steps, labeled progressbar, reduced-motion \u2014 and cleaner, listener-based code; A's empty-state card stacks above three more empty columns (redundant messaging, muddled hierarchy), has no focus styles or reduced-motion handling, and injects cards via cssText with a brittle style-substring count. B loses points for nesting buttons inside role=button rows and for 'add task' merely toggling a step rather than changing the board, which A actually does.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more intentional aesthetic (warm dotted canvas, ghost-column illustration, kbd hints) with a single clear focal point, plus real accessibility work \u2014 focus-visible rings, aria-pressed steps, labeled progressbar, reduced-motion \u2014 and cleaner, listener-based code; A's empty-state card stacks above three more empty columns (redundant messaging, muddled hierarchy), has no focus styles or reduced-motion handling, and injects cards via cssText with a brittle style-substring count. B loses points for nesting buttons inside role=button rows and for 'add task' merely toggling a step rather than changing the board, which A actually does.\"}"
+}

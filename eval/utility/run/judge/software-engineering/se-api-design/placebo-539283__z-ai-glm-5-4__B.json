@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete and rigorous design: version/ETag on all mutable resources, a conditional UPDATE plus partial unique index plus row locks for the double-borrow invariant, fine handling, and a fuller OpenAPI excerpt with reusable components and 412/409 coverage. B is solid and adds a nice holds-vs-checkout rule, but its concurrency section is slightly less layered and its OpenAPI excerpt less complete (no ETag on responses, fewer error responses documented).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete and rigorous design: version/ETag on all mutable resources, a conditional UPDATE plus partial unique index plus row locks for the double-borrow invariant, fine handling, and a fuller OpenAPI excerpt with reusable components and 412/409 coverage. B is solid and adds a nice holds-vs-checkout rule, but its concurrency section is slightly less layered and its OpenAPI excerpt less complete (no ETag on responses, fewer error responses documented).\"}"
+}

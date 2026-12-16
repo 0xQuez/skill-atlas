@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A commits to concrete, product-specific proof points (payments rails, GL coding learned from history, SOC 2, named ERP exports) and names the actual buyer and wedge, whereas B hedges with 'proof points to build around' and offers largely the same claims in softer form. Both fail the rubric's owners/timelines and measurable-goals requirements equally, so the edge goes to A's specificity and sharper competitive contrast.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A commits to concrete, product-specific proof points (payments rails, GL coding learned from history, SOC 2, named ERP exports) and names the actual buyer and wedge, whereas B hedges with 'proof points to build around' and offers largely the same claims in softer form. Both fail the rubric's owners/timelines and measurable-goals requirements equally, so the edge goes to A's specificity and sharper competitive contrast.\"}"
+}

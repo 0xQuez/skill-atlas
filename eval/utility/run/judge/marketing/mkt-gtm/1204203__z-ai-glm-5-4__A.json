@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers tighter week-by-week milestones, per-channel expected outcomes, a concrete launch-day playbook, and budget kill-rules, making it more actionable and measurable. B is strong and well-structured but slightly less specific on timelines and conversion economics.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers tighter week-by-week milestones, per-channel expected outcomes, a concrete launch-day playbook, and budget kill-rules, making it more actionable and measurable. B is strong and well-structured but slightly less specific on timelines and conversion economics.\"}"
+}

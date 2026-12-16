@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper, more specific headlines and CTAs tied to concrete freelancer benefits (safe-to-spend number, runway, paying yourself a salary), with concrete details like setup time and user counts. B is clear and competent but more generic, with vaguer CTAs like 'Start your first Tally'.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper, more specific headlines and CTAs tied to concrete freelancer benefits (safe-to-spend number, runway, paying yourself a salary), with concrete details like setup time and user counts. B is clear and competent but more generic, with vaguer CTAs like 'Start your first Tally'.\"}"
+}

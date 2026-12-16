@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B pairs a consistent voice with more concrete, differentiating specifics (Streak Shields, widgets, iCloud sync, no ads) and a stronger low-friction close, while A's copy is punchy but slightly more generic. Both follow all length constraints.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B pairs a consistent voice with more concrete, differentiating specifics (Streak Shields, widgets, iCloud sync, no ads) and a stronger low-friction close, while A's copy is punchy but slightly more generic. Both follow all length constraints.\"}"
+}

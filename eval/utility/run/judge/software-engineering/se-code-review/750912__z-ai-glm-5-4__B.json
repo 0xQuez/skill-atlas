@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both cover the critical issues accurately, but B additionally handles NULL amounts, cursor resource management, and proposes concrete tests, with no false claims. A's Decimal coercion and status whitelist are reasonable but slightly more speculative.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both cover the critical issues accurately, but B additionally handles NULL amounts, cursor resource management, and proposes concrete tests, with no false claims. A's Decimal coercion and status whitelist are reasonable but slightly more speculative.\"}"
+}

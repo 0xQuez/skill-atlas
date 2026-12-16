@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and sleep-free, but A's test suite is more thorough (parametrized validation, fractional accumulation, backward-clock handling with explicit reset, two concurrency invariant tests) and it explicitly handles a non-monotonic clock rather than just skipping refill. B adds minor extras (initially_full, __slots__) but its claim of guarding against backwards clocks is weaker than A's actual handling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and sleep-free, but A's test suite is more thorough (parametrized validation, fractional accumulation, backward-clock handling with explicit reset, two concurrency invariant tests) and it explicitly handles a non-monotonic clock rather than just skipping refill. B adds minor extras (initially_full, __slots__) but its claim of guarding against backwards clocks is weaker than A's actual handling.\"}"
+}

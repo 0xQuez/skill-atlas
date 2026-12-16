@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both are specific and well-structured but neither delivers rubric-required actionable steps with owners/timelines or measurable goals. A edges out with a more coherent competitive frame, fuller proof points per pillar, and a stronger grounded insight about the mid-market gap, while B's claims (e.g., 99% accuracy) are more concrete but its pillars are thinner.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both are specific and well-structured but neither delivers rubric-required actionable steps with owners/timelines or measurable goals. A edges out with a more coherent competitive frame, fuller proof points per pillar, and a stronger grounded insight about the mid-market gap, while B's claims (e.g., 99% accuracy) are more concrete but its pillars are thinner.\"}"
+}

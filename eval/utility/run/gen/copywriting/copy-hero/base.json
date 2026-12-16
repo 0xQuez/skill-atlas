@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Option 1 \u2014 The \"irregular income\" pain point**\n- **Headline:** Budgeting for income that never looks the same twice.\n- **Subheadline:** Tally smooths out freelance feast-or-famine so you always know what's safe to spend\u2014and what to set aside for taxes.\n- **CTA:** Start your first Tally\n\n**Option 2 \u2014 The \"predictability\" benefit**\n- **Headline:** Turn unpredictable paychecks into a plan you can count on.\n- **Subheadline:** Tally learns your income patterns and builds a budget that flexes with every invoice\u2014no more guessing between clients.\n- **CTA:** Get your flexible budget\n\n**Option 3 \u2014 The \"confidence\" angle**\n- **Headline:** Know exactly what you can spend\u2014even when your next invoice is a mystery.\n- **Subheadline:** Built for freelancers, Tally budgets around irregular income and puts tax money aside automatically, so slow months don't derail you.\n- **CTA:** See what's safe to spend\n\nEach option leads with a different hook\u2014pain, predictability, or confidence\u2014so you can A/B test which resonates most with freelancers. All three keep the core promise specific: a budget that adapts to variable income rather than assuming a steady paycheck.",
+ "prompt_tokens": 87,
+ "completion_tokens": 269
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a sharper, more product-specific diagnosis (activation blind spot, desktop-to-mobile handoff, wedge positioning) with concrete targets and a clear decision rule tied to one key metric. B is strong with kill criteria and realistic targets, but its relaunch experiment is riskier and its diagnosis less differentiated.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a sharper, more product-specific diagnosis (activation blind spot, desktop-to-mobile handoff, wedge positioning) with concrete targets and a clear decision rule tied to one key metric. B is strong with kill criteria and realistic targets, but its relaunch experiment is riskier and its diagnosis less differentiated.\"}"
+}

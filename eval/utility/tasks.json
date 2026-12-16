@@ -1,0 +1,149 @@
+{
+ "categories": {
+  "design": {
+   "label": "Design / frontend",
+   "artifact": "html",
+   "match": "\\b(frontend[- ]design|ui[- ]design|web[- ]design|ui/ux|ux[- ]design|design[- ]system|interface[- ]design|visual[- ]design|landing[- ]page)",
+   "rubric": "Visual hierarchy and layout; typography and spacing; a distinctive, intentional aesthetic rather than a generic template; responsive behavior; accessibility (contrast, semantic HTML, focus states, labels); every requested element present and working; clean, maintainable HTML/CSS.",
+   "format": "Return exactly one complete, self-contained HTML file (inline CSS and JS; no external images; a Google Fonts link is allowed) inside a single ```html code block, followed by at most three sentences explaining your design choices.",
+   "tasks": [
+    {
+     "id": "design-pricing",
+     "prompt": "Design a pricing page for 'Ledgerline', a B2B analytics SaaS. It needs three tiers (Starter $29, Growth $99, Enterprise custom), a monthly/annual toggle that changes the prices (annual = 2 months free), a feature comparison, and a short FAQ."
+    },
+    {
+     "id": "design-landing",
+     "prompt": "Design the landing page for 'Night Shift', a sleep and recovery app for nurses who work overnight. Include a hero with a clear call to action, three feature sections, a testimonial, and a footer."
+    },
+    {
+     "id": "design-settings",
+     "prompt": "Design the account settings page for 'Patchwork', a developer tool. Sections: profile (name, email, avatar placeholder), notification preferences (toggles), API keys (list with revoke buttons), and a danger zone (delete account with confirmation)."
+    },
+    {
+     "id": "design-empty-state",
+     "prompt": "Design the first-run experience for 'Tandem', a project management app: an empty project board with an inviting empty state and a 4-step onboarding checklist with progress."
+    },
+    {
+     "id": "design-portfolio",
+     "prompt": "Design the homepage for an independent product designer named Ana Ruiz. Show her name and positioning, three case-study cards, a short about section, and a contact call to action."
+    }
+   ]
+  },
+  "software-engineering": {
+   "label": "Software engineering",
+   "artifact": "markdown",
+   "match": "\\b(code[- ]review|debugging|systematic[- ]debug|refactor(ing)?|test[- ]driven|tdd|clean[- ]code|api[- ]design|software[- ]engineer)",
+   "rubric": "Correctness; handling of edge cases and failure modes; tests or verification where appropriate; clear reasoning about root causes and trade-offs; idiomatic, maintainable code; no invented APIs or false claims.",
+   "format": "Answer in Markdown. Put code in fenced code blocks with the language named.",
+   "tasks": [
+    {
+     "id": "se-rate-limiter",
+     "prompt": "Implement a thread-safe token-bucket rate limiter in Python (class TokenBucket with allow() -> bool and a configurable rate and burst). Include pytest tests that don't rely on real sleeping."
+    },
+    {
+     "id": "se-code-review",
+     "prompt": "Review this Python function and give prioritized findings with fixes:\n\ndef get_user_orders(db, user_id, status=None, orders=[]):\n    q = \"SELECT * FROM orders WHERE user_id = \" + str(user_id)\n    if status:\n        q += \" AND status = '\" + status + \"'\"\n    for row in db.execute(q):\n        orders.append(row)\n    total = 0\n    for o in orders:\n        total += o['amount']\n    return orders, total / len(orders)"
+    },
+    {
+     "id": "se-debug",
+     "prompt": "Production intermittently raises 'RuntimeError: dictionary changed size during iteration' from this cache cleanup code that runs in a background thread while request threads call get()/put():\n\nclass Cache:\n    def __init__(self):\n        self.data = {}\n    def put(self, k, v, ttl):\n        self.data[k] = (v, time.time() + ttl)\n    def get(self, k):\n        v = self.data.get(k)\n        return v[0] if v and v[1] > time.time() else None\n    def cleanup(self):\n        for k, (v, exp) in self.data.items():\n            if exp < time.time():\n                del self.data[k]\n\nFind the root cause, explain any other latent bugs, and give a fixed version with a test that reproduces the original failure."
+    },
+    {
+     "id": "se-api-design",
+     "prompt": "Design a REST API for a library's book-lending system (members, books, copies, loans, holds). Give the endpoints, request/response shapes, error format, pagination, and how you prevent two members from borrowing the same copy at once. Include an OpenAPI 3 YAML excerpt for the loans resource."
+    },
+    {
+     "id": "se-refactor",
+     "prompt": "Refactor this Node.js module from callbacks to async/await without changing its public behavior, and explain how you'd roll it out safely:\n\nconst fs = require('fs');\nfunction loadConfig(path, cb) {\n  fs.readFile(path, 'utf8', function (err, text) {\n    if (err) return cb(err);\n    let cfg;\n    try { cfg = JSON.parse(text); } catch (e) { return cb(e); }\n    fs.stat(cfg.dataDir, function (err2, st) {\n      if (err2) return cb(err2);\n      if (!st.isDirectory()) return cb(new Error('dataDir is not a directory'));\n      cb(null, cfg);\n    });\n  });\n}\nmodule.exports = { loadConfig };"
+    }
+   ]
+  },
+  "marketing": {
+   "label": "Marketing",
+   "artifact": "markdown",
+   "match": "\\b(marketing|go[- ]to[- ]market|gtm|positioning|growth[- ]strateg|seo[- ]strateg|content[- ]strateg|launch[- ]strateg|demand[- ]gen)",
+   "rubric": "Specific to the product and audience (no generic filler); grounded audience insight; actionable steps with owners or timelines; measurable goals and metrics; strategic coherence; realistic for the stated resources.",
+   "format": "Answer in Markdown with headings. Be concrete.",
+   "tasks": [
+    {
+     "id": "mkt-gtm",
+     "prompt": "Write a 30-day go-to-market plan for 'Quill', a privacy-first email client, launching to indie hackers and solo founders. The team is two people with a $3,000 budget."
+    },
+    {
+     "id": "mkt-positioning",
+     "prompt": "Write a positioning statement and three messaging pillars for 'Remit', a startup that automates accounts-payable invoice processing for 50-500 person companies, competing with Bill.com and manual spreadsheets."
+    },
+    {
+     "id": "mkt-nurture",
+     "prompt": "Plan a 4-email nurture sequence for people who started a 14-day free trial of 'Frame', a design-review collaboration tool, but haven't invited a teammate. For each email: send day, goal, subject line, and body outline."
+    },
+    {
+     "id": "mkt-seo-brief",
+     "prompt": "Write an SEO content brief for an article targeting 'best project management software for agencies' for a project-management startup's blog: search intent, outline, angle that can outrank listicles, internal links, and success metrics."
+    },
+    {
+     "id": "mkt-postmortem",
+     "prompt": "Our Product Hunt launch for a habit-tracking app got 1,900 visitors, 140 signups, 9 paid conversions, and ranked #11. Diagnose what likely went wrong at each funnel step and propose five prioritized experiments for the next 6 weeks."
+    }
+   ]
+  },
+  "copywriting": {
+   "label": "Copywriting",
+   "artifact": "markdown",
+   "match": "\\b(copywriting|copywriter|copy[- ]writing|sales[- ]copy|ux[- ]writing|ad[- ]copy|conversion[- ]copy|brand[- ]voice)",
+   "rubric": "Clarity; persuasiveness tied to a real customer benefit; a distinct, consistent voice; concision; specific rather than generic claims; follows every constraint in the brief.",
+   "format": "Answer in Markdown. Deliver the copy first, then at most two sentences of rationale.",
+   "tasks": [
+    {
+     "id": "copy-hero",
+     "prompt": "Write three alternative homepage hero sections (headline, subheadline, CTA button text) for 'Tally', a budgeting app for freelancers with irregular income."
+    },
+    {
+     "id": "copy-product",
+     "prompt": "Write a 120-160 word product description for an online store selling a handmade stoneware pour-over coffee dripper (fits most mugs, uses #2 filters, made in small batches in Portland)."
+    },
+    {
+     "id": "copy-plain",
+     "prompt": "Rewrite this for small-business owners with no technical background, in under 90 words: 'Our platform leverages a multi-tenant, horizontally scalable architecture with end-to-end encryption and SOC 2 Type II attestation to ensure enterprise-grade data integrity and availability across heterogeneous workloads.'"
+    },
+    {
+     "id": "copy-outreach",
+     "prompt": "Write a cold email (under 150 words, with a subject line) from a fintech founder to the host of a mid-sized personal-finance podcast, pitching herself as a guest."
+    },
+    {
+     "id": "copy-appstore",
+     "prompt": "Write the App Store listing for 'Streak', a habit tracker: app name (30 chars max), subtitle (30 chars max), promotional text (170 chars max), and a description (under 250 words)."
+    }
+   ]
+  },
+  "data-analysis": {
+   "label": "Data analysis",
+   "artifact": "markdown",
+   "match": "\\b(data[- ]analy|analytics|data[- ]scien|a/b[- ]test|statistic(s|al)|exploratory[- ]data)",
+   "rubric": "Correct calculations and statistics; sound methodology and stated assumptions; awareness of pitfalls and confounders; clear, decision-relevant conclusions; working code or SQL where asked.",
+   "format": "Answer in Markdown. Show calculations, and put code or SQL in fenced code blocks.",
+   "tasks": [
+    {
+     "id": "data-metrics",
+     "prompt": "Monthly data for a subscription app (month, new_signups, active_start, churned): Jan 1200, 8000, 640; Feb 1100, 8560, 700; Mar 1500, 8960, 690; Apr 900, 9770, 980; May 1000, 9690, 1010. Compute monthly churn rate and net growth, identify what changed, and say what you'd investigate next and which chart you'd show the CEO."
+    },
+    {
+     "id": "data-cohort-sql",
+     "prompt": "Tables: users(id, signup_at), events(user_id, occurred_at, name). Write PostgreSQL that produces a weekly signup-cohort retention table (cohort week, cohort size, % active in weeks 0-8, where active = any event). Explain edge cases you handled."
+    },
+    {
+     "id": "data-ab-plan",
+     "prompt": "We're changing the checkout page of an e-commerce site (baseline conversion 3.2%, 40k sessions/day). Write the A/B test plan: hypothesis, primary and guardrail metrics, sample size for a 5% relative lift (show the calculation), duration, and the analysis pitfalls to avoid."
+    },
+    {
+     "id": "data-cleaning",
+     "prompt": "A CSV of customer records has these problems: dates in mixed formats ('2026-03-01', '03/01/2026', 'March 1 2026'), phone numbers with and without country codes, duplicate customers differing only by email case, and 'N/A' strings in numeric columns. Write a pandas cleaning function with tests, and explain your choices."
+    },
+    {
+     "id": "data-simpson",
+     "prompt": "Treatment A cured 78% of patients overall and treatment B cured 83%, but A has a higher cure rate in both the mild group (A: 81/87, B: 234/270) and the severe group (A: 192/263, B: 55/80). Explain to a non-technical executive what's going on and which treatment is better, with the numbers."
+    }
+   ]
+  }
+ }
+}

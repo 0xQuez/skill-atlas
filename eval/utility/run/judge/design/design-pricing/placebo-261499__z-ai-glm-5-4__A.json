@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (labeled table icons, caption, keyboard arrow support on the toggle, deep-link state) and a more distinctive, restrained aesthetic with grouped comparison rows, while B is a competent but more generic dark-gradient SaaS template with weaker table semantics.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (labeled table icons, caption, keyboard arrow support on the toggle, deep-link state) and a more distinctive, restrained aesthetic with grouped comparison rows, while B is a competent but more generic dark-gradient SaaS template with weaker table semantics.\"}"
+}

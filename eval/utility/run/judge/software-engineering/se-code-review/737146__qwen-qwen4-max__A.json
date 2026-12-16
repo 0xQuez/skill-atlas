@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A catches two real defects B misses (total/average contaminated by caller-supplied orders, and dict-style row access failing on default sqlite3 tuples) and handles NULL amounts, while B asserts a false failure mode (int accumulator + Decimal raises TypeError) and misstates MySQL placeholders as '?'. B's rewrite also invents schema details (created_at, hardcoded status whitelist) and silently breaks the API by dropping the orders parameter, whereas A preserves and documents the contract.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A catches two real defects B misses (total/average contaminated by caller-supplied orders, and dict-style row access failing on default sqlite3 tuples) and handles NULL amounts, while B asserts a false failure mode (int accumulator + Decimal raises TypeError) and misstates MySQL placeholders as '?'. B's rewrite also invents schema details (created_at, hardcoded status whitelist) and silently breaks the API by dropping the orders parameter, whereas A preserves and documents the contract.\"}"
+}

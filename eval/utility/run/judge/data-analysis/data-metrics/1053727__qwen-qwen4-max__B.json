@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both compute identical, correct churn/net-add figures and reconcile the base, but B adds decision-relevant depth A lacks: net growth rates, the ~63%\u219273% annualized churn implication that acquisition was masking chronic churn, and the March-promo pull-forward confounder plus revenue/NRR follow-ups, with runnable chart code. A's cross-month reconciliation assert is a genuinely better integrity check than B's tautological one and its chart spec is cleaner, but that doesn't offset B's stronger analytical payload.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both compute identical, correct churn/net-add figures and reconcile the base, but B adds decision-relevant depth A lacks: net growth rates, the ~63%\u219273% annualized churn implication that acquisition was masking chronic churn, and the March-promo pull-forward confounder plus revenue/NRR follow-ups, with runnable chart code. A's cross-month reconciliation assert is a genuinely better integrity check than B's tautological one and its chart spec is cleaner, but that doesn't offset B's stronger analytical payload.\"}"
+}

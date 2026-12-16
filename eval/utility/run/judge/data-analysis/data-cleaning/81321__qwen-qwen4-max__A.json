@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 6,
+ "b_score": 4,
+ "reason": "A's methodology is materially sounder (flags genuinely ambiguous MM/DD vs DD/MM instead of silently guessing, requires an explicit country code, validates E.164, separates 'missing' from 'corrupt', dedupes on freshest record), and although its end-to-end test wrongly references a customer_id that dedup drops and its idempotence test wrongly asserts dates_parsed==0, B breaks ~5 tests by asserting pre-dedup indices after reset_index and enshrines an invalid E.164 output ('+02079460958') as expected behavior. Both ship failing tests, but A has fewer and better-reasoned cleaning logic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 6, \"b_score\": 4, \"reason\": \"A's methodology is materially sounder (flags genuinely ambiguous MM/DD vs DD/MM instead of silently guessing, requires an explicit country code, validates E.164, separates 'missing' from 'corrupt', dedupes on freshest record), and although its end-to-end test wrongly references a customer_id that dedup drops and its idempotence test wrongly asserts dates_parsed==0, B breaks ~5 tests by asserting pre-dedup indices after reset_index and enshrines an invalid E.164 output ('+02079460958') as expected behavior. Both ship failing tests, but A has fewer and better-reasoned cleaning logic.\"}"
+}

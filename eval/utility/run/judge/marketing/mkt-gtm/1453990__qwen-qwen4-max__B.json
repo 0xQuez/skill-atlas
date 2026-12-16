@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A is internally consistent and executable: budget lines sum to $3,000, concrete founding-member pricing ties directly to the MRR target, proof points are product-specific, and channel tactics (dedicated newsletter sends vs. classifieds, HN technical post, Reddit norms) plus a daily two-person owner rhythm show real craft. B offers a sharper switching-motive insight but undermines it with pixel retargeting/LinkedIn for a privacy-first product, a budget table that totals $2,700 while claiming $3,000, undecided '$X/mo' pricing against fixed MRR goals, and invented feature sprawl that dilutes focus.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A is internally consistent and executable: budget lines sum to $3,000, concrete founding-member pricing ties directly to the MRR target, proof points are product-specific, and channel tactics (dedicated newsletter sends vs. classifieds, HN technical post, Reddit norms) plus a daily two-person owner rhythm show real craft. B offers a sharper switching-motive insight but undermines it with pixel retargeting/LinkedIn for a privacy-first product, a budget table that totals $2,700 while claiming $3,000, undecided '$X/mo' pricing against fixed MRR goals, and invented feature sprawl that dilutes focus.\"}"
+}

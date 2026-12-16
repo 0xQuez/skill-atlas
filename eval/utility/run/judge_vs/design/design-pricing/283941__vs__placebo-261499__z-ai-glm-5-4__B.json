@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more distinctive, cohesive aesthetic (mono accents, gradient-bordered featured card, richer comparison table with icon states) plus extra polish like keyboard arrow support and deep-link billing state. B is solid and accessible with native radio toggle and explicit focus rings, but visually more generic and slightly less refined in hierarchy.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more distinctive, cohesive aesthetic (mono accents, gradient-bordered featured card, richer comparison table with icon states) plus extra polish like keyboard arrow support and deep-link billing state. B is solid and accessible with native radio toggle and explicit focus rings, but visually more generic and slightly less refined in hierarchy.\"}"
+}

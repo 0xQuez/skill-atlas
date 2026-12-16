@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 4,
+ "reason": "A stays under 90 words and translates every technical claim into a plain benefit without inventing anything, though its voice is flat and 'works reliably across all your tools' is vague. B is punchier but blows the word limit (~92) and fabricates unsupported specifics\u2014a free 30-day trial, no credit card, setup in minutes, 'never goes down'\u2014which is a credibility liability, not concreteness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 4, \"reason\": \"A stays under 90 words and translates every technical claim into a plain benefit without inventing anything, though its voice is flat and 'works reliably across all your tools' is vague. B is punchier but blows the word limit (~92) and fabricates unsupported specifics\u2014a free 30-day trial, no credit card, setup in minutes, 'never goes down'\u2014which is a credibility liability, not concreteness.\"}"
+}

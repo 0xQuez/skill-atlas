@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a brief a writer can execute immediately: named candidate tools with agency-specific positioning, concrete internal-link URLs and anchors, a written title/meta/URL, an assigned owner, and numeric targets (500 sessions/mo, >3% CTA, 3+ domains), whereas B leaves the shortlist abstract ('one all-in-one work OS'), traffic goals as [X]/[Y], and publish date/meta description as placeholders. B's audience insight is arguably sharper (three personas, spreadsheets-as-competitor, inbound links from pricing/compare pages), but that strategic edge doesn't offset the unfinished specificity the rubric demands.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a brief a writer can execute immediately: named candidate tools with agency-specific positioning, concrete internal-link URLs and anchors, a written title/meta/URL, an assigned owner, and numeric targets (500 sessions/mo, >3% CTA, 3+ domains), whereas B leaves the shortlist abstract ('one all-in-one work OS'), traffic goals as [X]/[Y], and publish date/meta description as placeholders. B's audience insight is arguably sharper (three personas, spreadsheets-as-competitor, inbound links from pricing/compare pages), but that strategic edge doesn't offset the unfinished specificity the rubric demands.\"}"
+}

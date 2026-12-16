@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "B edges out with stronger accessibility (visible focus styles, aria-pressed toggles, dialog semantics, Escape handling) and richer interactions (keyboard shortcut, collapse/dismiss, celebration modal), while A counters with a cleaner integrated layout and real task cards; both are polished and complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"B edges out with stronger accessibility (visible focus styles, aria-pressed toggles, dialog semantics, Escape handling) and richer interactions (keyboard shortcut, collapse/dismiss, celebration modal), while A counters with a cleaner integrated layout and real task cards; both are polished and complete.\"}"
+}

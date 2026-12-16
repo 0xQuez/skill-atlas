@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, polished aesthetic with richer purpose-built visuals, a working email form with validation and aria-live feedback, and stronger accessibility details (labels, focus styles, reduced-motion), while B is solid but more generic dark-neon with an alert()-based CTA and no visible focus states.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, polished aesthetic with richer purpose-built visuals, a working email form with validation and aria-live feedback, and stronger accessibility details (labels, focus styles, reduced-motion), while B is solid but more generic dark-neon with an alert()-based CTA and no visible focus states.\"}"
+}

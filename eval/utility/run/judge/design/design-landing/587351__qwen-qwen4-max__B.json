@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers every element with a genuinely working conversion path (validated email capture with aria-live status), decorative SVGs marked aria-hidden, an explicit input focus ring, and mobile ordering that keeps the hero copy/CTA above the mockup; its feature visuals (sleep curve, shift schedule, recovery ring) are more crafted and varied. B is atmospheric but its final 'Get early access' CTA is a dead href=\"#\", it has no focus styling or form/labels, several footer/label colors fall under 4.5:1 on the navy, and order:-1 pushes the hero CTA below the phone on mobile.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers every element with a genuinely working conversion path (validated email capture with aria-live status), decorative SVGs marked aria-hidden, an explicit input focus ring, and mobile ordering that keeps the hero copy/CTA above the mockup; its feature visuals (sleep curve, shift schedule, recovery ring) are more crafted and varied. B is atmospheric but its final 'Get early access' CTA is a dead href=\\\"#\\\", it has no focus styling or form/labels, several footer/label colors fall under 4.5:1 on the navy, and order:-1 pushes the hero CTA below the phone on mobile.\"}"
+}

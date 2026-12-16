@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both cores are correct and near-identical, but A matches the requested `burst` API, keeps configuration encapsulated behind read-only properties, and stays within scope with fully deterministic tests; B exposes mutable public rate/capacity outside the lock, adds an untested blocking helper that uses real time.sleep (with a dead `rate > 0` branch), and labels a concurrency test 'with refill' while never advancing the clock. B's backwards-clock test is a small plus, not enough to offset these.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both cores are correct and near-identical, but A matches the requested `burst` API, keeps configuration encapsulated behind read-only properties, and stays within scope with fully deterministic tests; B exposes mutable public rate/capacity outside the lock, adds an untested blocking helper that uses real time.sleep (with a dead `rate > 0` branch), and labels a concurrency test 'with refill' while never advancing the clock. B's backwards-clock test is a small plus, not enough to offset these.\"}"
+}

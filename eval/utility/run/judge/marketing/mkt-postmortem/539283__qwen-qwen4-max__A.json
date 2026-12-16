@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more analytically honest and disciplined: it correctly flags 6.4% signup\u2192paid as within freemium norms with n=9 too small to 'fix,' supplies concrete diagnostics to separate causes (upvote-per-visitor, device/source segmentation), and attaches sample-size-aware kill criteria plus a reallocation fallback if the relaunch fails. A inflates benchmarks (15\u201330% PH signup, 500\u20131,500 upvotes in two hours), mis-compares all-signup conversion to activated-user conversion, and proposes recruiting upvoters and a deprecated Ship page, undermining realism despite its useful instrumentation list and sharper paywall copy.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more analytically honest and disciplined: it correctly flags 6.4% signup\u2192paid as within freemium norms with n=9 too small to 'fix,' supplies concrete diagnostics to separate causes (upvote-per-visitor, device/source segmentation), and attaches sample-size-aware kill criteria plus a reallocation fallback if the relaunch fails. A inflates benchmarks (15\u201330% PH signup, 500\u20131,500 upvotes in two hours), mis-compares all-signup conversion to activated-user conversion, and proposes recruiting upvoters and a deprecated Ship page, undermining realism despite its useful instrumentation list and sharper paywall copy.\"}"
+}

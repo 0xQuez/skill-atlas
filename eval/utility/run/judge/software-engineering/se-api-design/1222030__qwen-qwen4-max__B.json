@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both cover the required surface and the same conditional-UPDATE + partial-unique-index defense, but B additionally works through the return path, hold-promotion race, auth scoping, idempotency retention, and explicit trade-offs, while A stops at checkout and omits hold/return interactions. B's slips (aggregate SELECT ... FOR UPDATE, sort default mismatch, nullable-in-3.1) are comparable to A's own (mandatory version guard despite optional If-Match, missing If-Match/412 on POST /loans, nullable-in-3.1), so depth on failure modes decides it.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both cover the required surface and the same conditional-UPDATE + partial-unique-index defense, but B additionally works through the return path, hold-promotion race, auth scoping, idempotency retention, and explicit trade-offs, while A stops at checkout and omits hold/return interactions. B's slips (aggregate SELECT ... FOR UPDATE, sort default mismatch, nullable-in-3.1) are comparable to A's own (mandatory version guard despite optional If-Match, missing If-Match/412 on POST /loans, nullable-in-3.1), so depth on failure modes decides it.\"}"
+}

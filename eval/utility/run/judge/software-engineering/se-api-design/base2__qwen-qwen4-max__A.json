@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A is more technically correct: proper RFC 9457 problem+json (top-level fields, correct media type), valid OpenAPI 3.1 null typing, a partial unique index that also covers 'overdue' loans, and explicit hold-vs-checkout conflict semantics with server-owned state transitions. B declares 3.1 but uses the 3.0-only `nullable` keyword, its unique index only guards status='active' (leaving overdue loans unprotected), and its primary CAS requires an expectedVersion that its own LoanCreate schema (additionalProperties: false, no If-Match on POST /loans) cannot supply.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A is more technically correct: proper RFC 9457 problem+json (top-level fields, correct media type), valid OpenAPI 3.1 null typing, a partial unique index that also covers 'overdue' loans, and explicit hold-vs-checkout conflict semantics with server-owned state transitions. B declares 3.1 but uses the 3.0-only `nullable` keyword, its unique index only guards status='active' (leaving overdue loans unprotected), and its primary CAS requires an expectedVersion that its own LoanCreate schema (additionalProperties: false, no If-Match on POST /loans) cannot supply.\"}"
+}

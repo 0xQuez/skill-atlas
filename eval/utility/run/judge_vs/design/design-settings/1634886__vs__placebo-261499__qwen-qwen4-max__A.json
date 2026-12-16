@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a genuinely distinctive, name-driven identity (graph-paper ground, four-tile mark, stitched avatar, terracotta danger strip) with stronger hierarchy, a real semantic key table that reflows to cards at 640px, labelled/described switches, and a correctly hidden inline confirmation; B is a competent but generic dark-SaaS template whose always-present opacity-only modal stays focusable/in the a11y tree when closed and whose faint text contrast is worse. B's extra working features (key creation, empty state, focus trap) narrow the gap but don't outweigh A's craft and correctness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a genuinely distinctive, name-driven identity (graph-paper ground, four-tile mark, stitched avatar, terracotta danger strip) with stronger hierarchy, a real semantic key table that reflows to cards at 640px, labelled/described switches, and a correctly hidden inline confirmation; B is a competent but generic dark-SaaS template whose always-present opacity-only modal stays focusable/in the a11y tree when closed and whose faint text contrast is worse. B's extra working features (key creation, empty state, focus trap) narrow the gap but don't outweigh A's craft and correctness.\"}"
+}

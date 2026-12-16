@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "The two are near-identical in aesthetic, but A executes the details better: a 3\u21922\u21921 card grid instead of B's abrupt 3\u21921 jump, a semantic nav list, the name embedded in the H1, and an explicit \"View case study \u2192\" affordance on each card (B's cards give no click cue). B's only edge is an explicit :focus-visible ring, offset by dead `href=\"#\" onclick=\"return false\"` links and a non-link brand.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"The two are near-identical in aesthetic, but A executes the details better: a 3\u21922\u21921 card grid instead of B's abrupt 3\u21921 jump, a semantic nav list, the name embedded in the H1, and an explicit \\\"View case study \u2192\\\" affordance on each card (B's cards give no click cue). B's only edge is an explicit :focus-visible ring, offset by dead `href=\\\"#\\\" onclick=\\\"return false\\\"` links and a non-link brand.\"}"
+}

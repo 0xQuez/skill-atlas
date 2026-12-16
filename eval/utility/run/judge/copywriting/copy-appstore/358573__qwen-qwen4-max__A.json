@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A delivers a tighter, better-positioned listing (\"Most habit apps ask a lot of you. Streak asks for one thing: show up today.\") with a consistent warm voice and no fabricated features, while B pads to seven bullets built on invented specifics (Streak Shields, iCloud sync, no ads/subscriptions) that a copywriter can't assert from this brief. Both subtitles run 32 characters and breach the 30-char cap, but B compounds it by falsely certifying counts (29/30, 28/30, 166/170); A's only real drag is the unnecessary brand-guidelines preamble.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A delivers a tighter, better-positioned listing (\\\"Most habit apps ask a lot of you. Streak asks for one thing: show up today.\\\") with a consistent warm voice and no fabricated features, while B pads to seven bullets built on invented specifics (Streak Shields, iCloud sync, no ads/subscriptions) that a copywriter can't assert from this brief. Both subtitles run 32 characters and breach the 30-char cap, but B compounds it by falsely certifying counts (29/30, 28/30, 166/170); A's only real drag is the unnecessary brand-guidelines preamble.\"}"
+}

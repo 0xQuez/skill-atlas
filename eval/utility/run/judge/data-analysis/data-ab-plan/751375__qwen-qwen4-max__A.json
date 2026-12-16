@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B's sample size (194.5k/arm, ~390k total, ~10 days raw \u2192 14 days for full weekly cycles) is correct, internally consistent, and tied to a clear decision rule, with sound MDE-scaling and clustered-variance/heavy-tail caveats. A computes the same correct bare figure but then headlines an unjustified ~296k/arm (592k total) that contradicts its own code output, rests on a false claim about the normal approximation, and muddles duration (15 days labeled '3 full weeks'); B's minor flaws (a dead illustrative code block, ~46k vs ~50k for 10% MDE, SQL alias bugs) are less consequential than A's inconsistent core numbers.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B's sample size (194.5k/arm, ~390k total, ~10 days raw \u2192 14 days for full weekly cycles) is correct, internally consistent, and tied to a clear decision rule, with sound MDE-scaling and clustered-variance/heavy-tail caveats. A computes the same correct bare figure but then headlines an unjustified ~296k/arm (592k total) that contradicts its own code output, rests on a false claim about the normal approximation, and muddles duration (15 days labeled '3 full weeks'); B's minor flaws (a dead illustrative code block, ~46k vs ~50k for 10% MDE, SQL alias bugs) are less consequential than A's inconsistent core numbers.\"}"
+}

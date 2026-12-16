@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers stronger accessibility (named toggles, focus-trapped modal, focus restoration) and a more distinctive danger-zone treatment, while B's toggles lack accessible names and its extra chrome adds little. Both are complete, responsive, and well-crafted, but A is more polished on the rubric's accessibility and hierarchy criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers stronger accessibility (named toggles, focus-trapped modal, focus restoration) and a more distinctive danger-zone treatment, while B's toggles lack accessible names and its extra chrome adds little. Both are complete, responsive, and well-crafted, but A is more polished on the rubric's accessibility and hierarchy criteria.\"}"
+}

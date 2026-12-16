@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers the more usable brief: it names the actual shortlist (including agency-native picks like Teamwork and Productive), gives concrete internal-link URLs/anchors with placement rules, a named owner, and numeric targets with a 30/60/90 review and quarterly pricing refresh. B is strategically sharper in places (inbound-link plan, kill/iterate triggers, accurate schema guidance, pre-write verification) but leaves the tool selection unspecified, sets few numeric goals, and is cluttered with leaked internal agent/mode references and an unverifiable 'validated' claim that undermine coherence as a deliverable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers the more usable brief: it names the actual shortlist (including agency-native picks like Teamwork and Productive), gives concrete internal-link URLs/anchors with placement rules, a named owner, and numeric targets with a 30/60/90 review and quarterly pricing refresh. B is strategically sharper in places (inbound-link plan, kill/iterate triggers, accurate schema guidance, pre-write verification) but leaves the tool selection unspecified, sets few numeric goals, and is cluttered with leaked internal agent/mode references and an unverifiable 'validated' claim that undermine coherence as a deliverable.\"}"
+}

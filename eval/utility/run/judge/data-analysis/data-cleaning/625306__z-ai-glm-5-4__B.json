@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct and well-tested, but A preserves original emails (dedup on a normalized key), explicitly keeps rows with missing emails, and returns an audit report; B mutates emails to lowercase and its drop_duplicates on email would silently collapse all NaN-email rows into one. B's richer dedup tie-breaking and per-parser unit tests are nice, but A's non-destructive design and edge-case handling are sounder.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct and well-tested, but A preserves original emails (dedup on a normalized key), explicitly keeps rows with missing emails, and returns an audit report; B mutates emails to lowercase and its drop_duplicates on email would silently collapse all NaN-email rows into one. B's richer dedup tie-breaking and per-parser unit tests are nice, but A's non-destructive design and edge-case handling are sounder.\"}"
+}

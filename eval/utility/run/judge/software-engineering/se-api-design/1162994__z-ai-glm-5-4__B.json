@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B covers more failure modes (hold-shelf member check, fines, idempotency-key reuse, 428 precondition required, Retry-After) and explicitly explains rejected alternatives, while its OpenAPI 3.0.3 usage is correct; A's 3.1 spec misuses the 3.0-only `nullable` keyword. Both give the same sound conditional-UPDATE plus partial-unique-index concurrency design.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B covers more failure modes (hold-shelf member check, fines, idempotency-key reuse, 428 precondition required, Retry-After) and explicitly explains rejected alternatives, while its OpenAPI 3.0.3 usage is correct; A's 3.1 spec misuses the 3.0-only `nullable` keyword. Both give the same sound conditional-UPDATE plus partial-unique-index concurrency design.\"}"
+}

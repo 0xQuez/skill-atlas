@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A is more grounded in the audience (privacy receipts page, inbox audits, honest voice rules, explicit channel skips with reasoning) and its goals, budget, and cut-list are tightly coherent for two people. B is solid but leans on generic launch tactics (Product Hunt spike, creator shoutouts) that fit the audience and budget less convincingly.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A is more grounded in the audience (privacy receipts page, inbox audits, honest voice rules, explicit channel skips with reasoning) and its goals, budget, and cut-list are tightly coherent for two people. B is solid but leans on generic launch tactics (Product Hunt spike, creator shoutouts) that fit the audience and budget less convincingly.\"}"
+}

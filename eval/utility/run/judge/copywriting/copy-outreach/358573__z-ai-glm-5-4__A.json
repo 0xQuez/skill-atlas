@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers a fully realized pitch with a named founder, a sharp contrarian angle, and concrete listener value (rent, buy a car, get a mortgage without a FICO score), while A leans on placeholders and opens with irrelevant meta-commentary. Both are concise and follow the word limit, but B's specificity and clear ask make it more persuasive.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers a fully realized pitch with a named founder, a sharp contrarian angle, and concrete listener value (rent, buy a car, get a mortgage without a FICO score), while A leans on placeholders and opens with irrelevant meta-commentary. Both are concise and follow the word limit, but B's specificity and clear ask make it more persuasive.\"}"
+}

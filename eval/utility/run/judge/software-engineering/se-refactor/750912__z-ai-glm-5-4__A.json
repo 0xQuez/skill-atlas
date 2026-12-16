@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 5,
+ "reason": "A preserves the callback public contract exactly while adding an async export, and backs it with characterization tests and a detailed rollout plan. B changes the public signature to a Promise-returning function, violating the 'without changing public behavior' requirement, and its rollout/testing sections are thinner.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 5, \"reason\": \"A preserves the callback public contract exactly while adding an async export, and backs it with characterization tests and a detailed rollout plan. B changes the public signature to a Promise-returning function, violating the 'without changing public behavior' requirement, and its rollout/testing sections are thinner.\"}"
+}

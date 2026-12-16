@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers stronger accessibility (row headers, table caption, aria-labels on checkmarks, focus-visible, arrow-key toggle) and more intentional details like tabular monospace prices, strike-through savings, and a grouped comparison table. A is polished but leans on a generic dark-gradient SaaS look with weaker table semantics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers stronger accessibility (row headers, table caption, aria-labels on checkmarks, focus-visible, arrow-key toggle) and more intentional details like tabular monospace prices, strike-through savings, and a grouped comparison table. A is polished but leans on a generic dark-gradient SaaS look with weaker table semantics.\"}"
+}

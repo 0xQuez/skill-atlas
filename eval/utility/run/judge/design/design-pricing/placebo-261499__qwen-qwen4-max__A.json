@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more considered, less template-y system (mono tabular figures, grouped comparison rows with a highlighted Growth column, sr-only table caption, aria-labelled include/exclude icons, arrow-key toggle support, featured-card reordering and earlier table scroll on mobile), whereas B's dark gradient look is generic and its raw \u2713/\u2014 glyphs and check spans are unlabelled noise for screen readers with no table caption. Both meet the functional brief, but A is stronger on accessibility, data scannability, and responsive detail.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more considered, less template-y system (mono tabular figures, grouped comparison rows with a highlighted Growth column, sr-only table caption, aria-labelled include/exclude icons, arrow-key toggle support, featured-card reordering and earlier table scroll on mobile), whereas B's dark gradient look is generic and its raw \u2713/\u2014 glyphs and check spans are unlabelled noise for screen readers with no table caption. Both meet the functional brief, but A is stronger on accessibility, data scannability, and responsive detail.\"}"
+}

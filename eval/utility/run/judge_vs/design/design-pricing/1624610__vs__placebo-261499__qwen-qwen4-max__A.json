@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers stronger table semantics (row/rowgroup headers, caption), an aria-live price region, JS-measured toggle thumb that stays aligned across fonts/resizes, exact annual math for Growth ($82.50/$990), and a tokenized scale with domain-specific copy that reads like a real analytics product; B's table uses plain td for feature names, its 50%-width thumb misaligns with the unequal-width buttons, and it rounds Growth to $83 against a $990 total. Both share the Starter $24-vs-$290 rounding slip (A compounds it by stating $288/year in the FAQ) and similar small-text green contrast failures, so the margin is modest.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers stronger table semantics (row/rowgroup headers, caption), an aria-live price region, JS-measured toggle thumb that stays aligned across fonts/resizes, exact annual math for Growth ($82.50/$990), and a tokenized scale with domain-specific copy that reads like a real analytics product; B's table uses plain td for feature names, its 50%-width thumb misaligns with the unequal-width buttons, and it rounds Growth to $83 against a $990 total. Both share the Starter $24-vs-$290 rounding slip (A compounds it by stating $288/year in the FAQ) and similar small-text green contrast failures, so the margin is modest.\"}"
+}

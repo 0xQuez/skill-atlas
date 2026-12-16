@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A preserves the public callback contract exactly (async timing, single invocation, error passthrough) via a bridge, matching the task's 'without changing public behavior' requirement, and provides a concrete characterization test suite and rollout plan. B changes the public signature to Promise-based, which is a breaking change despite its mitigation notes, and offers less concrete verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A preserves the public callback contract exactly (async timing, single invocation, error passthrough) via a bridge, matching the task's 'without changing public behavior' requirement, and provides a concrete characterization test suite and rollout plan. B changes the public signature to Promise-based, which is a breaking change despite its mitigation notes, and offers less concrete verification.\"}"
+}

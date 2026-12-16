@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both correctly identify the live-view mutation plus the unlocked cross-thread put, but B delivers a tighter, idiomatic fix with an injectable clock that makes the expiry tests deterministic (no sleeps) and avoids A's scope creep (min()-scan max_size eviction) and A's false claims that tests written against a verbatim OriginalCache would turn GREEN on the fixed class, plus A's dubious DST/time.time assertion and filler 'bug #8'. B's shortcomings (muddled falsy-value bullet, missing import of Cache in the test module) are more minor than A's incorrect verification narrative.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both correctly identify the live-view mutation plus the unlocked cross-thread put, but B delivers a tighter, idiomatic fix with an injectable clock that makes the expiry tests deterministic (no sleeps) and avoids A's scope creep (min()-scan max_size eviction) and A's false claims that tests written against a verbatim OriginalCache would turn GREEN on the fixed class, plus A's dubious DST/time.time assertion and filler 'bug #8'. B's shortcomings (muddled falsy-value bullet, missing import of Cache in the test module) are more minor than A's incorrect verification narrative.\"}"
+}

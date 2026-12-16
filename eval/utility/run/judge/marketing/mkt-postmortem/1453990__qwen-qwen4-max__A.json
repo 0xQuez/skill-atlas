@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is more grounded in the actual product and channel: it names the desktop-PH/mobile-habit-app mismatch with a concrete QR/SMS handoff, cites real category price anchors (Streaks, Habitica), identifies the unreported activation step as the diagnostic blind spot, and sequences experiments with explicit dependencies, a budget, and a single decision-rule metric. B adds useful kill criteria and honest n=9 caution, but its mobile-traffic premise is likely wrong for PH, its 10\u201325% signup benchmark and referral-loop experiment on a 140-user base are poorly calibrated to the stated resources, and its fixes use placeholders ($X/yr, 'for X people who Y') where A commits to specifics.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is more grounded in the actual product and channel: it names the desktop-PH/mobile-habit-app mismatch with a concrete QR/SMS handoff, cites real category price anchors (Streaks, Habitica), identifies the unreported activation step as the diagnostic blind spot, and sequences experiments with explicit dependencies, a budget, and a single decision-rule metric. B adds useful kill criteria and honest n=9 caution, but its mobile-traffic premise is likely wrong for PH, its 10\u201325% signup benchmark and referral-loop experiment on a 140-user base are poorly calibrated to the stated resources, and its fixes use placeholders ($X/yr, 'for X people who Y') where A commits to specifics.\"}"
+}

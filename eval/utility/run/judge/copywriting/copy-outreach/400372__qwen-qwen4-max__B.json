@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A actually delivers the pitch: a named founder, a sharp contrarian angle, and concrete listener payoffs (renting, buying a car, a mortgage without FICO, plus 'the three numbers lenders care about'), all inside the word limit. B is a template \u2014 company, description, credentials, and name are all bracketed placeholders, and it promises 'specific numbers' without offering any, so it fails the specificity test despite a decent opening hook.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A actually delivers the pitch: a named founder, a sharp contrarian angle, and concrete listener payoffs (renting, buying a car, a mortgage without FICO, plus 'the three numbers lenders care about'), all inside the word limit. B is a template \u2014 company, description, credentials, and name are all bracketed placeholders, and it promises 'specific numbers' without offering any, so it fails the specificity test despite a decent opening hook.\"}"
+}

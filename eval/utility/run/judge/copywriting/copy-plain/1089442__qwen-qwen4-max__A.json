@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers sharper, more scannable copy with a concrete benefit hook (2 vs. 200 employees) and fully jargon-free language at 87 words, while B stays a flat paragraph, retains the SOC 2 acronym, and overclaims 'always available.' A's invented free-trial CTA is a real flaw needing deletion, but its core rewrite is clearer, more persuasive, and more distinct in voice.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers sharper, more scannable copy with a concrete benefit hook (2 vs. 200 employees) and fully jargon-free language at 87 words, while B stays a flat paragraph, retains the SOC 2 acronym, and overclaims 'always available.' A's invented free-trial CTA is a real flaw needing deletion, but its core rewrite is clearer, more persuasive, and more distinct in voice.\"}"
+}

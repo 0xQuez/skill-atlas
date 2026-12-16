@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1398784",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both have correct sample-size math (~194.5k/arm), sound duration and pitfalls; A additionally delivers locked metric SQL, an SRM check with code, and a pre-registered decision rule, though its MDE code snippet is sloppy. B is equally rigorous statistically with a nice reporting template, making this nearly a tie.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both have correct sample-size math (~194.5k/arm), sound duration and pitfalls; A additionally delivers locked metric SQL, an SRM check with code, and a pre-registered decision rule, though its MDE code snippet is sloppy. B is equally rigorous statistically with a nice reporting template, making this nearly a tie.\"}"
+}

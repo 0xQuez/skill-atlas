@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete, agency-grounded specifics (six defined agency jobs, worked 15-seat pricing math, named competitor set, honest 'wrong choice' section) that directly answer the outrank-the-listicles requirement. A is strong and slightly better on metric timelines, but B's angle and outline are more differentiated and actionable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete, agency-grounded specifics (six defined agency jobs, worked 15-seat pricing math, named competitor set, honest 'wrong choice' section) that directly answer the outrank-the-listicles requirement. A is strong and slightly better on metric timelines, but B's angle and outline are more differentiated and actionable.\"}"
+}

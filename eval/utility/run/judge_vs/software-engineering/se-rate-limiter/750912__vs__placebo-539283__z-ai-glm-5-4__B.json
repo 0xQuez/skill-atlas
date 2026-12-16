@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver a correct, idiomatic lazy-refill bucket with an injectable clock and lock-guarded read-modify-write; A has marginally stronger concurrency tests and a backwards-clock case, while B adds weighted-cost handling and broader parametrized validation tests, balancing out.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver a correct, idiomatic lazy-refill bucket with an injectable clock and lock-guarded read-modify-write; A has marginally stronger concurrency tests and a backwards-clock case, while B adds weighted-cost handling and broader parametrized validation tests, balancing out.\"}"
+}

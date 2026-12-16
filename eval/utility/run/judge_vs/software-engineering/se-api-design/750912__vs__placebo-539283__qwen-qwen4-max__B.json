@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver essentially the same sound design (partial unique index on active loans + FOR UPDATE + idempotency + cursor pagination), but A is more complete and internally coherent: it declares the bearer security scheme and Location header in the OpenAPI, guards checkout itself with If-Match/ETag, handles idempotency-key payload conflicts, uses server-controlled renewal limits, and correctly describes hold promotion (waiting \u2192 ready_for_pickup), whereas B's \u00a77.6 circularly transitions an already-'ready' hold to 'ready', omits any security scheme, and lets clients dictate due dates/renewal length. B's explicit TOCTOU root-cause explanation and pagination links are nice but don't offset these gaps; both share the unaddressed 'overdue' status breaking the active-only unique index and neither offers concurrency tests.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver essentially the same sound design (partial unique index on active loans + FOR UPDATE + idempotency + cursor pagination), but A is more complete and internally coherent: it declares the bearer security scheme and Location header in the OpenAPI, guards checkout itself with If-Match/ETag, handles idempotency-key payload conflicts, uses server-controlled renewal limits, and correctly describes hold promotion (waiting \u2192 ready_for_pickup), whereas B's \u00a77.6 circularly transitions an already-'ready' hold to 'ready', omits any security scheme, and lets clients dictate due dates/renewal length. B's explicit TOCTOU root-cause explanation and pagination links are nice but don't offset these gaps; both share the unaddressed 'overdue' status breaking the active-only unique index and neither offers concurrency tests.\"}"
+}

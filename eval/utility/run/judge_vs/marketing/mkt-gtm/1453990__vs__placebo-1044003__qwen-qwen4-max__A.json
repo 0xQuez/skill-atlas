@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers genuinely product-specific assets (a versioned 'privacy receipts' network-call log, export/tracker-blocking demos, sourced privacy-claim comparison) and audience-grounded tactics (quote-their-post outreach, inbox audits as research, anti-hype voice rules), with a budget that sums correctly, clear A/B ownership, and explicit cut priorities; its paid-conversion math is optimistic but the plan coheres. A is competent and operationally detailed but leans on a templated PH/creator/retargeting playbook, and its budget totals $2,700 against a claimed $3,000, with contradictory activation definitions and retargeting spend, plus LinkedIn retargeting for an audience it elsewhere calls wrong-fit.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers genuinely product-specific assets (a versioned 'privacy receipts' network-call log, export/tracker-blocking demos, sourced privacy-claim comparison) and audience-grounded tactics (quote-their-post outreach, inbox audits as research, anti-hype voice rules), with a budget that sums correctly, clear A/B ownership, and explicit cut priorities; its paid-conversion math is optimistic but the plan coheres. A is competent and operationally detailed but leans on a templated PH/creator/retargeting playbook, and its budget totals $2,700 against a claimed $3,000, with contradictory activation definitions and retargeting spend, plus LinkedIn retargeting for an audience it elsewhere calls wrong-fit.\"}"
+}

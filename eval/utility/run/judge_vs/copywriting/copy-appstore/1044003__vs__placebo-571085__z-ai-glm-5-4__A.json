@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a distinct, consistent voice with concrete, non-generic claims (streak reset, one repair per month, CSV export, one-time purchase) and all final fields meet the limits. B is competent but leans on generic category language ('actually stick', 'gentle recovery') and a fabricated testimonial, making it less specific and less distinctive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a distinct, consistent voice with concrete, non-generic claims (streak reset, one repair per month, CSV export, one-time purchase) and all final fields meet the limits. B is competent but leans on generic category language ('actually stick', 'gentle recovery') and a fabricated testimonial, making it less specific and less distinctive.\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base2",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## Option 1 \u2014 The irregular-income promise\n**Headline:** Your income isn't steady. Your budget can be.\n**Subheadline:** Tally builds a budget around the money you actually earn each month \u2014 so slow months don't derail you and big ones don't disappear.\n**CTA:** Start budgeting for real life\n\n## Option 2 \u2014 The control angle\n**Headline:** Take control of a freelance income that never looks the same twice.\n**Subheadline:** Tally smooths the peaks and valleys into one clear plan, so you always know what's safe to spend.\n**CTA:** See what's safe to spend\n\n## Option 3 \u2014 The pain-point angle\n**Headline:** Stop budgeting like you have a salary.\n**Subheadline:** Tally is built for freelancers whose income changes every month \u2014 plan for lean weeks, save from strong ones, and stress less in between.\n**CTA:** Try Tally free\n\n---\n\nOption 1 leads with the core tension and resolves it in one line, making it the strongest for cold traffic. Options 2 and 3 test a control/benefit framing and a pain-point framing, respectively, so you can compare which message resonates.",
+ "prompt_tokens": 87,
+ "completion_tokens": 250
+}

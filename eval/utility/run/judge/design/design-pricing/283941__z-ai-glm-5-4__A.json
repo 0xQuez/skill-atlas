@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (radio-group toggle with focus-visible rings, aria-live updates, table caption, labeled icon cells) and equally complete, polished execution, while B's dark theme is more distinctive but lacks any visible focus states and has weaker contrast on muted text.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (radio-group toggle with focus-visible rings, aria-live updates, table caption, labeled icon cells) and equally complete, polished execution, while B's dark theme is more distinctive but lacks any visible focus states and has weaker contrast on muted text.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers more working behavior (delegated revoke with two-step confirm, key creation that actually appends rows, profile save/cancel with validation and restore, empty-state handling) plus a deliberate breakpoint that reflows profile, key, and danger rows, and a brand mark tied to the 'Patchwork' name; B's 'Generate new key' only fires a toast, its responsive rules cover just two elements, and it leans on inline onclick/styles and a generic dark-gradient dev-tool look. Both have some low-contrast faint meta text, but A's craft and completeness outweigh that shared flaw.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers more working behavior (delegated revoke with two-step confirm, key creation that actually appends rows, profile save/cancel with validation and restore, empty-state handling) plus a deliberate breakpoint that reflows profile, key, and danger rows, and a brand mark tied to the 'Patchwork' name; B's 'Generate new key' only fires a toast, its responsive rules cover just two elements, and it leans on inline onclick/styles and a generic dark-gradient dev-tool look. Both have some low-contrast faint meta text, but A's craft and completeness outweigh that shared flaw.\"}"
+}

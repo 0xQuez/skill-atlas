@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more concretely actionable: named tools with positioning, real internal link URLs, an owner assignment, and specific numeric targets, while B leaves more placeholders ([X], [date]) despite strong strategic moves like the status-quo section. Both are well-grounded in agency pain points, but A delivers more executable detail against the rubric.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more concretely actionable: named tools with positioning, real internal link URLs, an owner assignment, and specific numeric targets, while B leaves more placeholders ([X], [date]) despite strong strategic moves like the status-quo section. Both are well-grounded in agency pain points, but A delivers more executable detail against the rubric.\"}"
+}

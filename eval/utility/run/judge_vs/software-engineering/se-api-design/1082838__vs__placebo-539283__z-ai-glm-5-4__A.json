@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A is more complete and internally consistent: full error catalogue, ETag/If-Match on mutations, hold-claim lifecycle, and a more thorough OpenAPI excerpt with scoped security. B has small inconsistencies (Idempotency-Key marked required:false despite text saying required; COPY_RESERVED code used but not in the error table) and less edge-case coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A is more complete and internally consistent: full error catalogue, ETag/If-Match on mutations, hold-claim lifecycle, and a more thorough OpenAPI excerpt with scoped security. B has small inconsistencies (Idempotency-Key marked required:false despite text saying required; COPY_RESERVED code used but not in the error table) and less edge-case coverage.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A translates every technical claim into a concrete owner-facing benefit (stays fast when you're busy, only you and people you choose see your data, no technical know-how needed) with a warmer, more consistent voice, while staying under the word limit. B is tighter but leaks the multi-tenant feature as 'running many businesses at once'\u2014a vendor efficiency that reads as a privacy worry rather than a benefit\u2014and its closing 'whatever kind of work you do' is generic filler.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A translates every technical claim into a concrete owner-facing benefit (stays fast when you're busy, only you and people you choose see your data, no technical know-how needed) with a warmer, more consistent voice, while staying under the word limit. B is tighter but leaks the multi-tenant feature as 'running many businesses at once'\u2014a vendor efficiency that reads as a privacy worry rather than a benefit\u2014and its closing 'whatever kind of work you do' is generic filler.\"}"
+}

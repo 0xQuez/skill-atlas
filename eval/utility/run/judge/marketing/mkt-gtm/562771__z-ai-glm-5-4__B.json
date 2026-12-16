@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more strategically coherent and realistic: it sequences a soft launch before the loud launch, ties signups to a channel-by-channel math table, and centers the plan on activation with a concrete funnel and honest caveats. A is strong but leans more on a Product Hunt spike and generic launch-week tactics with less attribution logic.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more strategically coherent and realistic: it sequences a soft launch before the loud launch, ties signups to a channel-by-channel math table, and centers the plan on activation with a concrete funnel and honest caveats. A is strong but leans more on a Product Hunt spike and generic launch-week tactics with less attribution logic.\"}"
+}

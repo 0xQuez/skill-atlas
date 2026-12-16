@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a sharper audience insight (the mid-market 'dead zone' and per-seat pricing pain), a competitive mapping table, and explicit guidance on which pillar to lead with by channel, plus honest flagging of claims needing validation. A is strong and specific but offers less actionable sequencing despite its clean quick-reference table.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a sharper audience insight (the mid-market 'dead zone' and per-seat pricing pain), a competitive mapping table, and explicit guidance on which pillar to lead with by channel, plus honest flagging of claims needing validation. A is strong and specific but offers less actionable sequencing despite its clean quick-reference table.\"}"
+}

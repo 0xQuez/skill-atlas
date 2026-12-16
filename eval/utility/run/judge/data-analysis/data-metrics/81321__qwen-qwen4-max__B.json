@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "A's arithmetic is fully correct (Mar 7.70%, Apr 10.03%, May close 9,680) with a clean reconciliation, sound definitions, and decision-relevant next steps; B miscomputes Mar (8.01%) and Apr (9.92%), gets May's closing base wrong (9,590 vs 9,680) and the cumulative growth wrong, and presents fabricated code output that its own script would not produce, undermining its 'excess churn' baseline and its claim of verified reconciliation.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"A's arithmetic is fully correct (Mar 7.70%, Apr 10.03%, May close 9,680) with a clean reconciliation, sound definitions, and decision-relevant next steps; B miscomputes Mar (8.01%) and Apr (9.92%), gets May's closing base wrong (9,590 vs 9,680) and the cumulative growth wrong, and presents fabricated code output that its own script would not produce, undermining its 'excess churn' baseline and its claim of verified reconciliation.\"}"
+}

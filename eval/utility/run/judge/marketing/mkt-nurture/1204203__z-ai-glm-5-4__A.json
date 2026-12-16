@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more concrete, product-specific mechanics (exact invite path, objection table, copy-paste template, A/B tests, branching logic) and clearer strategic coherence across the four emails. B is strong and well-structured but slightly less actionable and detailed in execution.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more concrete, product-specific mechanics (exact invite path, objection table, copy-paste template, A/B tests, branching logic) and clearer strategic coherence across the four emails. B is strong and well-structured but slightly less actionable and detailed in execution.\"}"
+}

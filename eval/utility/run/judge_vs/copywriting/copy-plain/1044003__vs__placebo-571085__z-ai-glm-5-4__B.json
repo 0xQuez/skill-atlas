@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is tighter and keeps the specific SOC 2 Type II claim while translating jargon into plain benefits; B has a warmer voice but is vaguer ('independent auditors') and less concise.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is tighter and keeps the specific SOC 2 Type II claim while translating jargon into plain benefits; B has a warmer voice but is vaguer ('independent auditors') and less concise.\"}"
+}

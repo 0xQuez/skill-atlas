@@ -46,3 +46,8 @@ dashboard/screenshots/*
 hf_publish/space_api/data/
 hf_publish/space_api/__pycache__/
 hf_publish/space_api/atlas_server.py
+
+# Utility eval: regenerable or third-party
+eval/utility/run/html/
+eval/utility/run/skills/
+eval/utility/run/**/*.tmp

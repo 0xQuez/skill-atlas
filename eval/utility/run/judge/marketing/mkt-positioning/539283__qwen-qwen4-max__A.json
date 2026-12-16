@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 8,
+ "reason": "B correctly diagnoses Bill.com as SMB/accounting-firm-shaped and anchors differentiation in the real mid-market gaps (multi-entity, PO matching, tiered approvals, named ERP integrations), with a defined buyer, wedge, and concrete testable proof points; A builds its entire first pillar on the false premise that Bill.com is enterprise bloat with six-figure contracts and 6-month rollouts, which collapses its strategic coherence and would fail in any competitive deal. Neither delivers owners, timelines, or campaign-level metrics, but B's specificity and accurate competitive framing make it materially more usable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 8, \"reason\": \"B correctly diagnoses Bill.com as SMB/accounting-firm-shaped and anchors differentiation in the real mid-market gaps (multi-entity, PO matching, tiered approvals, named ERP integrations), with a defined buyer, wedge, and concrete testable proof points; A builds its entire first pillar on the false premise that Bill.com is enterprise bloat with six-figure contracts and 6-month rollouts, which collapses its strategic coherence and would fail in any competitive deal. Neither delivers owners, timelines, or campaign-level metrics, but B's specificity and accurate competitive framing make it materially more usable.\"}"
+}

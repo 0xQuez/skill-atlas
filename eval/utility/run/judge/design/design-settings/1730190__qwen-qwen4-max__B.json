@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a more distinctive, name-tied identity (quilt brand mark, earthy green), proper header/main landmarks, broader mobile rules (key rows, danger row, avatar block all reflow), and genuinely working behaviors \u2014 two-step revoke, real key creation, profile save/cancel with validation and restore \u2014 in clean delegated, handler-free-of-inline JS. A is competent but more generic dark-SaaS, relies on inline onclick/styles, stubs several actions to toasts, and leaves key/danger rows unadapted on narrow screens; both have small-text contrast weaknesses, so that doesn't separate them.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a more distinctive, name-tied identity (quilt brand mark, earthy green), proper header/main landmarks, broader mobile rules (key rows, danger row, avatar block all reflow), and genuinely working behaviors \u2014 two-step revoke, real key creation, profile save/cancel with validation and restore \u2014 in clean delegated, handler-free-of-inline JS. A is competent but more generic dark-SaaS, relies on inline onclick/styles, stubs several actions to toasts, and leaves key/danger rows unadapted on narrow screens; both have small-text contrast weaknesses, so that doesn't separate them.\"}"
+}

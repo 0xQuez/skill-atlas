@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more cohesive, distinctive night-shift aesthetic with stronger accessibility details (focus-visible styles, aria-labels on decorative mockups, reduced-motion handling) and richer, more varied feature visuals. B is solid and adds a working validated signup form, but lacks explicit focus styles and its lighter template feels less intentional.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more cohesive, distinctive night-shift aesthetic with stronger accessibility details (focus-visible styles, aria-labels on decorative mockups, reduced-motion handling) and richer, more varied feature visuals. B is solid and adds a working validated signup form, but lacks explicit focus styles and its lighter template feels less intentional.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional product surface \u2014 sticky section nav with scroll-spy, a patchwork-motif brand mark, striped avatar placeholder, retained revoked-key states, and real breakpoints at 820/560 that reflow nav, key rows, and the danger row \u2014 whereas B is a competent but generic single-column card stack with only one breakpoint. B edges A on semantics (form, aria-labelled toggles, focus-visible, focus trap), but A's unlabeled switches are offset by B leaving its opacity-hidden modal tabbable when closed and mixing inline onclick handlers into otherwise clean JS.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional product surface \u2014 sticky section nav with scroll-spy, a patchwork-motif brand mark, striped avatar placeholder, retained revoked-key states, and real breakpoints at 820/560 that reflow nav, key rows, and the danger row \u2014 whereas B is a competent but generic single-column card stack with only one breakpoint. B edges A on semantics (form, aria-labelled toggles, focus-visible, focus trap), but A's unlabeled switches are offset by B leaving its opacity-hidden modal tabbable when closed and mixing inline onclick handlers into otherwise clean JS.\"}"
+}

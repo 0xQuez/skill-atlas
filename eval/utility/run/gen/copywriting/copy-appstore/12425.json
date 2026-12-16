@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "12425",
+ "skill_id": "12425",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Streak \u2014 App Store Listing\n\n## App Name (30 chars max)\n**Streak: Habit Tracker**\n\n## Subtitle (30 chars max)\n**Build habits. Keep your streak.**\n\n## Promotional Text (170 chars max)\n**Two minutes a day. That's all Streak asks. Track habits with one tap, watch your streak grow, and get a gentle nudge before you break it. Start free today.**\n\n## Description (under 250 words)\n\nYou don't need more willpower. You need a streak you don't want to break.\n\nStreak makes habit tracking so simple you'll actually do it. Tap once to mark a habit done. That's it \u2014 no forms, no friction, no guilt.\n\n**Why Streak works**\n- **One-tap tracking.** Log any habit in under two seconds.\n- **Streaks that motivate.** Watch consecutive days stack up \u2014 and feel the pull to keep going.\n- **Smart reminders.** Get nudged at the right moment, not at random.\n- **Real progress.** See weekly and monthly charts that show the habit forming.\n- **Build your own.** Morning run, reading, water, meditation \u2014 track anything.\n\n**Built for real life**\nMissed a day? Streak doesn't shame you. It shows your best streak, your comeback, and what's next. Because the goal isn't perfection \u2014 it's consistency.\n\n**Free to start**\nTrack up to 3 habits free, forever. Upgrade to Streak Pro for unlimited habits, detailed insights, and custom reminders.\n\nThousands of people use Streak to read more, move more, and show up for themselves every day. Join them.\n\n**Download Streak and start your first streak today.**\n\n---\n\n*Rationale:* The copy leads with the emotional payoff (a streak you won't break) and converts features into outcomes, while the \"missed a day\" section defuses the biggest objection \u2014 guilt \u2014 before it forms. Specific, low-friction numbers (\"two seconds,\" \"3 habits free\") and a shame-free promise make the free download feel like the obvious next step.",
+ "prompt_tokens": 323,
+ "completion_tokens": 431
+}

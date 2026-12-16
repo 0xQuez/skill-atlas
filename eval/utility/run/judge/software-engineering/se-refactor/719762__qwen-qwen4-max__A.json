@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A honors the explicit constraint by keeping the callback signature via a promise-core adapter and backs parity with concrete characterization tests plus real edge-case analysis (async timing, sync throws, error identity), whereas B silently converts the public API to promise-only and admits it breaks every caller, offering only a described-not-written test plan. A loses points for a no-op try/rethrow, a largely vacuous sync-throw wrapper, and a kill-switch snippet that calls a callback-style legacy function as if it returned a promise.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A honors the explicit constraint by keeping the callback signature via a promise-core adapter and backs parity with concrete characterization tests plus real edge-case analysis (async timing, sync throws, error identity), whereas B silently converts the public API to promise-only and admits it breaks every caller, offering only a described-not-written test plan. A loses points for a no-op try/rethrow, a largely vacuous sync-throw wrapper, and a kill-switch snippet that calls a callback-style legacy function as if it returned a promise.\"}"
+}

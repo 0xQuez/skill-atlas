@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with working toggles, responsive layouts, and polished dark aesthetics; A has more correct semantics (details/summary FAQ, aria-pressed toggle) while B has richer visual detail (grouped comparison table, animated toggle, keyboard arrows) but misuses tablist roles and leaves table header prices static when toggling.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with working toggles, responsive layouts, and polished dark aesthetics; A has more correct semantics (details/summary FAQ, aria-pressed toggle) while B has richer visual detail (grouped comparison table, animated toggle, keyboard arrows) but misuses tablist roles and leaves table header prices static when toggling.\"}"
+}

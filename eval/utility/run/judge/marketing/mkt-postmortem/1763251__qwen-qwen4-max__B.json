@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a more instrumented, product-specific diagnosis (device/source segmentation, in-app activation funnel, upvote-per-visitor test to separate creative from rank) and a coherent activation-first sequence with explicit kill criteria, whereas B leads with a post-hoc 72h launch discount aimed at traffic that has already left and a lifetime deal that contradicts its own time-to-value diagnosis. A is penalized for an inflated 10\u201325% signup benchmark and A/B sample thresholds (3,000 visitors, 200 paywall views) it cannot realistically reach; B calibrates the 7.4% rate better and adds a cheap nurture drip, but ignores statistical power entirely and targets 12\u201315% on a 140-person cohort.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a more instrumented, product-specific diagnosis (device/source segmentation, in-app activation funnel, upvote-per-visitor test to separate creative from rank) and a coherent activation-first sequence with explicit kill criteria, whereas B leads with a post-hoc 72h launch discount aimed at traffic that has already left and a lifetime deal that contradicts its own time-to-value diagnosis. A is penalized for an inflated 10\u201325% signup benchmark and A/B sample thresholds (3,000 visitors, 200 paywall views) it cannot realistically reach; B calibrates the 7.4% rate better and adds a cheap nurture drip, but ignores statistical power entirely and targets 12\u201315% on a 140-person cohort.\"}"
+}

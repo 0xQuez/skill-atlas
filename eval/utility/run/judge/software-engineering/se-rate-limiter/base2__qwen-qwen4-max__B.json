@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both implementations are correct and lock-protected with deterministic fake-clock tests, but A covers more failure modes (backwards clock recovery, rejecting sub-1 capacity that would make allow()\u6c38\u8fdc false, steady-state rate, fractional accumulation) and keeps state encapsulated behind read-only properties with the clock read inside the lock, avoiding B's timestamp-reordering subtlety. B's epsilon tolerance is a genuine numeric-robustness plus, yet it accepts burst<1 (a silently useless limiter), leaves rate/burst publicly mutable, and its concurrency-refill test is narrower; A's only real flaws are a mislabeled/duplicated concurrency test and no float tolerance.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both implementations are correct and lock-protected with deterministic fake-clock tests, but A covers more failure modes (backwards clock recovery, rejecting sub-1 capacity that would make allow()\u6c38\u8fdc false, steady-state rate, fractional accumulation) and keeps state encapsulated behind read-only properties with the clock read inside the lock, avoiding B's timestamp-reordering subtlety. B's epsilon tolerance is a genuine numeric-robustness plus, yet it accepts burst<1 (a silently useless limiter), leaves rate/burst publicly mutable, and its concurrency-refill test is narrower; A's only real flaws are a mislabeled/duplicated concurrency test and no float tolerance.\"}"
+}

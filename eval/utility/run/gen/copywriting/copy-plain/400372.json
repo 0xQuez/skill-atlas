@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "400372",
+ "skill_id": "400372",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your business data stays safe, private, and always available.**\n\nWe built our platform so you don't have to think about the technical stuff. Your information is encrypted from start to finish, so only you can see it. Our systems are independently audited for security, and they're designed to keep running smoothly even on your busiest days. Whether you're juggling a few tasks or a thousand, everything stays fast, reliable, and protected. No IT team required \u2014 just peace of mind while you focus on running your business.\n\nI replaced the technical terms with plain-language benefits (encryption \u2192 \"only you can see it,\" SOC 2 \u2192 \"independently audited,\" scalability \u2192 \"keeps running on your busiest days\") and kept the focus on reassurance rather than architecture.",
+ "prompt_tokens": 435,
+ "completion_tokens": 161
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers the same warm editorial aesthetic with sounder fundamentals: proper header/main/section landmarks, a 3\u21922\u21921 card grid, and a reduced-motion block that actually restores visibility of all animated content. B's inverted contact block and portrait are stronger hierarchy moves, but its prefers-reduced-motion rule kills the hero animations while leaving opacity:0 on the eyebrow, h1, sub, actions and meta \u2014 hiding Ana's name and positioning entirely \u2014 plus it lacks a main landmark and jumps straight from three columns to one.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers the same warm editorial aesthetic with sounder fundamentals: proper header/main/section landmarks, a 3\u21922\u21921 card grid, and a reduced-motion block that actually restores visibility of all animated content. B's inverted contact block and portrait are stronger hierarchy moves, but its prefers-reduced-motion rule kills the hero animations while leaving opacity:0 on the eyebrow, h1, sub, actions and meta \u2014 hiding Ana's name and positioning entirely \u2014 plus it lacks a main landmark and jumps straight from three columns to one.\"}"
+}

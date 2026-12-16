@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both sets of numbers are correct, but B defines net growth as signups\u2212churned so all five months (including May's \u221210 and end base 9,680) are computed cleanly, with a working reconciliation assertion, whereas A's next-month-start definition leaves May blank and its report opens with a false inconsistency caveat it then awkwardly retracts. A adds useful extras (denominator-artifact check, seasonality baseline, shared-cause hypothesis), but the internal contradiction and incomplete table outweigh them.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both sets of numbers are correct, but B defines net growth as signups\u2212churned so all five months (including May's \u221210 and end base 9,680) are computed cleanly, with a working reconciliation assertion, whereas A's next-month-start definition leaves May blank and its report opens with a false inconsistency caveat it then awkwardly retracts. A adds useful extras (denominator-artifact check, seasonality baseline, shared-cause hypothesis), but the internal contradiction and incomplete table outweigh them.\"}"
+}

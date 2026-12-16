@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both compute n correctly (~194k/arm) and cover the major pitfalls, but B is statistically cleaner (no mis-stated H0 or one-sided/two-sided contradiction), adds a decision-relevant MDE sensitivity table, an explicit 're-derive against the true checkout baseline' caveat, cluster-robust SEs for unit mismatch, and a sound 'n AND day-floor, whichever is later' stop rule; A's plan mixes a 3.2% baseline with a checkout-only denominator while assuming 60% reach checkout, leaves the hypothesis as a placeholder, and its join-based SQL can fan out sessions. A's SRM code and schema are better than B's non-computing 'SRM' SQL, which keeps the margin narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both compute n correctly (~194k/arm) and cover the major pitfalls, but B is statistically cleaner (no mis-stated H0 or one-sided/two-sided contradiction), adds a decision-relevant MDE sensitivity table, an explicit 're-derive against the true checkout baseline' caveat, cluster-robust SEs for unit mismatch, and a sound 'n AND day-floor, whichever is later' stop rule; A's plan mixes a 3.2% baseline with a checkout-only denominator while assuming 60% reach checkout, leaves the hypothesis as a placeholder, and its join-based SQL can fan out sessions. A's SRM code and schema are better than B's non-computing 'SRM' SQL, which keeps the margin narrow.\"}"
+}

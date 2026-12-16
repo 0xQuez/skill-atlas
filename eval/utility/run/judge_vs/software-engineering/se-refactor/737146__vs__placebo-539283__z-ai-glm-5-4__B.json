@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers cleaner code (no redundant try/catch), a complete runnable characterization test suite, and a more thorough rollout/rollback plan including the expand/contract framing. A is also correct but its tests are only sketched and it ships code it admits should be cleaned up.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers cleaner code (no redundant try/catch), a complete runnable characterization test suite, and a more thorough rollout/rollback plan including the expand/contract framing. A is also correct but its tests are only sketched and it ships code it admits should be cleaned up.\"}"
+}

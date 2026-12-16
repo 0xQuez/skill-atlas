@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1845370",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver correct, tested cleaning functions with sound, documented assumptions (date ambiguity via dayfirst, NaN not zero, normalize-before-dedup) and honest trade-off discussions. They differ only in defensible policy choices (A assumes US +1 and preserves original email; B refuses to guess country codes but lowercases stored email), with no errors on either side.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver correct, tested cleaning functions with sound, documented assumptions (date ambiguity via dayfirst, NaN not zero, normalize-before-dedup) and honest trade-off discussions. They differ only in defensible policy choices (A assumes US +1 and preserves original email; B refuses to guess country codes but lowercases stored email), with no errors on either side.\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "skill_id": "1044003",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## Hero Option 1\n\n**Headline:** Your income is irregular. Your rent isn't.\n**Subheadline:** Tally builds a budget around the money you actually have coming in \u2014 not a salary you don't earn. Set aside taxes, smooth out slow months, and know what's safe to spend today.\n**CTA:** Start budgeting for real income\n\n## Hero Option 2\n\n**Headline:** Budget for the months you can't predict\n**Subheadline:** Freelance income arrives in spikes and droughts. Tally turns it into a steady plan: tax set-asides, a buffer for dry spells, and a clear number for what you can spend this week.\n**CTA:** See what's safe to spend\n\n## Hero Option 3\n\n**Headline:** Stop budgeting like you get paid every two weeks\n**Subheadline:** Most budgeting apps assume a paycheck. Tally is built for invoices, deposits, and dry spells \u2014 so a $6,000 month and a $900 month both fit the same plan.\n**CTA:** Try Tally free\n\n---\n\nThese follow the source-derived voice defaults: concrete over clever, mechanisms and numbers over adjectives, no fake curiosity hooks or \"excited to share\" filler. Each option leads with the freelancer's actual pain (irregular pay) and names a specific mechanism (tax set-asides, buffer, safe-to-spend number) rather than generic \"take control of your money\" claims.",
+ "prompt_tokens": 1208,
+ "completion_tokens": 300
+}

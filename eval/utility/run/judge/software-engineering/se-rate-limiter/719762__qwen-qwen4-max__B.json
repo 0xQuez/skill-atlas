@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both implementations are correct and lock-scoped properly with injected clocks, but A covers more failure modes with actual tests (backward clock jump, fractional token accrual, zero-elapsed denial, parametrized invalid rate/capacity), whereas B silently truncates burst via int(), leaves the backward-clock case untested, and its _last handling stalls refill after a jump. A's margin is small: its second concurrency test is redundant and its docstring falsely claims the clock advances, while B's API and exact (non-approximate) assertions are cleaner.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both implementations are correct and lock-scoped properly with injected clocks, but A covers more failure modes with actual tests (backward clock jump, fractional token accrual, zero-elapsed denial, parametrized invalid rate/capacity), whereas B silently truncates burst via int(), leaves the backward-clock case untested, and its _last handling stalls refill after a jump. A's margin is small: its second concurrency test is redundant and its docstring falsely claims the clock advances, while B's API and exact (non-approximate) assertions are cleaner.\"}"
+}

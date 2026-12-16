@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "Response A's arithmetic and standardization are correct (A 83.0% vs B 77.8%, ~5-point advantage) with only a minor mislabel of the 50/50 mix as the 'actual pooled' mix; Response B fabricates its standardization output as 'A \u2248 78.0% vs B \u2248 78.0% \u2014 essentially tied' when its own code yields 83.3% vs 77.9%, contradicting its conclusion and understating A's advantage, plus its school analogy is inverted. Neither addresses sampling uncertainty, but B's numerical error is decision-relevant.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"Response A's arithmetic and standardization are correct (A 83.0% vs B 77.8%, ~5-point advantage) with only a minor mislabel of the 50/50 mix as the 'actual pooled' mix; Response B fabricates its standardization output as 'A \u2248 78.0% vs B \u2248 78.0% \u2014 essentially tied' when its own code yields 83.3% vs 77.9%, contradicting its conclusion and understating A's advantage, plus its school analogy is inverted. Neither addresses sampling uncertainty, but B's numerical error is decision-relevant.\"}"
+}

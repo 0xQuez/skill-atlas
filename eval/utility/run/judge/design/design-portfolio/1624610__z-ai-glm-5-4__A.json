@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver a similar warm editorial aesthetic with all required elements, but A is stronger on accessibility (skip link, :focus-visible styles, aria-live copy feedback, reduced-motion check in JS) and richer detail (dl facts, working copy-email interaction). B is polished but omits focus states and a skip link, and its reveal JS ignores reduced-motion.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver a similar warm editorial aesthetic with all required elements, but A is stronger on accessibility (skip link, :focus-visible styles, aria-live copy feedback, reduced-motion check in JS) and richer detail (dl facts, working copy-email interaction). B is polished but omits focus states and a skip link, and its reveal JS ignores reduced-motion.\"}"
+}

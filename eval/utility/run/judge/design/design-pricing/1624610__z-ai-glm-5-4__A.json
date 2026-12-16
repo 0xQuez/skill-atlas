@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (row headers, aria-labels on checkmarks, arrow-key toggle, focus-visible, live price updates), a more distinctive ledger-appropriate aesthetic with tabular mono pricing, and richer annual-state detail (strike-through and exact savings). B is polished but more generic dark-gradient SaaS, with weaker table semantics and hardcoded annual prices ($290/yr for Starter is inconsistent with 2-months-free math).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (row headers, aria-labels on checkmarks, arrow-key toggle, focus-visible, live price updates), a more distinctive ledger-appropriate aesthetic with tabular mono pricing, and richer annual-state detail (strike-through and exact savings). B is polished but more generic dark-gradient SaaS, with weaker table semantics and hardcoded annual prices ($290/yr for Starter is inconsistent with 2-months-free math).\"}"
+}

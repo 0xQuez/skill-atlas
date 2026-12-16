@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both briefs are agency-specific and coherent, but A delivers a more executable package: a named owner and technical reviewer, concrete internal-link paths with placement rules, a 30/60/90 review cadence, and the on-page specs (title, meta, URL, schema, E-E-A-T) that B omits entirely. B has sharper audience insight (decision triggers, 5/15/30-seat pricing math, segment picks), but its 'gaps to resolve' list defers ownership and testing decisions rather than assigning them, leaving the brief less ready to hand to a writer.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both briefs are agency-specific and coherent, but A delivers a more executable package: a named owner and technical reviewer, concrete internal-link paths with placement rules, a 30/60/90 review cadence, and the on-page specs (title, meta, URL, schema, E-E-A-T) that B omits entirely. B has sharper audience insight (decision triggers, 5/15/30-seat pricing math, segment picks), but its 'gaps to resolve' list defers ownership and testing decisions rather than assigning them, leaving the brief less ready to hand to a writer.\"}"
+}

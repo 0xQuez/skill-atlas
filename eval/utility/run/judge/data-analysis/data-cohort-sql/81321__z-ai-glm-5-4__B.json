@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers complete, runnable wide and long formats with a fully worked numeric example and a validation query, while A's wide-format pivot is left as an unfinished stub. Both handle the key pitfalls (dedup, pre-signup events, immature cohorts, timezone, zero-activity weeks) comparably; B's per-user relative-week definition is also the more standard retention methodology and is clearly stated.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers complete, runnable wide and long formats with a fully worked numeric example and a validation query, while A's wide-format pivot is left as an unfinished stub. Both handle the key pitfalls (dedup, pre-signup events, immature cohorts, timezone, zero-activity weeks) comparably; B's per-user relative-week definition is also the more standard retention methodology and is clearly stated.\"}"
+}

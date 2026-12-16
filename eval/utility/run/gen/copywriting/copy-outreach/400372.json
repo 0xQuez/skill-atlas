@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "400372",
+ "skill_id": "400372",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Your episode on budgeting apps missed the founder side\n\nHi [Host name],\n\nI listened to your episode on why budgeting apps fail their users \u2014 the point about abandonment after month two matched my own data almost exactly.\n\nI'm the founder of [Company], a fintech building [one-line description]. Before we launched, I spent four years as a product lead at [bank/payments company], where I watched the same problem from the inside.\n\nI'd love to come on and talk about what actually keeps people using a money app past the novelty phase \u2014 including the things we got wrong in our first year. I'm happy to bring specific numbers and be candid about the misses, not just the wins.\n\nI can record any weekday, and I'm flexible on length. Would a 20-minute call to see if there's a fit work?\n\nBest,\n[Name]\n[Title], [Company]\n[Phone] | [Link]\n\n**Rationale:** Leading with a specific detail from the host's own episode proves genuine listenership and earns the read, while offering to discuss failures signals a guest who'll be candid rather than promotional \u2014 the main thing podcast hosts screen for. The ask is a low-friction 20-minute call rather than a booking, which keeps the reply rate high.",
+ "prompt_tokens": 419,
+ "completion_tokens": 262
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a finished piece of copy with a headline, a consistent warm voice, and a concrete small-business payoff (\"No IT team required\"), while translating every technical term into a felt benefit within the word limit. B is clear and slightly more accurate on encryption, but reads flatter and more list-like, and the parenthetical \"SOC 2 Type II\" reintroduces the jargon the brief asked to strip; both pad the deliverable with unnecessary process notes.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a finished piece of copy with a headline, a consistent warm voice, and a concrete small-business payoff (\\\"No IT team required\\\"), while translating every technical term into a felt benefit within the word limit. B is clear and slightly more accurate on encryption, but reads flatter and more list-like, and the parenthetical \\\"SOC 2 Type II\\\" reintroduces the jargon the brief asked to strip; both pad the deliverable with unnecessary process notes.\"}"
+}

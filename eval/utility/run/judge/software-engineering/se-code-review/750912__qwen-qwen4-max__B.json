@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B covers more real failure modes (NULL amounts, dict-row assumption, cursor/resource handling, documented empty-case contract) and supplies a concrete test list, with correct driver placeholder guidance; A's headline P1 rests on a false claim (int + Decimal does not raise TypeError), misstates MySQL placeholders, and its rewrite invents schema columns and a status whitelist while ignoring NULL amounts. B is not flawless (dict(r) doesn't fix tuple rows, `with db.cursor()` isn't valid for sqlite3, and selecting only `amount` narrows the returned data), but its defects are less central than A's incorrect root-cause claim and lack of verification.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B covers more real failure modes (NULL amounts, dict-row assumption, cursor/resource handling, documented empty-case contract) and supplies a concrete test list, with correct driver placeholder guidance; A's headline P1 rests on a false claim (int + Decimal does not raise TypeError), misstates MySQL placeholders, and its rewrite invents schema columns and a status whitelist while ignoring NULL amounts. B is not flawless (dict(r) doesn't fix tuple rows, `with db.cursor()` isn't valid for sqlite3, and selecting only `amount` narrows the returned data), but its defects are less central than A's incorrect root-cause claim and lack of verification.\"}"
+}

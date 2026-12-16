@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 6,
+ "reason": "Both suites break on post-dedupe indexing, but A's misalignment is systemic (most date/phone/numeric assertions reference shifted or dropped rows and raise KeyError, and the dayfirst test can never work since the ambiguous row is deduped away), whereas B's function, worked step-by-step calculations, and final table are correct with only two assertions referencing the dropped C3. B also parses dates deterministically via an explicit format list and avoids A's misleading '+' prefix on country-code-less numbers, though B's US-only phone rule discards international numbers and its schema is hardcoded.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 6, \"reason\": \"Both suites break on post-dedupe indexing, but A's misalignment is systemic (most date/phone/numeric assertions reference shifted or dropped rows and raise KeyError, and the dayfirst test can never work since the ambiguous row is deduped away), whereas B's function, worked step-by-step calculations, and final table are correct with only two assertions referencing the dropped C3. B also parses dates deterministically via an explicit format list and avoids A's misleading '+' prefix on country-code-less numbers, though B's US-only phone rule discards international numbers and its schema is hardcoded.\"}"
+}

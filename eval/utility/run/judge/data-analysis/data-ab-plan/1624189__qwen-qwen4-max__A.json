@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both derive the same correct sample size (~194.5k/arm, ~10 days raw, 14 days recommended), but A's delivered analysis code mislabels an absolute-difference CI as a '95% CI on relative lift,' includes a fabricated statsmodels import, and computes AOV/revenue at the wrong grain, while its SRM rule (49\u201351%) is weaker than the chi-square it also cites. B is statistically cleaner (valid statsmodels cross-check, correct CI labeling, explicit cluster-variance/delta-method fix for user-vs-session mismatch, correct 1/\u221an MDE scaling) despite one abandoned illustrative snippet, a slightly off ~46k figure, and thinner operational detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both derive the same correct sample size (~194.5k/arm, ~10 days raw, 14 days recommended), but A's delivered analysis code mislabels an absolute-difference CI as a '95% CI on relative lift,' includes a fabricated statsmodels import, and computes AOV/revenue at the wrong grain, while its SRM rule (49\u201351%) is weaker than the chi-square it also cites. B is statistically cleaner (valid statsmodels cross-check, correct CI labeling, explicit cluster-variance/delta-method fix for user-vs-session mismatch, correct 1/\u221an MDE scaling) despite one abandoned illustrative snippet, a slightly off ~46k figure, and thinner operational detail.\"}"
+}

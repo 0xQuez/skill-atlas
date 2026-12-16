@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a sharper, more distinctive voice and concrete freelancer-specific detail (a weekly \"safe to spend\" number, quarterly tax bills, lumpy months), and its Option B headline is the strongest line in either set; A is tidier but reads as interchangeable SaaS filler with a muddled CTA (\"Start your first Tally\"). B loses points for an overlong three-sentence headline in Option A and an invented free-month offer, but still outperforms on persuasiveness and specificity.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a sharper, more distinctive voice and concrete freelancer-specific detail (a weekly \\\"safe to spend\\\" number, quarterly tax bills, lumpy months), and its Option B headline is the strongest line in either set; A is tidier but reads as interchangeable SaaS filler with a muddled CTA (\\\"Start your first Tally\\\"). B loses points for an overlong three-sentence headline in Option A and an invented free-month offer, but still outperforms on persuasiveness and specificity.\"}"
+}

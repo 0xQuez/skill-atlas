@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers explicit measurable goals, metrics, A/B priorities, and suppression logic per the rubric, with equally product-specific content; B is strong on objection handling and cadence but lacks measurement and measurable goals.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers explicit measurable goals, metrics, A/B priorities, and suppression logic per the rubric, with equally product-specific content; B is strong on objection handling and cadence but lacks measurement and measurable goals.\"}"
+}

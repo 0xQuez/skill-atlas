@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's code and tests hold up under trace-through (parametrized parser units, integration, empty/NA edge cases), it preserves international numbers, parses currency/thousands separators, uses a tested 'richest-then-latest' dedupe rule, and explicitly avoids collapsing all missing-email rows into one \u2014 a real bug in A, which masks email sentinels to NA and then dedupes on email. B also gives a correct, decision-relevant calculation (mean 478.17 vs 358.63, ~25% understatement) while A's numeric-type test is near-tautological, its 'corrupt vs missing' distinction is claimed but not implemented, and it silently discards non-US phones.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's code and tests hold up under trace-through (parametrized parser units, integration, empty/NA edge cases), it preserves international numbers, parses currency/thousands separators, uses a tested 'richest-then-latest' dedupe rule, and explicitly avoids collapsing all missing-email rows into one \u2014 a real bug in A, which masks email sentinels to NA and then dedupes on email. B also gives a correct, decision-relevant calculation (mean 478.17 vs 358.63, ~25% understatement) while A's numeric-type test is near-tautological, its 'corrupt vs missing' distinction is claimed but not implemented, and it silently discards non-US phones.\"}"
+}

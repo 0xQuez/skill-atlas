@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "All three of A's headlines state a clear, benefit-led promise in a consistent plainspoken voice, whereas B's opener (\"Your budget shouldn't be either\") trades clarity for cleverness and argues against the stability the product sells, and its third CTA invents pricing terms not in the brief. B's paycheck option is the single strongest line in either set, but A is more uniformly clear and persuasive across all three, despite the muddled \"Get my free tax buffer\" CTA.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"All three of A's headlines state a clear, benefit-led promise in a consistent plainspoken voice, whereas B's opener (\\\"Your budget shouldn't be either\\\") trades clarity for cleverness and argues against the stability the product sells, and its third CTA invents pricing terms not in the brief. B's paycheck option is the single strongest line in either set, but A is more uniformly clear and persuasive across all three, despite the muddled \\\"Get my free tax buffer\\\" CTA.\"}"
+}

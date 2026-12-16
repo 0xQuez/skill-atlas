@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a genuinely intentional aesthetic (ledger-paper grid, serif tabular numerals, mono labels, hairline rules, deep-green anchor tier) with explicit :focus-visible rings and proper th scope row semantics, whereas A is a well-built but stock Inter/blue rounded-card SaaS template with no custom focus states. B's flaw is real but narrow \u2014 annual totals computed as 12\u00d7 the rounded monthly figure ($288/$996 instead of $290/$990), contradicting its own '2 months free' copy \u2014 while A's weaknesses (generic look, inverted save-note dim logic) are broader design-level misses.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a genuinely intentional aesthetic (ledger-paper grid, serif tabular numerals, mono labels, hairline rules, deep-green anchor tier) with explicit :focus-visible rings and proper th scope row semantics, whereas A is a well-built but stock Inter/blue rounded-card SaaS template with no custom focus states. B's flaw is real but narrow \u2014 annual totals computed as 12\u00d7 the rounded monthly figure ($288/$996 instead of $290/$990), contradicting its own '2 months free' copy \u2014 while A's weaknesses (generic look, inverted save-note dim logic) are broader design-level misses.\"}"
+}

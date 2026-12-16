@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A's activity CTE references alias u.signup_at where only uc is defined, so the query fails as written; B's main query is correct and complete (only the optional wide-format variant is sketched). Both handle edge cases well, but B's code actually runs.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A's activity CTE references alias u.signup_at where only uc is defined, so the query fails as written; B's main query is correct and complete (only the optional wide-format variant is sketched). Both handle edge cases well, but B's code actually runs.\"}"
+}

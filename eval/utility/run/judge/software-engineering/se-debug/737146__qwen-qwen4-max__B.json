@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "A's fixed Cache rejects negative TTLs with ValueError, yet two of its own tests call put(..., ttl=-1), so the delivered test suite fails against its own implementation; A also inverts the get/cleanup boundary analysis and mislabels put() as read-modify-write. B's code and tests are internally consistent and runnable with a more accurate latent-bug analysis, though its claim that deleting the last key avoids the RuntimeError is wrong for CPython (the size check precedes the position check).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"A's fixed Cache rejects negative TTLs with ValueError, yet two of its own tests call put(..., ttl=-1), so the delivered test suite fails against its own implementation; A also inverts the get/cleanup boundary analysis and mislabels put() as read-modify-write. B's code and tests are internally consistent and runnable with a more accurate latent-bug analysis, though its claim that deleting the last key avoids the RuntimeError is wrong for CPython (the size check precedes the position check).\"}"
+}

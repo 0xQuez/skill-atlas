@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A retains the specific SOC 2 Type II claim while explaining it plainly, satisfying the specificity criterion better than B's generic 'strict security standards.' Both are clear, concise, and on-voice, but A's concrete audit reference gives it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A retains the specific SOC 2 Type II claim while explaining it plainly, satisfying the specificity criterion better than B's generic 'strict security standards.' Both are clear, concise, and on-voice, but A's concrete audit reference gives it the edge.\"}"
+}

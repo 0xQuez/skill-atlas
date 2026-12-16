@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both derive the correct ~194k/arm (\u2248389k total, ~10 days rounded to 14) with sound pitfall coverage, but B explicitly surfaces the critical denominator/traffic assumption (all sessions vs. checkout entrants) and its effect on n and duration, frames guardrails as pre-registered non-inferiority tests with business-relevant AOV/RPS margins, and gives a cleaner ship rule plus sensitivity table. A's core math is fine but it ships an admittedly non-functional MDE code block, an off ~46k/arm estimate for 10% lift, and a decision rule requiring both p<0.05 and point-estimate \u22655% that silently undercuts the stated 80% power.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both derive the correct ~194k/arm (\u2248389k total, ~10 days rounded to 14) with sound pitfall coverage, but B explicitly surfaces the critical denominator/traffic assumption (all sessions vs. checkout entrants) and its effect on n and duration, frames guardrails as pre-registered non-inferiority tests with business-relevant AOV/RPS margins, and gives a cleaner ship rule plus sensitivity table. A's core math is fine but it ships an admittedly non-functional MDE code block, an off ~46k/arm estimate for 10% lift, and a decision rule requiring both p<0.05 and point-estimate \u22655% that silently undercuts the stated 80% power.\"}"
+}

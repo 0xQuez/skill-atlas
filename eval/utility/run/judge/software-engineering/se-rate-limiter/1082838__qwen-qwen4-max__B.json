@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 5,
+ "reason": "A's implementation and tests are fully deterministic and pass under scrutiny (explicit backwards-clock reset, tolerance-aware steady-state assertion, invariant-based concurrency checks). B adds a useful allow(n) but its 'respect_rate_over_time' test advances the fake clock instantly while spinning workers, so granted will be ~burst (or 0) and the assert granted >= 40 fails/flakes, plus int(burst) silently truncates fractional bursts to 0 and the backwards-clock test masks the stall by resetting to the old timestamp.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 5, \"reason\": \"A's implementation and tests are fully deterministic and pass under scrutiny (explicit backwards-clock reset, tolerance-aware steady-state assertion, invariant-based concurrency checks). B adds a useful allow(n) but its 'respect_rate_over_time' test advances the fake clock instantly while spinning workers, so granted will be ~burst (or 0) and the assert granted >= 40 fails/flakes, plus int(burst) silently truncates fractional bursts to 0 and the backwards-clock test masks the stall by resetting to the old timestamp.\"}"
+}

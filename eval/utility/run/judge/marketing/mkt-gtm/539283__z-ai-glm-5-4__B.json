@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers deeper audience insight (message discipline, proof points tailored to technical founders), a more concrete channel playbook, and a realistic team rhythm, all within budget. B is strong with clear owners and kill-switch metrics, but its positioning and channel tactics are slightly less specific to the indie-hacker audience.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers deeper audience insight (message discipline, proof points tailored to technical founders), a more concrete channel playbook, and a realistic team rhythm, all within budget. B is strong with clear owners and kill-switch metrics, but its positioning and channel tactics are slightly less specific to the indie-hacker audience.\"}"
+}

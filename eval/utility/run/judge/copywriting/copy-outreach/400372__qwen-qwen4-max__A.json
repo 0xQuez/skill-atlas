@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B delivers an actual pitch with a named founder, a concrete contrarian angle, and listener-facing benefits (renting, buying a car, getting a mortgage without FICO), while A brackets away every substantive claim ([Company], [one-line description], \"specific numbers\") and pitches product-retention talk that serves the founder more than the audience. B's jab at the host's prior episode and the \"prove it works\" overclaim are minor flaws against A's near-total lack of specificity.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B delivers an actual pitch with a named founder, a concrete contrarian angle, and listener-facing benefits (renting, buying a car, getting a mortgage without FICO), while A brackets away every substantive claim ([Company], [one-line description], \\\"specific numbers\\\") and pitches product-retention talk that serves the founder more than the audience. B's jab at the host's prior episode and the \\\"prove it works\\\" overclaim are minor flaws against A's near-total lack of specificity.\"}"
+}

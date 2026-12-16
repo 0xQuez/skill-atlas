@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1053727",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's core query has a runtime bug: DATE_PART('day', date - date) is applied to an integer, which errors in PostgreSQL, so the delivered SQL doesn't run. A's main query is correct and complete (only the optional wide pivot is sketched), with equally thorough edge-case handling including immature cohorts and timezone pinning.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's core query has a runtime bug: DATE_PART('day', date - date) is applied to an integer, which errors in PostgreSQL, so the delivered SQL doesn't run. A's main query is correct and complete (only the optional wide pivot is sketched), with equally thorough edge-case handling including immature cohorts and timezone pinning.\"}"
+}

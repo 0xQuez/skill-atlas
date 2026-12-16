@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers richer, purpose-built feature visuals (sleep curve, shift schedule, recovery ring), a working email form with validation and aria-live status, and stronger accessibility (focus styles, labeled input, reduced-motion handling). B is polished and atmospheric but its features are generic icon cards, its CTA is a dead link, and it lacks visible focus states.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers richer, purpose-built feature visuals (sleep curve, shift schedule, recovery ring), a working email form with validation and aria-live status, and stronger accessibility (focus styles, labeled input, reduced-motion handling). B is polished and atmospheric but its features are generic icon cards, its CTA is a dead link, and it lacks visible focus states.\"}"
+}

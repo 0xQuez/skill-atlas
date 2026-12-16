@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B delivers a concrete, specific pitch with a distinct voice and a real customer benefit, while A is mostly a fill-in-the-blank template with bracketed placeholders rather than actual copy. B also satisfies the word limit and follows the brief fully.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B delivers a concrete, specific pitch with a distinct voice and a real customer benefit, while A is mostly a fill-in-the-blank template with bracketed placeholders rather than actual copy. B also satisfies the word limit and follows the brief fully.\"}"
+}

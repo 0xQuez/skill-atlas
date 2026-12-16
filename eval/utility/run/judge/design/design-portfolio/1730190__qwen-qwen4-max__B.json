@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both deliver every required element with a similar editorial paper/Fraunces aesthetic, but A holds up better on the rubric's fundamentals: its 3\u21922\u21921 card breakpoints and consistently readable ink-soft/accent contrast beat B's muted #8a8178 (~3.4:1) used on eyebrows, stat labels, card footers and footer text, plus B's contact panel losing side gutters and jumping straight to one column at 900px. B's explicit focus-visible, nav/svg labels and dark closing panel are genuine wins, yet they don't offset the widespread contrast and layout regressions.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both deliver every required element with a similar editorial paper/Fraunces aesthetic, but A holds up better on the rubric's fundamentals: its 3\u21922\u21921 card breakpoints and consistently readable ink-soft/accent contrast beat B's muted #8a8178 (~3.4:1) used on eyebrows, stat labels, card footers and footer text, plus B's contact panel losing side gutters and jumping straight to one column at 900px. B's explicit focus-visible, nav/svg labels and dark closing panel are genuine wins, yet they don't offset the widespread contrast and layout regressions.\"}"
+}

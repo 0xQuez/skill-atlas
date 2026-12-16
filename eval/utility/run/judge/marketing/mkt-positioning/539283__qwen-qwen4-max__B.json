@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 4,
+ "reason": "A grounds its differentiation in real mid-market AP complexity (multi-entity, PO matching, tiered approvals, named ERP integrations, SOC 2) and correctly frames Bill.com as an SMB-shaped product, whereas B's entire competitive spine is inverted \u2014 repeatedly calling Bill.com 'enterprise bloat built for larger enterprises' \u2014 which undermines strategic coherence and would misdirect the messaging. Neither delivers owners, timelines, or measurable goals, but A's quantified proof points and named buyer/wedge are more specific and usable than B's vaguer claims.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 4, \"reason\": \"A grounds its differentiation in real mid-market AP complexity (multi-entity, PO matching, tiered approvals, named ERP integrations, SOC 2) and correctly frames Bill.com as an SMB-shaped product, whereas B's entire competitive spine is inverted \u2014 repeatedly calling Bill.com 'enterprise bloat built for larger enterprises' \u2014 which undermines strategic coherence and would misdirect the messaging. Neither delivers owners, timelines, or measurable goals, but A's quantified proof points and named buyer/wedge are more specific and usable than B's vaguer claims.\"}"
+}

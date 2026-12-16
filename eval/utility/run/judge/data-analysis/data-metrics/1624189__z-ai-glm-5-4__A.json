@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both compute churn and net growth correctly, reconcile the data, identify the April inflection (churn step-up plus signup drop), and propose sound cohort/channel/billing investigations and a sensible dual-axis CEO chart. Differences are stylistic (A's SQL cohort query vs B's data-integrity check and Python code); neither has a substantive error.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both compute churn and net growth correctly, reconcile the data, identify the April inflection (churn step-up plus signup drop), and propose sound cohort/channel/billing investigations and a sensible dual-axis CEO chart. Differences are stylistic (A's SQL cohort query vs B's data-integrity check and Python code); neither has a substantive error.\"}"
+}

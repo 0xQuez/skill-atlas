@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete, executable detail (deep links to the share dialog, objection handling with counters, personalization tokens, per-email funnel metrics) while matching A's product-specific insight and honest tone. A is strong but slightly less actionable on measurement and friction removal.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete, executable detail (deep links to the share dialog, objection handling with counters, personalization tokens, per-email funnel metrics) while matching A's product-specific insight and honest tone. A is strong but slightly less actionable on measurement and friction removal.\"}"
+}

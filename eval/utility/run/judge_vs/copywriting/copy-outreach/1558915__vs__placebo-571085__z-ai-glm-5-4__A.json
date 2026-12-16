@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B delivers an actual email with a named founder, specific audience, concrete stat, and a distinct voice, while A is a fill-in-the-blank template with placeholders rather than a finished pitch. B also nails the customer benefit and concision within the word limit.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B delivers an actual email with a named founder, specific audience, concrete stat, and a distinct voice, while A is a fill-in-the-blank template with placeholders rather than a finished pitch. B also nails the customer benefit and concision within the word limit.\"}"
+}

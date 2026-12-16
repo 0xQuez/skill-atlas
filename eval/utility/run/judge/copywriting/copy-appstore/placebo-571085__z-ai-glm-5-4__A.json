@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A has a sharper, more distinct voice targeting a specific customer (people who quit habit trackers) with concrete proof like a review quote, while B is solid but more generic. Both follow all constraints.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A has a sharper, more distinct voice targeting a specific customer (people who quit habit trackers) with concrete proof like a review quote, while B is solid but more generic. Both follow all constraints.\"}"
+}

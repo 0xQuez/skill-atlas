@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both produce correct cohort retention with sound week bucketing, dedup, and thorough edge-case coverage; A delivers a fully working wide pivot but overrides week 0 to 100% (deviating from the 'active = any event' spec, though flagged), while B follows the spec exactly but leaves its wide-format pivot as an incomplete stub.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both produce correct cohort retention with sound week bucketing, dedup, and thorough edge-case coverage; A delivers a fully working wide pivot but overrides week 0 to 100% (deviating from the 'active = any event' spec, though flagged), while B follows the spec exactly but leaves its wide-format pivot as an incomplete stub.\"}"
+}

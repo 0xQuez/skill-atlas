@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both compute the counts, subgroup rates, mix shares, and standardized rates correctly and flag the observational/confounding caveat, but A is tighter and better pitched to a non-technical executive, adds the useful point that A's advantage holds under any standard mix, and rounds the standardized rate correctly (83.1% vs B's 83.0%). B's unrequested Python/SQL and duplicated 50/50 standardization add bulk without decision value, though its weighted-average decomposition is a nice touch.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both compute the counts, subgroup rates, mix shares, and standardized rates correctly and flag the observational/confounding caveat, but A is tighter and better pitched to a non-technical executive, adds the useful point that A's advantage holds under any standard mix, and rounds the standardized rate correctly (83.1% vs B's 83.0%). B's unrequested Python/SQL and duplicated 50/50 standardization add bulk without decision value, though its weighted-average decomposition is a nice touch.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a polished, consistent voice with specific features and a clear benefit, meeting every constraint cleanly. B has a distinct voice but leaks drafting process (an over-limit subtitle shown) and its harsh 'lose the chain' framing is less persuasively tied to customer benefit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a polished, consistent voice with specific features and a clear benefit, meeting every constraint cleanly. B has a distinct voice but leaks drafting process (an over-limit subtitle shown) and its harsh 'lose the chain' framing is less persuasively tied to customer benefit.\"}"
+}

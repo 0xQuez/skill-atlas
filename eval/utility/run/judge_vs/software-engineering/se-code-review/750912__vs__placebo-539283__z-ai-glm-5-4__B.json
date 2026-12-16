@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A uniquely catches the misnamed return value (average labeled as total) and the falsy-status pitfall, and its refactor preserves full order rows, whereas B's refactor selects only the amount column, degrading the returned orders. B adds a useful test list, but A's coverage of correctness semantics is stronger overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A uniquely catches the misnamed return value (average labeled as total) and the falsy-status pitfall, and its refactor preserves full order rows, whereas B's refactor selects only the amount column, degrading the returned orders. B adds a useful test list, but A's coverage of correctness semantics is stronger overall.\"}"
+}

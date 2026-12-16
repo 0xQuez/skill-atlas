@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B pairs a specific episode hook with concrete customer-benefit stats ($12M saved, 40,000 users) in a tighter, more confident voice. A is strong but its contrarian angle is less grounded in verifiable outcomes.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B pairs a specific episode hook with concrete customer-benefit stats ($12M saved, 40,000 users) in a tighter, more confident voice. A is strong but its contrarian angle is less grounded in verifiable outcomes.\"}"
+}

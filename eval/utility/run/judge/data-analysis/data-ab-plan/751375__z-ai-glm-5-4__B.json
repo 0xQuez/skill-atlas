@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "Both compute the correct ~195k/arm, but B's headline recommendation of ~296k/arm is an unjustified inflation that contradicts its own math, while A stays internally consistent with a sound MDE-scaling note and cleaner duration logic. A also delivers a more coherent pre-registered decision rule and locked SQL.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"Both compute the correct ~195k/arm, but B's headline recommendation of ~296k/arm is an unjustified inflation that contradicts its own math, while A stays internally consistent with a sound MDE-scaling note and cleaner duration logic. A also delivers a more coherent pre-registered decision rule and locked SQL.\"}"
+}

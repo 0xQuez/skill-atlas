@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver correct designs with the same core concurrency guarantee (row lock + partial unique index + idempotency) and valid OpenAPI excerpts; B is marginally stronger on edge cases (copy lifecycle, hold claim semantics, RFC 9457 with problem+json content type, additionalProperties, scope enforcement), while A's optional If-Match on checkout is a nice extra but slightly muddier.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver correct designs with the same core concurrency guarantee (row lock + partial unique index + idempotency) and valid OpenAPI excerpts; B is marginally stronger on edge cases (copy lifecycle, hold claim semantics, RFC 9457 with problem+json content type, additionalProperties, scope enforcement), while A's optional If-Match on checkout is a nice extra but slightly muddier.\"}"
+}

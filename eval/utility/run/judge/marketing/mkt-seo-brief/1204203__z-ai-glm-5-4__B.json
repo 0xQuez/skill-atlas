@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more actionable and measurable: a publish timeline, pricing-at-scale differentiation, a kill/iterate trigger, and quantified conversion goals, all tightly tied to agency pain points. A is strong (named tools, on-page checklist) but its metrics and timelines are slightly less concrete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more actionable and measurable: a publish timeline, pricing-at-scale differentiation, a kill/iterate trigger, and quantified conversion goals, all tightly tied to agency pain points. A is strong (named tools, on-page checklist) but its metrics and timelines are slightly less concrete.\"}"
+}

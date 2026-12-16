@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a credible, specific hook with a concrete audience benefit (40,000-user data on why people quit budgeting apps) in a consistent voice. B's central claim\u2014getting a mortgage without a credit score\u2014strains credibility and undermines persuasiveness despite its tailored angle.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a credible, specific hook with a concrete audience benefit (40,000-user data on why people quit budgeting apps) in a consistent voice. B's central claim\u2014getting a mortgage without a credit score\u2014strains credibility and undermines persuasiveness despite its tailored angle.\"}"
+}

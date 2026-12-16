@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B edges out on accessibility with a skip link, explicit :focus-visible styles, and semantic nav/footer lists, plus richer feature sections with alternating layouts and animated panels. A is visually polished but lacks visible focus states and a skip link.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B edges out on accessibility with a skip link, explicit :focus-visible styles, and semantic nav/footer lists, plus richer feature sections with alternating layouts and animated panels. A is visually polished but lacks visible focus states and a skip link.\"}"
+}

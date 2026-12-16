@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A covers the same critical issues plus NULL amounts, row-type coupling, and unbounded result sets, with accurate reasoning; B asserts a false claim that `total = 0` plus a Decimal raises TypeError (int+Decimal is valid) and its Decimal(str(...)) fix crashes on NULL amounts. A's rewrite has minor trade-offs (page-scoped average, changed return type) but no factual errors.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A covers the same critical issues plus NULL amounts, row-type coupling, and unbounded result sets, with accurate reasoning; B asserts a false claim that `total = 0` plus a Decimal raises TypeError (int+Decimal is valid) and its Decimal(str(...)) fix crashes on NULL amounts. A's rewrite has minor trade-offs (page-scoped average, changed return type) but no factual errors.\"}"
+}

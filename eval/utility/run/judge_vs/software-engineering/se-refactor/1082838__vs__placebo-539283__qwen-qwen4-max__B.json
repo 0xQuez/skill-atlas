@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A honors the explicit constraint by keeping the exported callback signature intact with a promise-backed adapter, plus branch-level tests and a coherent canary/versioning rollout; B ships a promise-only `loadConfig` that breaks every existing caller yet falsely labels that release \"non-breaking\" (its shim is renamed `loadConfigCallback`), and misstates that the null-config TypeError behavior is preserved when it actually shifts from an uncaught crash to a delivered error. B's edge-case and caller-inventory analysis is genuinely sharper, but it doesn't offset failing the core requirement and the internally inconsistent rollout claim.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A honors the explicit constraint by keeping the exported callback signature intact with a promise-backed adapter, plus branch-level tests and a coherent canary/versioning rollout; B ships a promise-only `loadConfig` that breaks every existing caller yet falsely labels that release \\\"non-breaking\\\" (its shim is renamed `loadConfigCallback`), and misstates that the null-config TypeError behavior is preserved when it actually shifts from an uncaught crash to a delivered error. B's edge-case and caller-inventory analysis is genuinely sharper, but it doesn't offset failing the core requirement and the internally inconsistent rollout claim.\"}"
+}

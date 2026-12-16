@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the same correct per-arm n (~194.5k) with sound formulas, but A catches the decision-critical ambiguity\u2014whether 3.2% and the 40k sessions are checkout-page denominators\u2014and shows that duration swings from ~10 days to ~65 days, plus insists on backend-confirmed orders and user-level ITT; B silently assumes all 40k sessions are checkout sessions and locks a 14-day plan that may be badly underpowered. B's pre-registered guardrail thresholds are a real strength, but its SQL is non-runnable (session_start absent from the CTE, SELECT alias used in WHERE) and its MDE snippet is broken, whereas A's flaws (missing order-date window, unfinished MDE conversion) are less severe.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the same correct per-arm n (~194.5k) with sound formulas, but A catches the decision-critical ambiguity\\u2014whether 3.2% and the 40k sessions are checkout-page denominators\\u2014and shows that duration swings from ~10 days to ~65 days, plus insists on backend-confirmed orders and user-level ITT; B silently assumes all 40k sessions are checkout sessions and locks a 14-day plan that may be badly underpowered. B's pre-registered guardrail thresholds are a real strength, but its SQL is non-runnable (session_start absent from the CTE, SELECT alias used in WHERE) and its MDE snippet is broken, whereas A's flaws (missing order-date window, unfinished MDE conversion) are less severe.\"}"
+}

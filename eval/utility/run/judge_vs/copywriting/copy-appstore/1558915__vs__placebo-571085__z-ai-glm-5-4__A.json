@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a consistent, specific voice with verifiable claims and clean constraint compliance, while B includes a fabricated testimonial and an internal contradiction (streaks reset vs. Streak Freeze).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a consistent, specific voice with verifiable claims and clean constraint compliance, while B includes a fabricated testimonial and an internal contradiction (streaks reset vs. Streak Freeze).\"}"
+}

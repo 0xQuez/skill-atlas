@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B honors the explicit constraint of unchanged public behavior by keeping the callback signature over an async core, and backs it with a real characterization suite plus the genuinely important insight that fs.promises stubs differ from callback-API stubs; A silently converts the API to Promise-returning (a breaking change it only patches with an optional shim) and offers no tests. B's sync-callback test is clumsy and its 'no unhandled rejections' claim ignores a throwing cb, but these are minor against A's contract violation.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B honors the explicit constraint of unchanged public behavior by keeping the callback signature over an async core, and backs it with a real characterization suite plus the genuinely important insight that fs.promises stubs differ from callback-API stubs; A silently converts the API to Promise-returning (a breaking change it only patches with an optional shim) and offers no tests. B's sync-callback test is clumsy and its 'no unhandled rejections' claim ignores a throwing cb, but these are minor against A's contract violation.\"}"
+}

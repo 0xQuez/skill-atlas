@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more rigorous, weighted evaluation framework, richer success metrics with a 90-day definition of success and review cadence, and stronger internal-link guidance. B is close and adds an owner line and on-page checklist, but its metrics and differentiation are slightly less developed.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more rigorous, weighted evaluation framework, richer success metrics with a 90-day definition of success and review cadence, and stronger internal-link guidance. B is close and adds an owner line and on-page checklist, but its metrics and differentiation are slightly less developed.\"}"
+}

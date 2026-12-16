@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A actually preserves the required public callback contract (bridging async internals back to `(err, cfg)`) and backs the behavior-preservation claim with runnable characterization tests plus concrete edge-case analysis (invocation count, async timing, callback-throw/unhandled-rejection semantics), whereas B ships a promise-only signature that breaks every caller and then asserts 'public behavior is preserved,' offering the compatibility shim only as an aside and describing tests without writing them. A's minor blemishes (redundant try/rethrow, slightly loose equivalence claim about sync-throw vs unhandled rejection) don't outweigh B's violation of the task's central constraint.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A actually preserves the required public callback contract (bridging async internals back to `(err, cfg)`) and backs the behavior-preservation claim with runnable characterization tests plus concrete edge-case analysis (invocation count, async timing, callback-throw/unhandled-rejection semantics), whereas B ships a promise-only signature that breaks every caller and then asserts 'public behavior is preserved,' offering the compatibility shim only as an aside and describing tests without writing them. A's minor blemishes (redundant try/rethrow, slightly loose equivalence claim about sync-throw vs unhandled rejection) don't outweigh B's violation of the task's central constraint.\"}"
+}

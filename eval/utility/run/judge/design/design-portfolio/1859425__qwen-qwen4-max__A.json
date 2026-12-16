@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers the same editorial warmth with better craft and correctness: hand-built per-project SVG thumbnails instead of generic gradient-plus-icon placeholders, a 3\u21922\u21921 card grid, ch-based measure and hairline rules, semantic nav list, an IntersectionObserver fallback, an accent dark enough to clear ~4.5:1, and a contact CTA (mailto) that actually works. A is richer in layout variety but its primary buttons sit at ~3.5:1 contrast, several accent metrics/logo text fail too, the contact form only fakes a successful send, and case-study cards link to #contact.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers the same editorial warmth with better craft and correctness: hand-built per-project SVG thumbnails instead of generic gradient-plus-icon placeholders, a 3\u21922\u21921 card grid, ch-based measure and hairline rules, semantic nav list, an IntersectionObserver fallback, an accent dark enough to clear ~4.5:1, and a contact CTA (mailto) that actually works. A is richer in layout variety but its primary buttons sit at ~3.5:1 contrast, several accent metrics/logo text fail too, the contact form only fakes a successful send, and case-study cards link to #contact.\"}"
+}

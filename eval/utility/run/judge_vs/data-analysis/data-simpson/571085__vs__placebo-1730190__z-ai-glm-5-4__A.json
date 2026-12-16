@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are correct, clear, and appropriately caveated; B edges out with the more principled combined-population standardization, explicit weighted-average decomposition, and reproducible code/SQL. A is nearly equal but uses an arbitrary 50/50 standard and lacks code.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are correct, clear, and appropriately caveated; B edges out with the more principled combined-population standardization, explicit weighted-average decomposition, and reproducible code/SQL. A is nearly equal but uses an arbitrary 50/50 standard and lacks code.\"}"
+}

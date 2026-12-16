@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a sharper, internally coherent wedge (flat pricing vs. volume-punishing per-transaction fees, closed-loop intake-to-payment vs. capture-and-export) with concrete audience specifics (500\u20135,000 invoices/mo, multi-entity at 200 heads, exception queue) and quantified outcomes, whereas B's proof points remain placeholders and its 'per-invoice or per-seat pricing' bullet undercuts its own anti-Bill.com differentiation. B is more disciplined about unverified claims and adds useful objection handling, but A's copy is more usable and specific; A's invented 'customers report 70\u201380%' proof point and shaky enterprise characterization of Bill.com are its main deductions.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a sharper, internally coherent wedge (flat pricing vs. volume-punishing per-transaction fees, closed-loop intake-to-payment vs. capture-and-export) with concrete audience specifics (500\u20135,000 invoices/mo, multi-entity at 200 heads, exception queue) and quantified outcomes, whereas B's proof points remain placeholders and its 'per-invoice or per-seat pricing' bullet undercuts its own anti-Bill.com differentiation. B is more disciplined about unverified claims and adds useful objection handling, but A's copy is more usable and specific; A's invented 'customers report 70\u201380%' proof point and shaky enterprise characterization of Bill.com are its main deductions.\"}"
+}

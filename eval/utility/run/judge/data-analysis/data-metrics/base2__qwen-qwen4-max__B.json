@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both produce identical, correct churn/net-growth tables and reconciliation checks, but B's narrative contains factual slips (churn 'climbing every month since February' despite the March dip, a 2.7pp jump attributed to Mar\u2192Apr when it is 2.33pp, and 'a growing active base' when the base has plateaued/declined), while A's summary is accurate and correctly identifies the base flattening. B's extra depth (revenue-weighted churn, cohort-lag hypothesis, explicit noise caveat) is valuable and A's 'not noise' claim is overconfident, but accuracy on the delivered analysis outweighs it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both produce identical, correct churn/net-growth tables and reconciliation checks, but B's narrative contains factual slips (churn 'climbing every month since February' despite the March dip, a 2.7pp jump attributed to Mar\u2192Apr when it is 2.33pp, and 'a growing active base' when the base has plateaued/declined), while A's summary is accurate and correctly identifies the base flattening. B's extra depth (revenue-weighted churn, cohort-lag hypothesis, explicit noise caveat) is valuable and A's 'not noise' claim is overconfident, but accuracy on the delivered analysis outweighs it.\"}"
+}

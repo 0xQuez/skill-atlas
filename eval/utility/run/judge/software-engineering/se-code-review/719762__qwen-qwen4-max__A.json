@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A correctly identifies the row-type/None-amount failure modes and driver placeholder differences without false claims, while B asserts that `int + Decimal` raises TypeError (it does not) and never addresses that `row['amount']` fails on default tuple rows \u2014 its own rewrite would crash on sqlite3 defaults and on NULL amounts via Decimal(str(None)). A's only notable gap is not setting row_factory in the final rewrite despite flagging it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A correctly identifies the row-type/None-amount failure modes and driver placeholder differences without false claims, while B asserts that `int + Decimal` raises TypeError (it does not) and never addresses that `row['amount']` fails on default tuple rows \u2014 its own rewrite would crash on sqlite3 defaults and on NULL amounts via Decimal(str(None)). A's only notable gap is not setting row_factory in the final rewrite despite flagging it.\"}"
+}

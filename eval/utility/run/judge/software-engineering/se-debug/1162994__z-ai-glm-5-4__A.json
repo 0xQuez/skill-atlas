@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both correctly identify the delete-while-iterating root cause, the concurrency race, and latent bugs, with sound locked fixes and reproducing tests. B edges out slightly with an injectable clock, TTL validation, consistent expiry boundary, and a test that directly asserts the original code raises the exact error, though its refreshed-key race test is weaker than A's genuine concurrent stress test.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both correctly identify the delete-while-iterating root cause, the concurrency race, and latent bugs, with sound locked fixes and reproducing tests. B edges out slightly with an injectable clock, TTL validation, consistent expiry boundary, and a test that directly asserts the original code raises the exact error, though its refreshed-key race test is weaker than A's genuine concurrent stress test.\"}"
+}

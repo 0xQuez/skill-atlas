@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A implements the stated definition (active = any event, so week 0 is measured, not forced to 100%), pins the timezone inside the query, and gives a correct Sunday-week shift; B defaults to forcing week 0 = 100% (contradicting the spec and masking non-activated signups), leaves truncation session-TZ dependent, and its Sunday-start formula actually yields Tuesday-start weeks. Both only note rather than implement immature-cohort suppression, and A's wide pivot is left as a placeholder, but A's delivered long-format query is complete and correct.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A implements the stated definition (active = any event, so week 0 is measured, not forced to 100%), pins the timezone inside the query, and gives a correct Sunday-week shift; B defaults to forcing week 0 = 100% (contradicting the spec and masking non-activated signups), leaves truncation session-TZ dependent, and its Sunday-start formula actually yields Tuesday-start weeks. Both only note rather than implement immature-cohort suppression, and A's wide pivot is left as a placeholder, but A's delivered long-format query is complete and correct.\"}"
+}

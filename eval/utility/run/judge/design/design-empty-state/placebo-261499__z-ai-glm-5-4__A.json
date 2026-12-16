@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a richer, more cohesive experience: a hero empty state plus per-column placeholders, animated checkmarks, confetti celebration, and aria-pressed states on steps. B is solid and accessible but slightly plainer, with inline-styled task cards and a weaker empty-state-to-board connection.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a richer, more cohesive experience: a hero empty state plus per-column placeholders, animated checkmarks, confetti celebration, and aria-pressed states on steps. B is solid and accessible but slightly plainer, with inline-styled task cards and a weaker empty-state-to-board connection.\"}"
+}

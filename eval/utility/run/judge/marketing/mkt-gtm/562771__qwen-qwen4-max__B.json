@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more strategically coherent and technically defensible for a privacy product (local-first, 'only claim what you can demonstrate,' the AI-reads-your-mail trade-off), and it adds per-channel signup targets, cumulative weekly checkpoints, and an activation gate that halts spend below 40% connect-rate. A has finer day-level scheduling and useful channel etiquette, but its headline 'end-to-end encryption, servers see ciphertext only' claim is shaky for a standard email client and its PH-centric, paid-social-inclusive push is less focused for this skeptical audience.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more strategically coherent and technically defensible for a privacy product (local-first, 'only claim what you can demonstrate,' the AI-reads-your-mail trade-off), and it adds per-channel signup targets, cumulative weekly checkpoints, and an activation gate that halts spend below 40% connect-rate. A has finer day-level scheduling and useful channel etiquette, but its headline 'end-to-end encryption, servers see ciphertext only' claim is shaky for a standard email client and its PH-centric, paid-social-inclusive push is less focused for this skeptical audience.\"}"
+}

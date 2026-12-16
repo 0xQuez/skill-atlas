@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both deliver the same competent but fairly generic dark-gradient SaaS template with all required elements working; B edges ahead on the rubric's accessibility and clarity criteria (th scope, native details/summary FAQ, prefers-reduced-motion, and annual totals like $990/yr shown alongside the per-month price), while A's collapsed FAQ text stays exposed to assistive tech and its annual note omits the yearly total. A's grouped comparison table and sticky nav are nicer touches, but B's rounding of $82.50 to $83 is offset by the explicit annual figure, and its #faq CTAs are no worse than A's dead '#' links.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both deliver the same competent but fairly generic dark-gradient SaaS template with all required elements working; B edges ahead on the rubric's accessibility and clarity criteria (th scope, native details/summary FAQ, prefers-reduced-motion, and annual totals like $990/yr shown alongside the per-month price), while A's collapsed FAQ text stays exposed to assistive tech and its annual note omits the yearly total. A's grouped comparison table and sticky nav are nicer touches, but B's rounding of $82.50 to $83 is offset by the explicit annual figure, and its #faq CTAs are no worse than A's dead '#' links.\"}"
+}

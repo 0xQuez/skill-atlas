@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "992225",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete treatment of the double-borrow race (row lock + partial unique index + ETag + idempotency keys, with explicit client-visible outcomes for each failure mode) and uses standards-compliant application/problem+json, whereas B wraps problem details in a nonstandard \"error\" envelope and covers fewer edge cases. Both have correct, valid OpenAPI excerpts and sound resource modeling, but A's reasoning about trade-offs (409 vs 412, cursor vs offset, action sub-resources) is deeper.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete treatment of the double-borrow race (row lock + partial unique index + ETag + idempotency keys, with explicit client-visible outcomes for each failure mode) and uses standards-compliant application/problem+json, whereas B wraps problem details in a nonstandard \\\"error\\\" envelope and covers fewer edge cases. Both have correct, valid OpenAPI excerpts and sound resource modeling, but A's reasoning about trade-offs (409 vs 412, cursor vs offset, action sub-resources) is deeper.\"}"
+}

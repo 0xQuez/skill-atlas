@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "992225",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both implementations are correct and idiomatic, but A additionally handles a backwards-jumping clock defensively and includes a broader test suite (parametrized validation, steady-state rate, clock-regression, barrier-based contention in both concurrency tests). B is solid but slightly less thorough on edge cases.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both implementations are correct and idiomatic, but A additionally handles a backwards-jumping clock defensively and includes a broader test suite (parametrized validation, steady-state rate, clock-regression, barrier-based contention in both concurrency tests). B is solid but slightly less thorough on edge cases.\"}"
+}

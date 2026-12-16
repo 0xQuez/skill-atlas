@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a sharper objection-progression strategy, concrete in-product steps, and explicit per-email metrics, fully meeting the rubric. B is strong and realistic but lighter on measurable goals and specificity.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a sharper objection-progression strategy, concrete in-product steps, and explicit per-email metrics, fully meeting the rubric. B is strong and realistic but lighter on measurable goals and specificity.\"}"
+}

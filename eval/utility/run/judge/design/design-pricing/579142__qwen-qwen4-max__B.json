@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both deliver the same competent dark-gradient SaaS aesthetic with all required elements working, but B edges ahead on execution: exact annual math ($82.50 vs A's rounded $83/$24 that don't reconcile with the stated yearly totals), monospaced numerals and a category-grouped comparison table that read as more intentional, plus aria-labelledby cards, arrow-key toggle support, and textContent-only updates instead of A's innerHTML-from-data-attribute pattern. Neither adds explicit focus-visible styling or row-scope headers, so accessibility is a wash.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both deliver the same competent dark-gradient SaaS aesthetic with all required elements working, but B edges ahead on execution: exact annual math ($82.50 vs A's rounded $83/$24 that don't reconcile with the stated yearly totals), monospaced numerals and a category-grouped comparison table that read as more intentional, plus aria-labelledby cards, arrow-key toggle support, and textContent-only updates instead of A's innerHTML-from-data-attribute pattern. Neither adds explicit focus-visible styling or row-scope headers, so accessibility is a wash.\"}"
+}

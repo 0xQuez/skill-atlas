@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with solid hierarchy and responsiveness, but A has stronger accessibility (visible focus styles, prefers-reduced-motion, proper progressbar labeling) and cleaner, more maintainable code, while B's confetti and richer visuals don't offset its missing focus states and reduced-motion support.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with solid hierarchy and responsiveness, but A has stronger accessibility (visible focus styles, prefers-reduced-motion, proper progressbar labeling) and cleaner, more maintainable code, while B's confetti and richer visuals don't offset its missing focus states and reduced-motion support.\"}"
+}

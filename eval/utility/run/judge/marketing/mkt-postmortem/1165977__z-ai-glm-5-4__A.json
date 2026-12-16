@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete, product-specific diagnosis with quantified benchmarks, a cheap win-back of the existing 140 signups, and a coherent impact-sequenced plan with concrete success bars and a projected end-state. B is rigorous (kill criteria, honest about small samples) but its relaunch and referral experiments are less grounded in the stated resources and its diagnosis leans harder on unverifiable launch-day mechanics.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete, product-specific diagnosis with quantified benchmarks, a cheap win-back of the existing 140 signups, and a coherent impact-sequenced plan with concrete success bars and a projected end-state. B is rigorous (kill criteria, honest about small samples) but its relaunch and referral experiments are less grounded in the stated resources and its diagnosis leans harder on unverifiable launch-day mechanics.\"}"
+}

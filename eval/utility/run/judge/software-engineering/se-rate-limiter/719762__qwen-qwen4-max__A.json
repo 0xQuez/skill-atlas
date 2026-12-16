@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both share the same sound design (lock-guarded lazy refill, injected monotonic clock, fake-clock tests), but A matches the requested `burst` API, tests the capacity cap from a drained bucket (B's cap test starts full and is nearly vacuous), and its concurrency assertion is exact and honestly described. B adds useful edge cases (backwards clock, fractional remainder, parametrized validation) yet its `test_concurrent_refill_is_consistent` docstring claims an advancing clock that never advances, making it a weaker duplicate of the prior test.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both share the same sound design (lock-guarded lazy refill, injected monotonic clock, fake-clock tests), but A matches the requested `burst` API, tests the capacity cap from a drained bucket (B's cap test starts full and is nearly vacuous), and its concurrency assertion is exact and honestly described. B adds useful edge cases (backwards clock, fractional remainder, parametrized validation) yet its `test_concurrent_refill_is_consistent` docstring claims an advancing clock that never advances, making it a weaker duplicate of the prior test.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers deeper, more defensible diagnosis (activation as the real paid-conversion lever, upvote-per-visitor diagnostic, device segmentation) and each experiment includes kill criteria and statistical thresholds, making it more rigorous and actionable. B is strong and well-sequenced but its diagnosis over-trusts the n=9 paid rate and its retargeting experiment assumes recoverable audiences it may not have.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers deeper, more defensible diagnosis (activation as the real paid-conversion lever, upvote-per-visitor diagnostic, device segmentation) and each experiment includes kill criteria and statistical thresholds, making it more rigorous and actionable. B is strong and well-sequenced but its diagnosis over-trusts the n=9 paid rate and its retargeting experiment assumes recoverable audiences it may not have.\"}"
+}

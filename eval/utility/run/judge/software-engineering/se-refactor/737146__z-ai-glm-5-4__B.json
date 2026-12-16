@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B actually preserves the public callback API via an adapter (the task's core requirement) and provides concrete characterization tests, whereas A changes the public signature to Promise-only, a breaking change it only partially mitigates. B's rollout reasoning (expand/contract, canary, rollback) is also more thorough and accurate.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B actually preserves the public callback API via an adapter (the task's core requirement) and provides concrete characterization tests, whereas A changes the public signature to Promise-only, a breaking change it only partially mitigates. B's rollout reasoning (expand/contract, canary, rollback) is also more thorough and accurate.\"}"
+}

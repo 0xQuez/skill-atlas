@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver a polished, distinctive editorial design with all required elements, but A adds explicit :focus-visible styles and richer SVG labeling, edging out B on accessibility. B's intermediate 2-column grid breakpoint is a minor advantage, but not enough to offset the missing focus states.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver a polished, distinctive editorial design with all required elements, but A adds explicit :focus-visible styles and richer SVG labeling, edging out B on accessibility. B's intermediate 2-column grid breakpoint is a minor advantage, but not enough to offset the missing focus states.\"}"
+}

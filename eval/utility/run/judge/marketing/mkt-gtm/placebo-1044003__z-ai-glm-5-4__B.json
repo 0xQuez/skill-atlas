@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more product-specific, audience-grounded tactics (privacy receipts page, inbox audits, honest voice rules) plus prioritization and cut-lists that fit a two-person team, while A is competent but leans on generic launch playbooks like Product Hunt. Both are actionable and measurable, but B's strategic coherence and realism edge it out.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more product-specific, audience-grounded tactics (privacy receipts page, inbox audits, honest voice rules) plus prioritization and cut-lists that fit a two-person team, while A is competent but leans on generic launch playbooks like Product Hunt. Both are actionable and measurable, but B's strategic coherence and realism edge it out.\"}"
+}

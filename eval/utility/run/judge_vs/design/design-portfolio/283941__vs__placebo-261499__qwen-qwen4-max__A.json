@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers the same warm editorial concept with materially stronger craft: skip link, explicit :focus-visible rings, 44px targets, aria-labelledby landmarks, decorative SVGs correctly hidden, and a darker accent-ink for small text, whereas B has no skip link or custom focus styling, an eyebrow accent at ~4.1:1 on paper, and a sticky header undermined by body overflow-x:hidden plus anchor targets with no scroll-margin. B's dark about section and marquee are slightly more distinctive, but that doesn't offset the accessibility and layout-reliability gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers the same warm editorial concept with materially stronger craft: skip link, explicit :focus-visible rings, 44px targets, aria-labelledby landmarks, decorative SVGs correctly hidden, and a darker accent-ink for small text, whereas B has no skip link or custom focus styling, an eyebrow accent at ~4.1:1 on paper, and a sticky header undermined by body overflow-x:hidden plus anchor targets with no scroll-margin. B's dark about section and marquee are slightly more distinctive, but that doesn't offset the accessibility and layout-reliability gaps.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 8,
+ "reason": "A's test suite is broken: dedup resets the index (5 rows \u2192 3), yet many assertions still index rows 3/4 or assume the original ordering, so ~6 tests raise KeyError or assert wrong values (e.g., carol's 'not a date' asserted as 2026-03-01, UK phone asserted as the US number); A also claims to distinguish 'known missing' from garbage but coerces both identically. B's code and tests are internally consistent and actually pass (verified ordering, completeness/latest-signup tie-break, NA handling), with correct worked statistics and explicit, documented assumptions.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 8, \"reason\": \"A's test suite is broken: dedup resets the index (5 rows \u2192 3), yet many assertions still index rows 3/4 or assume the original ordering, so ~6 tests raise KeyError or assert wrong values (e.g., carol's 'not a date' asserted as 2026-03-01, UK phone asserted as the US number); A also claims to distinguish 'known missing' from garbage but coerces both identically. B's code and tests are internally consistent and actually pass (verified ordering, completeness/latest-signup tie-break, NA handling), with correct worked statistics and explicit, documented assumptions.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers more specific, concrete claims (Streak Shields, iCloud sync, widgets) with a consistent voice and verified character counts, while B is more generic and pads the deliverable with an unnecessary meta preamble.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers more specific, concrete claims (Streak Shields, iCloud sync, widgets) with a consistent voice and verified character counts, while B is more generic and pads the deliverable with an unnecessary meta preamble.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A ties the pillars to a deployment plan (which pillar leads in acquisition, demos, and CFO-led sales cycles), sets an explicit publishable outcome metric, and honestly flags proof points as claims to validate before launch \u2014 more actionable and realistic for an early startup than B's unqualified assertions of 99% accuracy, SOC 2 Type II, and multi-currency support. B has slightly sharper product specificity (PO matching, Slack approvals) and a cleaner competitive read on Bill.com, but delivers no usage guidance or substantiation discipline.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A ties the pillars to a deployment plan (which pillar leads in acquisition, demos, and CFO-led sales cycles), sets an explicit publishable outcome metric, and honestly flags proof points as claims to validate before launch \\u2014 more actionable and realistic for an early startup than B's unqualified assertions of 99% accuracy, SOC 2 Type II, and multi-currency support. B has slightly sharper product specificity (PO matching, Slack approvals) and a cleaner competitive read on Bill.com, but delivers no usage guidance or substantiation discipline.\"}"
+}

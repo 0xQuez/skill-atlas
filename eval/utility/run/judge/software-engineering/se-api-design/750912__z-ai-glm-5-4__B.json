@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete and internally consistent OpenAPI excerpt (reusable components, ETag/Location headers, full error schema) plus layered concurrency with both conditional UPDATE and a partial unique index; B has strong TOCTOU reasoning but its LoanPage schema is malformed (links misplaced outside properties) and its spec is less complete.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete and internally consistent OpenAPI excerpt (reusable components, ETag/Location headers, full error schema) plus layered concurrency with both conditional UPDATE and a partial unique index; B has strong TOCTOU reasoning but its LoanPage schema is malformed (links misplaced outside properties) and its spec is less complete.\"}"
+}

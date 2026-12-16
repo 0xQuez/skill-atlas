@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more usable specifics \u2014 a named owner, a worked pricing example (15 seats + client/contractor seats at a stated rate), named competitor weaknesses, link placements, and numeric targets with a refresh cadence \u2014 whereas B lists metrics without thresholds, assigns no human owners, and pads the brief with leaked process artifacts ('Mode: Generate', handoffs to invented agents). B is more accurate on schema policy and more honest about verifying the SERP and testing claims, but that edge doesn't offset A's greater actionability and measurable goals.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more usable specifics \u2014 a named owner, a worked pricing example (15 seats + client/contractor seats at a stated rate), named competitor weaknesses, link placements, and numeric targets with a refresh cadence \u2014 whereas B lists metrics without thresholds, assigns no human owners, and pads the brief with leaked process artifacts ('Mode: Generate', handoffs to invented agents). B is more accurate on schema policy and more honest about verifying the SERP and testing claims, but that edge doesn't offset A's greater actionability and measurable goals.\"}"
+}

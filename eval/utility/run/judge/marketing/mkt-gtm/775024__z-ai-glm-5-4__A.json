@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more realistic and executable for two people with $3,000: modest, credible targets (30 paying vs. A's 100), a concrete pre-launch/launch/convert sequence, and channel-specific tactics with team roles. A has strong strategic framing but includes a misfit ASO section, assumes a shipped product, and sets less realistic goals.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more realistic and executable for two people with $3,000: modest, credible targets (30 paying vs. A's 100), a concrete pre-launch/launch/convert sequence, and channel-specific tactics with team roles. A has strong strategic framing but includes a misfit ASO section, assumes a shipped product, and sets less realistic goals.\"}"
+}

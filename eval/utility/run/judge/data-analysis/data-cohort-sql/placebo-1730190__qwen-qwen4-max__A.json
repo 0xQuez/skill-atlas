@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A's activity CTE does SELECT DISTINCT on (cohort_week, week_index) with no user_id, collapsing all users to one row per cohort-week so every retention cell becomes 100/cohort_size \u2014 a fatal error that also propagates to its long-format variant, despite the confident claim that it dedupes per user. B correctly dedupes on (user_id, activity_week), uses exact date-integer week math, pins timezone and filters NULLs in the actual code, and produces a working dense grid; only its optional wide pivot is left as a sketch.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A's activity CTE does SELECT DISTINCT on (cohort_week, week_index) with no user_id, collapsing all users to one row per cohort-week so every retention cell becomes 100/cohort_size \u2014 a fatal error that also propagates to its long-format variant, despite the confident claim that it dedupes per user. B correctly dedupes on (user_id, activity_week), uses exact date-integer week math, pins timezone and filters NULLs in the actual code, and produces a working dense grid; only its optional wide pivot is left as a sketch.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers more genuinely working behavior (tasks actually appear on the board, confetti, live counts) but uses a generic Inter/indigo look and lacks visible focus styles; B has a far more distinctive aesthetic, focus-visible states, and reduced-motion support, but its interactions are largely simulated toasts. Each is stronger on opposite halves of the rubric, making them roughly equal overall.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers more genuinely working behavior (tasks actually appear on the board, confetti, live counts) but uses a generic Inter/indigo look and lacks visible focus styles; B has a far more distinctive aesthetic, focus-visible states, and reduced-motion support, but its interactions are largely simulated toasts. Each is stronger on opposite halves of the rubric, making them roughly equal overall.\"}"
+}

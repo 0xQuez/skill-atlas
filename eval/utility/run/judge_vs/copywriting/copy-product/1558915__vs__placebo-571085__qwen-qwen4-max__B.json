@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both hit the word range and cover mug fit, #2 filters, and Portland small batches, but A drifts into stock e-commerce filler in its final third (\"seasoned pour-over devotee or just starting,\" \"a thoughtful gift for the coffee lover in your life\") plus redundancy like \"widely available anywhere,\" diluting an otherwise spec-rich draft. B holds one consistent, unhurried voice throughout, ties heat retention and the pre-rinse tip to actual brewing benefit, and says more with fewer words, though it's thinner on care/durability specifics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both hit the word range and cover mug fit, #2 filters, and Portland small batches, but A drifts into stock e-commerce filler in its final third (\\\"seasoned pour-over devotee or just starting,\\\" \\\"a thoughtful gift for the coffee lover in your life\\\") plus redundancy like \\\"widely available anywhere,\\\" diluting an otherwise spec-rich draft. B holds one consistent, unhurried voice throughout, ties heat retention and the pre-rinse tip to actual brewing benefit, and says more with fewer words, though it's thinner on care/durability specifics.\"}"
+}

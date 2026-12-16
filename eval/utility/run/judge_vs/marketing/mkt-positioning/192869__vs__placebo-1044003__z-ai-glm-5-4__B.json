@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more concrete, measurable outcomes (close from 10 to 3 days, 70\u201380% touch-time reduction, live in under two weeks) and a sharper competitive contrast, while B defers key metrics as 'publish your real number.' Both are specific and strategically coherent, but A is more fully delivered against the measurable-goals criterion.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more concrete, measurable outcomes (close from 10 to 3 days, 70\u201380% touch-time reduction, live in under two weeks) and a sharper competitive contrast, while B defers key metrics as 'publish your real number.' Both are specific and strategically coherent, but A is more fully delivered against the measurable-goals criterion.\"}"
+}

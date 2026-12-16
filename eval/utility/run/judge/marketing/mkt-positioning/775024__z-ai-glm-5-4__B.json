@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers the same strong positioning but adds objection mapping, an ROI formula, a proof hierarchy, and explicit assumptions to validate, making it more actionable and realistic per the rubric. A is tighter and well-crafted but offers no measurable goals or next steps.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers the same strong positioning but adds objection mapping, an ROI formula, a proof hierarchy, and explicit assumptions to validate, making it more actionable and realistic per the rubric. A is tighter and well-crafted but offers no measurable goals or next steps.\"}"
+}

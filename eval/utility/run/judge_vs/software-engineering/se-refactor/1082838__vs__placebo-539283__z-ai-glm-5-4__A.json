@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B preserves the exact public callback contract (the task's explicit constraint) via a thin adapter, with a concrete test plan written before refactoring; A delivers a promise API that changes the public signature, requiring caller migration despite its honest caveats and thorough rollout plan.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B preserves the exact public callback contract (the task's explicit constraint) via a thin adapter, with a concrete test plan written before refactoring; A delivers a promise API that changes the public signature, requiring caller migration despite its honest caveats and thorough rollout plan.\"}"
+}

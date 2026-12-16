@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional editorial layout \u2014 asymmetric hero with a stats rail, a dark about section with portrait and principles, and a framed contact panel \u2014 plus fluid clamp-based type/spacing throughout, whereas B settles into a more conventional centered-CTA template with fixed paddings, inline footer styles, and placeholder social links pointing at #contact. Both share weak accent-on-paper contrast (~4.1\u20134.5:1) and no explicit focus-visible styling; A's unpausable marquee and card links labeled as case studies but jumping to #contact are real dings, but B's shallower hierarchy and less distinctive composition outweigh them.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional editorial layout \u2014 asymmetric hero with a stats rail, a dark about section with portrait and principles, and a framed contact panel \u2014 plus fluid clamp-based type/spacing throughout, whereas B settles into a more conventional centered-CTA template with fixed paddings, inline footer styles, and placeholder social links pointing at #contact. Both share weak accent-on-paper contrast (~4.1\u20134.5:1) and no explicit focus-visible styling; A's unpausable marquee and card links labeled as case studies but jumping to #contact are real dings, but B's shallower hierarchy and less distinctive composition outweigh them.\"}"
+}

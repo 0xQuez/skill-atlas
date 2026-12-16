@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both are product-specific and strategically coherent, but B adds stronger measurement (cohort comparison, per-email expectations), A/B priorities, personalization tokens, and explicit assumptions to confirm, making it more actionable and realistic. A is tighter and more disciplined in voice but slightly less operationally complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both are product-specific and strategically coherent, but B adds stronger measurement (cohort comparison, per-email expectations), A/B priorities, personalization tokens, and explicit assumptions to confirm, making it more actionable and realistic. A is tighter and more disciplined in voice but slightly less operationally complete.\"}"
+}

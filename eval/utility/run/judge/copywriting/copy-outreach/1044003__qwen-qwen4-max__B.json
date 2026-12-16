@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a concrete customer benefit with verifiable specifics (3\u20135 day shortfall warning, 40,000 accounts, 61% fee reduction) and a clipped, consistent voice, plus an honest nod to where the model fails; A leans on vague authority (\"six years,\" \"the three numbers lenders actually care about\") and an implausible claim about getting a mortgage without a FICO score. Both meet the length and subject-line constraints, but A's placeholders and teaser phrasing make it the more generic pitch.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a concrete customer benefit with verifiable specifics (3\u20135 day shortfall warning, 40,000 accounts, 61% fee reduction) and a clipped, consistent voice, plus an honest nod to where the model fails; A leans on vague authority (\\\"six years,\\\" \\\"the three numbers lenders actually care about\\\") and an implausible claim about getting a mortgage without a FICO score. Both meet the length and subject-line constraints, but A's placeholders and teaser phrasing make it the more generic pitch.\"}"
+}

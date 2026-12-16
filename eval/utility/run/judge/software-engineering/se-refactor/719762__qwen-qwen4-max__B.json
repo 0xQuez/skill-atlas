@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B honors the explicit constraint of unchanged public behavior by keeping the callback signature over an async core and backs it with concrete characterization tests covering ENOENT, SyntaxError, non-directory, and async-timing parity, whereas A silently changes the signature to Promise-only and merely gestures at a shim and tests. B loses points for the pointless try/rethrow, the dead try/catch around an async call (which can never throw synchronously), and a kill-switch snippet referencing an undefined legacy function with mismatched calling conventions.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B honors the explicit constraint of unchanged public behavior by keeping the callback signature over an async core and backs it with concrete characterization tests covering ENOENT, SyntaxError, non-directory, and async-timing parity, whereas A silently changes the signature to Promise-only and merely gestures at a shim and tests. B loses points for the pointless try/rethrow, the dead try/catch around an async call (which can never throw synchronously), and a kill-switch snippet referencing an undefined legacy function with mismatched calling conventions.\"}"
+}

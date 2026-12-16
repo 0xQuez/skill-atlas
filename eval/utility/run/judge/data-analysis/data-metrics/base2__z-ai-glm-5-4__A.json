@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both compute identical, correct churn rates and net growth with reconciliation checks, working code, sound investigation plans, and a sensible CEO chart. Differences (A's revenue-churn/engagement angle vs. B's data-integrity and trial-conversion checks) are marginal, making them genuinely equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both compute identical, correct churn rates and net growth with reconciliation checks, working code, sound investigation plans, and a sensible CEO chart. Differences (A's revenue-churn/engagement angle vs. B's data-integrity and trial-conversion checks) are marginal, making them genuinely equal.\"}"
+}

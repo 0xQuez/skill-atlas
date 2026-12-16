@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more concrete, verifiable specifics (20 oz capacity, glazed interior, heat retention mechanics) while staying concise and in-voice. B is polished but leans on generic claims like 'clean, full-bodied cup' and a stock gift-appeal close.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more concrete, verifiable specifics (20 oz capacity, glazed interior, heat retention mechanics) while staying concise and in-voice. B is polished but leans on generic claims like 'clean, full-bodied cup' and a stock gift-appeal close.\"}"
+}

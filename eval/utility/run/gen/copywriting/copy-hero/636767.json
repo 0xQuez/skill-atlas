@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "skill_id": "636767",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Homepage Hero Alternatives\n\n## Option 1 \u2014 The \"Irregular Income\" Angle\n\n**Headline:** Your income isn't steady. Your budget can be.\n**Subheadline:** Tally builds a budget around what you actually earn each month \u2014 not a salary you don't have. Set aside taxes, cover the slow months, and stop guessing.\n**CTA:** Start budgeting for real life\n\n---\n\n## Option 2 \u2014 The \"Peace of Mind\" Angle\n\n**Headline:** Know exactly what you can spend before you spend it.\n**Subheadline:** Tally turns unpredictable freelance income into a clear number you can trust. Every invoice, every expense, every month \u2014 one honest picture of your money.\n**CTA:** See what you can safely spend\n\n---\n\n## Option 3 \u2014 The \"Tax Panic\" Angle\n\n**Headline:** Freelance money, minus the tax-season panic.\n**Subheadline:** Tally automatically sets aside for taxes and slow months the moment you get paid, so a big invoice never turns into a big surprise.\n**CTA:** Get my free tax buffer\n\n---\n\n**Rationale:** Each option leads with a different pain point freelancers feel most acutely \u2014 income instability, spending uncertainty, or tax anxiety \u2014 so you can A/B test which resonates. Option 2 is the safest broad appeal; Option 3 is the sharpest hook if tax stress is your core audience's biggest trigger.",
+ "prompt_tokens": 954,
+ "completion_tokens": 296
+}

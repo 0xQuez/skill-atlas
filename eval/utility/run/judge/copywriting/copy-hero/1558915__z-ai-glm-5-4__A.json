@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper, more specific copy (concrete figures, distinct voice per option, differentiated CTAs) while B's headlines are solid but more generic and its CTAs are weaker ('Start your first Tally'). Both follow the brief, but A is more persuasive and specific.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper, more specific copy (concrete figures, distinct voice per option, differentiated CTAs) while B's headlines are solid but more generic and its CTAs are weaker ('Start your first Tally'). Both follow the brief, but A is more persuasive and specific.\"}"
+}

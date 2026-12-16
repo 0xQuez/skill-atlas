@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both correctly identify Simpson's paradox, compute all rates accurately, explain the patient-mix confounding clearly, standardize to a common mix, and flag the observational-data caveat. A adds working Python and SQL plus a weighted-average decomposition, giving it a marginal edge in completeness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both correctly identify Simpson's paradox, compute all rates accurately, explain the patient-mix confounding clearly, standardize to a common mix, and flag the observational-data caveat. A adds working Python and SQL plus a weighted-average decomposition, giving it a marginal edge in completeness.\"}"
+}

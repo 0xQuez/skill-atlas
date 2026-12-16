@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "base2",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Copy**\n\nOur system keeps your business data safe and always available. It's built to grow with you, so it stays fast even when you're busy. Your information is encrypted end to end, and we've passed independent security audits (SOC 2 Type II). It works with the tools you already use\u2014no technical know-how needed on your end. Thousands of businesses share the same trusted platform, each with their own private, secure space.\n\n**Rationale**\nI replaced jargon like \"multi-tenant\" and \"heterogeneous workloads\" with plain benefits (growth, speed, safety) and translated SOC 2 into \"independent security audits.\" The 85-word length stays under the limit while keeping every key claim.",
+ "prompt_tokens": 107,
+ "completion_tokens": 146
+}

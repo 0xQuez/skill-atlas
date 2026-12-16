@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "400372",
+ "skill_id": "400372",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Handmade Stoneware Pour-Over Dripper**\n\nStart your morning slowly. This pour-over dripper is thrown by hand in small batches from durable stoneware, then glazed in warm, earthy tones that make it worth leaving out on the counter. Each piece carries the subtle variations\u2014a curve here, a speckle there\u2014that only come from being made by a person, not a machine.\n\nIt's built for everyday ritual: set it on your favorite mug, drop in a #2 filter, and brew. The wide base fits most standard mugs, so there's no need for a special carafe or a drawer full of gear. The thick stoneware walls hold heat beautifully, keeping your coffee hot through the whole pour, and the ridged interior helps water flow evenly for a clean, balanced cup.\n\nMade in Portland in small batches, each dripper is a little different and entirely yours. Dishwasher safe, built to last, and ready to become the part of your morning you look forward to most.\n\n---\n\nThe copy leads with sensory, ritual-driven language to sell the handmade experience before covering the practical specs buyers need. Specific details (Portland, #2 filters, mug fit, heat retention) build trust and answer objections without sounding like a spec sheet.",
+ "prompt_tokens": 423,
+ "completion_tokens": 259
+}

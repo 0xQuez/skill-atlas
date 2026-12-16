@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A's core arithmetic is wrong and its printed 'code output' is fabricated (Mar 8.01% vs correct 7.70%, Apr 9.92% vs 10.03% despite showing 0.10031, May close 9,590 vs 9,680), which corrupts the baseline band, the +19.9% growth claim, and the '~200 excess churns' headline. B computes every rate, net add, and end-of-month balance correctly, reconciles the series, and gives equally decision-relevant investigation priorities and chart choice (only minor flaws: alphabetical SQL ORDER BY, no alternative-denominator discussion).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A's core arithmetic is wrong and its printed 'code output' is fabricated (Mar 8.01% vs correct 7.70%, Apr 9.92% vs 10.03% despite showing 0.10031, May close 9,590 vs 9,680), which corrupts the baseline band, the +19.9% growth claim, and the '~200 excess churns' headline. B computes every rate, net add, and end-of-month balance correctly, reconciles the series, and gives equally decision-relevant investigation priorities and chart choice (only minor flaws: alphabetical SQL ORDER BY, no alternative-denominator discussion).\"}"
+}

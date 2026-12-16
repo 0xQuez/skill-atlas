@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all required elements with distinctive, well-crafted aesthetics and responsive layouts; B edges ahead on accessibility and functionality with prefers-reduced-motion support, a labeled email input with visible focus styles, and a working validated signup form, while A lacks focus styles and reduced-motion handling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all required elements with distinctive, well-crafted aesthetics and responsive layouts; B edges ahead on accessibility and functionality with prefers-reduced-motion support, a labeled email input with visible focus styles, and a working validated signup form, while A lacks focus styles and reduced-motion handling.\"}"
+}

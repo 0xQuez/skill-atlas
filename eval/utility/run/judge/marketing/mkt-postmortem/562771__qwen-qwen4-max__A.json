@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's diagnosis is better grounded (7.4% signup and 6.4% paid on n=9 treated as noise, not a leak) and its six-week sequence\u2014instrument retention, remove signup friction, then relaunch with a warm list\u2014is coherent and executable for a small team, whereas B calls 7.4% underperforming against an inflated 10\u201325% benchmark and prescribes A/B and 3-variant paywall tests needing 3,000 visitors and 200 paywall views it has no traffic source to supply. B's kill criteria and device/source diagnostics are stronger, but its activation-first thesis contradicts its own 'paid is fine' verdict and its five build-heavy experiments overreach the implied resources.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's diagnosis is better grounded (7.4% signup and 6.4% paid on n=9 treated as noise, not a leak) and its six-week sequence\u2014instrument retention, remove signup friction, then relaunch with a warm list\u2014is coherent and executable for a small team, whereas B calls 7.4% underperforming against an inflated 10\u201325% benchmark and prescribes A/B and 3-variant paywall tests needing 3,000 visitors and 200 paywall views it has no traffic source to supply. B's kill criteria and device/source diagnostics are stronger, but its activation-first thesis contradicts its own 'paid is fine' verdict and its five build-heavy experiments overreach the implied resources.\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "400372",
+ "skill_id": "400372",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# App Store Listing \u2014 Streak\n\n**App Name (30 chars):**\nStreak: Habit Tracker\n\n**Subtitle (30 chars):**\nBuild habits that actually stick\n\n**Promotional Text (170 chars):**\nNew: Streak Groups. Build habits alongside friends and keep each other honest. Plus smarter reminders that learn when you're most likely to follow through.\n\n**Description:**\n\nMost habit apps are graveyards of abandoned goals. Streak is built around one simple idea: don't break the chain.\n\nEvery habit you track gets a streak \u2014 a living count of the days you've shown up. Watch it grow, protect it fiercely, and feel the pull to keep going. It's motivation you can see.\n\n**Why Streak works:**\n\n- **One-tap check-ins.** Log a habit in under a second. No friction, no excuses.\n- **Visual momentum.** See your streaks, calendars, and progress at a glance.\n- **Smart reminders.** Timely nudges that adapt to your routine \u2014 not spam.\n- **Flexible scheduling.** Daily, weekly, or custom cadence. Your habits, your rules.\n- **Streak Groups.** Go it together with friends and stay accountable.\n- **Insights that matter.** Spot patterns, celebrate milestones, and recover fast after a miss.\n\nWhether you're building a reading habit, quitting a bad one, or finally sticking to the gym, Streak turns small daily wins into lasting change.\n\nStart your first streak today. Then see how far you can take it.",
+ "prompt_tokens": 424,
+ "completion_tokens": 313
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and sleep-free, but A handles more edge cases (backward clock jumps, fractional-token accumulation, steady-state rate) with a broader test suite, while B permits a burst < 1 that can never allow a request. B's clock-read-outside-lock is a fine optimization but doesn't offset A's superior edge-case coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and sleep-free, but A handles more edge cases (backward clock jumps, fractional-token accumulation, steady-state rate) with a broader test suite, while B permits a burst < 1 that can never allow a request. B's clock-read-outside-lock is a fine optimization but doesn't offset A's superior edge-case coverage.\"}"
+}

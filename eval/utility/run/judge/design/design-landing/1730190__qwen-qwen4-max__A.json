@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional, context-specific aesthetic (low-luminance night palette, starfield, shift-clock hero) plus stronger accessibility and semantics \u2014 skip link, main landmark, explicit focus-visible rings, aria-hidden decorative panels, thorough reduced-motion handling \u2014 and a consistent spacing/radius token system. B's visuals are richer and its email capture actually works (a real gap in A, whose CTAs loop back to #top and whose #faq anchor has no FAQ), but it omits main/skip link/focus styles, leaves decorative glyphs unhidden, and its lavender kicker/eyebrow text on paper falls below 4.5:1, while the overall light-SaaS layout reads more templated.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional, context-specific aesthetic (low-luminance night palette, starfield, shift-clock hero) plus stronger accessibility and semantics \u2014 skip link, main landmark, explicit focus-visible rings, aria-hidden decorative panels, thorough reduced-motion handling \u2014 and a consistent spacing/radius token system. B's visuals are richer and its email capture actually works (a real gap in A, whose CTAs loop back to #top and whose #faq anchor has no FAQ), but it omits main/skip link/focus styles, leaves decorative glyphs unhidden, and its lavender kicker/eyebrow text on paper falls below 4.5:1, while the overall light-SaaS layout reads more templated.\"}"
+}

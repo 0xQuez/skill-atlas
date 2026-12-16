@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B opens with a benefit-led hook, is ~20 words tighter, and closes on the owner's real payoff (\"focus on running your business\"), giving it a more distinct voice and stronger persuasive arc; A is accurate and covers interoperability but reads flatter and more list-like. B's \"bank-level encryption\" is a generic clich\u00e9 that costs it specificity points, though not enough to offset its clearer craft.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B opens with a benefit-led hook, is ~20 words tighter, and closes on the owner's real payoff (\\\"focus on running your business\\\"), giving it a more distinct voice and stronger persuasive arc; A is accurate and covers interoperability but reads flatter and more list-like. B's \\\"bank-level encryption\\\" is a generic clich\u00e9 that costs it specificity points, though not enough to offset its clearer craft.\"}"
+}

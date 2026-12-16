@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a genuinely intentional ledger/rate-card aesthetic with a coherent type system, tabular numerals, grouped comparison rows with proper th scope, visible focus rings, and coordinated toggle updates across cards and table headers, whereas A is a competent but generic dark-gradient SaaS template with no explicit focus styling. B is docked for computing annual totals as annual\u00d712 ($288/$996) instead of 10\u00d7monthly, contradicting its own '2 months free' copy \u2014 A gets those totals right.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a genuinely intentional ledger/rate-card aesthetic with a coherent type system, tabular numerals, grouped comparison rows with proper th scope, visible focus rings, and coordinated toggle updates across cards and table headers, whereas A is a competent but generic dark-gradient SaaS template with no explicit focus styling. B is docked for computing annual totals as annual\u00d712 ($288/$996) instead of 10\u00d7monthly, contradicting its own '2 months free' copy \u2014 A gets those totals right.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a sharper, more distinctive voice and ties concrete mechanisms (60-degree cone, single drain hole, heat retention, no proprietary filters) to real brewing benefits, while B leans on generic filler ('clean, flavorful cup,' 'a little craft to your daily ritual,' 'thoughtful gift for the coffee lover in your life') and a muddled care instruction. Both stay in range and both tack on unnecessary meta commentary, but A's actual copy is more specific and persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a sharper, more distinctive voice and ties concrete mechanisms (60-degree cone, single drain hole, heat retention, no proprietary filters) to real brewing benefits, while B leans on generic filler ('clean, flavorful cup,' 'a little craft to your daily ritual,' 'thoughtful gift for the coffee lover in your life') and a muddled care instruction. Both stay in range and both tack on unnecessary meta commentary, but A's actual copy is more specific and persuasive.\"}"
+}

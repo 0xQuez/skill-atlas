@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B shows more deliberate composition \u2014 asymmetric hero with a ruled meta column (focus/availability/clients), thumbnail tag chips, and a dark rounded About panel that creates real section rhythm \u2014 whereas A is a competent but conventional stacked template. A wins on tablet behavior (3\u21922\u21921 grid vs B's abrupt 3\u21921) and avoids B's body overflow-x/sticky and mousemove-headline risks, but neither adds focus-visible styles, so B's stronger hierarchy and distinctiveness edge it out.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B shows more deliberate composition \u2014 asymmetric hero with a ruled meta column (focus/availability/clients), thumbnail tag chips, and a dark rounded About panel that creates real section rhythm \u2014 whereas A is a competent but conventional stacked template. A wins on tablet behavior (3\u21922\u21921 grid vs B's abrupt 3\u21921) and avoids B's body overflow-x/sticky and mousemove-headline risks, but neither adds focus-visible styles, so B's stronger hierarchy and distinctiveness edge it out.\"}"
+}

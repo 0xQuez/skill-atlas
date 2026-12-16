@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers substantially more design work \u2014 alternating feature panels with bespoke mini-UIs (sleep-debt curve, shift schedule, recovery ring), a dark testimonial band with stat cards, and a genuinely working email capture with validation and an aria-live status \u2014 whereas A's features are plain numbered text rows and its closing CTA is a dead '#' link. A is tidier on small-screen phone scaling and decorative aria-hidden/contrast, and B's lavender kickers fall below 4.5:1 on light backgrounds, but B's stronger hierarchy, distinctive layout, and functional conversion path outweigh those flaws.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers substantially more design work \u2014 alternating feature panels with bespoke mini-UIs (sleep-debt curve, shift schedule, recovery ring), a dark testimonial band with stat cards, and a genuinely working email capture with validation and an aria-live status \u2014 whereas A's features are plain numbered text rows and its closing CTA is a dead '#' link. A is tidier on small-screen phone scaling and decorative aria-hidden/contrast, and B's lavender kickers fall below 4.5:1 on light backgrounds, but B's stronger hierarchy, distinctive layout, and functional conversion path outweigh those flaws.\"}"
+}

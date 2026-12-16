@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a coherent, resourced plan: a realistic funnel (500 signups \u2192 150 activated \u2192 30 paying at $10/mo, math consistent), a fully deployed $3,000 with credible newsletter pricing and explicit 'not spending on' choices, day-by-day sequencing that launches Day 8 rather than burning half the window, and clear A/B ownership. A has sharper wedge insight and a genuinely product-specific shareable 'Privacy Report' loop, but it drags in irrelevant app-store scaffolding (ASO keywords, store approval, download-velocity ranking, Apple Search Ads, brand-only exact match for an unknown brand), parks ~65% of the budget unallocated, and targets an implausible 100 paying from 500 installs; B's main flaw is the overclaimed 'end-to-end encryption' line for an IMAP/Gmail client, which this technical audience would challenge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a coherent, resourced plan: a realistic funnel (500 signups \u2192 150 activated \u2192 30 paying at $10/mo, math consistent), a fully deployed $3,000 with credible newsletter pricing and explicit 'not spending on' choices, day-by-day sequencing that launches Day 8 rather than burning half the window, and clear A/B ownership. A has sharper wedge insight and a genuinely product-specific shareable 'Privacy Report' loop, but it drags in irrelevant app-store scaffolding (ASO keywords, store approval, download-velocity ranking, Apple Search Ads, brand-only exact match for an unknown brand), parks ~65% of the budget unallocated, and targets an implausible 100 paying from 500 installs; B's main flaw is the overclaimed 'end-to-end encryption' line for an IMAP/Gmail client, which this technical audience would challenge.\"}"
+}

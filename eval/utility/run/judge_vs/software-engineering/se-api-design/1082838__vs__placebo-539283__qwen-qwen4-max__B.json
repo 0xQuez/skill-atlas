@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B explicitly resolves the key correctness trap\u2014'overdue' is derived from 'open' so the partial unique index on open loans still covers late loans\u2014whereas A stores 'overdue' as a status while indexing only WHERE status='active', silently allowing a second checkout of an overdue copy; B also handles more failure modes (invalid cursors, hold-ready reservation/expiry, copy withdrawal, required If-Match on PATCH) and keeps idempotency requirements consistent between prose and spec. A's OpenAPI is cleaner (B misapplies OAuth scopes to an http bearer scheme), but that is a smaller defect than A's invariant hole and its required-vs-optional Idempotency-Key contradiction.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B explicitly resolves the key correctness trap\u2014'overdue' is derived from 'open' so the partial unique index on open loans still covers late loans\u2014whereas A stores 'overdue' as a status while indexing only WHERE status='active', silently allowing a second checkout of an overdue copy; B also handles more failure modes (invalid cursors, hold-ready reservation/expiry, copy withdrawal, required If-Match on PATCH) and keeps idempotency requirements consistent between prose and spec. A's OpenAPI is cleaner (B misapplies OAuth scopes to an http bearer scheme), but that is a smaller defect than A's invariant hole and its required-vs-optional Idempotency-Key contradiction.\"}"
+}

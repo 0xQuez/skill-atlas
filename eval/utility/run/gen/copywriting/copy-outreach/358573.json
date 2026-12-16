@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "358573",
+ "skill_id": "358573",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "I don't have your brand guidelines in this session, so I've written this in a clear, credible founder voice rather than your documented brand voice. If you share your guidelines, I can rewrite it to match.\n\n---\n\n**Subject:** Why \"budgeting apps are broken\" might make a good episode\n\nHi [Host name],\n\nI'm [Name], founder of [Company]. We build [one-line description] for people who've tried budgeting apps and quit.\n\nI've listened to [Podcast] for a while, and your episode with [recent guest] stuck with me \u2014 especially the point that most finance advice assumes a stable income. That's the gap I've spent four years working on.\n\nI'd love to come on and make the case that budgeting tools fail because they're built for people whose lives are predictable. I can bring real numbers from our users, plus a few things we got wrong.\n\nHappy to send a short outline or a clip of me speaking. Either way, thanks for the show.\n\n[Name]\n[Company] \u00b7 [link]\n\n---\n\nThe email leads with a specific, slightly contrarian hook tied to a real episode, which gives the host a reason to reply beyond general flattery. The founder's credibility is implied through concrete detail (\"four years,\" \"real numbers,\" \"things we got wrong\") rather than credentials, keeping it under 150 words and easy to say yes to.",
+ "prompt_tokens": 1277,
+ "completion_tokens": 289
+}

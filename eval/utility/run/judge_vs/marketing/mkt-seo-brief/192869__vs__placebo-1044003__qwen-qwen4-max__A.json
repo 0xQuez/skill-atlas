@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers concrete, agency-grounded substance A leaves as placeholders: a named competitive set with specific agency weaknesses, a worked pricing-math scenario (15 seats + client/contractor seats, hidden costs), a disclosure and 'when we're the wrong choice' section, and metrics tied to those differentiators (scorecard conversion, trial-to-paid quality, CRM mentions). A is coherent and adds useful link-earning and legal-verification steps, but its outline is largely [Tool 2]/[ecosystem] scaffolding and its traffic targets are left as '+X%', making it less immediately executable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers concrete, agency-grounded substance A leaves as placeholders: a named competitive set with specific agency weaknesses, a worked pricing-math scenario (15 seats + client/contractor seats, hidden costs), a disclosure and 'when we're the wrong choice' section, and metrics tied to those differentiators (scorecard conversion, trial-to-paid quality, CRM mentions). A is coherent and adds useful link-earning and legal-verification steps, but its outline is largely [Tool 2]/[ecosystem] scaffolding and its traffic targets are left as '+X%', making it less immediately executable.\"}"
+}

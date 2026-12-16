@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a coherent, distinctive voice with concrete, verifiable specifics (one repair per month, CSV export, opt-in iCloud, three-habit free tier, one-time purchase) and a final subtitle inside the limit, though it needlessly shows an over-limit draft and misstates counts. B breaks the 30-character subtitle limit (32 chars while claiming 28), contradicts its own core mechanic ('every day you skip, it resets' vs. Streak Freeze), and leans on a fabricated App Store testimonial plus generic category phrasing.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers a coherent, distinctive voice with concrete, verifiable specifics (one repair per month, CSV export, opt-in iCloud, three-habit free tier, one-time purchase) and a final subtitle inside the limit, though it needlessly shows an over-limit draft and misstates counts. B breaks the 30-character subtitle limit (32 chars while claiming 28), contradicts its own core mechanic ('every day you skip, it resets' vs. Streak Freeze), and leans on a fabricated App Store testimonial plus generic category phrasing.\"}"
+}

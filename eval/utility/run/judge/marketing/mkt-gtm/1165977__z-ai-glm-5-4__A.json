@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more realistic and coherent for a two-person team: it launches early (Day 8) to leave time for conversion, assigns explicit roles and a daily rhythm, and shows sharper audience insight (technical skepticism, HN/Reddit tactics, founding-member pricing with MRR targets). A is thorough and well-structured but front-loads three weeks of pre-launch for a tiny team and never assigns owners despite the rubric's requirement.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more realistic and coherent for a two-person team: it launches early (Day 8) to leave time for conversion, assigns explicit roles and a daily rhythm, and shows sharper audience insight (technical skepticism, HN/Reddit tactics, founding-member pricing with MRR targets). A is thorough and well-structured but front-loads three weeks of pre-launch for a tiny team and never assigns owners despite the rubric's requirement.\"}"
+}

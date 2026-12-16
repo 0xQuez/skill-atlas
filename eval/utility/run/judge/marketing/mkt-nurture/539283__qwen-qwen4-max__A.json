@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A ships more usable assets against the same insight \u2014 a copy-paste invite script, a 'who to invite first' decision tree, a numbered 10-minute playbook, a coded exit survey, plus send-time, sender, and offer-stacking rules \u2014 while B leans on a placeholder vignette and unverified product claims. Both lack numeric targets and owners, but A defines the conversion event and suppression logic more operationally; B's guest-link/freelancer objection handling and personalization branching are its genuine edge, not enough to close the gap.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A ships more usable assets against the same insight \u2014 a copy-paste invite script, a 'who to invite first' decision tree, a numbered 10-minute playbook, a coded exit survey, plus send-time, sender, and offer-stacking rules \u2014 while B leans on a placeholder vignette and unverified product claims. Both lack numeric targets and owners, but A defines the conversion event and suppression logic more operationally; B's guest-link/freelancer objection handling and personalization branching are its genuine edge, not enough to close the gap.\"}"
+}

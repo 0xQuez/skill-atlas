@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B actually preserves the public callback API (async delivery, exactly-once, error identity) via a thin adapter around an async core, and backs it with a runnable behavior-parity test harness and staged rollout. A changes the public signature to Promise-only, which violates the 'without changing its public behavior' requirement, and offers only a sketch of tests.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B actually preserves the public callback API (async delivery, exactly-once, error identity) via a thin adapter around an async core, and backs it with a runnable behavior-parity test harness and staged rollout. A changes the public signature to Promise-only, which violates the 'without changing its public behavior' requirement, and offers only a sketch of tests.\"}"
+}

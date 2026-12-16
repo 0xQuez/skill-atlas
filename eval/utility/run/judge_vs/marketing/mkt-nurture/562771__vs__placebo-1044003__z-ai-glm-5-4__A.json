@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more rubric-complete work: per-email goals, exit/trigger logic, objection-specific content, and cohort-level measurement, all tightly tied to the solo-trial insight. B is strong and concrete but slightly thinner on measurable goals and sequencing rationale.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more rubric-complete work: per-email goals, exit/trigger logic, objection-specific content, and cohort-level measurement, all tightly tied to the solo-trial insight. B is strong and concrete but slightly thinner on measurable goals and sequencing rationale.\"}"
+}

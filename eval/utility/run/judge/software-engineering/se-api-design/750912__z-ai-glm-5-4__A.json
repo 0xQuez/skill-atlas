@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A gives deeper root-cause reasoning (TOCTOU explanation, holds interaction on return, idempotency semantics) and a fully self-contained OpenAPI excerpt with reusable components. B is also strong (conditional UPDATE, RFC 9457-style errors, security scheme) but covers fewer edge cases and its renew endpoint omits a request body despite the design implying extension parameters.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A gives deeper root-cause reasoning (TOCTOU explanation, holds interaction on return, idempotency semantics) and a fully self-contained OpenAPI excerpt with reusable components. B is also strong (conditional UPDATE, RFC 9457-style errors, security scheme) but covers fewer edge cases and its renew endpoint omits a request body despite the design implying extension parameters.\"}"
+}

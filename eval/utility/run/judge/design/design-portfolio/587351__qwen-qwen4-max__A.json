@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more deliberate composition \u2014 asymmetric hero with stats, labelled sections, an about portrait, and a dark high-contrast contact block that clearly closes the hierarchy \u2014 while B is a cleaner but more conventional single-column stack. B edges A on mobile (keeps the nav CTA visible) and small-text contrast, but A's stronger structure and semantics outweigh those minor gaps; both share placeholder links and no explicit focus-visible styling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more deliberate composition \u2014 asymmetric hero with stats, labelled sections, an about portrait, and a dark high-contrast contact block that clearly closes the hierarchy \u2014 while B is a cleaner but more conventional single-column stack. B edges A on mobile (keeps the nav CTA visible) and small-text contrast, but A's stronger structure and semantics outweigh those minor gaps; both share placeholder links and no explicit focus-visible styling.\"}"
+}

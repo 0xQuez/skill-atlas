@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's arithmetic is clean (B misrounds May churn as 10.43% vs 10.42%), it states one defensible churn denominator rather than adding an unjustified start+new base, and it flags definitional/tracking artifacts instead of B's overclaim that reconciliation makes the figures 'trustworthy'; B also asserts churn 'is the cause' when the Mar\u2192Apr net swing (-890) is mostly the -600 signup drop, not the +290 churn rise. B's extras (net-growth rates, prioritized investigation table, working chart code) are genuine value but offset by a mislabeled LAG in SQL and the stronger causal misattribution.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's arithmetic is clean (B misrounds May churn as 10.43% vs 10.42%), it states one defensible churn denominator rather than adding an unjustified start+new base, and it flags definitional/tracking artifacts instead of B's overclaim that reconciliation makes the figures 'trustworthy'; B also asserts churn 'is the cause' when the Mar\u2192Apr net swing (-890) is mostly the -600 signup drop, not the +290 churn rise. B's extras (net-growth rates, prioritized investigation table, working chart code) are genuine value but offset by a mislabeled LAG in SQL and the stronger causal misattribution.\"}"
+}

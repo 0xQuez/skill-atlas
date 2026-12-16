@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both have correct sample-size math (~194k/arm), sound duration logic, and thorough pitfalls; B edges out with the checkout-denominator caveat, non-inferiority framing for guardrails, lagging-metric handling, and an effect-size sensitivity table, while A's MDE snippet is slightly muddled.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both have correct sample-size math (~194k/arm), sound duration logic, and thorough pitfalls; B edges out with the checkout-denominator caveat, non-inferiority framing for guardrails, lagging-metric handling, and an effect-size sensitivity table, while A's MDE snippet is slightly muddled.\"}"
+}

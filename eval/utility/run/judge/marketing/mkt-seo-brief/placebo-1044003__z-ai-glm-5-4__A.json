@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers deeper differentiation (worked pricing math, migration section, 'when our product is wrong' trust play) and more measurable, owner-assigned metrics with refresh cadence. B is solid and adds an on-page SEO checklist, but is slightly less specific and actionable overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers deeper differentiation (worked pricing math, migration section, 'when our product is wrong' trust play) and more measurable, owner-assigned metrics with refresh cadence. B is solid and adds an on-page SEO checklist, but is slightly less specific and actionable overall.\"}"
+}

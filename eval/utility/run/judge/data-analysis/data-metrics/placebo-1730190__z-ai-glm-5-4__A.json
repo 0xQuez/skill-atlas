@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B's May figures are correct (net growth \u221210, end active 9,680) and it verifies reconciliation across months, while A misreports May net growth as 0 and end active as 9,690. Both otherwise give sound analysis, investigation plans, and chart choices.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B's May figures are correct (net growth \u221210, end active 9,680) and it verifies reconciliation across months, while A misreports May net growth as 0 and end active as 9,690. Both otherwise give sound analysis, investigation plans, and chart choices.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more actionable, measurable messaging: each pillar includes objection handling, specific metrics to instrument (STP rate, cycle time), owners of proof points, and an open decision with next steps, plus a competitive framing table. B is specific and coherent but invents unverified claims (99%+ accuracy, SOC 2 Type II) without flagging them, and offers fewer actionable next steps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more actionable, measurable messaging: each pillar includes objection handling, specific metrics to instrument (STP rate, cycle time), owners of proof points, and an open decision with next steps, plus a competitive framing table. B is specific and coherent but invents unverified claims (99%+ accuracy, SOC 2 Type II) without flagging them, and offers fewer actionable next steps.\"}"
+}

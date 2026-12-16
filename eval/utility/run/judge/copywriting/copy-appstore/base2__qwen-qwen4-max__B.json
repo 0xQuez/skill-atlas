@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A's subtitle \"Build habits that actually stick\" is 32 characters, breaching the 30-char limit while falsely labeled 29/30; B catches the overflow and ships a compliant 26-char line. B's promotional text is also tighter and more benefit-specific (sick days, travel, \"without losing weeks of progress\") versus A's generic feature list, though B's inline showing of the rejected subtitle slightly muddies an otherwise clean deliverable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A's subtitle \\\"Build habits that actually stick\\\" is 32 characters, breaching the 30-char limit while falsely labeled 29/30; B catches the overflow and ships a compliant 26-char line. B's promotional text is also tighter and more benefit-specific (sick days, travel, \\\"without losing weeks of progress\\\") versus A's generic feature list, though B's inline showing of the rejected subtitle slightly muddies an otherwise clean deliverable.\"}"
+}

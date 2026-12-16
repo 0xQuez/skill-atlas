@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more distinctive, cohesive night-shift aesthetic (shift-clock hero, mono kickers, plain-language recovery log) with explicit :focus-visible styles and reduced-motion handling, while B is polished but leans on a more generic Inter/gradient-card template and lacks custom focus states. B's working email form is a plus, but A's overall craft and accessibility edge it out.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more distinctive, cohesive night-shift aesthetic (shift-clock hero, mono kickers, plain-language recovery log) with explicit :focus-visible styles and reduced-motion handling, while B is polished but leans on a more generic Inter/gradient-card template and lacks custom focus states. B's working email form is a plus, but A's overall craft and accessibility edge it out.\"}"
+}

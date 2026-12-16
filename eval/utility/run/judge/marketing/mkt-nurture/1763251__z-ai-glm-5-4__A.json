@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more actionable operational detail (deep-linked CTAs, suppression rules, send times, personalization tokens) and a concrete 5-minute exercise, making it more executable end-to-end. B is strategically coherent with strong objection handling, but is slightly less specific on timelines/owners and measurable checkpoints.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more actionable operational detail (deep-linked CTAs, suppression rules, send times, personalization tokens) and a concrete 5-minute exercise, making it more executable end-to-end. B is strategically coherent with strong objection handling, but is slightly less specific on timelines/owners and measurable checkpoints.\"}"
+}

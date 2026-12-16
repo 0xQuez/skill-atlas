@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A promotes a false claim to P1 (int + Decimal does not raise TypeError) and misses the real row-type/NULL-amount failure modes, while B correctly distinguishes Decimal/int vs Decimal/float, flags that o['amount'] breaks on default tuple rows, and adds pagination/DB-side AVG; B's rewrite has minor type-hint/dict(row) inconsistencies but no substantive false claims.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A promotes a false claim to P1 (int + Decimal does not raise TypeError) and misses the real row-type/NULL-amount failure modes, while B correctly distinguishes Decimal/int vs Decimal/float, flags that o['amount'] breaks on default tuple rows, and adds pagination/DB-side AVG; B's rewrite has minor type-hint/dict(row) inconsistencies but no substantive false claims.\"}"
+}

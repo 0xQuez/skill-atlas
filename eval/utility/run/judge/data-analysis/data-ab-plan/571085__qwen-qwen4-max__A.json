@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both nail the core math (~194.5k/arm, ~390k total, ~10 days, 14-day run), but A delivers executable SQL/Python, an explicit non-inferiority framing with margins and code, a correct MDE-sensitivity table, and a clean decision table; B's SQL has real bugs (alias used in WHERE, missing session_start in the CTE) and includes a dead, non-functional MDE-solving snippet, and its pre-registered rule (point lift \u22655% AND p<0.05) silently halves the stated 80% power. A is docked for the false claim that a 0.5% relative lift could be significant at n\u2248389k and its own contradictory CI-lower-bound rule, while B earns credit for the sharper clustering/variance, bot-filtering, and heavy-tail caveats.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both nail the core math (~194.5k/arm, ~390k total, ~10 days, 14-day run), but A delivers executable SQL/Python, an explicit non-inferiority framing with margins and code, a correct MDE-sensitivity table, and a clean decision table; B's SQL has real bugs (alias used in WHERE, missing session_start in the CTE) and includes a dead, non-functional MDE-solving snippet, and its pre-registered rule (point lift \u22655% AND p<0.05) silently halves the stated 80% power. A is docked for the false claim that a 0.5% relative lift could be significant at n\u2248389k and its own contradictory CI-lower-bound rule, while B earns credit for the sharper clustering/variance, bot-filtering, and heavy-tail caveats.\"}"
+}

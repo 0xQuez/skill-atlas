@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B earns the reply with a concrete, verifiable-feeling hook (a named episode, $35 on a $4 coffee) and outcome-level proof (40,000 users, ~$12M in fees avoided), in a tighter, more distinctive voice with a clear ask; A is competent but leans on a soft-focus stat and unnamed 'forecasting habit,' and its subject line asserts something about the host's listeners the sender can't know. A's only edge is filled-in names versus B's placeholders, which doesn't offset the weaker specificity and voice.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B earns the reply with a concrete, verifiable-feeling hook (a named episode, $35 on a $4 coffee) and outcome-level proof (40,000 users, ~$12M in fees avoided), in a tighter, more distinctive voice with a clear ask; A is competent but leans on a soft-focus stat and unnamed 'forecasting habit,' and its subject line asserts something about the host's listeners the sender can't know. A's only edge is filled-in names versus B's placeholders, which doesn't offset the weaker specificity and voice.\"}"
+}

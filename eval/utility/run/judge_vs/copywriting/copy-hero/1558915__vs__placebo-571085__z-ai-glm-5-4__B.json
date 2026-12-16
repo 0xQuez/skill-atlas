@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more specific, concrete copy (real income figures, a 'safe-to-spend' number, explicit differentiation from salary-based apps) with genuinely distinct angles per option. A is strong and concise but slightly more generic in its claims and CTAs.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more specific, concrete copy (real income figures, a 'safe-to-spend' number, explicit differentiation from salary-based apps) with genuinely distinct angles per option. A is strong and concise but slightly more generic in its claims and CTAs.\"}"
+}

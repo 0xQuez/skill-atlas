@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample-size math (~194.5k/arm), sound duration, and strong pitfall coverage, but A explicitly handles the session-vs-user randomization/analysis unit consistency and adds MDE scaling guidance, while B computes power on sessions yet analyzes user-level conversion without reconciling the mismatch.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample-size math (~194.5k/arm), sound duration, and strong pitfall coverage, but A explicitly handles the session-vs-user randomization/analysis unit consistency and adds MDE scaling guidance, while B computes power on sessions yet analyzes user-level conversion without reconciling the mismatch.\"}"
+}

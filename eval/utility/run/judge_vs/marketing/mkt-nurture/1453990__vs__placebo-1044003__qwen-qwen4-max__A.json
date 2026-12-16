@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a tighter strategic arc (friction \u2192 payoff \u2192 explicit objection-handling \u2192 honest deadline) with more usable execution detail \u2014 deep-linked share dialog, personalization tokens, suppression/stop rules, and a funnel-level metric set \u2014 and its day-12/'2 days left' math is consistent, whereas B's day-13 send claims two days remaining and its 'no curiosity gaps' rule is contradicted by its own Email 3 subject. B's reply-and-we'll-invite offer and export exit path are genuinely strong, but they don't offset the thinner implementation guidance and timing slip.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a tighter strategic arc (friction \u2192 payoff \u2192 explicit objection-handling \u2192 honest deadline) with more usable execution detail \u2014 deep-linked share dialog, personalization tokens, suppression/stop rules, and a funnel-level metric set \u2014 and its day-12/'2 days left' math is consistent, whereas B's day-13 send claims two days remaining and its 'no curiosity gaps' rule is contradicted by its own Email 3 subject. B's reply-and-we'll-invite offer and export exit path are genuinely strong, but they don't offset the thinner implementation guidance and timing slip.\"}"
+}

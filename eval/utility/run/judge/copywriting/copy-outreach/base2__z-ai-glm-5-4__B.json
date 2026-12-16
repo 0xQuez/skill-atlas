@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A ties its pitch directly to the host's existing content with a sharper, more specific contrarian angle and concrete listener takeaways, while B's hook is strong but slightly more generic. Both are concise and follow the brief, but A's specificity and tailored relevance give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A ties its pitch directly to the host's existing content with a sharper, more specific contrarian angle and concrete listener takeaways, while B's hook is strong but slightly more generic. Both are concise and follow the brief, but A's specificity and tailored relevance give it the edge.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a genuinely distinctive 'patchwork' identity (quilt-grid background, stitched avatar, terracotta danger strip) with equally complete functionality, semantic table markup, role=switch toggles, reduced-motion support, and an inline confirmation flow. A is polished and accessible but reads as a more generic dark dev-tool template.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a genuinely distinctive 'patchwork' identity (quilt-grid background, stitched avatar, terracotta danger strip) with equally complete functionality, semantic table markup, role=switch toggles, reduced-motion support, and an inline confirmation flow. A is polished and accessible but reads as a more generic dark dev-tool template.\"}"
+}

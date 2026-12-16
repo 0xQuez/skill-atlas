@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are clear, on-voice, and hit every brief constraint within word count; B is marginally more specific and benefit-driven, though it invents a capacity spec not in the brief, keeping the scores close.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are clear, on-voice, and hit every brief constraint within word count; B is marginally more specific and benefit-driven, though it invents a capacity spec not in the brief, keeping the scores close.\"}"
+}

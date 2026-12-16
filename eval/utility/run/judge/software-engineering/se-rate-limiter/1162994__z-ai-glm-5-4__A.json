@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, thread-safe, and sleep-free with injected clocks, but A's tests are slightly stronger (concurrent refill test with advancing clock, throughput invariant) and its API is more polished (burst defaults to rate, __slots__). B's 'concurrent_refill' test never actually advances the clock, making it redundant with the prior test.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, thread-safe, and sleep-free with injected clocks, but A's tests are slightly stronger (concurrent refill test with advancing clock, throughput invariant) and its API is more polished (burst defaults to rate, __slots__). B's 'concurrent_refill' test never actually advances the clock, making it redundant with the prior test.\"}"
+}

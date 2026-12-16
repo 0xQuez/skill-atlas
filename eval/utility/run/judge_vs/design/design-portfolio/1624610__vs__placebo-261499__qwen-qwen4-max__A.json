@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver the same warm editorial aesthetic with all required sections, but A ships stronger accessibility and interaction craft \u2014 skip link, explicit :focus-visible ring, aria-live copy-email feedback with fallback, decorative SVGs correctly hidden, and reduced-motion handling for scroll behavior \u2014 plus a token-based fluid type scale that's cleaner to maintain. B's composition is slightly richer (asymmetric hero, dark about with portrait), yet it omits focus styling and a skip link, runs an unpausable infinite marquee and pulse, uses !important overrides, and its small accent text sits below 4.5:1; A's muted grays also fall short, but its overall rigor outweighs that.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver the same warm editorial aesthetic with all required sections, but A ships stronger accessibility and interaction craft \u2014 skip link, explicit :focus-visible ring, aria-live copy-email feedback with fallback, decorative SVGs correctly hidden, and reduced-motion handling for scroll behavior \u2014 plus a token-based fluid type scale that's cleaner to maintain. B's composition is slightly richer (asymmetric hero, dark about with portrait), yet it omits focus styling and a skip link, runs an unpausable infinite marquee and pulse, uses !important overrides, and its small accent text sits below 4.5:1; A's muted grays also fall short, but its overall rigor outweighs that.\"}"
+}

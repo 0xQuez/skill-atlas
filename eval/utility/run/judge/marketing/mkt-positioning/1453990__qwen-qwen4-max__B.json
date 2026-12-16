@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers grounded buyer objections, a defined measurable target (80% zero-touch invoices, explicitly operationalized), sequencing guidance for the pillars, and flags unvalidated claims rather than asserting them \u2014 while A presents fabricated proof points (99%+ accuracy, SOC 2 Type II, sub-two-week go-live) as established facts for an early startup. B's 'heavyweight implementation' jab at Bill.com is factually weak and undercuts its own honesty note, but A's unearned claims are the larger credibility and realism failure.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers grounded buyer objections, a defined measurable target (80% zero-touch invoices, explicitly operationalized), sequencing guidance for the pillars, and flags unvalidated claims rather than asserting them \u2014 while A presents fabricated proof points (99%+ accuracy, SOC 2 Type II, sub-two-week go-live) as established facts for an early startup. B's 'heavyweight implementation' jab at Bill.com is factually weak and undercuts its own honesty note, but A's unearned claims are the larger credibility and realism failure.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both queries are correct with sound deduplication and edge-case handling, but B distinguishes immature cohorts (NULL) from true 0% retention and addresses partial-week undercounting, whereas A emits misleading 0% for future weeks and leaves the fix as a note. B also adds decision-relevant interpretation of the output.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both queries are correct with sound deduplication and edge-case handling, but B distinguishes immature cohorts (NULL) from true 0% retention and addresses partial-week undercounting, whereas A emits misleading 0% for future weeks and leaves the fix as a note. B also adds decision-relevant interpretation of the output.\"}"
+}

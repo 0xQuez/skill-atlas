@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's diagnosis rests on defensible benchmarks and correct arithmetic (7.4% signup and 6.4% day-one paid are healthy for cold PH traffic), correctly flags the tiny-sample caveat and the missing D7/D30 retention data that actually decides a habit app's fate, and sequences a realistic six-week plan; B builds its entire strategy on invented benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-1 freemium paid) and a false claim that landing-page signup rate drove the #11 rank, then contradicts itself by calling it a 'traffic problem' while prescribing four weeks of conversion fixes plus a 2,000-visitor A/B test the post-spike traffic can't supply. B's habit-loop specifics (day-3 paywall, streak-keyed emails, outcome tagline) are genuinely sharper than A's generic PH playbook, and A loses points for leaked mode/handoff boilerplate, but grounded diagnosis outweighs richer tactics built on a wrong premise.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's diagnosis rests on defensible benchmarks and correct arithmetic (7.4% signup and 6.4% day-one paid are healthy for cold PH traffic), correctly flags the tiny-sample caveat and the missing D7/D30 retention data that actually decides a habit app's fate, and sequences a realistic six-week plan; B builds its entire strategy on invented benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-1 freemium paid) and a false claim that landing-page signup rate drove the #11 rank, then contradicts itself by calling it a 'traffic problem' while prescribing four weeks of conversion fixes plus a 2,000-visitor A/B test the post-spike traffic can't supply. B's habit-loop specifics (day-3 paywall, streak-keyed emails, outcome tagline) are genuinely sharper than A's generic PH playbook, and A loses points for leaked mode/handoff boilerplate, but grounded diagnosis outweighs richer tactics built on a wrong premise.\"}"
+}

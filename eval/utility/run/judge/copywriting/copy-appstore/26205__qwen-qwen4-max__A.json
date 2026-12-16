@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "Both breach one hard limit despite claiming verified counts (A's promotional text runs ~177 chars; B's subtitle is 32), so constraint compliance is a wash \u2014 but A delivers a genuinely distinct, opinionated voice with concrete claims (three-second loop, one reminder per habit, offline, one-time unlock) aimed at a real benefit for users who've already abandoned habit apps, while B leans on generic filler like 'stay motivated,' 'beautiful widgets,' and 'Day one is the best day.' A's minor flaw is the contradiction between 'unlimited habits' as a listed feature and the paid unlock.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"Both breach one hard limit despite claiming verified counts (A's promotional text runs ~177 chars; B's subtitle is 32), so constraint compliance is a wash \u2014 but A delivers a genuinely distinct, opinionated voice with concrete claims (three-second loop, one reminder per habit, offline, one-time unlock) aimed at a real benefit for users who've already abandoned habit apps, while B leans on generic filler like 'stay motivated,' 'beautiful widgets,' and 'Day one is the best day.' A's minor flaw is the contradiction between 'unlimited habits' as a listed feature and the paid unlock.\"}"
+}

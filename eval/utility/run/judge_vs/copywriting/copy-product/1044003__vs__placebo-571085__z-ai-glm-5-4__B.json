@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B pairs every claim with a concrete mechanism (60-degree cone, drain hole, heat retention) and maintains a sharper, more consistent voice, while A leans on generic phrases like 'brings a little craft to your daily ritual'. Both meet the brief's constraints and word count.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B pairs every claim with a concrete mechanism (60-degree cone, drain hole, heat retention) and maintains a sharper, more consistent voice, while A leans on generic phrases like 'brings a little craft to your daily ritual'. Both meet the brief's constraints and word count.\"}"
+}

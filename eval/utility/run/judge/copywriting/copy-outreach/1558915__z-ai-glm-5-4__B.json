@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "A delivers a complete, specific email with a distinct contrarian angle and concrete claims, while B is a fill-in-the-blank template with placeholders rather than actual copy. B fails the task of writing the email itself.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"A delivers a complete, specific email with a distinct contrarian angle and concrete claims, while B is a fill-in-the-blank template with placeholders rather than actual copy. B fails the task of writing the email itself.\"}"
+}

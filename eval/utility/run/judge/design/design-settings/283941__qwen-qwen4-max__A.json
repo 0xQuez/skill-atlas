@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more complete, working page: sticky section nav with scroll-spy, real key creation, revoked-state persistence, a required/disabled security toggle, reduced-motion support, and a modal hidden via visibility (so it stays out of the tab order), whereas B's overlay is only opacity/pointer-events hidden (still tabbable and exposed to AT), its 'Generate new key' merely fires a toast, and it relies on inline onclick handlers with no reduced-motion handling. Both share a fairly generic GitHub-dark aesthetic, but A's layout, spacing rhythm, and responsive breakpoints are more deliberate; B's only clear edge is dark-on-red button contrast.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more complete, working page: sticky section nav with scroll-spy, real key creation, revoked-state persistence, a required/disabled security toggle, reduced-motion support, and a modal hidden via visibility (so it stays out of the tab order), whereas B's overlay is only opacity/pointer-events hidden (still tabbable and exposed to AT), its 'Generate new key' merely fires a toast, and it relies on inline onclick handlers with no reduced-motion handling. Both share a fairly generic GitHub-dark aesthetic, but A's layout, spacing rhythm, and responsive breakpoints are more deliberate; B's only clear edge is dark-on-red button contrast.\"}"
+}

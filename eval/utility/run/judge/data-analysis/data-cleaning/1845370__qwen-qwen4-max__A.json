@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 5,
+ "b_score": 4,
+ "reason": "Both suites are broken by the same flaw \u2014 assertions use pre-dedupe positional indices after the function resets the index (A fails ~4/8 tests, B ~7/13, including B asserting the invalid '+02079460958' as correct E.164). A edges ahead on methodology: it refuses to fabricate country codes, preserves a raw phone audit column, validates length, tests immutability, and explicitly flags the NaN-vs-0 and thousands-separator/locale pitfalls, whereas B claims to distinguish 'known missing' from garbage but implements plain coercion (though B does correctly avoid collapsing null-email rows).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 5, \"b_score\": 4, \"reason\": \"Both suites are broken by the same flaw \\u2014 assertions use pre-dedupe positional indices after the function resets the index (A fails ~4/8 tests, B ~7/13, including B asserting the invalid '+02079460958' as correct E.164). A edges ahead on methodology: it refuses to fabricate country codes, preserves a raw phone audit column, validates length, tests immutability, and explicitly flags the NaN-vs-0 and thousands-separator/locale pitfalls, whereas B claims to distinguish 'known missing' from garbage but implements plain coercion (though B does correctly avoid collapsing null-email rows).\"}"
+}

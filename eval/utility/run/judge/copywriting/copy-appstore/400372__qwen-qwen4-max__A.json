@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both ship the same 32-character subtitle (over the 30 limit), but B's copy earns more of its claims \u2014 Streak Shields explained as 'one slip doesn't erase your progress,' home-screen widgets, iCloud sync, and 'no accounts, no ads, no subscriptions' handle real objections, while A leans on filler like 'Insights that matter' and 'motivation you can see.' A has the sharper opening line and tighter promo, yet B sustains a coherent no-guilt voice throughout; B's self-reported character counts are wrong and the tacked-on rationale is unrequested, which keeps its margin narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both ship the same 32-character subtitle (over the 30 limit), but B's copy earns more of its claims \u2014 Streak Shields explained as 'one slip doesn't erase your progress,' home-screen widgets, iCloud sync, and 'no accounts, no ads, no subscriptions' handle real objections, while A leans on filler like 'Insights that matter' and 'motivation you can see.' A has the sharper opening line and tighter promo, yet B sustains a coherent no-guilt voice throughout; B's self-reported character counts are wrong and the tacked-on rationale is unrequested, which keeps its margin narrow.\"}"
+}

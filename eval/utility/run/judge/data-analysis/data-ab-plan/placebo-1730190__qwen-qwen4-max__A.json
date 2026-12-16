@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the correct ~194.5k/arm sample size, but A is more decision-relevant: it explicitly flags that only checkout-reached sessions are eligible (stating the 60% assumption and extending duration to 3 weeks), gates on revenue/AOV via pre-registered non-inferiority bounds rather than demoting them to 'directional', and adds SRM voiding, lagged-refund re-confirmation, and a rollout plan. B is stronger on session/user clustering variance and dedupes conversions in SQL, but its 14-day plan silently assumes all 40k sessions are eligible, its decision rule double-hurdles (lift \u22655% AND p<0.05, cutting real power well below 80%), and it ships a broken, unused MDE-solving code block.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the correct ~194.5k/arm sample size, but A is more decision-relevant: it explicitly flags that only checkout-reached sessions are eligible (stating the 60% assumption and extending duration to 3 weeks), gates on revenue/AOV via pre-registered non-inferiority bounds rather than demoting them to 'directional', and adds SRM voiding, lagged-refund re-confirmation, and a rollout plan. B is stronger on session/user clustering variance and dedupes conversions in SQL, but its 14-day plan silently assumes all 40k sessions are eligible, its decision rule double-hurdles (lift \u22655% AND p<0.05, cutting real power well below 80%), and it ships a broken, unused MDE-solving code block.\"}"
+}

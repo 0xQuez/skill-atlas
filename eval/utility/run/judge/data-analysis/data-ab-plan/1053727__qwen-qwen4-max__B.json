@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the same correct sample size (~194.5k/arm, ~9.7 days \u2192 14 days) with sound assumptions, but B's SRM check is statistically broken (chi2_contingency on a 1\u00d72 table always yields \u03c7\u00b2=0, p\u22481, so the very first gate silently never fires), its printed Cohen's h/output is internally inconsistent, and it pre-registers a post-treatment exclusion (<1s on page) plus session re-randomization without addressing cross-session carryover. A's SRM, MDE scaling, and clustering/variance and heavy-tail caveats are correct and deeper, though its SQL has real bugs (alias in WHERE, missing session_start) and it leaves a nonsense 'illustrative' code block.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the same correct sample size (~194.5k/arm, ~9.7 days \u2192 14 days) with sound assumptions, but B's SRM check is statistically broken (chi2_contingency on a 1\u00d72 table always yields \u03c7\u00b2=0, p\u22481, so the very first gate silently never fires), its printed Cohen's h/output is internally inconsistent, and it pre-registers a post-treatment exclusion (<1s on page) plus session re-randomization without addressing cross-session carryover. A's SRM, MDE scaling, and clustering/variance and heavy-tail caveats are correct and deeper, though its SQL has real bugs (alias in WHERE, missing session_start) and it leaves a nonsense 'illustrative' code block.\"}"
+}

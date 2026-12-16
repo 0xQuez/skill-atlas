@@ -1,0 +1,2157 @@
+{
+ "1044003": {
+  "category": "copywriting",
+  "name": "brand-voice",
+  "file_sha": "8e189660e09bd8754a85c87818fc0d087b1d8ff9",
+  "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/brand-voice/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.75,
+  "ci_low": 0.388,
+  "ci_high": 0.945,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-571085",
+   "tasks": 5,
+   "win_rate": 0.825,
+   "ci_low": 0.463,
+   "ci_high": 0.972,
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 0.75,
+    "copy-outreach": 0.75,
+    "copy-plain": 0.625,
+    "copy-product": 1.0
+   }
+  },
+  "per_task": {
+   "copy-appstore": 0.75,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.75,
+   "copy-plain": 0.25,
+   "copy-product": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/1044003.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/1044003.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/1044003.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/1044003.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/1044003.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1089442": {
+  "category": "copywriting",
+  "name": "brand-voice-consistency",
+  "file_sha": "9450d6293800b3e0c97f76d743b2d3598eada08d",
+  "github_url": "https://github.com/luongnv89/claude-howto/blob/HEAD/zh/03-skills/brand-voice/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.25,
+  "ci_low": 0.055,
+  "ci_high": 0.612,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "copy-appstore": 0.0,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.0,
+   "copy-plain": 0.25,
+   "copy-product": 0.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.3,
+   "z-ai/glm-5.4": 0.2
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/1089442.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/1089442.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/1089442.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/1089442.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/1089442.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "12425": {
+  "category": "copywriting",
+  "name": "copywriting-converter",
+  "file_sha": "01a1c34870e24f6cca272caa2579456808fbcadf",
+  "github_url": "https://github.com/codejunkie99/prompt-skills/blob/HEAD/writing/copywriting-converter/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.55,
+  "ci_low": 0.224,
+  "ci_high": 0.843,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "copy-appstore": 0.75,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.75,
+   "copy-plain": 0.0,
+   "copy-product": 0.25
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.5,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/12425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/12425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/12425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/12425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/12425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1558915": {
+  "category": "copywriting",
+  "name": "copywriting-psychologist",
+  "file_sha": "d47380accd7caa139a3845e818af6b0b4a144e32",
+  "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/copywriting-psychologist/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.7,
+  "ci_low": 0.343,
+  "ci_high": 0.924,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-571085",
+   "tasks": 5,
+   "win_rate": 0.65,
+   "ci_low": 0.3,
+   "ci_high": 0.899,
+   "per_task": {
+    "copy-appstore": 0.75,
+    "copy-hero": 0.5,
+    "copy-outreach": 0.0,
+    "copy-plain": 1.0,
+    "copy-product": 1.0
+   }
+  },
+  "per_task": {
+   "copy-appstore": 0.75,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.0,
+   "copy-plain": 0.75,
+   "copy-product": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/1558915.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/1558915.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/1558915.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/1558915.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/1558915.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "26205": {
+  "category": "copywriting",
+  "name": "lean-high-performance-copywriter",
+  "file_sha": "037e5defdf97e02f01b5130594086679c6692445",
+  "github_url": "https://github.com/LisandroCacciatore/lisandro-sport-performance/blob/HEAD/_agent/skills/lean-high-performance-copywriter/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "copy-appstore": 1.0,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.0,
+   "copy-plain": 0.25,
+   "copy-product": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/26205.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/26205.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/26205.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/26205.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/26205.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "358573": {
+  "category": "copywriting",
+  "name": "brand-voice-enforcement",
+  "file_sha": "307d9ea58faff5a2adb59ad4eb051cc21e753cc9",
+  "github_url": "https://github.com/anthropics/knowledge-work-plugins/blob/HEAD/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "copy-appstore": 0.25,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.0,
+   "copy-plain": 0.75,
+   "copy-product": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/358573.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/358573.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/358573.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/358573.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/358573.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "400372": {
+  "category": "copywriting",
+  "name": "copywriting",
+  "file_sha": "36356d53fbbbac9dd53dabe32a117d2e1e4c1e68",
+  "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/copywriting/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.45,
+  "ci_low": 0.157,
+  "ci_high": 0.776,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "copy-appstore": 0.5,
+   "copy-hero": 1.0,
+   "copy-outreach": 0.0,
+   "copy-plain": 0.25,
+   "copy-product": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.3
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/400372.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/400372.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/400372.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/400372.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/400372.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "636767": {
+  "category": "copywriting",
+  "name": "sovereign-brand-voice-writer",
+  "file_sha": "568e572991a3d7202daef5e10ef7091fc4882efa",
+  "github_url": "https://github.com/dvcrn/openclaw-skills-marketplace/blob/HEAD/plugins/ryudi84--sovereign-brand-voice-writer/skills/sovereign-brand-voice-writer/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.75,
+  "ci_low": 0.388,
+  "ci_high": 0.945,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-571085",
+   "tasks": 5,
+   "win_rate": 0.8,
+   "ci_low": 0.437,
+   "ci_high": 0.964,
+   "per_task": {
+    "copy-appstore": 1.0,
+    "copy-hero": 0.75,
+    "copy-outreach": 0.75,
+    "copy-plain": 0.75,
+    "copy-product": 0.75
+   }
+  },
+  "per_task": {
+   "copy-appstore": 1.0,
+   "copy-hero": 1.0,
+   "copy-outreach": 1.0,
+   "copy-plain": 0.25,
+   "copy-product": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.8,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "copy-appstore": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/636767.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-appstore/base.json"
+   },
+   "copy-hero": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/636767.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-hero/base.json"
+   },
+   "copy-outreach": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/636767.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-outreach/base.json"
+   },
+   "copy-plain": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/636767.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-plain/base.json"
+   },
+   "copy-product": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/636767.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/copywriting/copy-product/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1053727": {
+  "category": "data-analysis",
+  "name": "fabric-analytics",
+  "file_sha": "8f696394f6a19811e5e3413b03ac83890ee04b60",
+  "github_url": "https://github.com/jnPiyush/AgentX/blob/HEAD/.github/skills/data/fabric-analytics/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.65,
+  "ci_low": 0.3,
+  "ci_high": 0.899,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "data-ab-plan": 0.75,
+   "data-cleaning": 0.75,
+   "data-cohort-sql": 0.0,
+   "data-metrics": 1.0,
+   "data-simpson": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/1053727.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/1053727.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/1053727.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/1053727.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/1053727.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1398784": {
+  "category": "data-analysis",
+  "name": "data-an-statistical-tester",
+  "file_sha": "be8fb7b33bbc932cd2bfa933273088206493fc38",
+  "github_url": "https://github.com/JaviSandman/atlas-lite/blob/HEAD/.github/skills/data-an-statistical-tester/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "data-ab-plan": 0.75,
+   "data-cleaning": 0.25,
+   "data-cohort-sql": 1.0,
+   "data-metrics": 0.0,
+   "data-simpson": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/1398784.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/1398784.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/1398784.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/1398784.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/1398784.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1624189": {
+  "category": "data-analysis",
+  "name": "pm-data-analysis",
+  "file_sha": "dd5a54c98b9a69a6b5e20aba05656c5ab2577599",
+  "github_url": "https://github.com/akhil08agrawal/product-management-skills/blob/HEAD/.claude/skills/pm-data-analysis/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.625,
+  "ci_low": 0.28,
+  "ci_high": 0.886,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "data-ab-plan": 0.375,
+   "data-cleaning": 1.0,
+   "data-cohort-sql": 0.75,
+   "data-metrics": 0.125,
+   "data-simpson": 0.875
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.5,
+   "z-ai/glm-5.4": 0.75
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/1624189.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/1624189.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/1624189.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/1624189.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/1624189.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1845370": {
+  "category": "data-analysis",
+  "name": "analytics",
+  "file_sha": "fb8cc57faf6e621ce02af87c544708a5794e1d9d",
+  "github_url": "https://github.com/getsentry/sentry/blob/HEAD/.agents/skills/analytics/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.7,
+  "ci_low": 0.343,
+  "ci_high": 0.924,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1730190",
+   "tasks": 5,
+   "win_rate": 0.5,
+   "ci_low": 0.189,
+   "ci_high": 0.811,
+   "per_task": {
+    "data-ab-plan": 0.5,
+    "data-cleaning": 0.5,
+    "data-cohort-sql": 0.5,
+    "data-metrics": 1.0,
+    "data-simpson": 0.0
+   }
+  },
+  "per_task": {
+   "data-ab-plan": 1.0,
+   "data-cleaning": 0.875,
+   "data-cohort-sql": 0.125,
+   "data-metrics": 1.0,
+   "data-simpson": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/1845370.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/1845370.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/1845370.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/1845370.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/1845370.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "571085": {
+  "category": "data-analysis",
+  "name": "analytics-events",
+  "file_sha": "4d8da9cf29007ec60922c51de9a5616340b1d5d4",
+  "github_url": "https://github.com/metabase/metabase/blob/HEAD/.claude/skills/analytics-events/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.725,
+  "ci_low": 0.365,
+  "ci_high": 0.935,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1730190",
+   "tasks": 5,
+   "win_rate": 0.475,
+   "ci_low": 0.173,
+   "ci_high": 0.794,
+   "per_task": {
+    "data-ab-plan": 0.375,
+    "data-cleaning": 0.5,
+    "data-cohort-sql": 0.75,
+    "data-metrics": 0.75,
+    "data-simpson": 0.0
+   }
+  },
+  "per_task": {
+   "data-ab-plan": 0.875,
+   "data-cleaning": 0.75,
+   "data-cohort-sql": 1.0,
+   "data-metrics": 0.375,
+   "data-simpson": 0.625
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.55
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/571085.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/571085.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/571085.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/571085.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/571085.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "625306": {
+  "category": "data-analysis",
+  "name": "analytics-product",
+  "file_sha": "54fe553d8bc5682ed64b61bdd0e879fd40145f99",
+  "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/analytics-product/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.85,
+  "ci_low": 0.49,
+  "ci_high": 0.979,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1730190",
+   "tasks": 5,
+   "win_rate": 0.8,
+   "ci_low": 0.437,
+   "ci_high": 0.964,
+   "per_task": {
+    "data-ab-plan": 0.75,
+    "data-cleaning": 1.0,
+    "data-cohort-sql": 1.0,
+    "data-metrics": 1.0,
+    "data-simpson": 0.25
+   }
+  },
+  "per_task": {
+   "data-ab-plan": 1.0,
+   "data-cleaning": 0.75,
+   "data-cohort-sql": 1.0,
+   "data-metrics": 0.75,
+   "data-simpson": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.8
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/625306.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/625306.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/625306.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/625306.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/625306.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "751375": {
+  "category": "data-analysis",
+  "name": "apify-content-analytics",
+  "file_sha": "66297b45998e4b1434c3a09a52ba9ea67cbcae3f",
+  "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills-claude/skills/apify-content-analytics/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.45,
+  "ci_low": 0.157,
+  "ci_high": 0.776,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "data-ab-plan": 0.0,
+   "data-cleaning": 0.5,
+   "data-cohort-sql": 0.5,
+   "data-metrics": 0.625,
+   "data-simpson": 0.625
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.3
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/751375.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/751375.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/751375.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/751375.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/751375.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "81321": {
+  "category": "data-analysis",
+  "name": "analytics-tracking",
+  "file_sha": "0ae8c13e41e2c417ecf12e0a505da69234d12efd",
+  "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/analytics-tracking/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "data-ab-plan": 1.0,
+   "data-cleaning": 1.0,
+   "data-cohort-sql": 1.0,
+   "data-metrics": 0.0,
+   "data-simpson": 0.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "data-ab-plan": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/81321.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-ab-plan/base.json"
+   },
+   "data-cleaning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/81321.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cleaning/base.json"
+   },
+   "data-cohort-sql": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/81321.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-cohort-sql/base.json"
+   },
+   "data-metrics": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/81321.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-metrics/base.json"
+   },
+   "data-simpson": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/81321.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/data-analysis/data-simpson/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1624610": {
+  "category": "design",
+  "name": "dsn-design-system",
+  "file_sha": "dd6900acc6228c8d5748e99409330ee289636439",
+  "github_url": "https://github.com/Matrixx0070/sudo-skills/blob/HEAD/docs/skills/dsn-design-system/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.95,
+  "ci_low": 0.616,
+  "ci_high": 0.997,
+  "status": "proven",
+  "status_vs_base": "proven",
+  "vs_placebo": {
+   "opponent": "placebo-261499",
+   "tasks": 5,
+   "win_rate": 0.65,
+   "ci_low": 0.3,
+   "ci_high": 0.899,
+   "per_task": {
+    "design-empty-state": 0.25,
+    "design-landing": 1.0,
+    "design-portfolio": 1.0,
+    "design-pricing": 1.0,
+    "design-settings": 0.0
+   }
+  },
+  "per_task": {
+   "design-empty-state": 1.0,
+   "design-landing": 0.75,
+   "design-portfolio": 1.0,
+   "design-pricing": 1.0,
+   "design-settings": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 1.0,
+   "z-ai/glm-5.4": 0.9
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/1624610.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/1624610.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/1624610.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/1624610.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/1624610.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/1624610.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/1624610.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/1624610.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/1624610.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/1624610.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1634886": {
+  "category": "design",
+  "name": "frontend-design",
+  "file_sha": "decdff43d05908b4c1fc2cfd2d80fc5743440934",
+  "github_url": "https://github.com/anthropics/claude-code/blob/HEAD/plugins/frontend-design/skills/frontend-design/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.9,
+  "ci_low": 0.549,
+  "ci_high": 0.99,
+  "status": "proven",
+  "status_vs_base": "proven",
+  "vs_placebo": {
+   "opponent": "placebo-261499",
+   "tasks": 5,
+   "win_rate": 0.925,
+   "ci_low": 0.581,
+   "ci_high": 0.994,
+   "per_task": {
+    "design-empty-state": 0.875,
+    "design-landing": 1.0,
+    "design-portfolio": 1.0,
+    "design-pricing": 1.0,
+    "design-settings": 0.75
+   }
+  },
+  "per_task": {
+   "design-empty-state": 0.75,
+   "design-landing": 0.75,
+   "design-portfolio": 1.0,
+   "design-pricing": 1.0,
+   "design-settings": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 1.0,
+   "z-ai/glm-5.4": 0.8
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/1634886.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/1634886.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/1634886.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/1634886.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/1634886.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/1634886.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/1634886.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/1634886.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/1634886.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/1634886.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1730190": {
+  "category": "design",
+  "name": "design-system",
+  "file_sha": "ebce566d9129cbce124f6b49fdcd53d0ce887f0c",
+  "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/skills/design-system/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.825,
+  "ci_low": 0.463,
+  "ci_high": 0.972,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "design-empty-state": 0.625,
+   "design-landing": 0.75,
+   "design-portfolio": 0.75,
+   "design-pricing": 1.0,
+   "design-settings": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.75
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/1730190.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/1730190.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/1730190.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/1730190.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/1730190.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/1730190.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/1730190.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/1730190.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/1730190.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/1730190.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1752116": {
+  "category": "design",
+  "name": "n8n:design-system",
+  "file_sha": "eecdfa4ae2b68df3324062ae603fa5563aa395cb",
+  "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/.agents/skills/design-system/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.625,
+  "ci_low": 0.28,
+  "ci_high": 0.886,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "design-empty-state": 0.75,
+   "design-landing": 0.75,
+   "design-portfolio": 0.25,
+   "design-pricing": 0.375,
+   "design-settings": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.65
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/1752116.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/1752116.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/1752116.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/1752116.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/1752116.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/1752116.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/1752116.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/1752116.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/1752116.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/1752116.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1859425": {
+  "category": "design",
+  "name": "landing-page-startup",
+  "file_sha": "fd75316ad5d712a48cddf84bb1b36dfe6d850b8c",
+  "github_url": "https://github.com/manfromtunis/melek-skills/blob/HEAD/landing-page-startup/skill.md",
+  "tasks": 5,
+  "win_rate": 0.45,
+  "ci_low": 0.157,
+  "ci_high": 0.776,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "design-empty-state": 0.75,
+   "design-landing": 0.0,
+   "design-portfolio": 0.5,
+   "design-pricing": 1.0,
+   "design-settings": 0.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.4,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/1859425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/1859425.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/1859425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/1859425.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/1859425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/1859425.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/1859425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/1859425.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/1859425.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/1859425.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "283941": {
+  "category": "design",
+  "name": "web-design-guidelines",
+  "file_sha": "266527cc89e2d9b1043c284917e024576a91f54a",
+  "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/web-design-guidelines/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.9,
+  "ci_low": 0.549,
+  "ci_high": 0.99,
+  "status": "proven",
+  "status_vs_base": "proven",
+  "vs_placebo": {
+   "opponent": "placebo-261499",
+   "tasks": 5,
+   "win_rate": 0.65,
+   "ci_low": 0.3,
+   "ci_high": 0.899,
+   "per_task": {
+    "design-empty-state": 0.5,
+    "design-landing": 1.0,
+    "design-portfolio": 1.0,
+    "design-pricing": 0.5,
+    "design-settings": 0.25
+   }
+  },
+  "per_task": {
+   "design-empty-state": 0.75,
+   "design-landing": 0.75,
+   "design-portfolio": 1.0,
+   "design-pricing": 1.0,
+   "design-settings": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 1.0,
+   "z-ai/glm-5.4": 0.8
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/283941.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/283941.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/283941.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/283941.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/283941.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/283941.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/283941.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/283941.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/283941.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/283941.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "579142": {
+  "category": "design",
+  "name": "figma-create-design-system-rules",
+  "file_sha": "4ea138c40f4acab1749161c6d4ff26832f35355d",
+  "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/figma-create-design-system-rules/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "design-empty-state": 0.25,
+   "design-landing": 0.0,
+   "design-portfolio": 0.875,
+   "design-pricing": 1.0,
+   "design-settings": 0.875
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.6
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/579142.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/579142.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/579142.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/579142.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/579142.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/579142.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/579142.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/579142.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/579142.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/579142.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "587351": {
+  "category": "design",
+  "name": "bi-design-system",
+  "file_sha": "4fc075133df282a89d7f3c24a8df01b78736c185",
+  "github_url": "https://github.com/Devinga-com-br/bi-saas/blob/HEAD/skills/bi-design-system/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.45,
+  "ci_low": 0.157,
+  "ci_high": 0.776,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "design-empty-state": 0.0,
+   "design-landing": 0.125,
+   "design-portfolio": 1.0,
+   "design-pricing": 0.375,
+   "design-settings": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.4,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "design-empty-state": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/587351.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-empty-state/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/587351.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-empty-state/base.jpg"
+   },
+   "design-landing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/587351.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-landing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/587351.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-landing/base.jpg"
+   },
+   "design-portfolio": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/587351.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-portfolio/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/587351.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-portfolio/base.jpg"
+   },
+   "design-pricing": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/587351.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-pricing/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/587351.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-pricing/base.jpg"
+   },
+   "design-settings": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/587351.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/design/design-settings/base.json",
+    "with_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/587351.jpg",
+    "without_skill_screenshot": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/shots/design-settings/base.jpg"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1165977": {
+  "category": "marketing",
+  "name": "crafting-positioning",
+  "file_sha": "9ebc8728f40e6b1e87709e2573b7770bfdafa073",
+  "github_url": "https://github.com/GTM-Strategist/gtm-strategist-skills/blob/HEAD/.claude/skills/crafting-positioning/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.4,
+  "ci_low": 0.128,
+  "ci_high": 0.739,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "mkt-gtm": 0.0,
+   "mkt-nurture": 0.75,
+   "mkt-positioning": 0.75,
+   "mkt-postmortem": 0.5,
+   "mkt-seo-brief": 0.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.3,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/1165977.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/1165977.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/1165977.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/1165977.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/1165977.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1204203": {
+  "category": "marketing",
+  "name": "doppler-marketing-automation-automation",
+  "file_sha": "a3f2ca207678c9fb975a95bbd788a261f0849cf4",
+  "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/HEAD/composio-skills/doppler-marketing-automation-automation/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.425,
+  "ci_low": 0.142,
+  "ci_high": 0.758,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "mkt-gtm": 0.5,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 0.25,
+   "mkt-postmortem": 0.0,
+   "mkt-seo-brief": 0.375
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.2,
+   "z-ai/glm-5.4": 0.65
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/1204203.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/1204203.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/1204203.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/1204203.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/1204203.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1453990": {
+  "category": "marketing",
+  "name": "gtm-present",
+  "file_sha": "c619cd0f35cf3b15be7b2b8a622baa787dcbc3d2",
+  "github_url": "https://github.com/thedaviddias/Front-End-Checklist/blob/HEAD/skills/gtm-present/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.825,
+  "ci_low": 0.463,
+  "ci_high": 0.972,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1044003",
+   "tasks": 5,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 1.0,
+    "mkt-seo-brief": 0.0
+   }
+  },
+  "per_task": {
+   "mkt-gtm": 0.625,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 1.0,
+   "mkt-postmortem": 1.0,
+   "mkt-seo-brief": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.95
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/1453990.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/1453990.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/1453990.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/1453990.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/1453990.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1763251": {
+  "category": "marketing",
+  "name": "screenshots-marketing",
+  "file_sha": "f050a82e9942f968972dd1fbdb99c413ac6e661c",
+  "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/screenshots-marketing/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.6,
+  "ci_low": 0.261,
+  "ci_high": 0.872,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "mkt-gtm": 0.25,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 1.0,
+   "mkt-postmortem": 0.25,
+   "mkt-seo-brief": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.5,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/1763251.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/1763251.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/1763251.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/1763251.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/1763251.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "192869": {
+  "category": "marketing",
+  "name": "marketing-plan",
+  "file_sha": "1a0314f579719418bac373c676c6bfe650a4ad82",
+  "github_url": "https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/skills/marketing-plan/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.7,
+  "ci_low": 0.343,
+  "ci_high": 0.924,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1044003",
+   "tasks": 5,
+   "win_rate": 0.5,
+   "ci_low": 0.189,
+   "ci_high": 0.811,
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 0.5,
+    "mkt-postmortem": 1.0,
+    "mkt-seo-brief": 0.0
+   }
+  },
+  "per_task": {
+   "mkt-gtm": 0.0,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 1.0,
+   "mkt-postmortem": 1.0,
+   "mkt-seo-brief": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.6,
+   "z-ai/glm-5.4": 0.8
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/192869.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/192869.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/192869.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/192869.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/192869.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "539283": {
+  "category": "marketing",
+  "name": "marketing-psychology",
+  "file_sha": "4928975282ee837010a5cc6aef43c3111731fe29",
+  "github_url": "https://github.com/nexu-io/open-design/blob/HEAD/skills/marketing-psychology/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.45,
+  "ci_low": 0.157,
+  "ci_high": 0.776,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "mkt-gtm": 0.25,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 0.0,
+   "mkt-postmortem": 0.0,
+   "mkt-seo-brief": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.4,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/539283.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/539283.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/539283.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/539283.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/539283.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "562771": {
+  "category": "marketing",
+  "name": "marketing-seo-structured-data",
+  "file_sha": "4c66d6a9c6f1eb51d45120c44b1315769e37fb13",
+  "github_url": "https://github.com/scanady/nexus-skills/blob/HEAD/skills/marketing-seo-structured-data/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.8,
+  "ci_low": 0.437,
+  "ci_high": 0.964,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-1044003",
+   "tasks": 5,
+   "win_rate": 0.6,
+   "ci_low": 0.261,
+   "ci_high": 0.872,
+   "per_task": {
+    "mkt-gtm": 0.0,
+    "mkt-nurture": 1.0,
+    "mkt-positioning": 1.0,
+    "mkt-postmortem": 0.75,
+    "mkt-seo-brief": 0.25
+   }
+  },
+  "per_task": {
+   "mkt-gtm": 0.75,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 1.0,
+   "mkt-postmortem": 0.5,
+   "mkt-seo-brief": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.8,
+   "z-ai/glm-5.4": 0.8
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/562771.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/562771.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/562771.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/562771.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/562771.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "775024": {
+  "category": "marketing",
+  "name": "adam-lyttle-marketing",
+  "file_sha": "6963cb4df0b45e2452c516cb80c113fba271c501",
+  "github_url": "https://github.com/pikespeak/adam-lyttle-marketing-skills/blob/HEAD/skills/codex/adam-lyttle-marketing/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.7,
+  "ci_low": 0.343,
+  "ci_high": 0.924,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "mkt-gtm": 0.0,
+   "mkt-nurture": 1.0,
+   "mkt-positioning": 1.0,
+   "mkt-postmortem": 1.0,
+   "mkt-seo-brief": 0.5
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "mkt-gtm": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/775024.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-gtm/base.json"
+   },
+   "mkt-nurture": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/775024.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-nurture/base.json"
+   },
+   "mkt-positioning": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/775024.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-positioning/base.json"
+   },
+   "mkt-postmortem": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/775024.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-postmortem/base.json"
+   },
+   "mkt-seo-brief": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/775024.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/marketing/mkt-seo-brief/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1082838": {
+  "category": "software-engineering",
+  "name": "debugging-executions",
+  "file_sha": "936c78c6bfa8b89e77e04c55a1e70af29e24aa6e",
+  "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/packages/@n8n/instance-ai/skills/debugging-executions/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.775,
+  "ci_low": 0.412,
+  "ci_high": 0.955,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-539283",
+   "tasks": 5,
+   "win_rate": 0.375,
+   "ci_low": 0.114,
+   "ci_high": 0.72,
+   "per_task": {
+    "se-api-design": 1.0,
+    "se-code-review": 0.375,
+    "se-debug": 0.0,
+    "se-rate-limiter": 0.5,
+    "se-refactor": 0.0
+   }
+  },
+  "per_task": {
+   "se-api-design": 1.0,
+   "se-code-review": 0.75,
+   "se-debug": 1.0,
+   "se-rate-limiter": 0.375,
+   "se-refactor": 0.75
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.85
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/1082838.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/1082838.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/1082838.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/1082838.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/1082838.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1162994": {
+  "category": "software-engineering",
+  "name": "proof-refactoring-assistant",
+  "file_sha": "9e56902ae7f0095e5946c56b7dd6701522797dee",
+  "github_url": "https://github.com/ArabelaTso/Skills-4-SE/blob/HEAD/skills/proof-refactoring-assistant/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.75,
+  "ci_low": 0.388,
+  "ci_high": 0.945,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "se-api-design": 1.0,
+   "se-code-review": 1.0,
+   "se-debug": 0.5,
+   "se-rate-limiter": 0.25,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.8,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/1162994.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/1162994.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/1162994.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/1162994.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/1162994.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "1222030": {
+  "category": "software-engineering",
+  "name": "n8n:human-like-code-review",
+  "file_sha": "a65cedf7fa6689621a5eb5bc31b3f06a27548e47",
+  "github_url": "https://github.com/n8n-io/n8n/blob/HEAD/.agents/skills/human-like-code-review/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.725,
+  "ci_low": 0.365,
+  "ci_high": 0.935,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "se-api-design": 1.0,
+   "se-code-review": 1.0,
+   "se-debug": 0.625,
+   "se-rate-limiter": 0.0,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.75
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/1222030.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/1222030.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/1222030.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/1222030.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/1222030.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "261499": {
+  "category": "software-engineering",
+  "name": "agent-introspection-debugging",
+  "file_sha": "2354672a57e38b4ffb86945857ba10a31e61d1f0",
+  "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/agent-introspection-debugging/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.7,
+  "ci_low": 0.343,
+  "ci_high": 0.924,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "se-api-design": 0.75,
+   "se-code-review": 0.875,
+   "se-debug": 0.125,
+   "se-rate-limiter": 0.75,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.7,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/261499.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/261499.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/261499.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/261499.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/261499.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "719762": {
+  "category": "software-engineering",
+  "name": "loom-requesting-code-review",
+  "file_sha": "61d91b2c1963c2aeae7e1e485db51849446377c6",
+  "github_url": "https://github.com/xiqin/loom/blob/HEAD/skills/loom-requesting-code-review/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.575,
+  "ci_low": 0.242,
+  "ci_high": 0.858,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "se-api-design": 0.375,
+   "se-code-review": 1.0,
+   "se-debug": 0.125,
+   "se-rate-limiter": 0.375,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.65,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/719762.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/719762.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/719762.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/719762.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/719762.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "737146": {
+  "category": "software-engineering",
+  "name": "quarkus-tdd",
+  "file_sha": "643c84ea94591f0189f24099f49fc81739ed5498",
+  "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/docs/ja-JP/skills/quarkus-tdd/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.8,
+  "ci_low": 0.437,
+  "ci_high": 0.964,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-539283",
+   "tasks": 5,
+   "win_rate": 0.625,
+   "ci_low": 0.28,
+   "ci_high": 0.886,
+   "per_task": {
+    "se-api-design": 0.875,
+    "se-code-review": 0.75,
+    "se-debug": 0.0,
+    "se-rate-limiter": 0.5,
+    "se-refactor": 1.0
+   }
+  },
+  "per_task": {
+   "se-api-design": 0.75,
+   "se-code-review": 1.0,
+   "se-debug": 1.0,
+   "se-rate-limiter": 0.25,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.7
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/737146.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/737146.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/737146.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/737146.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/737146.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "750912": {
+  "category": "software-engineering",
+  "name": "tdd-workflow",
+  "file_sha": "661a1e58131dc6900ee09f31951c0f034c0e6e9d",
+  "github_url": "https://github.com/affaan-m/ECC/blob/HEAD/.agents/skills/tdd-workflow/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.825,
+  "ci_low": 0.463,
+  "ci_high": 0.972,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": {
+   "opponent": "placebo-539283",
+   "tasks": 5,
+   "win_rate": 0.5,
+   "ci_low": 0.189,
+   "ci_high": 0.811,
+   "per_task": {
+    "se-api-design": 0.375,
+    "se-code-review": 0.25,
+    "se-debug": 0.0,
+    "se-rate-limiter": 0.875,
+    "se-refactor": 1.0
+   }
+  },
+  "per_task": {
+   "se-api-design": 0.75,
+   "se-code-review": 1.0,
+   "se-debug": 0.75,
+   "se-rate-limiter": 0.625,
+   "se-refactor": 1.0
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.9,
+   "z-ai/glm-5.4": 0.75
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/750912.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/750912.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/750912.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/750912.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/750912.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ },
+ "992225": {
+  "category": "software-engineering",
+  "name": "code-review-validation",
+  "file_sha": "86ff31305049ffd920a61372d28c72bcc3be6338",
+  "github_url": "https://github.com/lqdev/podcast-tui/blob/HEAD/.github/skills/code-review-validation/SKILL.md",
+  "tasks": 5,
+  "win_rate": 0.575,
+  "ci_low": 0.242,
+  "ci_high": 0.858,
+  "status": "no_lift",
+  "status_vs_base": "no_lift",
+  "vs_placebo": null,
+  "per_task": {
+   "se-api-design": 0.5,
+   "se-code-review": 1.0,
+   "se-debug": 1.0,
+   "se-rate-limiter": 0.125,
+   "se-refactor": 0.25
+  },
+  "per_judge": {
+   "qwen/qwen4-max": 0.65,
+   "z-ai/glm-5.4": 0.5
+  },
+  "artifacts": {
+   "se-api-design": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/992225.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-api-design/base.json"
+   },
+   "se-code-review": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/992225.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-code-review/base.json"
+   },
+   "se-debug": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/992225.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-debug/base.json"
+   },
+   "se-rate-limiter": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/992225.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-rate-limiter/base.json"
+   },
+   "se-refactor": {
+    "with_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/992225.json",
+    "without_skill": "https://github.com/0xQuez/skill-atlas/blob/main/eval/utility/run/gen/software-engineering/se-refactor/base.json"
+   }
+  },
+  "eval": "utility-pilot-v1 (deepseek/deepseek-v4.1-flash-1017; judges qwen/qwen4-max, z-ai/glm-5.4)"
+ }
+}

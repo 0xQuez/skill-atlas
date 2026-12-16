@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 7,
+ "b_score": 7,
+ "reason": "A gives a cleaner, unambiguous claim transaction plus explicit trade-off reasoning (stale availability, derived overdue, title-level holds), but its partial unique index on holds(copy_id) invents a column absent from its own model and would break the queue, and its return payload contradicts the Loan schema. B has more consistent shapes, RFC-faithful problem details and a richer spec (examples, operationIds, path-level params), but declares OpenAPI 3.1 while using removed `nullable` (so null returnedAt violates its own schema) and its primary version-guarded UPDATE conflates stale-version with copy-unavailable and never exposes If-Match on POST /loans.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 7, \"b_score\": 7, \"reason\": \"A gives a cleaner, unambiguous claim transaction plus explicit trade-off reasoning (stale availability, derived overdue, title-level holds), but its partial unique index on holds(copy_id) invents a column absent from its own model and would break the queue, and its return payload contradicts the Loan schema. B has more consistent shapes, RFC-faithful problem details and a richer spec (examples, operationIds, path-level params), but declares OpenAPI 3.1 while using removed `nullable` (so null returnedAt violates its own schema) and its primary version-guarded UPDATE conflates stale-version with copy-unavailable and never exposes If-Match on POST /loans.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more complete and internally consistent artifact: auth scheme and 401s declared, 404 on every loan sub-resource, deterministic cursor sort with id tie-break, additionalProperties:false, money-as-string, and a crisper atomic conditional-UPDATE guard with FOR UPDATE correctly scoped to multi-row flows. B has better trade-off prose (notably the retry-after-timeout idempotency analysis) and true problem+json, but its spec omits 404 on return/renew and any security, its return example violates its own required bookId, nextHoldAssigned pollutes the Loan schema, and cursor ordering is unspecified; both share the nullable-in-3.1 and 'overdue'-vs-partial-index flaws.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more complete and internally consistent artifact: auth scheme and 401s declared, 404 on every loan sub-resource, deterministic cursor sort with id tie-break, additionalProperties:false, money-as-string, and a crisper atomic conditional-UPDATE guard with FOR UPDATE correctly scoped to multi-row flows. B has better trade-off prose (notably the retry-after-timeout idempotency analysis) and true problem+json, but its spec omits 404 on return/renew and any security, its return example violates its own required bookId, nextHoldAssigned pollutes the Loan schema, and cursor ordering is unspecified; both share the nullable-in-3.1 and 'overdue'-vs-partial-index flaws.\"}"
+}

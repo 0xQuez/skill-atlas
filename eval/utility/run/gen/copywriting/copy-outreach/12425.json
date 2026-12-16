@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "12425",
+ "skill_id": "12425",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Your listeners' #1 budgeting complaint \u2014 I built the fix\n\nHi [Host name],\n\nI listened to your episode with [recent guest] \u2014 the part about \"budgeting apps that just show you where the money went\" hit a nerve. That's the exact complaint that made me build [Company].\n\nWe help people decide what to do with their money *before* they spend it. 40,000 users, average savings up 18% in the first 90 days.\n\nI'm not pitching a product demo \u2014 I'd bring the uncomfortable numbers: why 70% of budgeting app users quit within 3 months, and what actually makes behavior stick. Your audience would leave with something they can use that week.\n\nHappy to send a 2-minute clip of me on the topic. Worth a look?\n\n[Name]\n[Company] \u00b7 [link]\n\n---\n\nThe email opens with the host's own content (a proven way to earn a reply) and reframes the pitch as a listener benefit rather than a founder plug, while the specific stats and a low-commitment \"2-minute clip\" ask remove the friction of saying yes.",
+ "prompt_tokens": 318,
+ "completion_tokens": 237
+}

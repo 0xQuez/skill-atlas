@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both compute churn and net growth correctly, reconcile the data, identify the April churn-driven inflection plus the signup drop, and propose sound cohort/voluntary-vs-involuntary investigations with a sensible CEO chart. A offers slightly more depth (dual churn definitions, chart code) but misrounds May churn (10.43% vs the correct 10.42%), while B is marginally more accurate; overall quality is equivalent.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both compute churn and net growth correctly, reconcile the data, identify the April churn-driven inflection plus the signup drop, and propose sound cohort/voluntary-vs-involuntary investigations with a sensible CEO chart. A offers slightly more depth (dual churn definitions, chart code) but misrounds May churn (10.43% vs the correct 10.42%), while B is marginally more accurate; overall quality is equivalent.\"}"
+}

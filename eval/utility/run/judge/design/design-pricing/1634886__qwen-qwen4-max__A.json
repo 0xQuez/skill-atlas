@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a genuinely intentional editorial 'rate card' aesthetic with tabular serif numerals, mono labels, hairline rules and a ledger grid, plus stronger semantics (th scope=row, grouped comparison rows), explicit focus-visible rings, and coordinated price/header updates on toggle; B is a competent but generic dark-gradient SaaS template with td-only row headers, no defined focus states, and a pill whose 50%-width translate won't align to unequal button widths. A's one real defect is the annual note computing 24\u00d712=$288 and 83\u00d712=$996 instead of $290/$990, which contradicts its own '2 months free' claim, but it doesn't outweigh the broader craft and accessibility gap.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a genuinely intentional editorial 'rate card' aesthetic with tabular serif numerals, mono labels, hairline rules and a ledger grid, plus stronger semantics (th scope=row, grouped comparison rows), explicit focus-visible rings, and coordinated price/header updates on toggle; B is a competent but generic dark-gradient SaaS template with td-only row headers, no defined focus states, and a pill whose 50%-width translate won't align to unequal button widths. A's one real defect is the annual note computing 24\u00d712=$288 and 83\u00d712=$996 instead of $290/$990, which contradicts its own '2 months free' claim, but it doesn't outweigh the broader craft and accessibility gap.\"}"
+}

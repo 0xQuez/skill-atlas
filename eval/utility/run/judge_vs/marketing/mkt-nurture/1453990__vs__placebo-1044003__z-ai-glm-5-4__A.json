@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more measurable goals (invite-dialog opens, invites sent, trial-to-paid as KPI), concrete deep-link and personalization tactics, and clearer per-email CTAs, while B is strong but slightly thinner on metrics and timelines. Both are product-specific and strategically coherent.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more measurable goals (invite-dialog opens, invites sent, trial-to-paid as KPI), concrete deep-link and personalization tactics, and clearer per-email CTAs, while B is strong but slightly thinner on metrics and timelines. Both are product-specific and strategically coherent.\"}"
+}

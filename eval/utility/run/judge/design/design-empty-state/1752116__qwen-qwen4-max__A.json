@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more distinctive, intentional aesthetic (warm neutral palette, dotted canvas, ghost-column illustration, kbd hints) with stronger accessibility and cleaner code: aria-pressed step state, focus-visible rings, reduced-motion handling, labeled progressbar, and no inline handlers. B's board columns and real task insertion are a plus, but it reads as a generic indigo SaaS template, exposes no completion semantics on its focusable list items, lacks focus/reduced-motion styles, and relies on inline onclick plus a brittle style-string selector to count cards.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more distinctive, intentional aesthetic (warm neutral palette, dotted canvas, ghost-column illustration, kbd hints) with stronger accessibility and cleaner code: aria-pressed step state, focus-visible rings, reduced-motion handling, labeled progressbar, and no inline handlers. B's board columns and real task insertion are a plus, but it reads as a generic indigo SaaS template, exposes no completion semantics on its focusable list items, lacks focus/reduced-motion styles, and relies on inline onclick plus a brittle style-string selector to count cards.\"}"
+}

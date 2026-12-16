@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A covers the same core defects plus the real dict-row/row-factory assumption and driver-agnostic binding advice without factual errors, while B asserts a false crash (int + Decimal raises TypeError) as a P1 bug, misstates MySQL's placeholder as '?', and hardcodes an invented created_at column and status allowlist into its rewrite. Neither supplies tests, but A's fixes are more accurate and better hedged about unknown schema/driver details.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A covers the same core defects plus the real dict-row/row-factory assumption and driver-agnostic binding advice without factual errors, while B asserts a false crash (int + Decimal raises TypeError) as a P1 bug, misstates MySQL's placeholder as '?', and hardcodes an invented created_at column and status allowlist into its rewrite. Neither supplies tests, but A's fixes are more accurate and better hedged about unknown schema/driver details.\"}"
+}

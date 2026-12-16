@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's fixed implementation and its test suite are internally consistent and actually pass (including a valid deterministic repro of the original RuntimeError), whereas B's put() rejects ttl<0 with ValueError while two of its own new-Cache tests call put(..., ttl=-1), so the delivered tests error out; B also states the expiry-boundary inconsistency backwards and leaves a rambling non-test for the 'refreshed key' case. A is docked for unrequested max_size scope creep, a filler latent-bug item, and a confused RED/GREEN 'expected results' narrative that misdescribes tests which always pass.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's fixed implementation and its test suite are internally consistent and actually pass (including a valid deterministic repro of the original RuntimeError), whereas B's put() rejects ttl<0 with ValueError while two of its own new-Cache tests call put(..., ttl=-1), so the delivered tests error out; B also states the expiry-boundary inconsistency backwards and leaves a rambling non-test for the 'refreshed key' case. A is docked for unrequested max_size scope creep, a filler latent-bug item, and a confused RED/GREEN 'expected results' narrative that misdescribes tests which always pass.\"}"
+}

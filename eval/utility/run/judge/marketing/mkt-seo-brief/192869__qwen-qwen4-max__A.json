@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers the substance a writer can execute immediately: a real, agency-accurate competitor set (Teamwork, Productive, Harvest/Forecast), a scored comparison format, hands-on trial/screenshot evidence as the actual E-E-A-T moat, plus title/meta/URL/schema specs and numeric targets (500 sessions/mo, CTA >3%, 3+ domains). A is stronger on risk controls, segmentation and link-purpose mapping, but leaves the core tool list as 'Tool 2/Tool 3' placeholders and the headline traffic goal as '+X%', deferring the decisions that matter most.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers the substance a writer can execute immediately: a real, agency-accurate competitor set (Teamwork, Productive, Harvest/Forecast), a scored comparison format, hands-on trial/screenshot evidence as the actual E-E-A-T moat, plus title/meta/URL/schema specs and numeric targets (500 sessions/mo, CTA >3%, 3+ domains). A is stronger on risk controls, segmentation and link-purpose mapping, but leaves the core tool list as 'Tool 2/Tool 3' placeholders and the headline traffic goal as '+X%', deferring the decisions that matter most.\"}"
+}

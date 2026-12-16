@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is the only one that defines a measurable success criterion (invite rate, invite-within-48h per send) and ties each email to concrete product mechanics a solo user literally cannot access (thread resolution, sign-off status, version comparison), while explicitly gating proof points and the manual-invite offer on real data/support capacity. B has stronger objection coverage and a smart 'no frame created yet' CTA branch, but offers no metrics, leans on softer filler ('that's where the magic is'), and proposes a staffed 15-min walkthrough as a reviewer substitute that is unlikely to scale.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is the only one that defines a measurable success criterion (invite rate, invite-within-48h per send) and ties each email to concrete product mechanics a solo user literally cannot access (thread resolution, sign-off status, version comparison), while explicitly gating proof points and the manual-invite offer on real data/support capacity. B has stronger objection coverage and a smart 'no frame created yet' CTA branch, but offers no metrics, leans on softer filler ('that's where the magic is'), and proposes a staffed 15-min walkthrough as a reviewer substitute that is unlikely to scale.\"}"
+}

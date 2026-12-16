@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver complete, polished first-run experiences with working 4-step checklists, progress bars, and responsive layouts; A edges ahead with prefers-reduced-motion support, aria-pressed state, and a keyboard shortcut, while B counters with checklist steps that auto-complete from real actions. The differences are marginal, making this nearly a tie.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver complete, polished first-run experiences with working 4-step checklists, progress bars, and responsive layouts; A edges ahead with prefers-reduced-motion support, aria-pressed state, and a keyboard shortcut, while B counters with checklist steps that auto-complete from real actions. The differences are marginal, making this nearly a tie.\"}"
+}

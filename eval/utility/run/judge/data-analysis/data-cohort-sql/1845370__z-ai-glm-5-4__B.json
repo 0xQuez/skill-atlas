@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A correctly implements the stated definition (active = any event) for all weeks including week 0, while B arbitrarily forces week 0 to 100%, contradicting the task's definition of active. Both handle edge cases well, but B's week-0 override is a methodological deviation from the spec.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A correctly implements the stated definition (active = any event) for all weeks including week 0, while B arbitrarily forces week 0 to 100%, contradicting the task's definition of active. Both handle edge cases well, but B's week-0 override is a methodological deviation from the spec.\"}"
+}

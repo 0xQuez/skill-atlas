@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with polished, distinctive design, but B edges ahead on accessibility and semantics: proper row-header table markup, aria-live price updates, visible focus styles, and a measured toggle thumb. A's table uses td cells for feature names and lacks explicit focus-visible styles, though its visual polish is comparable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with polished, distinctive design, but B edges ahead on accessibility and semantics: proper row-header table markup, aria-live price updates, visible focus styles, and a measured toggle thumb. A's table uses td cells for feature names and lacks explicit focus-visible styles, though its visual polish is comparable.\"}"
+}

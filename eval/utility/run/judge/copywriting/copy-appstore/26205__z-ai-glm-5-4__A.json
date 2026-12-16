@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a distinct, consistent voice with specific, differentiated claims (no subscription upsell, offline data, streak resets meaning something) while B is generic and internally contradictory (\"No accounts\" alongside iCloud sync, and a paid-feeling Streak Shield feature). Both meet the length constraints, but A is sharper and more persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a distinct, consistent voice with specific, differentiated claims (no subscription upsell, offline data, streak resets meaning something) while B is generic and internally contradictory (\\\"No accounts\\\" alongside iCloud sync, and a paid-feeling Streak Shield feature). Both meet the length constraints, but A is sharper and more persuasive.\"}"
+}

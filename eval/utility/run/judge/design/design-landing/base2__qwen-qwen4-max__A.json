@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional concept (warm paper-by-day / navy-by-night with serif italic accents), a genuinely working email CTA with inline validation and aria-live feedback, semantic article/nav structure, an input focus ring, and a prefers-reduced-motion fallback; A is more polished in its SVG icon system and footer detail but is a familiar dark-lavender SaaS template with zero focus states, endless twinkling/floating/pulsing animations and no reduced-motion escape, and CTAs that lead nowhere. B's small-text lavender kickers (~3.3:1 on paper) and glyph-based icons are real flaws, but they don't outweigh A's accessibility and interactivity gaps.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional concept (warm paper-by-day / navy-by-night with serif italic accents), a genuinely working email CTA with inline validation and aria-live feedback, semantic article/nav structure, an input focus ring, and a prefers-reduced-motion fallback; A is more polished in its SVG icon system and footer detail but is a familiar dark-lavender SaaS template with zero focus states, endless twinkling/floating/pulsing animations and no reduced-motion escape, and CTAs that lead nowhere. B's small-text lavender kickers (~3.3:1 on paper) and glyph-based icons are real flaws, but they don't outweigh A's accessibility and interactivity gaps.\"}"
+}

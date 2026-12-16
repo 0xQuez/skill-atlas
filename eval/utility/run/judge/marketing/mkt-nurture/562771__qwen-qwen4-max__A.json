@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers what the rubric asks for beyond copy: named metrics with a diagnostic purpose (secondary-link CTR to identify the dominant objection), testable alt subjects, explicit exit/cadence logic, and a Day 11 final send that leaves three days to actually run a shared review \u2014 whereas B's Day 13 last call leaves almost no runway to experience the multiplayer loop it's selling. B is warmer and adds a smart no-frame-yet personalization branch, but it has no measurement plan and its 'a Frame teammate will be your reviewer' offer is less realistic at trial-cohort scale.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers what the rubric asks for beyond copy: named metrics with a diagnostic purpose (secondary-link CTR to identify the dominant objection), testable alt subjects, explicit exit/cadence logic, and a Day 11 final send that leaves three days to actually run a shared review \u2014 whereas B's Day 13 last call leaves almost no runway to experience the multiplayer loop it's selling. B is warmer and adds a smart no-frame-yet personalization branch, but it has no measurement plan and its 'a Frame teammate will be your reviewer' offer is less realistic at trial-cohort scale.\"}"
+}

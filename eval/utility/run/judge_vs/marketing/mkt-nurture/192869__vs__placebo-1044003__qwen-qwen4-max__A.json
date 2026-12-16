@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both are product-specific and coherent around the invite-as-activation insight, but A delivers more of the rubric: consistent trial-day math, a primary plus secondary metric with invited-vs-non-invited conversion cohorts, a prioritized A/B plan, suppression/personalization/sender specifics, and explicit assumptions to confirm. B's friction insight and concierge invite offer are sharp, but its Day 13 'ends in 2 days' timing is off, its measurement is thinner, and it breaks its own one-CTA rule with an export path in the final email.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both are product-specific and coherent around the invite-as-activation insight, but A delivers more of the rubric: consistent trial-day math, a primary plus secondary metric with invited-vs-non-invited conversion cohorts, a prioritized A/B plan, suppression/personalization/sender specifics, and explicit assumptions to confirm. B's friction insight and concierge invite offer are sharp, but its Day 13 'ends in 2 days' timing is off, its measurement is thinner, and it breaks its own one-CTA rule with an export path in the final email.\"}"
+}

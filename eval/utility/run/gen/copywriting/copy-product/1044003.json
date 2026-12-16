@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1044003",
+ "skill_id": "1044003",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Portland Stoneware Pour-Over Dripper**\n\nBrew a cup that tastes like you meant it. This pour-over dripper is thrown by hand in small batches from durable stoneware, then glazed in a soft matte finish that looks as good on the counter as it does in your morning routine. The 60-degree cone and single large drain hole give you steady, even extraction, so you get clarity in the cup instead of a stalled, bitter brew. It fits most standard mugs and takes widely available #2 cone filters\u2014no proprietary paper, no guesswork. Each piece is slightly different: a thumbprint at the rim, a variation in glaze, the mark of a human hand. Stoneware holds heat well, so your water stays hot from bloom to final pour. Dishwasher safe, built to last decades, and made in Portland, Oregon. Fill it, brew it, and slow down for four minutes.\n\nWritten direct and concrete, with mechanism and receipt (cone angle, drain hole, filter size, heat retention) doing the persuading rather than adjectives. The one human-hand note is earned by the small-batch fact stated up front.",
+ "prompt_tokens": 1216,
+ "completion_tokens": 238
+}

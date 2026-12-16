@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B identifies two real failure modes A misses (sqlite3 default tuple rows making o['amount'] a TypeError, and total being computed over caller-supplied orders rather than fetched rows) and its refactor stays within the known schema, while A asserts a false claim (int += Decimal raising TypeError) and bakes an invented created_at column and status whitelist into its final code, plus leaves NULL amounts unhandled.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B identifies two real failure modes A misses (sqlite3 default tuple rows making o['amount'] a TypeError, and total being computed over caller-supplied orders rather than fetched rows) and its refactor stays within the known schema, while A asserts a false claim (int += Decimal raising TypeError) and bakes an invented created_at column and status whitelist into its final code, plus leaves NULL amounts unhandled.\"}"
+}

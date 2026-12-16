@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "358573",
+ "skill_id": "358573",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "I couldn't find your brand guidelines, so this draft is written in a clean, warm, unfussy product voice. You can run `/brand-voice:discover-brand` to find brand materials, `/brand-voice:generate-guidelines` to create guidelines, or paste them here and I'll rework the copy to match.\n\n---\n\n## Stoneware Pour-Over Dripper\n\nSlow mornings deserve better than a pod. This handmade stoneware dripper turns a scoop of coffee and a minute of patience into a cup worth sitting down for.\n\nEach one is thrown and glazed in small batches in Portland, so no two are quite alike \u2014 expect subtle variation in tone and texture, and a weight in the hand that feels like it was made by a person, because it was. The thick stoneware walls hold heat through the whole brew, so your coffee stays hot from first bloom to last drop.\n\nIt fits most standard mugs and takes widely available #2 cone filters, keeping your routine simple. Dishwasher safe, though a quick hand wash keeps the glaze looking its best.\n\nBrew a little more slowly. We think you'll taste the difference.\n\n---\n\n**Rationale:** The copy leads with the sensory payoff (heat retention, one-of-a-kind glaze) rather than specs, since handmade-goods shoppers buy the feel first, then confirms fit, filter size, and care details so nothing blocks the purchase.",
+ "prompt_tokens": 1281,
+ "completion_tokens": 288
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers the same scope with materially better accessibility craft \u2014 explicit focus-visible rings on every interactive element, a real labeled radio-group toggle with an aria-live billing note, and passing contrast on the savings pill \u2014 whereas B ships no custom focus states, a ~3:1 mint savings badge further weakened by an opacity toggle whose initial state contradicts its own render logic. B's mono-accented detailing and gradient-border card are marginally more distinctive, but both pages are otherwise conventional templates, so correctness and a11y decide it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers the same scope with materially better accessibility craft \u2014 explicit focus-visible rings on every interactive element, a real labeled radio-group toggle with an aria-live billing note, and passing contrast on the savings pill \u2014 whereas B ships no custom focus states, a ~3:1 mint savings badge further weakened by an opacity toggle whose initial state contradicts its own render logic. B's mono-accented detailing and gradient-border card are marginally more distinctive, but both pages are otherwise conventional templates, so correctness and a11y decide it.\"}"
+}

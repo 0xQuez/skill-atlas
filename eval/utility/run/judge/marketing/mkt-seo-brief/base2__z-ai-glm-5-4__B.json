@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are specific, agency-grounded, and metric-rich; B edges out with segmented recommendations, a concrete workflow differentiator, and production notes assigning an SME reviewer, while A counters with named tools and tighter link placement. The differences are marginal, but B's actionable ownership and differentiation plan are slightly stronger.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are specific, agency-grounded, and metric-rich; B edges out with segmented recommendations, a concrete workflow differentiator, and production notes assigning an SME reviewer, while A counters with named tools and tighter link placement. The differences are marginal, but B's actionable ownership and differentiation plan are slightly stronger.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer, purpose-built feature visuals, a working email capture with inline validation and aria-live feedback, and equally strong typography and responsive behavior. A has a lovely cohesive night aesthetic but is slightly less functional and accessible overall.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer, purpose-built feature visuals, a working email capture with inline validation and aria-live feedback, and equally strong typography and responsive behavior. A has a lovely cohesive night aesthetic but is slightly less functional and accessible overall.\"}"
+}

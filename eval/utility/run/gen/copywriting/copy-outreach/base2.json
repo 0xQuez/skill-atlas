@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base2",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** A fintech founder who thinks budgeting apps are broken\n\nHi [Host name],\n\nI'm Maya Chen, founder of Ledgerly. I built the budgeting app I couldn't find after watching my own friends abandon Mint and YNAB within a month\u2014not because they lacked discipline, but because the tools demanded too much of it.\n\nI'd love to come on [Podcast name] and make the case that budgeting software has failed the people who need it most, and what a calmer, lower-effort alternative looks like. I can also share what we've learned from 40,000 users about why people quit financial apps\u2014data your audience hasn't heard elsewhere.\n\nHappy to send a few talking points or a short clip if useful. Would a 20-minute call next week work?\n\nBest,\nMaya Chen\nFounder, Ledgerly\n\n---\n\nRationale: It leads with a contrarian hook tied to the show's topic and offers concrete, audience-relevant value (user data) rather than a generic bio. The specific ask and short length make it easy for a busy host to say yes.",
+ "prompt_tokens": 91,
+ "completion_tokens": 230
+}

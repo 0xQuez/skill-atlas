@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A translates each technical claim into a felt benefit (\"only you and the people you choose can see it,\" \"so you don't have to take our word for it\") while staying at ~81 words and staying faithful to the source. B is tighter but invents unsupported social proof (\"Thousands of businesses\"), turns a single attestation into plural \"audits,\" and its rationale misstates the word count as 85 when the copy is ~71.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A translates each technical claim into a felt benefit (\\\"only you and the people you choose can see it,\\\" \\\"so you don't have to take our word for it\\\") while staying at ~81 words and staying faithful to the source. B is tighter but invents unsupported social proof (\\\"Thousands of businesses\\\"), turns a single attestation into plural \\\"audits,\\\" and its rationale misstates the word count as 85 when the copy is ~71.\"}"
+}

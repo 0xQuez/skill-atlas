@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more product-specific, executable work (concrete hero copy for habit-app abandoners, streak-rescue and share-moment mechanics, price ladder, evaluable kill gates) plus an explicit assumptions section flagging the missing instrumentation and the immature paid-conversion window; B's sharpest call \u2014 that 6.4% on n=9 is noise and activation is the real lever \u2014 is better judgment, but it then gates its landing-page test on ~3,000 visitors and its paywall test on 200 paywall views, thresholds the stated traffic cannot reach inside six weeks, leaving two of five experiments unresolvable. Both inflate PH benchmarks and neither assigns owners, so the margin is narrow.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more product-specific, executable work (concrete hero copy for habit-app abandoners, streak-rescue and share-moment mechanics, price ladder, evaluable kill gates) plus an explicit assumptions section flagging the missing instrumentation and the immature paid-conversion window; B's sharpest call \u2014 that 6.4% on n=9 is noise and activation is the real lever \u2014 is better judgment, but it then gates its landing-page test on ~3,000 visitors and its paywall test on 200 paywall views, thresholds the stated traffic cannot reach inside six weeks, leaving two of five experiments unresolvable. Both inflate PH benchmarks and neither assigns owners, so the margin is narrow.\"}"
+}

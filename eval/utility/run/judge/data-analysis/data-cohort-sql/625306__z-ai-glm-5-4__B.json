@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B correctly distinguishes immature (future) weeks as NULL from observed zero weeks in the actual query, while A only notes this as a caveat and its wide pivot is left incomplete. Both otherwise have sound methodology, deduplication, densification, and timezone handling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B correctly distinguishes immature (future) weeks as NULL from observed zero weeks in the actual query, while A only notes this as a caveat and its wide pivot is left incomplete. Both otherwise have sound methodology, deduplication, densification, and timezone handling.\"}"
+}

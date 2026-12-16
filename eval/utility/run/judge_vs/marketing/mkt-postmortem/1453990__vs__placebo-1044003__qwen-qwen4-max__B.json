@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's diagnosis is grounded in defensible benchmarks (7.4% visitor\u2192signup is healthy for PH), correctly flags the unreported activation step as the real blind spot, and adds category-specific insight (desktop-PH vs mobile-app handoff, Streaks/Habitica price anchoring, wedge positioning) with a coherent sequence and a decision rule for interpreting results. A is vividly concrete on tactics but builds its entire priority order on inflated benchmarks and a false claim that PH ranking tracks signup conversion, then contradicts itself by calling it a 'traffic problem,' and its 2,000-visitor A/B test and hunter-upvote relaunch are unrealistic post-spike and against PH norms.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's diagnosis is grounded in defensible benchmarks (7.4% visitor\u2192signup is healthy for PH), correctly flags the unreported activation step as the real blind spot, and adds category-specific insight (desktop-PH vs mobile-app handoff, Streaks/Habitica price anchoring, wedge positioning) with a coherent sequence and a decision rule for interpreting results. A is vividly concrete on tactics but builds its entire priority order on inflated benchmarks and a false claim that PH ranking tracks signup conversion, then contradicts itself by calling it a 'traffic problem,' and its 2,000-visitor A/B test and hunter-upvote relaunch are unrealistic post-spike and against PH norms.\"}"
+}

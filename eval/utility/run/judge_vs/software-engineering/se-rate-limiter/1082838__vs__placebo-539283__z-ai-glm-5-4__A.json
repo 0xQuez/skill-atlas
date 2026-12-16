@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and sleep-free, but A's tests are stronger (concurrent test with simulated refill, backward-clock recovery, multi-token edge cases) and its allow(n) handles requests exceeding burst cleanly. B's 'with refill' concurrency test never actually advances the clock, so it doesn't test what its name/docstring claims.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and sleep-free, but A's tests are stronger (concurrent test with simulated refill, backward-clock recovery, multi-token edge cases) and its allow(n) handles requests exceeding burst cleanly. B's 'with refill' concurrency test never actually advances the clock, so it doesn't test what its name/docstring claims.\"}"
+}

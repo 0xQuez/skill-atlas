@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's concurrency section is the stronger deliverable: a complete lock-check-insert-update transaction, an explicit TOCTOU root-cause explanation, idempotency replay semantics, and the return\u2192hold-shelf edge case, all backed by a valid OpenAPI 3.0.3 excerpt. A's spec is broader (ETag/Location headers, 429/422/412) but its 'primary' conditional UPDATE depends on an expectedVersion never exposed in the POST /loans body or headers, and it uses nullable: true in a declared 3.1 document, contradicting its own null returnedAt examples.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's concurrency section is the stronger deliverable: a complete lock-check-insert-update transaction, an explicit TOCTOU root-cause explanation, idempotency replay semantics, and the return\u2192hold-shelf edge case, all backed by a valid OpenAPI 3.0.3 excerpt. A's spec is broader (ETag/Location headers, 429/422/412) but its 'primary' conditional UPDATE depends on an expectedVersion never exposed in the POST /loans body or headers, and it uses nullable: true in a declared 3.1 document, contradicting its own null returnedAt examples.\"}"
+}

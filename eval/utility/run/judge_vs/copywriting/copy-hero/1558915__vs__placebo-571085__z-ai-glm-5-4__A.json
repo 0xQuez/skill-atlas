@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper, more specific copy (concrete \u00a3 figures, 'safe to spend' number) with a consistent voice and distinct angles per option. B's Option 1 headline is logically muddled ('your budget shouldn't be steady either' undercuts the product's promise) and its claims are more generic overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper, more specific copy (concrete \u00a3 figures, 'safe to spend' number) with a consistent voice and distinct angles per option. B's Option 1 headline is logically muddled ('your budget shouldn't be steady either' undercuts the product's promise) and its claims are more generic overall.\"}"
+}

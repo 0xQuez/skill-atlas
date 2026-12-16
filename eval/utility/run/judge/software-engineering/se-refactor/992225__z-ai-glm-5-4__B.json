@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "992225",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a clean, accurate refactor with a correct parity analysis and rollout plan, while B contains a false claim (that fs.stat(undefined) yields ENOENT in the original \u2014 it actually throws a TypeError synchronously in both APIs) and a pointless try/catch rethrow. B's extra rollout detail doesn't offset the factual error.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a clean, accurate refactor with a correct parity analysis and rollout plan, while B contains a false claim (that fs.stat(undefined) yields ENOENT in the original \u2014 it actually throws a TypeError synchronously in both APIs) and a pointless try/catch rethrow. B's extra rollout detail doesn't offset the factual error.\"}"
+}

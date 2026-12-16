@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A correctly handles NULL/non-numeric amounts (B's rewrite crashes on Decimal(str(None))) and adds the real trade-off of pushing aggregation into SQL plus an explicit empty-average contract; B asserts a false root cause (int += Decimal does not raise TypeError) and bakes an invented status whitelist into its final code. Neither supplies tests, but A's findings are more accurate and its rewrite more robust.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A correctly handles NULL/non-numeric amounts (B's rewrite crashes on Decimal(str(None))) and adds the real trade-off of pushing aggregation into SQL plus an explicit empty-average contract; B asserts a false root cause (int += Decimal does not raise TypeError) and bakes an invented status whitelist into its final code. Neither supplies tests, but A's findings are more accurate and its rewrite more robust.\"}"
+}

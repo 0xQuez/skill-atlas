@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers sharper, more defensible diagnosis (sample-size caution on n=9, device/source segmentation, upvote-per-visitor diagnostic) and each experiment includes kill criteria and statistical thresholds, making it more rigorous and actionable. A is strong and well-sequenced but slightly more generic in its diagnosis and lacks falsifiability checks.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers sharper, more defensible diagnosis (sample-size caution on n=9, device/source segmentation, upvote-per-visitor diagnostic) and each experiment includes kill criteria and statistical thresholds, making it more rigorous and actionable. A is strong and well-sequenced but slightly more generic in its diagnosis and lacks falsifiability checks.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete and internally consistent design: a fully specified transactional checkout with row lock plus partial unique index, mandatory idempotency keys, a richer error catalogue, hold lifecycle with claim/expiry, and explicit trade-off reasoning. B is solid but has minor inconsistencies (If-Match on POST /loans claimed in prose but absent from the spec, optional idempotency) and less edge-case coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete and internally consistent design: a fully specified transactional checkout with row lock plus partial unique index, mandatory idempotency keys, a richer error catalogue, hold lifecycle with claim/expiry, and explicit trade-off reasoning. B is solid but has minor inconsistencies (If-Match on POST /loans claimed in prose but absent from the spec, optional idempotency) and less edge-case coverage.\"}"
+}

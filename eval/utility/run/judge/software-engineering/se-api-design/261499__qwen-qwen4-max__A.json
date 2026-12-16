@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's concurrency design is internally consistent (row lock + status recheck + partial unique index + idempotency, with a worked race trace) and it correctly uses application/problem+json with valid OpenAPI 3.0 syntax, plus it actually specifies the return\u2192hold-shelf promotion/expiry flow; its main flaw is mapping If-Match failure to 409 instead of 412 and a Problem `code` enum missing documented codes. B gets 412 right but its primary guard depends on an `expectedVersion` that neither LoanCreate nor POST /loans headers supply, it declares OpenAPI 3.1 while using the removed `nullable` keyword, and it labels a wrapped `error` envelope served as application/json as RFC 9457 style.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's concurrency design is internally consistent (row lock + status recheck + partial unique index + idempotency, with a worked race trace) and it correctly uses application/problem+json with valid OpenAPI 3.0 syntax, plus it actually specifies the return\u2192hold-shelf promotion/expiry flow; its main flaw is mapping If-Match failure to 409 instead of 412 and a Problem `code` enum missing documented codes. B gets 412 right but its primary guard depends on an `expectedVersion` that neither LoanCreate nor POST /loans headers supply, it declares OpenAPI 3.1 while using the removed `nullable` keyword, and it labels a wrapped `error` envelope served as application/json as RFC 9457 style.\"}"
+}

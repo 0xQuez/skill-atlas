@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both correctly identify the SQL injection, mutable default, and ZeroDivisionError with sound fixes, but A additionally catches the real bug that total is computed over caller-supplied orders rather than fetched rows, which B misses. B's extras (ORDER BY, status whitelist) are reasonable but less substantive than that correctness finding.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both correctly identify the SQL injection, mutable default, and ZeroDivisionError with sound fixes, but A additionally catches the real bug that total is computed over caller-supplied orders rather than fetched rows, which B misses. B's extras (ORDER BY, status whitelist) are reasonable but less substantive than that correctness finding.\"}"
+}

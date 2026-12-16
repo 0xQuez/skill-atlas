@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a distinct, compressed voice with concrete, differentiating specifics (one repair per month, CSV export, three free habits, one-time purchase, no social feed) and a compliant final subtitle, though it clutters the deliverable by showing an over-limit draft and misstates counts. B's subtitle actually runs 32 characters while labeled 29/30 \u2014 a hard constraint breach \u2014 and its copy is category boilerplate ('change everything,' 'beautiful widgets,' 'Day one is the best day') with little that distinguishes Streak from any other tracker.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers a distinct, compressed voice with concrete, differentiating specifics (one repair per month, CSV export, three free habits, one-time purchase, no social feed) and a compliant final subtitle, though it clutters the deliverable by showing an over-limit draft and misstates counts. B's subtitle actually runs 32 characters while labeled 29/30 \u2014 a hard constraint breach \u2014 and its copy is category boilerplate ('change everything,' 'beautiful widgets,' 'Day one is the best day') with little that distinguishes Streak from any other tracker.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers sharper, more specific copy (concrete income figures, 'safe to spend' number, tax set-asides) with distinct voices per option and CTAs tied to real benefits. A is solid but more generic, with weaker CTAs like 'Start your first Tally'.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers sharper, more specific copy (concrete income figures, 'safe to spend' number, tax set-asides) with distinct voices per option and CTAs tied to real benefits. A is solid but more generic, with weaker CTAs like 'Start your first Tally'.\"}"
+}

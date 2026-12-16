@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers the same core insight plus the operational layer the rubric asks for \u2014 a defined success metric per email, concrete A/B candidates, exact in-product invite paths, and a copy-paste invite message that genuinely removes friction; A is tighter in cadence and objection handling but omits measurement entirely. B's edge is narrow given its internal contradiction about losing frames, the hedged 40% stat, and a trial-extension incentive that needs product sign-off.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers the same core insight plus the operational layer the rubric asks for \u2014 a defined success metric per email, concrete A/B candidates, exact in-product invite paths, and a copy-paste invite message that genuinely removes friction; A is tighter in cadence and objection handling but omits measurement entirely. B's edge is narrow given its internal contradiction about losing frames, the hedged 40% stat, and a trial-extension incentive that needs product sign-off.\"}"
+}

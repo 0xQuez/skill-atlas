@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A is more granular (dated content calendar, weekly milestones, a genuinely product-specific 'Inbox Privacy Audit' lead magnet), but its funnel doesn't reconcile \u2014 8,000 visitors/500 activated/75 paying against a channel table yielding ~2\u20135k visitors and ~200 trials \u2014 and it leans on a fabricated P2P-sync claim and briefed PH upvotes that a technical audience and PH moderators would punish. B's targets (500 signups \u2192 150 activated \u2192 30 paying), realistic newsletter rates, founding-member offer, explicit owner split across the whole month, and 'instrument the funnel Day 1' discipline make it the more coherent, executable plan for two people and $3k, despite a thinner back-half calendar.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A is more granular (dated content calendar, weekly milestones, a genuinely product-specific 'Inbox Privacy Audit' lead magnet), but its funnel doesn't reconcile \u2014 8,000 visitors/500 activated/75 paying against a channel table yielding ~2\u20135k visitors and ~200 trials \u2014 and it leans on a fabricated P2P-sync claim and briefed PH upvotes that a technical audience and PH moderators would punish. B's targets (500 signups \u2192 150 activated \u2192 30 paying), realistic newsletter rates, founding-member offer, explicit owner split across the whole month, and 'instrument the funnel Day 1' discipline make it the more coherent, executable plan for two people and $3k, despite a thinner back-half calendar.\"}"
+}

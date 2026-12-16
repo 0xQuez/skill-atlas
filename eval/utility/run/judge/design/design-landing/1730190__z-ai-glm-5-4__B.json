@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a richer, more distinctive design (phone mockup, three purpose-built feature visuals, quantified testimonial stats) plus a working validated email form, while B is cleaner on some accessibility details (skip link, explicit focus-visible, aria-hidden panels) but visually plainer with a dead-end CTA. Overall A better fulfills hierarchy, aesthetic intent, and 'every element working'.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a richer, more distinctive design (phone mockup, three purpose-built feature visuals, quantified testimonial stats) plus a working validated email form, while B is cleaner on some accessibility details (skip link, explicit focus-visible, aria-hidden panels) but visually plainer with a dead-end CTA. Overall A better fulfills hierarchy, aesthetic intent, and 'every element working'.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both show the same correct sample-size calculation (~194.5k/arm), sound duration logic, and thorough pitfalls; B adds the decision-critical check on whether 3.2% is site-wide vs checkout-page rate and traffic feasibility, while A includes a slightly broken MDE code snippet. B's feasibility analysis and open questions make it marginally more decision-relevant.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both show the same correct sample-size calculation (~194.5k/arm), sound duration logic, and thorough pitfalls; B adds the decision-critical check on whether 3.2% is site-wide vs checkout-page rate and traffic feasibility, while A includes a slightly broken MDE code snippet. B's feasibility analysis and open questions make it marginally more decision-relevant.\"}"
+}

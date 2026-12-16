@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A pairs a specific episode hook with a quantified customer benefit ($12M saved for 40,000 users) in fewer words, while B's contrarian claim (mortgages via cash reserves) is vivid but less credible. Both follow the brief, but A is tighter and more persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A pairs a specific episode hook with a quantified customer benefit ($12M saved for 40,000 users) in fewer words, while B's contrarian claim (mortgages via cash reserves) is vivid but less credible. Both follow the brief, but A is tighter and more persuasive.\"}"
+}

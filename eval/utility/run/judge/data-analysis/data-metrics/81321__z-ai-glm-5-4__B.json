@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "B contains calculation errors (Mar churn 690/8960 is 7.70%, not 8.01%; Apr 980/9770 is 10.03%, not 9.92%), which also undermines its 'stable 8.0\u20138.2% band' narrative. A's figures are all correct, with sound methodology, reconciliation, and equally strong investigation and chart recommendations.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"B contains calculation errors (Mar churn 690/8960 is 7.70%, not 8.01%; Apr 980/9770 is 10.03%, not 9.92%), which also undermines its 'stable 8.0\u20138.2% band' narrative. A's figures are all correct, with sound methodology, reconciliation, and equally strong investigation and chart recommendations.\"}"
+}

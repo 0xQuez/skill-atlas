@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, thread-safe, and sleep-free with injected clocks, but A additionally supports multi-token requests with proper edge-case handling (n > burst, n <= 0) and tests the rate invariant under concurrent refill, giving it broader coverage. B is equally clean but slightly less complete in functionality and edge-case testing.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, thread-safe, and sleep-free with injected clocks, but A additionally supports multi-token requests with proper edge-case handling (n > burst, n <= 0) and tests the rate invariant under concurrent refill, giving it broader coverage. B is equally clean but slightly less complete in functionality and edge-case testing.\"}"
+}

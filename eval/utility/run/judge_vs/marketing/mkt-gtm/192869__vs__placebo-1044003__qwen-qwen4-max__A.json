@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B delivers day-level actions with named owners, product-specific trust assets (versioned 'privacy receipts' page, one-click export demo, inbox-audit calls), kill/cut rules and a defensible channel rationale, whereas A pads a thin two-phase roadmap with invented current-state scores, RACI, a 12-month outlook and a budget narrative that contradicts its own table. B's activated-to-paid math (120 activated \u2192 60\u201390 paying) is optimistic, but it is still far more grounded, coherent and executable on two people and $3,000.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B delivers day-level actions with named owners, product-specific trust assets (versioned 'privacy receipts' page, one-click export demo, inbox-audit calls), kill/cut rules and a defensible channel rationale, whereas A pads a thin two-phase roadmap with invented current-state scores, RACI, a 12-month outlook and a budget narrative that contradicts its own table. B's activated-to-paid math (120 activated \u2192 60\u201390 paying) is optimistic, but it is still far more grounded, coherent and executable on two people and $3,000.\"}"
+}

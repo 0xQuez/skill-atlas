@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's episode-specific hook and hard numbers ($12M, 40,000 users) make its credibility and benefit claims more concrete, while B's subject line asserts listener behavior it can't verify. Both are concise and follow the brief, but A is tighter and more specific throughout.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's episode-specific hook and hard numbers ($12M, 40,000 users) make its credibility and benefit claims more concrete, while B's subject line asserts listener behavior it can't verify. Both are concise and follow the brief, but A is tighter and more specific throughout.\"}"
+}

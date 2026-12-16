@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B commits to one defensible wedge\u2014mid-market AP complexity (multi-entity, tiered approvals, PO matching) that Bill.com underserves\u2014and every pillar plus proof point reinforces it in a tight statement; A's positioning is overstuffed with macro-trend filler and its third pillar rests on an invented flat-fee business model and unverified 'most customers save 60\u201380%' claims, which is a weaker, pricing-led basis for differentiation. Both invent proof points (B's SOC 2 Type II and 99% accuracy are also unsupported), but A's fabrications are load-bearing to the strategy rather than decorative.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B commits to one defensible wedge\u2014mid-market AP complexity (multi-entity, tiered approvals, PO matching) that Bill.com underserves\u2014and every pillar plus proof point reinforces it in a tight statement; A's positioning is overstuffed with macro-trend filler and its third pillar rests on an invented flat-fee business model and unverified 'most customers save 60\u201380%' claims, which is a weaker, pricing-led basis for differentiation. Both invent proof points (B's SOC 2 Type II and 99% accuracy are also unsupported), but A's fabrications are load-bearing to the strategy rather than decorative.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers the same required functionality with materially better accessibility and craft: a real radio-group toggle with labels and an aria-live billing note, focus-visible rings on every interactive element, a table caption plus labeled icon cells, grouped comparison rows with a tinted featured column, and tabular-nums prices. A's dark gradient look is pleasant but no less templated, and it ships no focus states, no table caption, unlabeled \u2713/\u2014 glyphs, and no announcement when prices change.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers the same required functionality with materially better accessibility and craft: a real radio-group toggle with labels and an aria-live billing note, focus-visible rings on every interactive element, a table caption plus labeled icon cells, grouped comparison rows with a tinted featured column, and tabular-nums prices. A's dark gradient look is pleasant but no less templated, and it ships no focus states, no table caption, unlabeled \u2713/\u2014 glyphs, and no announcement when prices change.\"}"
+}

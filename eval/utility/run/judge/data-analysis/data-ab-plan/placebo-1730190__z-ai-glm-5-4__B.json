@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both have correct sample-size math (~194.5k/arm), sound methodology, and strong pitfall coverage; B edges out with more rigorous guardrail non-inferiority logic, lagged-metric handling, and a rollout plan, while A contains a broken/illustrative MDE code snippet. The difference is marginal.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both have correct sample-size math (~194.5k/arm), sound methodology, and strong pitfall coverage; B edges out with more rigorous guardrail non-inferiority logic, lagged-metric handling, and a rollout plan, while A contains a broken/illustrative MDE code snippet. The difference is marginal.\"}"
+}

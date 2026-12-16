@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's proof points are more product-specific (local-first encrypted search), its audience read is accurate (invoices/support/customers rather than B's cap-table/term-sheet framing that misses solo founders), and its funnel math is internally coherent and achievable (500\u2192150\u219230 at $10/mo \u2248 $300 MRR) versus B's inflated 1,500\u2192400\u2192120 with a 100-seat $149 lifetime deal that contradicts its own MRR and CAC<$15 targets. B wins on paid-media discipline (retarget-only, no spend before Day 12) and capacity batching, but A's day-level sequencing, owner split, message discipline, and in-house asset production are the more credible plan for two people and $3k.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's proof points are more product-specific (local-first encrypted search), its audience read is accurate (invoices/support/customers rather than B's cap-table/term-sheet framing that misses solo founders), and its funnel math is internally coherent and achievable (500\u2192150\u219230 at $10/mo \u2248 $300 MRR) versus B's inflated 1,500\u2192400\u2192120 with a 100-seat $149 lifetime deal that contradicts its own MRR and CAC<$15 targets. B wins on paid-media discipline (retarget-only, no spend before Day 12) and capacity batching, but A's day-level sequencing, owner split, message discipline, and in-house asset production are the more credible plan for two people and $3k.\"}"
+}

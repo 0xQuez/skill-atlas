@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a more thorough and accurate analysis: it correctly identifies subtle behavioral differences (sync-throw timing, exceptions in cb, arity), provides a single-source-of-truth shim with deprecation warnings, and a concrete verification checklist. B is solid and correct but its rollout exports both implementations without delegation (risking drift) and its analysis of edge cases is shallower.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a more thorough and accurate analysis: it correctly identifies subtle behavioral differences (sync-throw timing, exceptions in cb, arity), provides a single-source-of-truth shim with deprecation warnings, and a concrete verification checklist. B is solid and correct but its rollout exports both implementations without delegation (risking drift) and its analysis of edge cases is shallower.\"}"
+}

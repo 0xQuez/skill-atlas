@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a warmer, more consistent voice with all brief constraints met and no invented product facts, while B pads with unverified specifics (dishwasher-safe, unglazed foot) and a generic gifting close. Both are clear and specific, but A is tighter and more persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a warmer, more consistent voice with all brief constraints met and no invented product facts, while B pads with unverified specifics (dishwasher-safe, unglazed foot) and a generic gifting close. Both are clear and specific, but A is tighter and more persuasive.\"}"
+}

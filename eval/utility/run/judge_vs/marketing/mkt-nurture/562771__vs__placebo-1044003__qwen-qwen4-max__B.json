@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B addresses the likeliest real blocker for a solo trialist (seat cost, guest vs. member, spamming the team) with product-grounded answers, and ships more usable operational detail \u2014 trigger/exit and unsubscribe rules, CTA copy, testable alt subjects, asset specs, correct day-11/3-days-left math, and a metric set that includes cohort trial-to-paid plus diagnostic CTR. A has sharper copy and a crisp 48h invite-attribution metric, but never touches cost anxiety, contradicts its own 'no curiosity gaps' rule with 'The part of Frame you haven't seen yet,' miscounts the expiry (Day 13 + 2 days), and spends space on voice/process commentary rather than deliverable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B addresses the likeliest real blocker for a solo trialist (seat cost, guest vs. member, spamming the team) with product-grounded answers, and ships more usable operational detail \u2014 trigger/exit and unsubscribe rules, CTA copy, testable alt subjects, asset specs, correct day-11/3-days-left math, and a metric set that includes cohort trial-to-paid plus diagnostic CTR. A has sharper copy and a crisp 48h invite-attribution metric, but never touches cost anxiety, contradicts its own 'no curiosity gaps' rule with 'The part of Frame you haven't seen yet,' miscounts the expiry (Day 13 + 2 days), and spends space on voice/process commentary rather than deliverable.\"}"
+}

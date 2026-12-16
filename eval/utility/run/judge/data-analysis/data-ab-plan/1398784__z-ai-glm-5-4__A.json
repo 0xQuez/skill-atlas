@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1398784",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample size calculations (~194.5k/arm), sound duration logic, and strong pitfall coverage, but B's MDE code block is broken (misuses solve_power's return) while A's code and cross-checks are all correct. A also more cleanly separates statistical from practical significance in the decision rule.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample size calculations (~194.5k/arm), sound duration logic, and strong pitfall coverage, but B's MDE code block is broken (misuses solve_power's return) while A's code and cross-checks are all correct. A also more cleanly separates statistical from practical significance in the decision rule.\"}"
+}

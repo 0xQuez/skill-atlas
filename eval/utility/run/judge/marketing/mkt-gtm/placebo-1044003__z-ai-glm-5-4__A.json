@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers more product-specific, audience-grounded tactics (privacy receipts page, inbox audits, honest-limitation emails) with realistic targets, explicit cut-lists, and defensible channel choices like skipping Product Hunt. B is competent but leans on a more generic launch playbook (PH launch, hashtag, vote lining) with less differentiated insight.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers more product-specific, audience-grounded tactics (privacy receipts page, inbox audits, honest-limitation emails) with realistic targets, explicit cut-lists, and defensible channel choices like skipping Product Hunt. B is competent but leans on a more generic launch playbook (PH launch, hashtag, vote lining) with less differentiated insight.\"}"
+}

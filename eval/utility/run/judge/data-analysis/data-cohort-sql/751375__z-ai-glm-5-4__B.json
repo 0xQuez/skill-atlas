@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's core week_n computation, DATE_PART('day', date - date), is invalid since date subtraction yields an integer, so the primary query would error; A's date arithmetic is correct and its edge-case handling (timezone pinning, immature cohorts, orphan events) is equally thorough. A's only weakness is the stubbed wide-format pivot, but its main deliverable is fully working.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's core week_n computation, DATE_PART('day', date - date), is invalid since date subtraction yields an integer, so the primary query would error; A's date arithmetic is correct and its edge-case handling (timezone pinning, immature cohorts, orphan events) is equally thorough. A's only weakness is the stubbed wide-format pivot, but its main deliverable is fully working.\"}"
+}

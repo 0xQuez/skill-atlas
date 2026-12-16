@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B diagnoses the funnel more accurately (7.4% visitor\u2192signup is healthy for PH, not A's inflated 10\u201325% benchmark that misdirects an entire experiment), names the unreported activation step as the real blind spot, and grounds recommendations in the actual category and audience (desktop-PH\u2192mobile-app handoff, Streaks/Habitica price anchors, wedge selection, a 15%/5% decision rule). A has tighter kill criteria and quantified targets, but its tests demand 3,000 visitors and 200 paywall views with no traffic plan, and its referral loop and landing-page rewrite are poor bets on a 140-signup base.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B diagnoses the funnel more accurately (7.4% visitor\u2192signup is healthy for PH, not A's inflated 10\u201325% benchmark that misdirects an entire experiment), names the unreported activation step as the real blind spot, and grounds recommendations in the actual category and audience (desktop-PH\u2192mobile-app handoff, Streaks/Habitica price anchors, wedge selection, a 15%/5% decision rule). A has tighter kill criteria and quantified targets, but its tests demand 3,000 visitors and 200 paywall views with no traffic plan, and its referral loop and landing-page rewrite are poor bets on a 140-signup base.\"}"
+}

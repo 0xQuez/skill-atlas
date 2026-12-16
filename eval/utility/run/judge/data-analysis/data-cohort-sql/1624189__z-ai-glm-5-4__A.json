@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, but A's wide pivot is complete and it correctly renders immature-cohort weeks as NULL rather than 0, while B's wide-format query is left as an incomplete sketch and defaults future weeks to a misleading 0%.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, but A's wide pivot is complete and it correctly renders immature-cohort weeks as NULL rather than 0, while B's wide-format query is left as an incomplete sketch and defaults future weeks to a misleading 0%.\"}"
+}

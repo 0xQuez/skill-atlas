@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A gets the core mechanic right ($290/yr \u2248 $24/mo, $990/yr \u2248 $83/mo) with proper th scope, aria-pressed toggle, and reduced-motion handling, while B's annual math is wrong and internally inconsistent ($288/yr, $984/yr, 'save $204') and its advertised sticky table header can't work inside an overflow:hidden shell. B's mono numerals and grouped comparison rows are a slightly richer aesthetic, but its dead-branch ternary in the swap logic and missing heading semantics for tier names don't offset the functional errors.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A gets the core mechanic right ($290/yr \u2248 $24/mo, $990/yr \u2248 $83/mo) with proper th scope, aria-pressed toggle, and reduced-motion handling, while B's annual math is wrong and internally inconsistent ($288/yr, $984/yr, 'save $204') and its advertised sticky table header can't work inside an overflow:hidden shell. B's mono numerals and grouped comparison rows are a slightly richer aesthetic, but its dead-branch ternary in the swap logic and missing heading semantics for tier names don't offset the functional errors.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's headlines are tighter and more distinctive (\"Your income isn't steady. Your budget can be.\"; \"Stop budgeting like you have a salary.\"), with subheads and CTAs that stay concrete without inventing product features. B is wordier, leans on generic phrasing (\"a plan you can count on\"), an awkward CTA (\"Start your first Tally\"), and asserts unverified capabilities like automatic tax set-aside and income-pattern learning.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's headlines are tighter and more distinctive (\\\"Your income isn't steady. Your budget can be.\\\"; \\\"Stop budgeting like you have a salary.\\\"), with subheads and CTAs that stay concrete without inventing product features. B is wordier, leans on generic phrasing (\\\"a plan you can count on\\\"), an awkward CTA (\\\"Start your first Tally\\\"), and asserts unverified capabilities like automatic tax set-aside and income-pattern learning.\"}"
+}

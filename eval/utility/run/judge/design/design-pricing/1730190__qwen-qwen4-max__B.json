@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a more intentional design system (Space Grotesk/Inter pairing, single reserved accent, tabular numerals, grouped comparison bands, struck-through savings) plus explicit focus-visible states and a pill toggle measured from actual button widths, whereas A is a stock purple-teal gradient template with no focus styling and a fixed 50% pill that misaligns with unequal button widths. A's edge is exact annual math ($290/$990 totals) versus B's slightly inconsistent rounded savings and faint-text contrast, but that doesn't outweigh B's craft and accessibility.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a more intentional design system (Space Grotesk/Inter pairing, single reserved accent, tabular numerals, grouped comparison bands, struck-through savings) plus explicit focus-visible states and a pill toggle measured from actual button widths, whereas A is a stock purple-teal gradient template with no focus styling and a fixed 50% pill that misaligns with unequal button widths. A's edge is exact annual math ($290/$990 totals) versus B's slightly inconsistent rounded savings and faint-text contrast, but that doesn't outweigh B's craft and accessibility.\"}"
+}

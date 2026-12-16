@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "A actually satisfies the constraint of unchanged public behavior by keeping the callback signature as an adapter over an internal async implementation, with an accurate behavior-preservation checklist and concrete parity tests; B silently changes the exported signature to promise-only (a breaking change it admits) and its rollout snippet references an undefined loadConfigCallback. A's only flaw is a redundant try/catch it explicitly flags for removal.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"A actually satisfies the constraint of unchanged public behavior by keeping the callback signature as an adapter over an internal async implementation, with an accurate behavior-preservation checklist and concrete parity tests; B silently changes the exported signature to promise-only (a breaking change it admits) and its rollout snippet references an undefined loadConfigCallback. A's only flaw is a redundant try/catch it explicitly flags for removal.\"}"
+}

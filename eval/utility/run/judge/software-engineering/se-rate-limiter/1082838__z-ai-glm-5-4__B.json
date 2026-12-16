@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver a correct, lock-protected lazy-refill bucket with injectable clocks, validation, backwards-clock handling, and sleep-free pytest tests including barrier-driven concurrency checks. B adds multi-token allow(n) while A has marginally more granular edge-case tests; the differences are stylistic, not substantive.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver a correct, lock-protected lazy-refill bucket with injectable clocks, validation, backwards-clock handling, and sleep-free pytest tests including barrier-driven concurrency checks. B adds multi-token allow(n) while A has marginally more granular edge-case tests; the differences are stylistic, not substantive.\"}"
+}

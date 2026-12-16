@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's subtitle runs 32 characters (mislabeled 28), breaking a hard limit, and it invents an App Store testimonial as social proof; its self-reported counts are unreliable throughout. B stays within every limit, sustains one clear voice, and grounds persuasion in concrete, verifiable benefits (one-tap logging, history survives a reset, local-only data) without fabricated proof.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's subtitle runs 32 characters (mislabeled 28), breaking a hard limit, and it invents an App Store testimonial as social proof; its self-reported counts are unreliable throughout. B stays within every limit, sustains one clear voice, and grounds persuasion in concrete, verifiable benefits (one-tap logging, history survives a reset, local-only data) without fabricated proof.\"}"
+}

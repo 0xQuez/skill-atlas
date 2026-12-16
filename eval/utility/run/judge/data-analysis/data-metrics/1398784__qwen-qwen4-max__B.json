@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1398784",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 5,
+ "reason": "A's arithmetic is fully correct, reconciles end-active to next month's start, and delivers clean code plus a coherent investigation plan; B's avg-active churn column is miscalculated (Apr 9.96% vs actual 10.07%, May 10.31% vs 10.43%) with a self-contradictory footnote, and its pooled chi-square treats repeated subscriber-months as independent while the chart code contradicts its own stated recommendation.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 5, \"reason\": \"A's arithmetic is fully correct, reconciles end-active to next month's start, and delivers clean code plus a coherent investigation plan; B's avg-active churn column is miscalculated (Apr 9.96% vs actual 10.07%, May 10.31% vs 10.43%) with a self-contradictory footnote, and its pooled chi-square treats repeated subscriber-months as independent while the chart code contradicts its own stated recommendation.\"}"
+}

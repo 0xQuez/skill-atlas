@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver complete, correct designs with DB-enforced concurrency (partial unique index + locking) and solid OpenAPI excerpts, but A uses the correct 412 for If-Match mismatches and a cleaner conditional-UPDATE checkout, while B misuses 409 for version conflicts despite its nice worked concurrency example.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver complete, correct designs with DB-enforced concurrency (partial unique index + locking) and solid OpenAPI excerpts, but A uses the correct 412 for If-Match mismatches and a cleaner conditional-UPDATE checkout, while B misuses 409 for version conflicts despite its nice worked concurrency example.\"}"
+}

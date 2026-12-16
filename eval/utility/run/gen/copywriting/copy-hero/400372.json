@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "400372",
+ "skill_id": "400372",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Hero Section Options\n\n## Option 1 \u2014 The Fear\n\n**Headline:** Your income is unpredictable. Your rent isn't.\n**Subheadline:** Tally smooths the feast-or-famine cycle into a steady monthly paycheck \u2014 so you always know what you can safely spend.\n**CTA:** Get my steady paycheck\n\n---\n\n## Option 2 \u2014 The Identity\n\n**Headline:** Budgeting built for the way freelancers actually get paid.\n**Subheadline:** Tally learns your income patterns and tells you what to set aside, what to save, and what's actually yours to spend this month.\n**CTA:** Start free \u2014 no bank login needed\n\n---\n\n## Option 3 \u2014 The Outcome\n\n**Headline:** Turn irregular income into a regular paycheck.\n**Subheadline:** Tally calculates your true monthly baseline from your real earnings history, so a slow month never means a panic month.\n**CTA:** See my baseline number\n\n---\n\nOption 1 leads with the pain point that drives freelancers to search for a solution, while Option 3 reframes the product as an outcome rather than a tool \u2014 test those two against each other to see which resonates with cold traffic. Option 2 is the safest, most descriptive pick, useful as a control in A/B testing.",
+ "prompt_tokens": 415,
+ "completion_tokens": 265
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A holds a single coherent wedge (processing layer, payments stay yours) across statement, pillars, tagline and usage notes, defines its metric operationally (zero-touch invoices), and explicitly flags proof points as unvalidated targets \u2014 realistic discipline for a startup. B offers richer outcome numbers but fabricates 'customers report 70\u201380%' results, invents pricing/payment-execution/portal scope beyond the brief, and contradicts itself by calling Bill.com enterprise-built in the statement while listing it as SMB in its own table.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A holds a single coherent wedge (processing layer, payments stay yours) across statement, pillars, tagline and usage notes, defines its metric operationally (zero-touch invoices), and explicitly flags proof points as unvalidated targets \u2014 realistic discipline for a startup. B offers richer outcome numbers but fabricates 'customers report 70\u201380%' results, invents pricing/payment-execution/portal scope beyond the brief, and contradicts itself by calling Bill.com enterprise-built in the statement while listing it as SMB in its own table.\"}"
+}

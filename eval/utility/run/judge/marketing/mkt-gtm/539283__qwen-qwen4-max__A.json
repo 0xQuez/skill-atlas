@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is internally coherent and executable: proof points are product-specific (ciphertext-only servers, no AI training, local-first search), the funnel math and $10/mo founding offer reconcile with the stated MRR and budget, ownership is defined for both people across all 30 days, and the channel playbook shows real craft (dedicated vs. classified newsletter sends, HN linking to a technical post not the landing page, UTM discipline, Reddit promo norms). A has a sharper audience tension and a great tracker-audit content hook, but its economics break down \u2014 <$10 cost-per-activated-user and a $400 gate requiring 40 activations are unreachable on $3k, 25\u201340 paying from 60 activated is implausible, and weeks 2\u20134 lose owners while piling on three cornerstone posts, a webinar, and case studies alongside shipping.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is internally coherent and executable: proof points are product-specific (ciphertext-only servers, no AI training, local-first search), the funnel math and $10/mo founding offer reconcile with the stated MRR and budget, ownership is defined for both people across all 30 days, and the channel playbook shows real craft (dedicated vs. classified newsletter sends, HN linking to a technical post not the landing page, UTM discipline, Reddit promo norms). A has a sharper audience tension and a great tracker-audit content hook, but its economics break down \\u2014 <$10 cost-per-activated-user and a $400 gate requiring 40 activations are unreachable on $3k, 25\\u201340 paying from 60 activated is implausible, and weeks 2\\u20134 lose owners while piling on three cornerstone posts, a webinar, and case studies alongside shipping.\"}"
+}

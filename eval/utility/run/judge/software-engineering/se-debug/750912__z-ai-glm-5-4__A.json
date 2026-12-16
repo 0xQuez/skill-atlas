@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "B's fixed Cache rejects negative ttl in put() yet its own tests rely on ttl=-1 to create expired entries, so those tests would fail against its implementation. A delivers a consistent, correct fix with both deterministic and cross-thread repro tests, broader edge-case handling, and no internal contradictions.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"B's fixed Cache rejects negative ttl in put() yet its own tests rely on ttl=-1 to create expired entries, so those tests would fail against its implementation. A delivers a consistent, correct fix with both deterministic and cross-thread repro tests, broader edge-case handling, and no internal contradictions.\"}"
+}

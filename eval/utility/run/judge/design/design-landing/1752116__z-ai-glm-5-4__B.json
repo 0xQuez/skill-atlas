@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers every requested element with a working validated email form, explicit focus states, and aria-live feedback, plus equally distinctive visuals and responsive handling. B is polished and atmospheric but has dead nav links to nonexistent sections and a less functional CTA.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers every requested element with a working validated email form, explicit focus states, and aria-live feedback, plus equally distinctive visuals and responsive handling. B is polished and atmospheric but has dead nav links to nonexistent sections and a less functional CTA.\"}"
+}

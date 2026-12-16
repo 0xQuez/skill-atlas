@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's headlines are tighter and clearer, with more specific, benefit-driven claims (tax buffer, safe-to-spend number) and no logical muddle; B's Option 1 headline ('Your budget shouldn't be either') is confusing and undercuts its own premise.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's headlines are tighter and clearer, with more specific, benefit-driven claims (tax buffer, safe-to-spend number) and no logical muddle; B's Option 1 headline ('Your budget shouldn't be either') is confusing and undercuts its own premise.\"}"
+}

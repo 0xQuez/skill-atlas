@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a sharper differentiation strategy (published scoring rubric, seat-count pricing math, 'best for' segmentation) with more measurable, timeline-bound metrics and a pre-writing gaps section, while B's advantages (owner line, on-page checklist) are thinner. Both are strong, but A is more decision-grade and strategically coherent throughout.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a sharper differentiation strategy (published scoring rubric, seat-count pricing math, 'best for' segmentation) with more measurable, timeline-bound metrics and a pre-writing gaps section, while B's advantages (owner line, on-page checklist) are thinner. Both are strong, but A is more decision-grade and strategically coherent throughout.\"}"
+}

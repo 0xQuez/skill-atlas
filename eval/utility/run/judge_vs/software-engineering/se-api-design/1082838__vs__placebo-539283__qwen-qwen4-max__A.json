@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is more complete and internally consistent: full error catalogue with problem+json media type, required idempotency keys matching the OpenAPI, hold readiness/expiry and claim semantics, copy lifecycle and withdrawal rules, and an explicit rationale for row-lock + partial unique index over client-side optimistic locking. B covers the same core invariant but is thinner on failure modes and contradicts itself (Idempotency-Key 'required' in prose yet optional in the spec, COPY_RESERVED absent from its error table, vague 'retry succeeds' race handling); both share the overdue-status-vs-partial-index hazard, which A at least flags as derived.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is more complete and internally consistent: full error catalogue with problem+json media type, required idempotency keys matching the OpenAPI, hold readiness/expiry and claim semantics, copy lifecycle and withdrawal rules, and an explicit rationale for row-lock + partial unique index over client-side optimistic locking. B covers the same core invariant but is thinner on failure modes and contradicts itself (Idempotency-Key 'required' in prose yet optional in the spec, COPY_RESERVED absent from its error table, vague 'retry succeeds' race handling); both share the overdue-status-vs-partial-index hazard, which A at least flags as derived.\"}"
+}

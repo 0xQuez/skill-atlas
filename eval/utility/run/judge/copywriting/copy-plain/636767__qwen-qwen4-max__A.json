@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B keeps the one hard proof point (SOC 2 Type II) while glossing it in plain language and translates every element of the source, including cross-system reliability, whereas A dissolves the audit into vague \"strict security standards\" and pads with generic reassurance (\"you can trust that your data is protected\"). A has slightly warmer voice and a benefit-led headline, but that doesn't offset the lost specificity and its tighter, more filler-heavy 89 words.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B keeps the one hard proof point (SOC 2 Type II) while glossing it in plain language and translates every element of the source, including cross-system reliability, whereas A dissolves the audit into vague \\\"strict security standards\\\" and pads with generic reassurance (\\\"you can trust that your data is protected\\\"). A has slightly warmer voice and a benefit-led headline, but that doesn't offset the lost specificity and its tighter, more filler-heavy 89 words.\"}"
+}

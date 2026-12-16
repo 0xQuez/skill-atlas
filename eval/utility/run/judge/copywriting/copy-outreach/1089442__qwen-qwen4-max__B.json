@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A delivers a genuinely distinct contrarian hook with concrete listener payoffs (renting, buying a car, borrowing without FICO) and a low-friction ask, while B's subject line and bullets ('three habits,' 'why most budgeting advice fails') are stock podcast-pitch filler with only one specific data point. A is docked for overclaiming ('models that prove it works,' mortgage without a credit score) and a mildly presumptuous dig at the host's episode; both meet the word limit and both tack on unnecessary self-praising commentary.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A delivers a genuinely distinct contrarian hook with concrete listener payoffs (renting, buying a car, borrowing without FICO) and a low-friction ask, while B's subject line and bullets ('three habits,' 'why most budgeting advice fails') are stock podcast-pitch filler with only one specific data point. A is docked for overclaiming ('models that prove it works,' mortgage without a credit score) and a mildly presumptuous dig at the host's episode; both meet the word limit and both tack on unnecessary self-praising commentary.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B holds a single, distinctive craft-ritual voice and delivers the specs without padding, while A repeats its heat-retention and small-batch points, leans on generic hype (\"taste the difference a well-made cup makes\"), and swings from artisan warmth into boilerplate scarcity/cart-push copy. Both invent unsupported specifics and tack on an unrequested rationale, so neither is clean, but B is tighter and more consistent.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B holds a single, distinctive craft-ritual voice and delivers the specs without padding, while A repeats its heat-retention and small-batch points, leans on generic hype (\\\"taste the difference a well-made cup makes\\\"), and swings from artisan warmth into boilerplate scarcity/cart-push copy. Both invent unsupported specifics and tack on an unrequested rationale, so neither is clean, but B is tighter and more consistent.\"}"
+}

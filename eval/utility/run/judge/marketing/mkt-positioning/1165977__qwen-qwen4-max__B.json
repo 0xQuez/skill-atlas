@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers more deployable messaging architecture \u2014 each pillar carries a headline, the specific buyer objection it neutralizes, and a mapping to the role that owns that question, plus a quantified time-savings/payback claim and a grounded 'why now'; A's proof points are sharper on mid-market product complexity but stop at feature lists with no objection handling or audience routing. Both fabricate unverified claims (A's 99% accuracy/SOC 2, B's flat-fee pricing model), and neither offers owners, timelines, or marketing-side metrics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers more deployable messaging architecture \u2014 each pillar carries a headline, the specific buyer objection it neutralizes, and a mapping to the role that owns that question, plus a quantified time-savings/payback claim and a grounded 'why now'; A's proof points are sharper on mid-market product complexity but stop at feature lists with no objection handling or audience routing. Both fabricate unverified claims (A's 99% accuracy/SOC 2, B's flat-fee pricing model), and neither offers owners, timelines, or marketing-side metrics.\"}"
+}

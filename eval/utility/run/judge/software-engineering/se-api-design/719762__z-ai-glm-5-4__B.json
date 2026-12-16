@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are strong, but B contains an internal inconsistency: its partial unique index on holds(copy_id) contradicts its own model where holds reference books, not copies. A's concurrency section is more rigorous (atomic conditional UPDATE plus unique index plus row locks) and its OpenAPI excerpt is more complete, with only a minor 3.1 nullable-style nit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are strong, but B contains an internal inconsistency: its partial unique index on holds(copy_id) contradicts its own model where holds reference books, not copies. A's concurrency section is more rigorous (atomic conditional UPDATE plus unique index plus row locks) and its OpenAPI excerpt is more complete, with only a minor 3.1 nullable-style nit.\"}"
+}
