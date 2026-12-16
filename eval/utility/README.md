@@ -89,6 +89,12 @@ is read from the env var named in `api_key_env`; it is never written to disk or 
 - **Measured harm is tier `slop`.** A skill whose whole 90% interval vs no skill is below 0.5 gets the tier `slop`: *measured, makes an agent's work worse*. The eval status stays `hurts`; the tier rule in `server/tiers.py` maps it. This is not the mass-produced **slop-skill** tag, which is a filter and sends skills to `ignore`. No pilot skill landed in `slop`: the lowest was brand-voice-consistency at 0.25 [0.06, 0.61].
 - **Design is judged by people. No vision or screenshot judge.** Design quality is subjective taste, so the saved screenshots (`run/shots/`) are there for people to judge for themselves. An automated judge of design taste isn't the right tool. Judges compare the HTML text. **Future work, an open research question:** a judge fine-tuned on one user's or a group's design preferences, a personal-taste model.
 
+## Help scale this
+
+The pilot is deliberately small: 5 tasks per category, one sample per arm. The most valuable next result is the same
+eval at 50 to 100 tasks per category with strong judges. Instructions, the config fields and cost guidance are in
+[`CONTRIBUTING.md`](../../CONTRIBUTING.md).
+
 ## Limits
 
 - 5 tasks per category, one agent model, one sample per arm: a pilot. `no_lift` means "not shown," not "useless."

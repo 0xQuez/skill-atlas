@@ -43,6 +43,14 @@ both orders, with two judges. That's why measured utility can't run on all 1.9M 
 cheaply first, and pays for with-vs-without evidence only on the shortlist an agent will actually choose from. Halving
 judge cost (one strong judge, or a cheaper second judge) is the main lever for scaling to more categories.
 
+### This is a pilot. Help scale it
+
+The utility results above come from **5 tasks per category**, which is enough to start a conversation and too few
+to settle much. Only large effects show up, which is why just three skills are `proven` and none is confirmed `slop`.
+The next step is **50 to 100 tasks per category, judged by frontier-class models**. If you have cheaper access to
+strong models, fork the repo and run it. The harness takes any OpenAI-compatible endpoint, has hard budget caps,
+and resumes where it stopped. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Tiers
 
 Each skill gets a **tier**. The tier says what an agent should do with it:
