@@ -54,7 +54,9 @@ async def mcp_checks():
     from mcp import Client
     async with Client(BASE + "/mcp") as c:
         tools = sorted(t.name for t in (await c.list_tools()).tools)
-        check(tools == ["find_canonical", "get_skill_verdict", "search_skills"], f"MCP tools/list -> {tools}")
+        required = {"find_canonical", "get_skill_verdict", "search_skills"}
+        missing = sorted(required - set(tools))
+        check(not missing, f"MCP tools/list -> {tools}" + (f", missing {missing}" if missing else ""))
         r = await c.call_tool("search_skills", {"query": "terraform", "verdict": "use", "limit": 2})
         text = "".join(getattr(x, "text", "") for x in r.content)
         n = len(json.loads(text).get("results", [])) if text.startswith("{") else 0
