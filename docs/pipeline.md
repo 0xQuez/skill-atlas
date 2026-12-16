@@ -1,6 +1,11 @@
 # Skill Atlas pipeline notes
 
 This is the technical log of how the dataset and site were built. For the short version, see the [README](../README.md).
+The commands below are the build log, in the order the stages were run.
+
+> Status: the dataset, dashboard, JSON API and MCP server are built and published on Hugging Face
+> (see `hf_publish/README.md`). Sections below that say "planned" or "nothing built yet" describe the
+> plan at the time they were written and are kept as history.
 
 ## History and design notes
 
@@ -9,12 +14,12 @@ This is the technical log of how the dataset and site were built. For the short 
 ## Layout
 - `sample/` — clone of giuseppedestefanis/gitskills-sample (no LICENSE file in repo)
 - `data/agent_skills_sample.db` — unzipped sample SQLite (291 MB)
-- `profile_sample.py` — profiling → `out/profile.json` + charts
-- `neardup.py [N]` — MinHash (word 5-shingles, J≥0.7) + all-MiniLM-L6-v2 cosine (name+desc+first 1500 chars) → clusters
-- `risk.py [N]` — quality/risk heuristic v0 → `out/scores_v0.csv`, `out/scores_v0_summary.json`
+- `archive/profile_sample.py` — profiling → `out/profile.json` + charts
+- `archive/neardup.py [N]` — MinHash (word 5-shingles, J≥0.7) + all-MiniLM-L6-v2 cosine (name+desc+first 1500 chars) → clusters
+- `archive/risk.py [N]` — quality/risk heuristic v0 → `out/scores_v0.csv`, `out/scores_v0_summary.json`
 - `.venv/` — torch CPU, sentence-transformers, datasketch, duckdb, pandas, matplotlib, pyarrow
 
-Run: `. .venv/bin/activate && python profile_sample.py && python neardup.py 13000 && python risk.py 5000`
+Run: `. .venv/bin/activate && python archive/profile_sample.py && python archive/neardup.py 13000 && python archive/risk.py 5000`
 
 ## Data source facts
 - Sample: 29,786 file rows, 13,000 distinct contents, 11,841 repos, 10,786 owners.
@@ -75,7 +80,7 @@ Notes: MinHash with 64 perms is noisy around the threshold — in a 300-pair che
 Largest clusters are machine-generated "skill farms" chained by transitivity (connected components); the dashboard should show
 cross-owner families separately from single-repo farms.
 
-## Agent-facing data model (planned surfaces; nothing built or deployed yet)
+## Agent-facing data model (written while the surfaces were still planned; they are built and published now)
 Every distinct skill (junk and slop included: searchable, never hidden) gets:
 - `skill_id` (= `sid`), `canonical_id` (best member of its near-copy family; own id for singletons), `is_canonical`
   Canonical rule v2 (originals over copies): eligible = not slop AND risk < 40 AND quality >= 60 (whole family if none qualify);
@@ -93,18 +98,18 @@ Every distinct skill (junk and slop included: searchable, never hidden) gets:
 - `verdict` = use / caution / ignore and `reasons` (JSON list of machine codes, e.g. `["slop_skill","near_copy_of:123"]`)
 - `quality`, `risk`, `risk_flags`, `slop_skill`, `slop_reasons` (human-readable evidence)
 Verdict rules live in `verdict.py` docstring; slop rules in `slop.py` docstring and `out/full/slop_criteria.json`.
-Slop owner exemptions (quez, 2026-11-09): `Klotzkette`, `membranedev` (deliberate templated collections) — `EXEMPT_OWNERS` in slop.py; post_embed.sh reruns slop.py so it always applies.
+Slop owner exemptions (quez, 2026-11-09): `Klotzkette`, `membranedev` (deliberate templated collections) — `EXEMPT_OWNERS` in slop.py; the build reruns slop.py so it always applies.
 
 Exports for a small server: `out/full/verdicts_compact.parquet` (one row per skill, keyed by skill_id + canonical_id, text truncated,
 GitHub link instead of full body), `out/full/verdicts.parquet` (full metadata), `out/full/embeddings.parquet` (skill_id, fp16[384]) for semantic search.
 
-Planned surfaces (build + test locally first; deploy ONLY when quez approves):
+Planned surfaces at the time of writing (now built and published on Hugging Face):
 - **Hosted remote MCP endpoint (streamable HTTP)**, not a local install package. Tools: `search_skills(query, filters)` (keyword +
   embedding search, returns verdicts), `get_skill_verdict(skill_id|github_url|file_sha)`, `find_canonical(skill_id|text)`.
 - **JSON API from the same service** (same three operations as REST endpoints).
 - **Static Parquet/JSON exports** (the files above) so others can fork without the service.
 
-## MVP plan (draft)
+## MVP plan (draft, Nov 9; kept as history)
 Stack: Python ingest (DuckDB over HF parquet) → Parquet outputs (skills, clusters, scores, embeddings) →
 Observable Framework or Streamlit dashboard reading Parquet via DuckDB-WASM; static deploy (GitHub Pages / HF Space).
 Views: semantic map (UMAP of embeddings, colored by cluster/score), search (keyword + semantic), duplicate explorer
@@ -117,12 +122,14 @@ Thu risk v1 (+ SkillSpector/agent-scan cross-check) + selection eval · Fri dash
 - `reads_secrets` (326/5000) catches `.env` and `os.environ` — too broad; needs context in v1.
 - Quality score has ~0 correlation with stars (r=0.005) — stars are repo-level, not skill-level.
 
-## Post-embedding watcher
-`nohup ./post_embed.sh <embed_pid> > logs/post_embed.log 2>&1 &` waits for embed.py to exit, then runs
+## Post-embedding watcher (retired)
+`post_embed.sh` used to wait for embed.py to exit, then run
 cluster.py -> headline.py -> slop.py -> verdict.py -> emb_examples.py -> compare_headlines.py.
+It waited on a hardcoded PID, skipped the refinement, scoring and safety stages, and its `cluster.py`
+run rewrote `pairs.parquet` without the `kind` column. The ordered build replaces it.
 MinHash-only outputs are backed up in `out/full/minhash_only/`; the comparison lands in `out/full/headline_compare.json`.
 
-## Local service: JSON API + MCP (run locally; a hosted Space is prepared in `hf_publish/space_api/`)
+## Local service: JSON API + MCP (also hosted: https://0xquez-skill-atlas-api.hf.space)
 `server/app.py`: one Starlette app (MCP Python SDK 2.3 `MCPServer`) that queries `out/full/verdicts_compact.parquet`
 in place through DuckDB (nothing is loaded into RAM up front). Locally it binds to 127.0.0.1. On a host, set `HOST`, `ALLOWED_HOSTS`, `RATE_LIMIT_PER_MIN` and `CORS_ORIGINS`. Use `DUCKDB_MEMORY=1GB` (256 MB can run out of memory on multi-word search).
 
@@ -137,7 +144,7 @@ MCP (streamable HTTP, stateless, JSON responses) at `/mcp`: tools `search_skills
 Every record has: skill_id, canonical_id, is_canonical, verdict, reasons[], quality, risk, risk_flags[], slop_skill, slop_evidence[],
 family {cluster_id,size}, github_url, license.
 
-Docker (for a later deploy to HF Spaces / Fly, only when quez approves): from the repo root
+Docker (local image; the hosted API is a Gradio Space, see `hf_publish/space_api/README.md`): from the repo root
 `docker build -f server/Dockerfile -t skill-atlas . && docker run --rm -p 127.0.0.1:8765:8765 skill-atlas`.
 Known limits: substring search is a full scan (~0.6–1.2 s on 1.88M rows); upgrade to DuckDB FTS or embeddings later.
 Families are connected components, so they can contain many distinct template siblings; canonicals are per (family, name) since v3.

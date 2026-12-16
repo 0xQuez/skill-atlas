@@ -53,7 +53,7 @@ def heads():
 
 def main():
     hf = heads()
-    c = duckdb.connect(); c.sql("set memory_limit='2GB'; set temp_directory='/tmp/duck'")
+    c = duckdb.connect(); c.sql("set memory_limit='2GB'; set temp_directory='out/tmp_duck'")
     c.sql(f"attach '{OUT}/atlas.duckdb' as a (read_only)")
     c.sql(f"create temp table wr as select full_name repo, case when full_name in ({','.join(repr(x) for x in CURATED)}) then 'curated' else 'repo_description_or_name' end why "
           f"from a.repos where full_name in ({','.join(repr(x) for x in CURATED)}) or regexp_matches(coalesce(description,''), '{REPO_DESC}') or regexp_matches(full_name, '{REPO_NAME}')")
@@ -94,7 +94,7 @@ def main():
     s['newly_high_outside_malicious'] = c.sql(f"select count(*) from '{OUT}/scores.parquet' where risk>=40 and risk_v1<40 and sid not in (select sid from '{OUT}/malicious_source.parquet')").fetchall()[0][0]
     json.dump(s, open(f'{OUT}/white_hat_stats.json', 'w'), indent=1, default=str)
     print(json.dumps(s, indent=1, default=str))
-    c.sql("copy (select sid, white_hat_kind, evidence, rep_repo, left(txt,160) txt from tagged order by hash(sid*7) limit 60) to '/tmp/wh_sample.csv'")
+    c.sql("copy (select sid, white_hat_kind, evidence, rep_repo, left(txt,160) txt from tagged order by hash(sid*7) limit 60) to 'out/full/wh_sample.csv'")
 
 if __name__ == '__main__' and len(sys.argv) == 1: main()
 
