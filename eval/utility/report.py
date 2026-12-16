@@ -148,7 +148,7 @@ def main(argv=None):
             vtxt = f"{v['win_rate']:.2f} [{v['ci_low']:.2f}, {v['ci_high']:.2f}]" if v else "not run"
             L.append(f"| [{r['name']}]({r['github_url']}) | {r['stratum']} | {r['rank']} | {r['win_rate']:.2f} [{r['ci_low']:.2f}, {r['ci_high']:.2f}] | {vtxt} | {r['status']} | {pj} |")
     harm = [r for r in rows if r["kind"] == "skill" and r["status"] == "hurts"]
-    L += ["", "## Harmful skills (interval entirely below 0.5)", ""] + ([f"- {r['category']}: [{r['name']}]({r['github_url']}) {r['win_rate']:.2f} [{r['ci_low']:.2f}, {r['ci_high']:.2f}]" for r in harm] or ["- none at this sample size"])
+    L += ["", "## Slop: skills measured to make the agent's work worse (tier " + B + "slop" + B + ", interval entirely below 0.5)", ""] + ([f"- {r['category']}: [{r['name']}]({r['github_url']}) {r['win_rate']:.2f} [{r['ci_low']:.2f}, {r['ci_high']:.2f}]" for r in harm] or ["- none at this sample size"])
     s = summary
     L += ["", "## Judge reliability", "",
           f"- Judge agreement (win/tie/loss per skill×task): {json.dumps(s['judge_agreement'])}",

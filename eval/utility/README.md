@@ -1,6 +1,6 @@
 # Utility eval: does a skill make the agent's work better?
 
-The atlas's filters (dedupe, deny-list, slop) can say a skill is *safe and not junk*. They cannot say it is *useful*:
+The atlas's filters (dedupe, deny-list, mass-produced slop-skills) can say a skill is *safe and not junk*. They cannot say it is *useful*:
 quality scores saturate above 80, and stars measure attention, not lift. This harness measures utility directly.
 It runs the same agent on realistic tasks with and without a skill's SKILL.md, then has blind judges compare the outputs.
 
@@ -75,13 +75,19 @@ is read from the env var named in `api_key_env`; it is never written to disk or 
 - **Length bias is measured, not just warned about.** The judge prompt says not to reward length. The report also
   correlates the with/without length ratio with the task score.
 - **Judges see text, even for design.** Judges read the HTML, not the rendered page. That is cheaper and works with
-  any judge model, but misses purely visual quality. Screenshots are kept so a human (or a vision judge later) can check.
+  any judge model, but misses purely visual quality. See "Design is judged by people" below for why there is no screenshot judge.
 - **Reasoning off for the agent.** The agent model reasons by default and spent its whole token budget thinking on long
   pages, returning nothing. Both arms run with reasoning off, so the comparison stays fair.
 - **Idempotent and content-addressed.** Every output is a file keyed by category/task/arm (and judge/order). A rerun skips
   what exists, so a crash or budget stop resumes where it left off and never pays twice. Writes are atomic.
 - **Candidates include off-target skills on purpose.** A name match like "design-system" may be about Figma tokens, not
   UI. That's how the current ranking behaves, and measuring it is the point.
+
+## Decisions
+
+- **Small on purpose, strict bar.** The pilot is deliberately small: 5 tasks per category, one agent model, one sample per arm. The `proven` bar stays strict: the whole 90% interval above 0.5 (about 4.5 of 5 tasks), plus winning at least half of the head-to-head against the off-topic skill. With 5 tasks only large effects can be proven, and that is accepted. The data is enough to start a review conversation. **A bigger run is future work**, held until the budget allows it. No additional inference was run to recompute the results after the pilot.
+- **Measured harm is tier `slop`.** A skill whose whole 90% interval vs no skill is below 0.5 gets the tier `slop`: *measured, makes an agent's work worse*. The eval status stays `hurts`; the tier rule in `server/tiers.py` maps it. This is not the mass-produced **slop-skill** tag, which is a filter and sends skills to `ignore`. No pilot skill landed in `slop`: the lowest was brand-voice-consistency at 0.25 [0.06, 0.61].
+- **Design is judged by people. No vision or screenshot judge.** Design quality is subjective taste, so the saved screenshots (`run/shots/`) are there for people to judge for themselves. An automated judge of design taste isn't the right tool. Judges compare the HTML text. **Future work, an open research question:** a judge fine-tuned on one user's or a group's design preferences, a personal-taste model.
 
 ## Limits
 

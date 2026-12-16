@@ -77,7 +77,7 @@ Agent `deepseek/deepseek-v4.1-flash-1017`, judges `qwen/qwen4-max`, `z-ai/glm-5.
 | [analytics-tracking](https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills/skills/analytics-tracking/SKILL.md) | top | 2372 | 0.60 [0.26, 0.87] | not run | no_lift | 0.60 / 0.60 |
 | [apify-content-analytics](https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/agentic-awesome-skills-claude/skills/apify-content-analytics/SKILL.md) | top | 2995 | 0.45 [0.16, 0.78] | not run | no_lift | 0.60 / 0.30 |
 
-## Harmful skills (interval entirely below 0.5)
+## Slop: skills measured to make the agent's work worse (tier `slop`, interval entirely below 0.5)
 
 - none at this sample size
 

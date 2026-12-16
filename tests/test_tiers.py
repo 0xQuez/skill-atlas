@@ -27,8 +27,19 @@ def test_tested_without_lift_is_unproven_even_if_it_looks_polished():
     assert t(quality=99, ev="no_lift") == "unproven"
 
 
-def test_measured_harm_is_a_caution():
-    assert t(ev="hurts") == "caution"
+def test_measured_harm_lands_in_the_slop_tier():
+    assert t(ev="hurts") == "slop"
+
+
+def test_caution_is_for_risk_flags_only_and_a_measurement_of_harm_outranks_it():
+    assert t(verdict="caution") == "caution"
+    assert t(verdict="caution", ev="hurts") == "slop"
+    assert t(verdict="ignore", ev="hurts") == "ignore"
+
+
+def test_the_mass_produced_slop_tag_never_produces_the_slop_tier_because_nothing_measured_it():
+    assert t(slop=True) == "unproven"
+    assert "slop" in TIERS
 
 
 def test_safety_outranks_utility():

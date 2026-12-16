@@ -214,8 +214,8 @@ else:
     _ts = None
 
 _INSTRUCTIONS = ("Look up agent skills (SKILL.md files on GitHub) and whether they are worth using. "
-                "tier is proven / promising / unproven / caution / ignore: proven = measured to improve an agent's output, "
-                "promising = clean original with strong quality signals but not yet measured. verdict (use / caution / ignore) is the "
+                "tier is proven / promising / unproven / caution / slop / ignore: proven = measured to improve an agent's output, "
+                "promising = clean original with strong quality signals but not yet measured. tier slop = measured: makes an agent's work worse (not the same as the slop= filter, which tags mass-produced skills). verdict (use / caution / ignore) is the "
                 "older filter-only label. Prefer canonical_id over near-copies. "
                 "category 'white_hat_security' marks legit offensive-security tools: use them only for authorised security work.")
 if _MCP_V2:
@@ -228,7 +228,7 @@ else:
 @mcp.tool()
 def search_skills(query: str, verdict: str | None = None, slop: bool | None = None, limit: int = 10, white_hat: str = "include",
                   tier: str | None = None) -> dict:
-    """Search skills: every word of the query must appear (any order, case-insensitive) in the name, owner/repo or description. Optional filters: verdict (use|caution|ignore), slop (true/false), white_hat (include|exclude|only; white-hat = legit offensive-security / pentest / CTF / forensics tools that do dangerous things on purpose, for authorised security work only). Max 100. tier (proven|promising|unproven|caution|ignore) is the utility tier: prefer proven, then promising. verdict is the older filter-only label, kept for compatibility."""
+    """Search skills: every word of the query must appear (any order, case-insensitive) in the name, owner/repo or description. Optional filters: verdict (use|caution|ignore), slop (true/false), white_hat (include|exclude|only; white-hat = legit offensive-security / pentest / CTF / forensics tools that do dangerous things on purpose, for authorised security work only). Max 100. tier (proven|promising|unproven|caution|slop|ignore) is the utility tier: prefer proven, then promising. tier slop = measured worse; slop=true filters the mass-produced tag. verdict is the older filter-only label, kept for compatibility."""
     return search(query, verdict, slop, limit, white_hat, tier)
 
 @mcp.tool()
