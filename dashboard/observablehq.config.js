@@ -9,6 +9,7 @@ export default {
     {name: "Copies", path: "/families"},
     {name: "Slop-skills", path: "/slop"},
     {name: "Security tools", path: "/security"},
+    {name: "Best skills", path: "/leaderboards"},
     {name: "Eval", path: "/eval"},
     {name: "For agents", path: "/agents"},
     {name: "About & method", path: "/about"}
