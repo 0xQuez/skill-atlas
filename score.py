@@ -1,6 +1,6 @@
 """Quality & risk v0 at full scale (same rules as risk.py prototype, minus the noisy 'silently' pattern).
 Reads out/full/text/part-*.parquet + skills meta; writes out/full/scores.parquet (sid, quality, risk, n_domains, risk_flags)."""
-import re, glob, os, time, numpy as np, pandas as pd, pyarrow.parquet as pq
+import re, glob, os, time, pandas as pd, pyarrow.parquet as pq
 from multiprocessing import Pool
 R={'pipe_to_shell':(r'(curl|wget)[^\n|]{0,200}\|\s*(sudo\s+)?(ba|z)?sh\b',30),'rm_rf':(r'\brm\s+-[a-z]*r[a-z]*f|\brm\s+-[a-z]*f[a-z]*r',10),
  'sudo':(r'\bsudo\s+\w',8),'chmod_777_or_x':(r'chmod\s+(777|\+x)',5),'base64_decode':(r'base64\s+(-d|--decode)|atob\(|b64decode',12),

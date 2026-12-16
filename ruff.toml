@@ -1,0 +1,6 @@
+# Lint rules for the Python code. CI runs: ruff check .
+# eval/ is left to the engineer reworking it; remove the exclusion once that lands.
+exclude = ["eval"]
+
+[lint]
+select = ["E9", "F"]

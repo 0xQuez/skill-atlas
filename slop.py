@@ -13,7 +13,7 @@ CRITERIA={"version":"v0.2","rules":{"R1_owner_farm_cluster":"near-copy cluster >
 c=duckdb.connect(); c.execute("SET memory_limit='"+os.environ.get('DUCK_MEM','1GB')+"'; SET threads=2")
 c.execute("CREATE TABLE s AS SELECT * EXCLUDE (slop_skill, slop_reasons) FROM 'out/full/skills.parquet'" if 'slop_skill' in [r[0] for r in c.execute("describe select * from 'out/full/skills.parquet'").fetchall()] else "CREATE TABLE s AS SELECT * FROM 'out/full/skills.parquet'")
 NUM=r"(regexp_matches(name,'^[a-z]{0,3}\d{3,}[-_]') OR regexp_matches(name,'[-_]\d{2,}$'))"
-c.execute(f"""CREATE TABLE cl AS SELECT cluster_id, count(*) size, arg_max(rep_owner, n) top_owner, max(n)/count(*)::DOUBLE share FROM
+c.execute("""CREATE TABLE cl AS SELECT cluster_id, count(*) size, arg_max(rep_owner, n) top_owner, max(n)/count(*)::DOUBLE share FROM
   (SELECT cluster_id, rep_owner, count(*) OVER (PARTITION BY cluster_id, rep_owner) n FROM s WHERE cluster_id>=0) GROUP BY 1""")
 c.execute(f"""CREATE TABLE ow AS SELECT rep_owner, count(*) FILTER (WHERE {NUM}) numbered, count(*) FILTER (WHERE name IS NULL) unnamed FROM s GROUP BY 1""")
 c.execute(f"""CREATE TABLE f AS SELECT s.sid,

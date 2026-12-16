@@ -3,7 +3,7 @@ MinHash LSH: 16 bands x 4 rows over 64-perm signatures; verify est. Jaccard >= 0
 star+chain (each member vs bucket head and vs previous member) instead of all-pairs.
 Embeddings (whatever shards exist in out/full/emb): FAISS IVF (nlist 4096, nprobe 16) inner-product kNN k=10, keep cos >= 0.95.
 Clusters = connected components of (jac>=0.7 OR cos>=0.95). Writes out/full/{pairs,clusters,skills,embeddings}.parquet + headline.json"""
-import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, glob, time, json, os, sys
+import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, glob, time, json, os
 t0=time.time(); log=lambda *a: print(round(time.time()-t0),'s',*a,flush=True)
 JT=0.7; CT=0.95; BANDS=16; R=4; BIG=200
 z=np.load('out/full/minhash_sig.npz'); sid=z['sid']; S=z['sig']; n=len(sid); log('sigs',S.shape)

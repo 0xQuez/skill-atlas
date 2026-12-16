@@ -1,6 +1,6 @@
 """Find near-copies that only embeddings caught: pairs with cosine>=0.95, no MinHash pair, exact 5-shingle Jaccard < 0.5,
 different representative owners. Prints counts + examples; writes out/full/emb_only_examples.json"""
-import duckdb, re, json, numpy as np, pandas as pd
+import duckdb, re, json
 c=duckdb.connect(); c.execute("SET memory_limit='3GB'; SET threads=4"); q=lambda s:c.execute(s).df()
 H={}
 H['emb_pairs_total']=int(q("select count(*) n from 'out/full/pairs.parquet' where cosine is not null and kind in ('embedding','minhash+embedding')").n[0])

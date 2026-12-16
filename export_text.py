@@ -1,6 +1,6 @@
 """Step 1b: stream representative contents (non-junk) from HF parquet into out/full/text/part-XXXXX.parquet (sid, name, description, content).
 Streams file by file with pyarrow (DuckDB 2.0 parallel COPY of large text stalled on this box)."""
-import pyarrow.parquet as pq, pyarrow as pa, pyarrow.compute as pc, duckdb, glob, os, time
+import pyarrow.parquet as pq, pyarrow as pa, pyarrow.compute as pc, glob, os, time
 t=time.time(); os.makedirs('out/full/text',exist_ok=True)
 keep=pq.read_table('out/full/skills_meta_raw.parquet',columns=['file_sha','sid','junk'])
 keep=keep.filter(pc.is_null(keep['junk']))
