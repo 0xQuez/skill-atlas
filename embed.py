@@ -1,7 +1,7 @@
 """Step 3a (v2): resumable embeddings in priority order from out/full/embed_queue.parquet.
 MiniLM-L6-v2, max_seq_length 128 (96% of texts exceed 256 tokens; 128 is ~2.2x faster, mean cos vs 256 = 0.89 on a 400-row check), batch 64, L2-normalised fp16. One checkpoint shard per 25k-row row group:
 out/full/emb/shard_XXXXX.npz (sid, emb). Rerun to resume. Progress -> stdout (logs/embed.log)."""
-import os, glob, time, numpy as np, pyarrow.parquet as pq, torch
+import os, time, numpy as np, pyarrow.parquet as pq, torch
 torch.set_num_threads(int(os.environ.get('EMB_THREADS','8')))
 from sentence_transformers import SentenceTransformer
 os.makedirs('out/full/emb',exist_ok=True)

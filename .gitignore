@@ -1,3 +1,6 @@
+# Local launch drafts (posts, demo script, resume bullets)
+launch/
+
 # Build outputs, caches, and local environments
 .venv/
 __pycache__/

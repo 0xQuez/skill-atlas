@@ -1,7 +1,7 @@
 """Recluster from refined pairs (out/full/pairs.parquet with `kind`, written by refine_pairs.py) without recomputing LSH/ANN.
 Clusters = connected components over kind in {minhash, minhash+embedding, embedding}; translation / embedding_rejected are kept in
 pairs.parquet but not linked. Writes skills.parquet, clusters.parquet, headline_clusters.json."""
-import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, json, time, os
+import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, json, time
 t0=time.time(); log=lambda *a: print(round(time.time()-t0),'s',*a,flush=True)
 sid=np.load('out/full/minhash_sig.npz')['sid']; n=len(sid)
 pos=np.full(sid.max()+1,-1,np.int64); pos[sid]=np.arange(n)

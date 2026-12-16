@@ -5,7 +5,7 @@ Rule: skill is tagged if
   (b) it sits in a white-hat repo (curated list, or repo description says red team / pentest / CTF / DFIR ...) AND
       its own name/description has a broader security term.
 Skills on the harmful-collection list (malicious_source) are never tagged; that category wins."""
-import duckdb, json, re, sys
+import duckdb, json, sys
 OUT = 'out/full'
 CURATED = ['AeonDave/malskill', 'grisuno/LazyOwn', 'dazeb/ai-supply-chain-lab', 'jeffbryner/find_evil_hackathon',
            'vinayvobbili/find-evil', 'WooYoungSang/warvis-findEvil']

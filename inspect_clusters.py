@@ -1,5 +1,5 @@
 """Inspect largest clusters + estimate MinHash pair precision against exact 5-shingle Jaccard on a random sample."""
-import duckdb, re, numpy as np, pandas as pd, json, sys
+import duckdb, re
 c=duckdb.connect(); c.execute("SET memory_limit='3GB'; SET threads=4")
 q=lambda s: c.execute(s).df()
 top=q("select * from 'out/full/clusters.parquet' order by size desc limit 12"); print(top.to_string())
