@@ -87,3 +87,7 @@ if os.path.exists('../eval/results.json'):
     keep = {k: E[k] for k in ['design', 'coverage', 'metrics', 'paired_diff', 'by_stratum', 'judged', 'label_validity', 'malicious_benchmark_check', 'safety', 'v1_vs_v2'] if k in E}
     keep['judged'] = {k: v for k, v in keep['judged'].items() if k != 'tasks'}
     json.dump(keep, open(O + 'eval.json', 'w')); print('eval.json', round(os.path.getsize(O + 'eval.json') / 1e3, 1), 'kB')
+# ---------- utility leaderboards (eval/utility/report.py) ----------
+if os.path.exists('../eval/utility/run/results.json'):
+    U = json.load(open('../eval/utility/run/results.json'))
+    json.dump(U, open(O + 'utility.json', 'w')); print('utility.json', round(os.path.getsize(O + 'utility.json') / 1e3, 1), 'kB')

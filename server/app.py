@@ -17,6 +17,7 @@ from mcp.server.transport_security import TransportSecuritySettings
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tiers import tier as _tier, tier_sql, TIERS  # noqa: E402  (single source of truth for tiers)
+from evidence import Evidence, parse_github_url, is_sha  # noqa: E402  (measured utility from eval/utility)
 
 DATA = os.environ.get("SKILL_ATLAS_DATA", os.path.join(os.path.dirname(__file__), "..", "out", "full", "verdicts_compact.parquet"))
 STATS = os.environ.get("SKILL_ATLAS_STATS", os.path.join(os.path.dirname(DATA), "headline.json"))
@@ -27,6 +28,15 @@ _con.execute(f"CREATE VIEW skills AS SELECT * FROM read_parquet('{DATA}')")  # p
 SEARCH = os.environ.get("SKILL_ATLAS_SEARCH", os.path.join(os.path.dirname(DATA), "search_api.parquet"))
 _con.execute(f"CREATE VIEW sidx AS SELECT * FROM read_parquet('{SEARCH}')")
 _lock = threading.Lock()
+# measured utility evidence written by eval/utility/report.py; absent file = nothing evaluated yet
+_HERE = os.path.dirname(os.path.abspath(__file__))
+EVIDENCE = os.environ.get("SKILL_ATLAS_EVIDENCE") or next((p for p in (os.path.join(_HERE, "evidence.json"),
+           os.path.join(_HERE, "..", "eval", "utility", "run", "evidence.json")) if os.path.exists(p)), None)
+_EV = Evidence(EVIDENCE)
+_con.execute("CREATE TABLE ev (skill_id BIGINT, eval_status VARCHAR)")
+if _EV.by_id:
+    _con.executemany("INSERT INTO ev VALUES (?, ?)", [(k, v["status"]) for k, v in _EV.by_id.items()])
+_EV_SQL = "(SELECT eval_status FROM ev WHERE ev.skill_id = sidx.skill_id)"
 COLS = ("skill_id, canonical_id, name, description, top_repo, rep_repo, rep_path, github_url, license, max_stars, n_files, n_repos, "
         "cluster_id, cluster_size, name_key, family_canonical_id, canon_basis, renamed_copy, is_canonical, quality, risk, risk_flags, slop_skill, slop_reasons, verdict, reasons, white_hat, white_hat_kind, category")
 VERDICTS = {"use", "caution", "ignore"}
@@ -41,18 +51,26 @@ def _q(sql, params=()):
 
 def _shape(r):
     if r is None: return None
-    _t = _tier(r["verdict"], r["quality"], r["is_canonical"], r["slop_skill"], None)
+    _e = _EV.get(r["skill_id"])
+    _t = _tier(r["verdict"], r["quality"], r["is_canonical"], r["slop_skill"], _e["status"] if _e else None)
     return {"skill_id": r["skill_id"], "canonical_id": r["canonical_id"], "is_canonical": bool(r["is_canonical"]),
             "name": r["name"], "description": r["description"], "repo": r["top_repo"] or r["rep_repo"], "github_url": r["github_url"], "dataset_copy": {"repo": r["rep_repo"], "path": r["rep_path"]},
             "license": r["license"] or None, "max_stars": r["max_stars"], "copies": {"files": r["n_files"], "repos": r["n_repos"]},
             "family": {"cluster_id": r["cluster_id"] if r["cluster_id"] is not None and r["cluster_id"] >= 0 else None, "size": r["cluster_size"], "family_canonical_id": r["family_canonical_id"]},
             "name_key": r["name_key"], "canon_basis": r["canon_basis"], "renamed_copy": bool(r["renamed_copy"]),
-            "tier": _t[0], "tier_reasons": _t[1],
+            "tier": _t[0], "tier_reasons": _t[1], "evidence": _evidence_view(_e),
             "verdict": r["verdict"], "reasons": json.loads(r["reasons"]) if r["reasons"] else [],
             "quality": r["quality"], "risk": r["risk"], "risk_flags": [f for f in (r["risk_flags"] or "").split(",") if f],
             "slop_skill": bool(r["slop_skill"]), "slop_evidence": [e for e in (r["slop_reasons"] or "").split(" | ") if e],
             "category": r.get("category"), "white_hat": bool(r.get("white_hat")), "white_hat_kind": r.get("white_hat_kind"),
             **({"white_hat_note": WHITE_HAT_NOTE} if r.get("white_hat") else {})}
+
+def _evidence_view(e):
+    if not e: return None
+    return {"status": e["status"], "category": e["category"], "win_rate": e["win_rate"], "interval_90": [e["ci_low"], e["ci_high"]],
+            "tasks": e["tasks"], "per_task": e["per_task"], "per_judge": e.get("per_judge"), "eval": e.get("eval"),
+            "samples": e.get("artifacts", {}),
+            "meaning": "win_rate = share of tasks where the agent's output with this SKILL.md beat the same agent without it (blind pairwise judges)"}
 
 def get_skill(skill_id: int):
     rows = _q(f"SELECT {COLS} FROM skills WHERE skill_id = ?", (int(skill_id),))
@@ -77,7 +95,7 @@ def search(q: str = "", verdict: str | None = None, slop: bool | None = None, li
         where.append("slop_skill = ?"); params.append(bool(slop))
     if tier:
         if tier not in TIERS: raise ValueError("tier must be one of " + ", ".join(TIERS))
-        where.append(f"({tier_sql()}) = ?"); params.append(tier)
+        where.append(f"({tier_sql(eval_status=_EV_SQL)}) = ?"); params.append(tier)
     white_hat = (white_hat or "include").lower()
     if white_hat not in WHITE_HAT_MODES: raise ValueError("white_hat must be include, exclude or only")
     if white_hat == "exclude": where.append("NOT white_hat")
@@ -112,6 +130,48 @@ def canonical(skill_id: int):
     return {"skill_id": s["skill_id"], "canonical_id": c["skill_id"], "is_canonical": s["is_canonical"], "family_size": s["family"]["size"],
             "canonical": c, "same_name_members_sample": others,
             "browse_family": {"cluster_id": s["family"]["cluster_id"], "size": s["family"]["size"], "family_canonical_id": s["family"]["family_canonical_id"]}}
+
+def lookup(url: str | None = None, sha: str | None = None, limit: int = 5):
+    """Find a skill by its GitHub URL (blob/tree/raw/folder) or by its content sha (git blob sha of SKILL.md).
+    Returns every matching row (the same content can live in many repos), best-known copy first."""
+    limit = max(1, min(int(limit), 20))
+    if sha:
+        sha = sha.strip().lower()
+        if not is_sha(sha): raise ValueError("sha must be a 40-character hex git blob sha")
+        rows = _q(f"SELECT {COLS} FROM skills WHERE file_sha = ? ORDER BY is_canonical DESC, max_stars DESC NULLS LAST LIMIT {limit}", (sha,))
+        how = "file_sha"
+    elif url:
+        repo, path = parse_github_url(url)
+        if path:
+            rows = _q(f"SELECT {COLS} FROM skills WHERE (lower(rep_repo) = ? AND rep_path = ?) OR lower(github_url) LIKE ? "
+                      f"ORDER BY is_canonical DESC, max_stars DESC NULLS LAST LIMIT {limit}",
+                      (repo, path, f"https://github.com/{repo}/blob/%/{path.lower()}"))
+            how = "repo+path"
+        else:
+            rows = _q(f"SELECT {COLS} FROM skills WHERE lower(top_repo) = ? OR lower(rep_repo) = ? "
+                      f"ORDER BY is_canonical DESC, max_stars DESC NULLS LAST LIMIT {limit}", (repo, repo))
+            how = "repo (all skills in it)"
+    else:
+        raise ValueError("pass url or sha")
+    res = [_shape(r) for r in rows]
+    return {"query": {"url": url, "sha": sha}, "matched_by": how, "count": len(res), "results": res}
+
+def leaderboards(category: str | None = None, limit: int = 20):
+    """Per-category leaderboards ranked by measured lift (only skills the utility eval actually ran)."""
+    cats = [category] if category else _EV.categories()
+    if category and category not in _EV.categories(): raise ValueError("category must be one of " + ", ".join(_EV.categories()))
+    out = {}
+    for c in cats:
+        rows = []
+        for e in _EV.leaderboard(c)[:max(1, min(int(limit), 100))]:
+            s = get_skill(e["skill_id"])
+            rows.append({"skill_id": e["skill_id"], "name": e.get("name"), "github_url": e.get("github_url"), "tier": s["tier"] if s else None,
+                         "status": e["status"], "win_rate": e["win_rate"], "interval_90": [e["ci_low"], e["ci_high"]], "tasks": e["tasks"],
+                         "samples": e.get("artifacts", {})})
+        out[c] = rows
+    return {"ranking": "measured lift: share of tasks where the agent did better WITH the skill than without it, blind-judged",
+            "tiers": "proven = measured lift; slop = measured to make the agent's work worse (eval status hurts); no_lift = unproven. Tier slop is not the mass-produced slop-skill tag.",
+            "note": "Only skills the utility eval has run appear here. Unlisted skills are not worse, just unmeasured.", "categories": out}
 
 def stats():
     out = {"rows": _q("SELECT count(*) n FROM skills")[0]["n"],
@@ -178,6 +238,16 @@ def get_skill_verdict(skill_id: int) -> dict:
     return get_skill(skill_id) or {"error": "not_found", "skill_id": skill_id}
 
 @mcp.tool()
+def lookup_skill(url: str | None = None, sha: str | None = None) -> dict:
+    """Look up a skill by GitHub URL (or owner/repo) or by the git blob sha of its SKILL.md. Returns tier, the evidence behind it, and sample outputs if it was evaluated."""
+    return lookup(url, sha)
+
+@mcp.tool()
+def top_skills(category: str | None = None, limit: int = 10) -> dict:
+    """Best skills per category by measured lift (design, software-engineering, marketing, copywriting, data-analysis)."""
+    return leaderboards(category, limit)
+
+@mcp.tool()
 def find_canonical(skill_id: int) -> dict:
     """Return the canonical (best) member of this skill's near-copy family, plus a sample of other members."""
     return canonical(skill_id) or {"error": "not_found", "skill_id": skill_id}
@@ -200,6 +270,18 @@ async def api_verdict(req: Request):
 async def api_canonical(req: Request):
     s = canonical(req.path_params["skill_id"]); return JSONResponse(s) if s else JSONResponse({"error": "not_found"}, status_code=404)
 
+@mcp.custom_route("/skills/lookup", methods=["GET"])
+async def api_lookup(req: Request):
+    p = req.query_params
+    try: return JSONResponse(lookup(p.get("url") or None, p.get("sha") or None, int(p.get("limit", 5))))
+    except ValueError as e: return JSONResponse({"error": str(e)}, status_code=400)
+
+@mcp.custom_route("/leaderboards", methods=["GET"])
+async def api_leaderboards(req: Request):
+    p = req.query_params
+    try: return JSONResponse(leaderboards(p.get("category") or None, int(p.get("limit", 20))))
+    except ValueError as e: return JSONResponse({"error": str(e)}, status_code=400)
+
 @mcp.custom_route("/stats", methods=["GET"])
 async def api_stats(req: Request):
     return JSONResponse(stats())
@@ -211,7 +293,7 @@ async def health(req: Request):
 @mcp.custom_route("/", methods=["GET"])
 async def api_root(req: Request):
     return JSONResponse({"service": "skill-atlas", "health": "/healthz", "mcp": "/mcp",
-                         "search": "/skills/search", "stats": "/stats",
+                         "search": "/skills/search", "lookup": "/skills/lookup?url=|sha=", "leaderboards": "/leaderboards", "stats": "/stats",
                          "source": "GitSkills (Destefanis et al., arXiv 2608.10906), CC BY 4.0; derived verdicts by Skill Atlas"})
 
 class RateLimitMiddleware(BaseHTTPMiddleware):

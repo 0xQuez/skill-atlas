@@ -105,11 +105,16 @@ c.execute("""CREATE TABLE out AS
  FROM 'out/full/skills_meta_raw.parquet' WHERE junk IS NOT NULL""")
 c.execute("COPY (SELECT * FROM out ORDER BY sid) TO 'out/full/verdicts.parquet' (FORMAT parquet)")
 # compact server-loadable export keyed by skill_id (= sid) and canonical_id; small enough to hold in RAM in a tiny HTTP/MCP service
+# measured utility (eval/utility/report.py -> evidence.json) feeds the tier; no file = nothing evaluated yet
+_evp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "eval", "utility", "run", "evidence.json")
+c.execute("CREATE TABLE ev (skill_id BIGINT, eval_status VARCHAR)")
+if os.path.exists(_evp):
+    c.executemany("INSERT INTO ev VALUES (?, ?)", [(int(k), v["status"]) for k, v in json.load(open(_evp)).items()])
 c.execute(f"""COPY (SELECT sid AS skill_id, canonical_id, file_sha, name, left(description,300) description, rep_repo, rep_path,
   'https://github.com/'||coalesce(top_repo,rep_repo)||'/blob/HEAD/'||coalesce(top_path,rep_path) AS github_url, coalesce(top_repo,rep_repo) AS top_repo, rep_license license, max_stars, n_files, n_repos,
   cluster_id, cluster_size, name_key, is_canonical, family_canonical_id, canon_basis, renamed_copy, origin_date, quality::SMALLINT quality, risk::SMALLINT risk, risk_flags, slop_skill, slop_reasons, verdict, reasons,
-  {tier_sql()} AS tier
-  FROM out ORDER BY sid) TO 'out/full/verdicts_compact.parquet' (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100000)""")
+  {tier_sql(eval_status='ev.eval_status')} AS tier
+  FROM out LEFT JOIN ev ON ev.skill_id = out.sid ORDER BY sid) TO 'out/full/verdicts_compact.parquet' (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100000)""")
 c.execute("COPY (SELECT * FROM out WHERE verdict='use' ORDER BY max_stars DESC NULLS LAST LIMIT 200) TO 'out/full/verdicts_sample_top_use.json' (FORMAT json, ARRAY true)")
 f=lambda q: c.execute(q).df()
 D={'verdict_distribution':dict(f("select verdict, count(*) n from out group by 1 order by 2 desc").values.tolist()),

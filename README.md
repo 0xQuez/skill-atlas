@@ -110,6 +110,8 @@ Every word in a search must appear, in any order, in the skill's name, owner/rep
 | GET | `/skills/search?q=&tier=&verdict=&slop=&white_hat=&limit=` | `tier` is `proven`, `promising`, `unproven`, `caution`, `slop` or `ignore` (`slop` = measured worse, not the `slop=` mass-produced filter); `verdict` is `use`, `caution` or `ignore`; `white_hat` is `include` (default), `exclude` or `only`; `limit` max 100 |
 | GET | `/skills/{skill_id}/verdict` | one skill, with `tier`, `tier_reasons`, `verdict` and `reasons` |
 | GET | `/skills/{skill_id}/canonical` | the original version, or a note that no safe original exists |
+| GET | `/skills/lookup?url=` or `?sha=` | find a skill by GitHub URL (blob, tree, raw, skill folder, or `owner/repo`) or by the git blob sha of its SKILL.md; returns tier plus the evidence behind it and links to sample outputs |
+| GET | `/leaderboards?category=&limit=` | per-category ranking by measured lift (only evaluated skills) |
 | GET | `/stats` | headline numbers |
 | GET | `/healthz` | `{"ok": true}` |
 
@@ -117,7 +119,7 @@ Every word in a search must appear, in any order, in the skill's name, owner/rep
 curl -s "http://127.0.0.1:8765/skills/search?q=terraform+module&verdict=use&limit=3"
 ```
 
-**MCP tools** (streamable HTTP at `/mcp`): `search_skills`, `get_skill_verdict`, `find_canonical`. Same filters as the HTTP API.
+**MCP tools** (streamable HTTP at `/mcp`): `search_skills`, `get_skill_verdict`, `find_canonical`, `lookup_skill`, `top_skills`. Same filters as the HTTP API.
 
 ```json
 {
