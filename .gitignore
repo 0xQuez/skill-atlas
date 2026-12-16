@@ -1,3 +1,6 @@
+# Local launch drafts (posts, demo script, resume bullets)
+launch/
+
 # Build outputs, caches, and local environments
 .venv/
 __pycache__/
@@ -46,6 +49,3 @@ dashboard/screenshots/*
 hf_publish/space_api/data/
 hf_publish/space_api/__pycache__/
 hf_publish/space_api/atlas_server.py
-
-# Local launch drafts (posts, demo script, resume bullets)
-launch/
