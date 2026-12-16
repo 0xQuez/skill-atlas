@@ -18,7 +18,7 @@ verdict (first matching tier wins; ALL fired reasons are kept in `reasons`, a JS
 Writes out/full/verdicts.parquet (one row per distinct content, junk included so everything stays searchable) and updates headline.json."""
 import duckdb, json, sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "server"))
-from tiers import tier_sql  # utility tier (proven/promising/unproven/caution/ignore); rule + tests live in server/tiers.py
+from tiers import tier_sql  # utility tier (proven/promising/unproven/caution/slop/ignore); rule + tests live in server/tiers.py
 c=duckdb.connect(); c.execute("SET memory_limit='1GB'; SET threads=2")
 c.execute("""CREATE TABLE s AS SELECT k.*, sc.quality, sc.risk, sc.risk_flags, sc.n_domains, ms.source_kind IS NOT NULL mal, ms.source_kind mal_kind
   FROM 'out/full/skills.parquet' k LEFT JOIN 'out/full/scores.parquet' sc USING(sid) LEFT JOIN 'out/full/malicious_source.parquet' ms USING(sid)""")

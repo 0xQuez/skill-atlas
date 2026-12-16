@@ -24,15 +24,26 @@ Every skill gets one tier. The rule lives in [`server/tiers.py`](../server/tiers
 | `proven` | Beat the no-skill baseline in the with-vs-without eval for its category. The lower end of the win-rate interval is above the bar. | Prefer it. |
 | `promising` | Passes every filter, is the original of its copy family, quality score 80 or more. Not evaluated yet. | A good shortlist. Read it before relying on it. |
 | `unproven` | Passes every filter, but nothing says it helps: either not evaluated and weaker quality signals, or evaluated with no measurable lift. | Use only if nothing better exists. |
-| `caution` | A risk or quality flag fired, or the eval measured that it makes output **worse**. | Read the reasons first. |
+| `caution` | A risk or quality flag fired. Risk flags only; no measurement is involved. | Read the reasons first. |
+| `slop` | **Measured:** the eval found the agent's output with this skill **worse** than without it. The whole win-rate interval is below 0.5. | Don't use it. |
 | `ignore` | Junk, a copy (follow `canonical_id`), a slop-skill, high risk, or from a known harmful collection. | Don't install it. |
 
 Two rules sit on top:
 
 - **Safety outranks utility.** A skill that wins the eval but trips a risk flag stays `caution`.
+- **Two different "slops".** A **slop-skill** is a static tag for mass-produced, near-empty skills from one account. Those go to `ignore`, unchanged. The **tier `slop`** always means one thing: *measured, makes an agent's work worse*. Mass-produced skills are not put in tier `slop`, because that would claim a measurement nobody ran. A filter can say a skill is thin; only the eval can say it makes work worse.
+- **A measured loss outranks a risk flag.** A flagged skill that lost the eval is `slop`, not `caution`.
 - **Tested and flat is not promising.** A polished skill that showed no lift drops to `unproven`. Looking good on paper doesn't outrank a measurement.
 
 The older `verdict` field (`use` / `caution` / `ignore`) is still returned for compatibility. It only says whether a filter fired. `use` maps to `proven`, `promising` or `unproven`.
+
+## How strict, and how big
+
+The utility pilot is **deliberately small**: 5 categories, 5 tasks each, 8 candidate skills per category. The `proven` bar stays **strict**: the whole 90% interval has to be above 0.5, which takes about 4.5 wins out of 5, and the skill also has to win at least half of a head-to-head against an off-topic skill. With so few tasks, only large effects can be proven, and that is the intended trade-off. A false `proven` sends agents to a skill that doesn't help. A false `no_lift` only leaves a good skill waiting. The pilot is enough to start the conversation. **A bigger run (more tasks per category, more samples per arm) is future work**, held until the budget allows it.
+
+## Design is judged by people
+
+Design quality is subjective taste. The eval saves screenshots of every design output, with and without the skill, so people can judge them for themselves. It deliberately does **not** add an automated judge of screenshots or design taste. Judges compare the HTML text. Future work, an open research question: a judge fine-tuned on one user's or a group's design preferences, a personal-taste model, instead of a generic model deciding what good design is.
 
 ## What this is not
 

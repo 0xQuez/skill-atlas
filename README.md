@@ -52,10 +52,13 @@ Each skill gets a **tier**. The tier says what an agent should do with it:
 | `proven` | Beat the same agent without the skill in the blind with-vs-without eval. |
 | `promising` | Passes every filter, is the original of its copy family, quality score ≥ 80. Not evaluated yet. |
 | `unproven` | Passes the filters, but nothing says it helps (or the eval found no lift). |
-| `caution` | A risk or quality flag fired, or the eval measured that it makes output worse. |
+| `caution` | A risk or quality flag fired. Risk flags only. |
+| `slop` | **Measured:** in the with-vs-without eval, the agent's output with this skill was worse than without it. |
 | `ignore` | Junk, a near-copy (follow `canonical_id`), a slop-skill, high risk, or from a known harmful collection. |
 
-Snapshot counts: promising 993,908 · unproven 169,472 · caution 139,907 · ignore 574,694. The `promising` list is large on purpose. Structural quality signals saturate: skills above 80 were judged usable about 70–78% of the time, with no gain from 80 to 100. They can screen out thin files, but they can't rank good ones. Measured lift can, and that is what fills `proven`.
+Tier `slop` is not the **slop-skill** tag below. A slop-skill is mass-produced, which is a filter, and it goes to `ignore`. Tier `slop` means measured harm.
+
+Snapshot counts: promising 993,908 · unproven 169,472 · caution 139,907 · ignore 574,694. Proven 0 and slop 0 before the utility eval. The `promising` list is large on purpose. Structural quality signals saturate: skills above 80 were judged usable about 70–78% of the time, with no gain from 80 to 100. They can screen out thin files, but they can't rank good ones. Measured lift can, and that is what fills `proven`.
 
 The older `verdict` (`use` / `caution` / `ignore`) is still returned unchanged, for compatibility. `use` only means "no filter fired". The rule is in [`server/tiers.py`](server/tiers.py).
 
@@ -96,7 +99,7 @@ Every word in a search must appear, in any order, in the skill's name, owner/rep
 
 | Method | Path | Notes |
 |---|---|---|
-| GET | `/skills/search?q=&tier=&verdict=&slop=&white_hat=&limit=` | `tier` is `proven`, `promising`, `unproven`, `caution` or `ignore`; `verdict` is `use`, `caution` or `ignore`; `white_hat` is `include` (default), `exclude` or `only`; `limit` max 100 |
+| GET | `/skills/search?q=&tier=&verdict=&slop=&white_hat=&limit=` | `tier` is `proven`, `promising`, `unproven`, `caution`, `slop` or `ignore` (`slop` = measured worse, not the `slop=` mass-produced filter); `verdict` is `use`, `caution` or `ignore`; `white_hat` is `include` (default), `exclude` or `only`; `limit` max 100 |
 | GET | `/skills/{skill_id}/verdict` | one skill, with `tier`, `tier_reasons`, `verdict` and `reasons` |
 | GET | `/skills/{skill_id}/canonical` | the original version, or a note that no safe original exists |
 | GET | `/stats` | headline numbers |
