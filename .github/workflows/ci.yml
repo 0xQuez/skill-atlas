@@ -1,0 +1,65 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install -q ruff==0.17.7
+          if [ -f requirements.txt ]; then python -m pip install -q -r requirements.txt; fi
+          python -m pip install -q -r server/requirements.txt
+      - name: Compile
+        run: python -m compileall -q -x '(^|/)(\.venv|hf|sample|dashboard/node_modules)/' .
+      - name: Lint
+        run: ruff check --output-format concise .
+      - name: Fetch published data
+        run: python scripts/fetch_published_data.py
+      - name: API and MCP smoke test
+        run: |
+          cd server
+          DUCKDB_MEMORY=1GB uvicorn app:app --host 127.0.0.1 --port 8765 > ../server.log 2>&1 &
+          cd ..
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:8765/healthz > /dev/null && break; sleep 2; done
+          python scripts/smoke_api.py http://127.0.0.1:8765 || { cat server.log; exit 1; }
+
+  dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
+      - name: Fetch published data
+        run: python scripts/fetch_published_data.py
+      - name: Build dashboard
+        run: |
+          cd dashboard
+          npm ci --no-audit --no-fund
+          npm run build
+      - name: Serve and smoke-test search
+        run: |
+          cd dashboard
+          npx http-server dist -a 127.0.0.1 -p 8770 -c-1 --silent > ../web.log 2>&1 &
+          cd ..
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8770/ > /dev/null && break; sleep 1; done
+          BASE=http://127.0.0.1:8770 node scripts/check_dashboard_search.mjs || { cat web.log; exit 1; }
