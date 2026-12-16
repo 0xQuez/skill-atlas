@@ -16,7 +16,9 @@ verdict (first matching tier wins; ALL fired reasons are kept in `reasons`, a JS
   use    : none of the above
   info   : translated_copy_of:<sid> (body in another language than a better-starred twin; does not change the tier)
 Writes out/full/verdicts.parquet (one row per distinct content, junk included so everything stays searchable) and updates headline.json."""
-import duckdb, json
+import duckdb, json, sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "server"))
+from tiers import tier_sql  # utility tier (proven/promising/unproven/caution/ignore); rule + tests live in server/tiers.py
 c=duckdb.connect(); c.execute("SET memory_limit='1GB'; SET threads=2")
 c.execute("""CREATE TABLE s AS SELECT k.*, sc.quality, sc.risk, sc.risk_flags, sc.n_domains, ms.source_kind IS NOT NULL mal, ms.source_kind mal_kind
   FROM 'out/full/skills.parquet' k LEFT JOIN 'out/full/scores.parquet' sc USING(sid) LEFT JOIN 'out/full/malicious_source.parquet' ms USING(sid)""")
@@ -103,9 +105,10 @@ c.execute("""CREATE TABLE out AS
  FROM 'out/full/skills_meta_raw.parquet' WHERE junk IS NOT NULL""")
 c.execute("COPY (SELECT * FROM out ORDER BY sid) TO 'out/full/verdicts.parquet' (FORMAT parquet)")
 # compact server-loadable export keyed by skill_id (= sid) and canonical_id; small enough to hold in RAM in a tiny HTTP/MCP service
-c.execute("""COPY (SELECT sid AS skill_id, canonical_id, file_sha, name, left(description,300) description, rep_repo, rep_path,
+c.execute(f"""COPY (SELECT sid AS skill_id, canonical_id, file_sha, name, left(description,300) description, rep_repo, rep_path,
   'https://github.com/'||coalesce(top_repo,rep_repo)||'/blob/HEAD/'||coalesce(top_path,rep_path) AS github_url, coalesce(top_repo,rep_repo) AS top_repo, rep_license license, max_stars, n_files, n_repos,
-  cluster_id, cluster_size, name_key, is_canonical, family_canonical_id, canon_basis, renamed_copy, origin_date, quality::SMALLINT quality, risk::SMALLINT risk, risk_flags, slop_skill, slop_reasons, verdict, reasons
+  cluster_id, cluster_size, name_key, is_canonical, family_canonical_id, canon_basis, renamed_copy, origin_date, quality::SMALLINT quality, risk::SMALLINT risk, risk_flags, slop_skill, slop_reasons, verdict, reasons,
+  {tier_sql()} AS tier
   FROM out ORDER BY sid) TO 'out/full/verdicts_compact.parquet' (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100000)""")
 c.execute("COPY (SELECT * FROM out WHERE verdict='use' ORDER BY max_stars DESC NULLS LAST LIMIT 200) TO 'out/full/verdicts_sample_top_use.json' (FORMAT json, ARRAY true)")
 f=lambda q: c.execute(q).df()

@@ -14,6 +14,9 @@ except ImportError:  # Gradio Spaces ship mcp 1.x
     from mcp.server.fastmcp import FastMCP as MCPServer
     _MCP_V2 = False
 from mcp.server.transport_security import TransportSecuritySettings
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tiers import tier as _tier, tier_sql, TIERS  # noqa: E402  (single source of truth for tiers)
 
 DATA = os.environ.get("SKILL_ATLAS_DATA", os.path.join(os.path.dirname(__file__), "..", "out", "full", "verdicts_compact.parquet"))
 STATS = os.environ.get("SKILL_ATLAS_STATS", os.path.join(os.path.dirname(DATA), "headline.json"))
@@ -38,11 +41,13 @@ def _q(sql, params=()):
 
 def _shape(r):
     if r is None: return None
+    _t = _tier(r["verdict"], r["quality"], r["is_canonical"], r["slop_skill"], None)
     return {"skill_id": r["skill_id"], "canonical_id": r["canonical_id"], "is_canonical": bool(r["is_canonical"]),
             "name": r["name"], "description": r["description"], "repo": r["top_repo"] or r["rep_repo"], "github_url": r["github_url"], "dataset_copy": {"repo": r["rep_repo"], "path": r["rep_path"]},
             "license": r["license"] or None, "max_stars": r["max_stars"], "copies": {"files": r["n_files"], "repos": r["n_repos"]},
             "family": {"cluster_id": r["cluster_id"] if r["cluster_id"] is not None and r["cluster_id"] >= 0 else None, "size": r["cluster_size"], "family_canonical_id": r["family_canonical_id"]},
             "name_key": r["name_key"], "canon_basis": r["canon_basis"], "renamed_copy": bool(r["renamed_copy"]),
+            "tier": _t[0], "tier_reasons": _t[1],
             "verdict": r["verdict"], "reasons": json.loads(r["reasons"]) if r["reasons"] else [],
             "quality": r["quality"], "risk": r["risk"], "risk_flags": [f for f in (r["risk_flags"] or "").split(",") if f],
             "slop_skill": bool(r["slop_skill"]), "slop_evidence": [e for e in (r["slop_reasons"] or "").split(" | ") if e],
@@ -57,7 +62,8 @@ def tokens(q: str):
     """Same normalisation as build_search.py: lowercase, split on whitespace and - _ . / : , ; ( ) [ ] quotes."""
     return [t for t in re.split(r"[\s\-_./:,;()\[\]\"'`]+", (q or "").lower()) if t][:8]
 
-def search(q: str = "", verdict: str | None = None, slop: bool | None = None, limit: int = 20, white_hat: str | None = "include"):
+def search(q: str = "", verdict: str | None = None, slop: bool | None = None, limit: int = 20, white_hat: str | None = "include",
+           tier: str | None = None):
     """Every query word must appear (any order) in name, owner/repo or the first 200 chars of the description.
     Ranking: exact owner/repo first, then all words in the name, then exact name, then use > caution > ignore, canonical, stars."""
     limit = max(1, min(int(limit), 100)); where = []; params = []
@@ -69,6 +75,9 @@ def search(q: str = "", verdict: str | None = None, slop: bool | None = None, li
         where.append("verdict = ?"); params.append(verdict)
     if slop is not None:
         where.append("slop_skill = ?"); params.append(bool(slop))
+    if tier:
+        if tier not in TIERS: raise ValueError("tier must be one of " + ", ".join(TIERS))
+        where.append(f"({tier_sql()}) = ?"); params.append(tier)
     white_hat = (white_hat or "include").lower()
     if white_hat not in WHITE_HAT_MODES: raise ValueError("white_hat must be include, exclude or only")
     if white_hat == "exclude": where.append("NOT white_hat")
@@ -85,7 +94,7 @@ def search(q: str = "", verdict: str | None = None, slop: bool | None = None, li
         for r in _q(" UNION ALL ".join(f"SELECT rk, {COLS} FROM sidx WHERE rk = {int(k)}" for k in rks)): got[r["rk"]] = r
     res = [_shape(got[k]) for k in rks if k in got]
     return {"query": q, "tokens": toks, "match": "all words, any order, in name / owner-repo / description[:200]",
-            "filters": {"verdict": verdict, "slop": slop, "white_hat": white_hat}, "count": len(res), "results": res}
+            "filters": {"verdict": verdict, "tier": tier, "slop": slop, "white_hat": white_hat}, "count": len(res), "results": res}
 
 def canonical(skill_id: int):
     s = get_skill(skill_id)
@@ -146,7 +155,9 @@ else:
     _ts = None
 
 _INSTRUCTIONS = ("Look up agent skills (SKILL.md files on GitHub) and whether they are worth using. "
-                "verdict is use / caution / ignore with machine-readable reasons; prefer canonical_id over near-copies. "
+                "tier is proven / promising / unproven / caution / ignore: proven = measured to improve an agent's output, "
+                "promising = clean original with strong quality signals but not yet measured. verdict (use / caution / ignore) is the "
+                "older filter-only label. Prefer canonical_id over near-copies. "
                 "category 'white_hat_security' marks legit offensive-security tools: use them only for authorised security work.")
 if _MCP_V2:
     mcp = MCPServer("skill-atlas", instructions=_INSTRUCTIONS)
@@ -156,9 +167,10 @@ else:
                     host=_host, transport_security=_ts, max_request_body_size=_max_body)
 
 @mcp.tool()
-def search_skills(query: str, verdict: str | None = None, slop: bool | None = None, limit: int = 10, white_hat: str = "include") -> dict:
-    """Search skills: every word of the query must appear (any order, case-insensitive) in the name, owner/repo or description. Optional filters: verdict (use|caution|ignore), slop (true/false), white_hat (include|exclude|only; white-hat = legit offensive-security / pentest / CTF / forensics tools that do dangerous things on purpose, for authorised security work only). Max 100."""
-    return search(query, verdict, slop, limit, white_hat)
+def search_skills(query: str, verdict: str | None = None, slop: bool | None = None, limit: int = 10, white_hat: str = "include",
+                  tier: str | None = None) -> dict:
+    """Search skills: every word of the query must appear (any order, case-insensitive) in the name, owner/repo or description. Optional filters: verdict (use|caution|ignore), slop (true/false), white_hat (include|exclude|only; white-hat = legit offensive-security / pentest / CTF / forensics tools that do dangerous things on purpose, for authorised security work only). Max 100. tier (proven|promising|unproven|caution|ignore) is the utility tier: prefer proven, then promising. verdict is the older filter-only label, kept for compatibility."""
+    return search(query, verdict, slop, limit, white_hat, tier)
 
 @mcp.tool()
 def get_skill_verdict(skill_id: int) -> dict:
@@ -177,7 +189,7 @@ def _bool(v):
 @mcp.custom_route("/skills/search", methods=["GET"])
 async def api_search(req: Request):
     p = req.query_params
-    try: return JSONResponse(search(p.get("q", ""), p.get("verdict") or None, _bool(p.get("slop")), int(p.get("limit", 20)), p.get("white_hat") or "include"))
+    try: return JSONResponse(search(p.get("q", ""), p.get("verdict") or None, _bool(p.get("slop")), int(p.get("limit", 20)), p.get("white_hat") or "include", p.get("tier") or None))
     except ValueError as e: return JSONResponse({"error": str(e)}, status_code=400)
 
 @mcp.custom_route("/skills/{skill_id:int}/verdict", methods=["GET"])

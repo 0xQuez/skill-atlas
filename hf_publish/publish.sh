@@ -95,6 +95,7 @@ echo
 # --- stage API Space (copy current server/app.py) ---
 API="$ROOT/hf_publish/space_api"
 cp "$ROOT/server/app.py" "$API/atlas_server.py"
+cp "$ROOT/server/tiers.py" "$API/tiers.py"   # atlas_server imports the tier rule
 
 # --- create repos and upload (private) ---
 export DATASET_ID API_SPACE WEB_SPACE DATASET_URL API_URL WEB_URL DS API WEB
@@ -148,7 +149,7 @@ api.upload_folder(
     folder_path=os.environ["API"],
     repo_id=api_space,
     repo_type="space",
-    allow_patterns=["README.md", "requirements.txt", "app.py", "atlas_server.py", "entrypoint.py", "data/*"],
+    allow_patterns=["README.md", "requirements.txt", "app.py", "atlas_server.py", "tiers.py", "entrypoint.py", "data/*"],
     commit_message="Add Skill Atlas API Space",
 )
 
