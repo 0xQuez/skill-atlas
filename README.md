@@ -26,6 +26,23 @@ and a long-tail dsn-design-system that the atlas ranked 1.1M. Outside design, mo
 having *any* long system prompt; the off-topic placebo won 55–90% of the time. Leaderboards and screenshots:
 [eval/utility/REPORT.md](eval/utility/REPORT.md).
 
+**What the pilot cost.** The task agent was DeepSeek V4.1 Flash (`deepseek/deepseek-v4.1-flash-1017`). Two judge models,
+Qwen4 Max and GLM-5.4, compared the outputs, all through Nous Portal's OpenAI-compatible API. The 40-skill pilot used
+**1,576 calls, 11.1M tokens, and about $17.00** at the provider's reported prices (from
+[`eval/utility/run/ledger.jsonl`](eval/utility/run/ledger.jsonl)):
+
+| Role | Model | Calls | Prompt tokens | Completion tokens | Cost |
+|---|---|---:|---:|---:|---:|
+| Task agent | `deepseek/deepseek-v4.1-flash-1017` | 275 | 0.45M | 0.90M | $0.50 |
+| Judge | `qwen/qwen4-max` | 651 | 4.56M | 1.03M | $10.33 |
+| Judge | `z-ai/glm-5.4` | 650 | 4.10M | 0.10M | $6.16 |
+| **Total** | | **1,576** | **9.11M** | **2.03M** | **$17.00** |
+
+Doing the work is cheap. Judging it costs about 33 times as much, because every judgment reads both full outputs, in
+both orders, with two judges. That's why measured utility can't run on all 1.9M skills. The atlas filters
+cheaply first, and pays for with-vs-without evidence only on the shortlist an agent will actually choose from. Halving
+judge cost (one strong judge, or a cheaper second judge) is the main lever for scaling to more categories.
+
 ## Tiers
 
 Each skill gets a **tier**. The tier says what an agent should do with it:
