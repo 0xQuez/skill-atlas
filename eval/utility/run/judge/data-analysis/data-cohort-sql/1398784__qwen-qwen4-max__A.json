@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1398784",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a complete, runnable wide-format query matching the requested table (cohort week, size, pct_w0..w8) with correct week-offset math, dedup, pre-signup filtering, and an explicit right-censoring remedy plus a caution about sampling noise; B's primary output is long format and its wide pivot is left as a stub with '...' placeholders, and its step-4 explanation mislabels a day-based filter as week_n. Both cover edge cases well (B slightly broader on orphan FKs/performance), but A better satisfies the working-code requirement.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a complete, runnable wide-format query matching the requested table (cohort week, size, pct_w0..w8) with correct week-offset math, dedup, pre-signup filtering, and an explicit right-censoring remedy plus a caution about sampling noise; B's primary output is long format and its wide pivot is left as a stub with '...' placeholders, and its step-4 explanation mislabels a day-based filter as week_n. Both cover edge cases well (B slightly broader on orphan FKs/performance), but A better satisfies the working-code requirement.\"}"
+}

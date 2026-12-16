@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a genuinely specific identity (graph-paper ground, four-tile patch mark, stitched avatar, terracotta danger strip) with stronger structure \u2014 semantic key table that reflows to cards, sticky scrollspy nav, reduced-motion support, properly hidden confirmation panel, and two-step revoke \u2014 whereas A is a competent but generic dark dashboard whose closed modal stays focusable/in the accessibility tree and whose key and danger rows have no small-screen handling. Both have borderline faint-text contrast, but B's craft and responsive/a11y coverage are clearly ahead.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a genuinely specific identity (graph-paper ground, four-tile patch mark, stitched avatar, terracotta danger strip) with stronger structure \u2014 semantic key table that reflows to cards, sticky scrollspy nav, reduced-motion support, properly hidden confirmation panel, and two-step revoke \u2014 whereas A is a competent but generic dark dashboard whose closed modal stays focusable/in the accessibility tree and whose key and danger rows have no small-screen handling. Both have borderline faint-text contrast, but B's craft and responsive/a11y coverage are clearly ahead.\"}"
+}

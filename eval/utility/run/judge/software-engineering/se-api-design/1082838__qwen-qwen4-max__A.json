@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more complete and internally consistent design: mandatory idempotency keys with a reuse-conflict code, an explicit checkout transaction (row lock + partial unique index) with hold consumption and check-in promotion, a fuller error catalogue, and a rationale section weighing optimistic locking against server-side invariants; its OpenAPI uses correct problem+json and covers 403/412/422 paths. B is solid but thinner on edge cases (no hold-ready/expiry or reserved-copy handling, no renew body, idempotency optional) and its concurrency story is inconsistent \u2014 it requires an expectedVersion/If-Match on POST /loans that appears in neither the request schema nor the OpenAPI, and its wrapped 'error' envelope plus 3.1 'nullable' keywords are spec-inaccurate.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more complete and internally consistent design: mandatory idempotency keys with a reuse-conflict code, an explicit checkout transaction (row lock + partial unique index) with hold consumption and check-in promotion, a fuller error catalogue, and a rationale section weighing optimistic locking against server-side invariants; its OpenAPI uses correct problem+json and covers 403/412/422 paths. B is solid but thinner on edge cases (no hold-ready/expiry or reserved-copy handling, no renew body, idempotency optional) and its concurrency story is inconsistent \\u2014 it requires an expectedVersion/If-Match on POST /loans that appears in neither the request schema nor the OpenAPI, and its wrapped 'error' envelope plus 3.1 'nullable' keywords are spec-inaccurate.\"}"
+}

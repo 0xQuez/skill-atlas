@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a genuinely distinctive, coherent 'ledger rate card' aesthetic (serif tabular numerals, mono labels, hairline rules, deep-green anchor tier) with explicit focus-visible styling, proper th scope row headers, and a toggle that also updates the comparison table headers; B is a polished but generic Inter/blue rounded-card SaaS template with a sticky-header-in-overflow-hidden bug and td-based row labels. B is more numerically consistent ($290/$990 vs A's incorrect $288/$996 annual totals) and labels its check/cross icons for screen readers, but that doesn't outweigh A's stronger hierarchy, typography, and intentional design.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a genuinely distinctive, coherent 'ledger rate card' aesthetic (serif tabular numerals, mono labels, hairline rules, deep-green anchor tier) with explicit focus-visible styling, proper th scope row headers, and a toggle that also updates the comparison table headers; B is a polished but generic Inter/blue rounded-card SaaS template with a sticky-header-in-overflow-hidden bug and td-based row labels. B is more numerically consistent ($290/$990 vs A's incorrect $288/$996 annual totals) and labels its check/cross icons for screen readers, but that doesn't outweigh A's stronger hierarchy, typography, and intentional design.\"}"
+}

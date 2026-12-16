@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's concurrency story is internally consistent and better reasoned (partial unique index as the real guarantee, ordered FOR UPDATE transaction with rollback mapping, explicit idempotency replay/conflict semantics, and the return\u2192hold-shelf\u2192ready/expiry lifecycle), and its flat RFC 9457 problem+json with 400-vs-422 separation is more idiomatic; A's central conditional UPDATE requires an :expectedVersion that its loan-creation contract never supplies, and its wrapped error envelope drifts from the RFC it cites. A's OpenAPI is slightly more complete (security scheme, 429, If-Match on return), but both misuse 3.1 `nullable` and neither offers verification, so the edge-case and consistency depth decides it.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's concurrency story is internally consistent and better reasoned (partial unique index as the real guarantee, ordered FOR UPDATE transaction with rollback mapping, explicit idempotency replay/conflict semantics, and the return\u2192hold-shelf\u2192ready/expiry lifecycle), and its flat RFC 9457 problem+json with 400-vs-422 separation is more idiomatic; A's central conditional UPDATE requires an :expectedVersion that its loan-creation contract never supplies, and its wrapped error envelope drifts from the RFC it cites. A's OpenAPI is slightly more complete (security scheme, 429, If-Match on return), but both misuse 3.1 `nullable` and neither offers verification, so the edge-case and consistency depth decides it.\"}"
+}

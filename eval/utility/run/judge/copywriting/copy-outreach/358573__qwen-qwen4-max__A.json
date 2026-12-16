@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers an actual finished email with a named founder, a concrete listener payoff (renting, buying a car, mortgage via manual underwriting) and a clear low-friction ask, while A leaves the substance as placeholders ([Company], [one-line description], \"real numbers\") and opens with an unrequested brand-guidelines disclaimer. B's subject line is clunky and \"circled but never landed\" is slightly presumptuous, but it still beats A's template-plus-commentary on specificity and persuasiveness.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers an actual finished email with a named founder, a concrete listener payoff (renting, buying a car, mortgage via manual underwriting) and a clear low-friction ask, while A leaves the substance as placeholders ([Company], [one-line description], \\\"real numbers\\\") and opens with an unrequested brand-guidelines disclaimer. B's subject line is clunky and \\\"circled but never landed\\\" is slightly presumptuous, but it still beats A's template-plus-commentary on specificity and persuasiveness.\"}"
+}

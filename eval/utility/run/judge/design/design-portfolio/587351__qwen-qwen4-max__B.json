@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more intentional composition \u2014 asymmetric hero with stats and dual CTAs, an illustrated portrait anchoring the about section, and a dark high-contrast contact block \u2014 plus better section semantics (aria-labelledby, labeled nav) and a deliberate full-width third card at tablet; A is competent but reads as a standard centered-hero/three-card/centered-CTA template and carries an inline-style footer hack. Both share placeholder links and no explicit focus-visible styling, and B loses its header CTA on mobile while A's small accent text sits marginally under 4.5:1, so the gap is modest.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more intentional composition \u2014 asymmetric hero with stats and dual CTAs, an illustrated portrait anchoring the about section, and a dark high-contrast contact block \u2014 plus better section semantics (aria-labelledby, labeled nav) and a deliberate full-width third card at tablet; A is competent but reads as a standard centered-hero/three-card/centered-CTA template and carries an inline-style footer hack. Both share placeholder links and no explicit focus-visible styling, and B loses its header CTA on mobile while A's small accent text sits marginally under 4.5:1, so the gap is modest.\"}"
+}

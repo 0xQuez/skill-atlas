@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional dev-console aesthetic (striped avatar placeholder, mono credential chips, tinted danger card) and materially more working behavior: real key creation with one-time token reveal, revoke confirmation and revoked/empty states, live initials and dirty-state tracking, and a keyboard focus trap. A is clean and its display:none modal is more correctly hidden than B's opacity-only backdrop (which stays tabbable), but its Cancel button is inert and key creation/avatar actions are toast-only stubs, and the light admin look reads as a generic template.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional dev-console aesthetic (striped avatar placeholder, mono credential chips, tinted danger card) and materially more working behavior: real key creation with one-time token reveal, revoke confirmation and revoked/empty states, live initials and dirty-state tracking, and a keyboard focus trap. A is clean and its display:none modal is more correctly hidden than B's opacity-only backdrop (which stays tabbable), but its Cancel button is inert and key creation/avatar actions are toast-only stubs, and the light admin look reads as a generic template.\"}"
+}

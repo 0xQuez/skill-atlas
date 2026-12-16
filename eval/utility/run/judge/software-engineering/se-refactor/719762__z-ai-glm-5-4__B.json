@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B actually preserves the public callback contract as the task requires, adds a promise-based internal API, and provides concrete characterization tests plus a staged rollout. A changes the public signature to promises (a breaking change it only partially mitigates) and offers no actual test code.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B actually preserves the public callback contract as the task requires, adds a promise-based internal API, and provides concrete characterization tests plus a staged rollout. A changes the public signature to promises (a breaking change it only partially mitigates) and offers no actual test code.\"}"
+}

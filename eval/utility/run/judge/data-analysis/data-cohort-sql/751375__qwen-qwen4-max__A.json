@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers two complete, runnable queries with correct week arithmetic, an explicit week_n label, a verified worked example, and concrete handling of immature cohorts and week-0 semantics; B's main query omits week_n from the SELECT (nine indistinguishable rows per cohort) and its wide version is a stub with '...' placeholders, plus a mislabeled 'week_n BETWEEN 0 AND 56' day filter. B's timezone pinning and partial-week-0 caveat are nice touches but don't offset the incomplete deliverable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers two complete, runnable queries with correct week arithmetic, an explicit week_n label, a verified worked example, and concrete handling of immature cohorts and week-0 semantics; B's main query omits week_n from the SELECT (nine indistinguishable rows per cohort) and its wide version is a stub with '...' placeholders, plus a mislabeled 'week_n BETWEEN 0 AND 56' day filter. B's timezone pinning and partial-week-0 caveat are nice touches but don't offset the incomplete deliverable.\"}"
+}

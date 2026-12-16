@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B computes week 0 from actual events as the spec defines (A hard-codes week 0 to 100%, fabricating a retention point for users who never fired an event) and pins the timezone inside the query rather than only warning about it, with an efficient set-based join instead of a per-user correlated EXISTS grid. A's fully runnable wide pivot is a real advantage over B's stubbed pivot, but B's working long-format output plus correct, non-inflated statistics outweighs it.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B computes week 0 from actual events as the spec defines (A hard-codes week 0 to 100%, fabricating a retention point for users who never fired an event) and pins the timezone inside the query rather than only warning about it, with an efficient set-based join instead of a per-user correlated EXISTS grid. A's fully runnable wide pivot is a real advantage over B's stubbed pivot, but B's working long-format output plus correct, non-inflated statistics outweighs it.\"}"
+}

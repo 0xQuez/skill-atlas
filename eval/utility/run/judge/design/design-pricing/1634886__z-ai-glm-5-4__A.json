@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a distinctive ledger-inspired aesthetic with richer typography, a more thorough comparison table (grouped rows, prices in headers that update with the toggle), and stronger accessibility details. B is competent but generic dark-gradient SaaS styling with a simpler table and less coordinated toggle behavior.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a distinctive ledger-inspired aesthetic with richer typography, a more thorough comparison table (grouped rows, prices in headers that update with the toggle), and stronger accessibility details. B is competent but generic dark-gradient SaaS styling with a simpler table and less coordinated toggle behavior.\"}"
+}

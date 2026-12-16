@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more complete, polished experience: full app shell, richer empty-state illustration, collapsible checklist, keyboard shortcut, confetti celebration, and prefers-reduced-motion support, with semantic button steps. B is clean and accessible (aria-live toast, keyboard handlers) but simpler and its clickable li steps are less semantic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more complete, polished experience: full app shell, richer empty-state illustration, collapsible checklist, keyboard shortcut, confetti celebration, and prefers-reduced-motion support, with semantic button steps. B is clean and accessible (aria-live toast, keyboard handlers) but simpler and its clickable li steps are less semantic.\"}"
+}

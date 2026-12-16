@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both derive the correct ~194.5k/arm and ~10-day floor, but A delivers materially better decision infrastructure \u2014 non-inferiority guardrails with explicit tolerances, refund-tail timing, MDE sensitivity, and a graded decision table \u2014 whereas B leaves guardrails as raw thresholds and includes a broken, admittedly unfinished MDE code block plus a SQL alias-in-WHERE error. A is not clean either (MIN(CASE...ELSE 0) makes its primary SQL return nothing, the 'exclude users in both arms' fix is post-randomization selection bias, and 14-day power is ~92%, not 85\u201388%), which keeps its margin narrow.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both derive the correct ~194.5k/arm and ~10-day floor, but A delivers materially better decision infrastructure \u2014 non-inferiority guardrails with explicit tolerances, refund-tail timing, MDE sensitivity, and a graded decision table \u2014 whereas B leaves guardrails as raw thresholds and includes a broken, admittedly unfinished MDE code block plus a SQL alias-in-WHERE error. A is not clean either (MIN(CASE...ELSE 0) makes its primary SQL return nothing, the 'exclude users in both arms' fix is post-randomization selection bias, and 14-day power is ~92%, not 85\u201388%), which keeps its margin narrow.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all required elements with a similar warm editorial aesthetic, responsive grids, and reduced-motion support; A edges ahead with a more complete hierarchy (nav CTA, hero meta, richer card footers, two-step grid collapse) while B's only notable advantage is an explicit card focus-visible style.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all required elements with a similar warm editorial aesthetic, responsive grids, and reduced-motion support; A edges ahead with a more complete hierarchy (nav CTA, hero meta, richer card footers, two-step grid collapse) while B's only notable advantage is an explicit card focus-visible style.\"}"
+}

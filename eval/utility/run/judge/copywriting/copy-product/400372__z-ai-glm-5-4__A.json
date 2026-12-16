@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A exceeds the 160-word limit (~190 words), violating a hard constraint, while B stays within 120-160 words and covers all required details with a consistent voice. B is slightly more generic in places but compliant and concise.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A exceeds the 160-word limit (~190 words), violating a hard constraint, while B stays within 120-160 words and covers all required details with a consistent voice. B is slightly more generic in places but compliant and concise.\"}"
+}

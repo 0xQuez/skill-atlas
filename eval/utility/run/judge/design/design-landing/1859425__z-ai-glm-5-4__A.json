@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a more complete, cohesive experience: a working email capture with inline validation and aria-live feedback, a sticky nav, richer purpose-built feature visuals, and consistent light/dark theming. A is strong and distinctive but its final CTA relies on an alert() stub and it lacks visible focus styles or a functional form.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a more complete, cohesive experience: a working email capture with inline validation and aria-live feedback, a sticky nav, richer purpose-built feature visuals, and consistent light/dark theming. A is strong and distinctive but its final CTA relies on an alert() stub and it lacks visible focus styles or a functional form.\"}"
+}

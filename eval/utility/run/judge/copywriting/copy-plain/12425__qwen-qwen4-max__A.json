@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B stays under 90 words, translates every source claim (including \"heterogeneous workloads\") into plain benefit language, and adds no unverifiable promises. A has more punch but invents a 30-day free trial, no-credit-card terms, minutes-long setup, and an absolute \"never goes down\" guarantee, and lands at/over the word ceiling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B stays under 90 words, translates every source claim (including \\\"heterogeneous workloads\\\") into plain benefit language, and adds no unverifiable promises. A has more punch but invents a 30-day free trial, no-credit-card terms, minutes-long setup, and an absolute \\\"never goes down\\\" guarantee, and lands at/over the word ceiling.\"}"
+}

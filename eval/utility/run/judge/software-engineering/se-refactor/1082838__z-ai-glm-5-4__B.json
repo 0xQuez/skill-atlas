@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers the same correct refactor but with deeper, accurate edge-case analysis (null config TypeError, arity change, sync-throw timing, deprecation warnings, rollback strategy) and a concrete verification checklist. A is solid and correct but less thorough on failure modes and rollout safety.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers the same correct refactor but with deeper, accurate edge-case analysis (null config TypeError, arity change, sync-throw timing, deprecation warnings, rollback strategy) and a concrete verification checklist. A is solid and correct but less thorough on failure modes and rollout safety.\"}"
+}

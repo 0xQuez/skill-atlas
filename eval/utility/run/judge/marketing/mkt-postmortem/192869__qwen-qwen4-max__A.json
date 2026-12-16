@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers more executable work \u2014 effort-sized steps, explicit numeric targets, dependency logic (no paywall test before activation is fixed), an instrumentation prerequisite, and the cheapest high-ROI move either response offers (win-back sequence to the existing 140 signups), which B omits entirely. B is more honest that 6.4% paid on n=9 isn't clearly broken and adds kill criteria, but its tests demand ~3,000 visitors and n\u2265200 paywall views per arm with no traffic source before the week-4 relaunch, and its referral-loop experiment is low-leverage on a 140-user base; A's inflated PH benchmarks are a real flaw but don't outweigh its superior actionability and resource fit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers more executable work \\u2014 effort-sized steps, explicit numeric targets, dependency logic (no paywall test before activation is fixed), an instrumentation prerequisite, and the cheapest high-ROI move either response offers (win-back sequence to the existing 140 signups), which B omits entirely. B is more honest that 6.4% paid on n=9 isn't clearly broken and adds kill criteria, but its tests demand ~3,000 visitors and n\\u2265200 paywall views per arm with no traffic source before the week-4 relaunch, and its referral-loop experiment is low-leverage on a 140-user base; A's inflated PH benchmarks are a real flaw but don't outweigh its superior actionability and resource fit.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete, product-specific diagnosis with quantified benchmarks, explicit sequencing logic, instrumentation requirements, and a PMF canary, all tightly tied to habit-app mechanics. B is strong (kill criteria, statistical caveats) but slightly thinner on timelines/owners and strategic coherence.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete, product-specific diagnosis with quantified benchmarks, explicit sequencing logic, instrumentation requirements, and a PMF canary, all tightly tied to habit-app mechanics. B is strong (kill criteria, statistical caveats) but slightly thinner on timelines/owners and strategic coherence.\"}"
+}

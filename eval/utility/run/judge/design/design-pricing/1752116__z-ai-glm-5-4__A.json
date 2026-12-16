@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver all requested elements with working toggles and correct annual math, but A adds a more distinctive typographic voice (mono numerals), grouped comparison rows with sticky headers, price cross-fade, and arrow-key toggle support. B is solid but slightly more generic and lacks those refinements.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver all requested elements with working toggles and correct annual math, but A adds a more distinctive typographic voice (mono numerals), grouped comparison rows with sticky headers, price cross-fade, and arrow-key toggle support. B is solid but slightly more generic and lacks those refinements.\"}"
+}

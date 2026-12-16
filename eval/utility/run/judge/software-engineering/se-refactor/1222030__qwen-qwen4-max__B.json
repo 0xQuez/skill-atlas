@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B actually satisfies the stated constraint by keeping the (path, cb) signature and error surface intact while moving internals to async/await, plus adds concrete characterization and once-only-callback tests; A silently changes the public signature to Promise-only and only offers a shim as an aside, breaking the core requirement. B's redundant try/catch rethrow and slightly hand-wavy double-callback rationale are minor blemishes, not correctness failures.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B actually satisfies the stated constraint by keeping the (path, cb) signature and error surface intact while moving internals to async/await, plus adds concrete characterization and once-only-callback tests; A silently changes the public signature to Promise-only and only offers a shim as an aside, breaking the core requirement. B's redundant try/catch rethrow and slightly hand-wavy double-callback rationale are minor blemishes, not correctness failures.\"}"
+}

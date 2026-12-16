@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more complete functionality (working key generation with copy banner, scrollspy side-nav, dirty-state tracking, reduced-motion support) with equally polished visuals and accessibility. A is strong but slightly less feature-complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more complete functionality (working key generation with copy banner, scrollspy side-nav, dirty-state tracking, reduced-motion support) with equally polished visuals and accessibility. A is strong but slightly less feature-complete.\"}"
+}

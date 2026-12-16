@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers sharper, more concrete benefits (a self-set paycheck when clients pay late, tax set-asides and gaps between projects, one 'safe to spend' number) with a distinct voice and first-person CTAs that carry the promise, while B's headlines blur together and its CTA 'Start your first Tally' is vague and awkward. B also leans on unverified mechanics ('learns your income patterns,' 'automatically') without adding persuasive specificity.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers sharper, more concrete benefits (a self-set paycheck when clients pay late, tax set-asides and gaps between projects, one 'safe to spend' number) with a distinct voice and first-person CTAs that carry the promise, while B's headlines blur together and its CTA 'Start your first Tally' is vague and awkward. B also leans on unverified mechanics ('learns your income patterns,' 'automatically') without adding persuasive specificity.\"}"
+}

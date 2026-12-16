@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A's query is executable and arithmetically sound (date\u2212date integer division on aligned Mondays, explicit 0\u201356 day window, generate_series grid + COALESCE for true zeros, pinned timezone), and it candidly flags right-censoring of immature cohorts as a remaining flaw. B's core query fails at runtime \u2014 DATE_PART('day', <date \u2212 date>) is applied to an integer, not an interval \u2014 and its LEFT JOIN/NULLIF design emits NULL for genuinely zero-activity weeks, conflating them with unobserved weeks despite claiming zero-fill; its timezone handling is only a note rather than implemented.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A's query is executable and arithmetically sound (date\u2212date integer division on aligned Mondays, explicit 0\u201356 day window, generate_series grid + COALESCE for true zeros, pinned timezone), and it candidly flags right-censoring of immature cohorts as a remaining flaw. B's core query fails at runtime \u2014 DATE_PART('day', <date \u2212 date>) is applied to an integer, not an interval \u2014 and its LEFT JOIN/NULLIF design emits NULL for genuinely zero-activity weeks, conflating them with unobserved weeks despite claiming zero-fill; its timezone handling is only a note rather than implemented.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a genuinely distinctive ledger/rate-card aesthetic (serif numerals, mono labels, ledger-grid background, dark-green featured tier) while still hitting every functional requirement, including a toggle that updates prices, billing notes, and comparison headers. A is polished and slightly stronger on table/toggle accessibility details, but its look is a more conventional SaaS template.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a genuinely distinctive ledger/rate-card aesthetic (serif numerals, mono labels, ledger-grid background, dark-green featured tier) while still hitting every functional requirement, including a toggle that updates prices, billing notes, and comparison headers. A is polished and slightly stronger on table/toggle accessibility details, but its look is a more conventional SaaS template.\"}"
+}

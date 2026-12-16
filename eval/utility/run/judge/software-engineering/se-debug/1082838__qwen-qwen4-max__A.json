@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's fixed implementation and its entire test suite are internally consistent and actually run (its deterministic repro does raise against the original), whereas B's own put() rejects ttl<0 yet two of its tests call put(..., ttl=-1), so they error against the delivered code, and B's boundary analysis is inverted (exp==now is expired in get(), not in cleanup()) plus it mislabels put() as read-modify-write. A loses points for the false CPython claim that deleting only the last entry avoids the RuntimeError and for sleep-based timing, but B's broken tests and inverted reasoning are the more substantive defects.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's fixed implementation and its entire test suite are internally consistent and actually run (its deterministic repro does raise against the original), whereas B's own put() rejects ttl<0 yet two of its tests call put(..., ttl=-1), so they error against the delivered code, and B's boundary analysis is inverted (exp==now is expired in get(), not in cleanup()) plus it mislabels put() as read-modify-write. A loses points for the false CPython claim that deleting only the last entry avoids the RuntimeError and for sleep-based timing, but B's broken tests and inverted reasoning are the more substantive defects.\"}"
+}

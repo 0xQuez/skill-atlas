@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B's headlines land harder and more specifically (\"Your income is irregular. Your rent isn't.\"; the $6,000 vs $900 month contrast), and its CTAs are clearer than A's awkward \"Start your first Tally.\" A is competent and on-brief but leans on softer, more interchangeable phrasing and repeats the same safe-to-spend idea across options.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B's headlines land harder and more specifically (\\\"Your income is irregular. Your rent isn't.\\\"; the $6,000 vs $900 month contrast), and its CTAs are clearer than A's awkward \\\"Start your first Tally.\\\" A is competent and on-brief but leans on softer, more interchangeable phrasing and repeats the same safe-to-spend idea across options.\"}"
+}

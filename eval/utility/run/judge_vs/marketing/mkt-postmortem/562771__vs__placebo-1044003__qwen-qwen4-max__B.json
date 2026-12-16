@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "A's entire diagnosis rests on fabricated benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-one freemium paid), so it labels healthy rates as 'weak' and contradicts itself ('traffic is fine' vs. 'you had a traffic problem'); its 2,000-visitor A/B test in week 1 also assumes traffic that no longer exists post-spike. B reads the funnel correctly, flags the 9-conversion sample as noise, identifies D7/D30 retention as the decisive missing metric for a habit app, and sequences instrumentation before relaunch \u2014 though it loses points for irrelevant mode/handoff filler and thinner habit-specific detail than A's day-3 paywall and habit-loop email work.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"A's entire diagnosis rests on fabricated benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-one freemium paid), so it labels healthy rates as 'weak' and contradicts itself ('traffic is fine' vs. 'you had a traffic problem'); its 2,000-visitor A/B test in week 1 also assumes traffic that no longer exists post-spike. B reads the funnel correctly, flags the 9-conversion sample as noise, identifies D7/D30 retention as the decisive missing metric for a habit app, and sequences instrumentation before relaunch \u2014 though it loses points for irrelevant mode/handoff filler and thinner habit-specific detail than A's day-3 paywall and habit-loop email work.\"}"
+}

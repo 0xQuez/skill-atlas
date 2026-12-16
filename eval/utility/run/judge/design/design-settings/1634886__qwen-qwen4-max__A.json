@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a genuinely distinctive, name-driven identity (quilt grid, stitched avatar, Grotesk/Plex Mono pairing) with stronger structure \u2014 sticky section nav with scrollspy, a real semantic key table that reflows to cards on mobile, reduced-motion support, and a display:none confirmation panel that is correctly hidden from AT. B is a competent but generic dark Inter/gradient dev-tool template with inline handlers/styles, minimal responsive rules, and a modal that stays focusable and in the accessibility tree while visually closed.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a genuinely distinctive, name-driven identity (quilt grid, stitched avatar, Grotesk/Plex Mono pairing) with stronger structure \u2014 sticky section nav with scrollspy, a real semantic key table that reflows to cards on mobile, reduced-motion support, and a display:none confirmation panel that is correctly hidden from AT. B is a competent but generic dark Inter/gradient dev-tool template with inline handlers/styles, minimal responsive rules, and a modal that stays focusable and in the accessibility tree while visually closed.\"}"
+}

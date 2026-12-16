@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B actually preserves the public contract by keeping loadConfig(path, cb) as a thin adapter over the async core and adds concrete characterization tests plus a staged expand/contract rollout with rollback, whereas A ships a signature-breaking loadConfig(path) and only mentions a shim in prose. B has minor inaccuracies (the 'util.promisify's fs.promises' phrasing, the claim that a forgotten try/catch would crash the process, and the undefined-dataDir case where the original throws synchronously), but these don't outweigh A's failure to meet the core no-behavior-change requirement.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B actually preserves the public contract by keeping loadConfig(path, cb) as a thin adapter over the async core and adds concrete characterization tests plus a staged expand/contract rollout with rollback, whereas A ships a signature-breaking loadConfig(path) and only mentions a shim in prose. B has minor inaccuracies (the 'util.promisify's fs.promises' phrasing, the claim that a forgotten try/catch would crash the process, and the undefined-dataDir case where the original throws synchronously), but these don't outweigh A's failure to meet the core no-behavior-change requirement.\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "12425",
+ "skill_id": "12425",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Handmade Stoneware Pour-Over Dripper**\n\nYour best cup of coffee starts with the right tool\u2014and this one is built to last a lifetime. Each stoneware dripper is thrown by hand in small batches in Portland, Oregon, then fired to a durable finish that holds heat beautifully and lets the coffee's flavor shine through.\n\nIt fits most standard mugs, so there's no new gear to buy\u2014just grab your favorite cup, drop in a #2 filter, and brew. The glazed interior keeps cleanup quick, and the thick stoneware walls keep your coffee hot from first pour to last sip.\n\nBecause each batch is made by hand in limited quantities, colors and glaze patterns vary slightly\u2014meaning yours is truly one of a kind. When a batch sells out, restocking can take weeks.\n\nSkip the plastic and the mass-produced sameness. Add this dripper to your cart today and taste the difference a well-made cup makes.\n\n*Rationale: Leading with the lifetime-durability benefit and the specific Portland small-batch detail builds trust and differentiates from mass-market gear, while the scarcity note (\"restocking can take weeks\") creates honest urgency and the low-friction \"add to cart\" close makes the next step effortless.*",
+ "prompt_tokens": 322,
+ "completion_tokens": 254
+}

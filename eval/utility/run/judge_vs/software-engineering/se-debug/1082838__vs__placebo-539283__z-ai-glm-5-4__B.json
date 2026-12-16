@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a fully self-contained, deterministic reproduction (original class included, injected clock, no sleeps) and correctly explains intermittency, while B's tests depend on real-time sleeps and an external import, and its rejection of ttl=0 is a questionable behavior change. Both correctly identify the live-view mutation root cause, concurrency race, and monotonic-clock issue with sound fixes.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a fully self-contained, deterministic reproduction (original class included, injected clock, no sleeps) and correctly explains intermittency, while B's tests depend on real-time sleeps and an external import, and its rejection of ttl=0 is a questionable behavior change. Both correctly identify the live-view mutation root cause, concurrency race, and monotonic-clock issue with sound fixes.\"}"
+}

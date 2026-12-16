@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both compute the correct ~194.5k/arm, but A's headline plan inflates to 296k/arm with vague, statistically unjustified reasoning, creating internal inconsistency between its summary table and its own calculation. B is internally consistent, gives a sound 14-day duration with clear rationale, and adds a useful MDE-vs-duration tradeoff, with only a minor flaw in its illustrative MDE code.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both compute the correct ~194.5k/arm, but A's headline plan inflates to 296k/arm with vague, statistically unjustified reasoning, creating internal inconsistency between its summary table and its own calculation. B is internally consistent, gives a sound 14-day duration with clear rationale, and adds a useful MDE-vs-duration tradeoff, with only a minor flaw in its illustrative MDE code.\"}"
+}

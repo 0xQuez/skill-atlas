@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both correctly identify the P0 issues with sound fixes, but A additionally catches the dict-row assumption, wrong-average over caller's list, and unbounded result set with accurate reasoning. B's Decimal coercion is speculative and its rewrite is slightly less robust.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both correctly identify the P0 issues with sound fixes, but A additionally catches the dict-row assumption, wrong-average over caller's list, and unbounded result set with accurate reasoning. B's Decimal coercion is speculative and its rewrite is slightly less robust.\"}"
+}

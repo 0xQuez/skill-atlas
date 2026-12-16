@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B isolates the genuinely distinct correctness bug (total/average computed over the merged caller-supplied list, not just fetched rows) and fixes it while preserving the API, plus handles NULL/Decimal money properly; A instead raises a shaky 'total is misnamed' claim (the variable really is the sum) and only implicitly addresses the aggregation bug by deleting the parameter. A's extras (falsy-status check, input validation, DB-side aggregation) are useful but don't outweigh B's more accurate root-cause analysis and sounder refactor.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B isolates the genuinely distinct correctness bug (total/average computed over the merged caller-supplied list, not just fetched rows) and fixes it while preserving the API, plus handles NULL/Decimal money properly; A instead raises a shaky 'total is misnamed' claim (the variable really is the sum) and only implicitly addresses the aggregation bug by deleting the parameter. A's extras (falsy-status check, input validation, DB-side aggregation) are useful but don't outweigh B's more accurate root-cause analysis and sounder refactor.\"}"
+}

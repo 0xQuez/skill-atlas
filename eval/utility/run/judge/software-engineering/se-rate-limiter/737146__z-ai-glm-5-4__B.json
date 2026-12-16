@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and sleep-free, but A additionally handles a backwards-moving clock and tests fractional accumulation, steady-state rate, and backward-clock safety. B's FakeClock is thread-safe, a minor plus, but A's broader edge-case coverage and reasoning give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and sleep-free, but A additionally handles a backwards-moving clock and tests fractional accumulation, steady-state rate, and backward-clock safety. B's FakeClock is thread-safe, a minor plus, but A's broader edge-case coverage and reasoning give it the edge.\"}"
+}

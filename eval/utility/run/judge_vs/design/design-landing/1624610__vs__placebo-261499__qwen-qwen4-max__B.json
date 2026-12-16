@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers three genuinely distinct feature sections with bespoke visuals (shift timeline, recovery chart, coach thread) rather than A's interchangeable three-card grid, and it covers accessibility basics A omits entirely \u2014 global :focus-visible, a descriptive role=\"img\" label on the mockup, list-based footer nav \u2014 while keeping the header CTA visible on mobile (A hides its whole nav including the CTA and floats the phone above the headline). A is beautifully typeset but more template-shaped; B's dings (9px stat labels, an opacity-dimmed disclaimer that drops below 4.5:1) are smaller than A's missing focus states.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers three genuinely distinct feature sections with bespoke visuals (shift timeline, recovery chart, coach thread) rather than A's interchangeable three-card grid, and it covers accessibility basics A omits entirely \u2014 global :focus-visible, a descriptive role=\\\"img\\\" label on the mockup, list-based footer nav \u2014 while keeping the header CTA visible on mobile (A hides its whole nav including the CTA and floats the phone above the headline). A is beautifully typeset but more template-shaped; B's dings (9px stat labels, an opacity-dimmed disclaimer that drops below 4.5:1) are smaller than A's missing focus states.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete, measurable outcomes (close time 10\u21923 days, 70\u201380% touch-time reduction, flat pricing economics) and a sharper competitive contrast table, making it more actionable for sales. A is well-structured and specific but slightly lighter on quantified results.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete, measurable outcomes (close time 10\u21923 days, 70\u201380% touch-time reduction, flat pricing economics) and a sharper competitive contrast table, making it more actionable for sales. A is well-structured and specific but slightly lighter on quantified results.\"}"
+}

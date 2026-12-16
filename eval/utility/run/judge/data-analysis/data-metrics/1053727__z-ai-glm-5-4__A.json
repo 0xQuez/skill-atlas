@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1053727",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct and well-structured, but A adds more analytical depth (net growth rate, annualized churn context, churn volatility, working chart code) while matching B on methodology and pitfalls. B is clean and accurate but slightly less insightful.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct and well-structured, but A adds more analytical depth (net growth rate, annualized churn context, churn volatility, working chart code) while matching B on methodology and pitfalls. B is clean and accurate but slightly less insightful.\"}"
+}

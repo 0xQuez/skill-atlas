@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a complete, runnable query in the requested wide cohort-week \u00d7 w0\u2013w8 shape with correct week arithmetic, denominator handling, and a verified worked example, plus explicit discussion of censoring and rolling vs. absolute retention. B's core query is sound (and better on pinning timezone in-code and flagging week-0 partial exposure), but its wide pivot is left as an ellipsis placeholder, its BETWEEN 0 AND 56 filter is mislabeled as weeks, and it defaults to long format rather than the requested table.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a complete, runnable query in the requested wide cohort-week \u00d7 w0\u2013w8 shape with correct week arithmetic, denominator handling, and a verified worked example, plus explicit discussion of censoring and rolling vs. absolute retention. B's core query is sound (and better on pinning timezone in-code and flagging week-0 partial exposure), but its wide pivot is left as an ellipsis placeholder, its BETWEEN 0 AND 56 filter is mislabeled as weeks, and it defaults to long format rather than the requested table.\"}"
+}

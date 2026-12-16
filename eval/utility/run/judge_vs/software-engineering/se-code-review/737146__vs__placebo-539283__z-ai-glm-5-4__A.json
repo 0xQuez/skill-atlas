@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both cover the P0s (SQL injection, mutable default) and ZeroDivisionError with correct fixes, but A uniquely identifies that the total is computed over caller-supplied orders rather than fetched rows, a real correctness bug B misses. B adds minor extras (falsy status, DB-side aggregation) but its 'misnamed total' finding is weaker since the function returns a tuple, not a named variable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both cover the P0s (SQL injection, mutable default) and ZeroDivisionError with correct fixes, but A uniquely identifies that the total is computed over caller-supplied orders rather than fetched rows, a real correctness bug B misses. B adds minor extras (falsy status, DB-side aggregation) but its 'misnamed total' finding is weaker since the function returns a tuple, not a named variable.\"}"
+}

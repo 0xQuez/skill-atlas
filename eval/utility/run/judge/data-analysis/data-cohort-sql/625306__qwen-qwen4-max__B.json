@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both queries compute the cohort/week-offset math correctly, but A's delivered table knowingly prints 0% for weeks that haven't elapsed yet (the single most dangerous retention misread) and leaves the fix as a note, plus its pivot is an unfinished stub; B actually implements NULL-for-unobservable vs. true 0.00, gives a complete FILTER-based pivot, and adds decision-relevant interpretation (week 0 not forced to 100%, activation as companion metric). B is not flawless \u2014 its maturity test only excludes weeks that haven't started (so the in-progress week is reported as complete), the hardcoded 2024-01-01 cohort floor silently drops older cohorts, and the date::timestamptz range filter reintroduces session-timezone drift \u2014 but these are smaller defects than A's misleading zeros.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both queries compute the cohort/week-offset math correctly, but A's delivered table knowingly prints 0% for weeks that haven't elapsed yet (the single most dangerous retention misread) and leaves the fix as a note, plus its pivot is an unfinished stub; B actually implements NULL-for-unobservable vs. true 0.00, gives a complete FILTER-based pivot, and adds decision-relevant interpretation (week 0 not forced to 100%, activation as companion metric). B is not flawless \\u2014 its maturity test only excludes weeks that haven't started (so the in-progress week is reported as complete), the hardcoded 2024-01-01 cohort floor silently drops older cohorts, and the date::timestamptz range filter reintroduces session-timezone drift \\u2014 but these are smaller defects than A's misleading zeros.\"}"
+}

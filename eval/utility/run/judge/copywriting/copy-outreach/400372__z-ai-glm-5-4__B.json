@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a fully specific pitch with a named founder, concrete customer benefit, and a distinct contrarian voice, while B relies on unfilled placeholders and a vaguer topic. Both are concise and follow the brief, but A's specificity and sharper angle make it stronger.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a fully specific pitch with a named founder, concrete customer benefit, and a distinct contrarian voice, while B relies on unfilled placeholders and a vaguer topic. Both are concise and follow the brief, but A's specificity and sharper angle make it stronger.\"}"
+}

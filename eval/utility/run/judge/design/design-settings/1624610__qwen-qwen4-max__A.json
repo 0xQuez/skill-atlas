@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more deliberate system \u2014 sticky section nav with scrollspy, a real spacing/radius token scale, grouped toggles with a policy-locked security switch, and a keys table that genuinely restructures at the breakpoint \u2014 with delegated events and no inline handlers; its main gap is the missing modal focus trap. B's native checkbox switches and focus trap are good, but its closed modal stays in the tab order and accessibility tree (opacity/pointer-events only), and inline onclick/styles plus always-green success toasts for destructive actions make it less clean and less considered.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more deliberate system \u2014 sticky section nav with scrollspy, a real spacing/radius token scale, grouped toggles with a policy-locked security switch, and a keys table that genuinely restructures at the breakpoint \u2014 with delegated events and no inline handlers; its main gap is the missing modal focus trap. B's native checkbox switches and focus trap are good, but its closed modal stays in the tab order and accessibility tree (opacity/pointer-events only), and inline onclick/styles plus always-green success toasts for destructive actions make it less clean and less considered.\"}"
+}

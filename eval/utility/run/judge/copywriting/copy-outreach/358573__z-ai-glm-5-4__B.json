@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a fully realized pitch with a named founder, a concrete contrarian angle, and specific customer benefits (rent, car, mortgage without a FICO score), while B relies on placeholders and generic claims. B's meta preamble and vaguer hook make it less persuasive and less specific.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a fully realized pitch with a named founder, a concrete contrarian angle, and specific customer benefits (rent, car, mortgage without a FICO score), while B relies on placeholders and generic claims. B's meta preamble and vaguer hook make it less persuasive and less specific.\"}"
+}

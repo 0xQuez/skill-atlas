@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1398784",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 6,
+ "b_score": 5,
+ "reason": "Both ship test suites that break after dedup reindexes rows (A: ~7 of 13 tests fail with KeyError/wrong-row assertions; B: phone/numeric tests fail and its 'all tests pass' claim is false), so neither delivers verified code. A edges ahead on the function itself: it preserves the original email, keeps non-US numbers rather than silently nulling them, exposes dayfirst, and is idempotent, whereas B destroys valid international phones and wipes already-parsed dates on a second run despite asserting idempotency; B's genuine sentinel-vs-garbage reporting is a real advantage but doesn't offset the data loss.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 6, \"b_score\": 5, \"reason\": \"Both ship test suites that break after dedup reindexes rows (A: ~7 of 13 tests fail with KeyError/wrong-row assertions; B: phone/numeric tests fail and its 'all tests pass' claim is false), so neither delivers verified code. A edges ahead on the function itself: it preserves the original email, keeps non-US numbers rather than silently nulling them, exposes dayfirst, and is idempotent, whereas B destroys valid international phones and wipes already-parsed dates on a second run despite asserting idempotency; B's genuine sentinel-vs-garbage reporting is a real advantage but doesn't offset the data loss.\"}"
+}

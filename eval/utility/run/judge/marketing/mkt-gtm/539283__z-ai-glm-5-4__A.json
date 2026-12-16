@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A pairs day-by-day actions with named owners, tighter budget discipline (kill switches, per-channel caps), and more realistic targets for two people and $3k, while B's 500 signups/150 activated goal is less grounded. Both are specific and coherent, but A edges out on actionability and resource realism.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A pairs day-by-day actions with named owners, tighter budget discipline (kill switches, per-channel caps), and more realistic targets for two people and $3k, while B's 500 signups/150 activated goal is less grounded. Both are specific and coherent, but A edges out on actionability and resource realism.\"}"
+}

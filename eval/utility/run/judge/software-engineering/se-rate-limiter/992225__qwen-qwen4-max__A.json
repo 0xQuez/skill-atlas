@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver essentially the same correct lock-guarded lazy-refill bucket with injectable clocks and deterministic, sleep-free pytest suites (including barrier-based contention tests); A matches the requested `burst` naming and keeps its example valid, while B adds steadier-state and parametrized validation coverage but names the param `capacity`, ships an unrunnable `return 429` snippet, and its 'backwards clock safety' reset actually double-credits elapsed time. Neither's 'concurrent refill' test actually advances the clock, so the flaws and strengths largely cancel.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver essentially the same correct lock-guarded lazy-refill bucket with injectable clocks and deterministic, sleep-free pytest suites (including barrier-based contention tests); A matches the requested `burst` naming and keeps its example valid, while B adds steadier-state and parametrized validation coverage but names the param `capacity`, ships an unrunnable `return 429` snippet, and its 'backwards clock safety' reset actually double-credits elapsed time. Neither's 'concurrent refill' test actually advances the clock, so the flaws and strengths largely cancel.\"}"
+}

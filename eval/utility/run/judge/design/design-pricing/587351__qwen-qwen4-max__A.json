@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both deliver a similar dark-gradient SaaS aesthetic with all required elements, but B is sounder where it counts: correct aria-pressed toggle group, semantic main/article/h2 and scoped table headers, native details FAQ, and dark-on-gradient buttons that actually pass contrast (A's white-on-#5b8cff CTAs and toggle text sit near 3:1, and its faint 13px body text fails too). A's richer grouped/highlighted comparison table and animated toggle are real polish, but it misuses role=tablist without panels, leaves unlabeled SVG check/cross icons, and its table header prices stay at $29/$99 after switching to annual \u2014 a visible state inconsistency B avoids.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both deliver a similar dark-gradient SaaS aesthetic with all required elements, but B is sounder where it counts: correct aria-pressed toggle group, semantic main/article/h2 and scoped table headers, native details FAQ, and dark-on-gradient buttons that actually pass contrast (A's white-on-#5b8cff CTAs and toggle text sit near 3:1, and its faint 13px body text fails too). A's richer grouped/highlighted comparison table and animated toggle are real polish, but it misuses role=tablist without panels, leaves unlabeled SVG check/cross icons, and its table header prices stay at $29/$99 after switching to annual \u2014 a visible state inconsistency B avoids.\"}"
+}

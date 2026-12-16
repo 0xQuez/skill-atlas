@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete, actionable assets (copy-paste invite message, who-to-invite decision tree, 10-minute playbook, exit survey, A/B subject lines, send-time guidance) that directly address the audience's friction, while A is solid but slightly more generic in its asks. Both lack hard metrics, but B's specificity and executable detail give it the edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete, actionable assets (copy-paste invite message, who-to-invite decision tree, 10-minute playbook, exit survey, A/B subject lines, send-time guidance) that directly address the audience's friction, while A is solid but slightly more generic in its asks. Both lack hard metrics, but B's specificity and executable detail give it the edge.\"}"
+}

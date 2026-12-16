@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample-size math (~194.5k/arm) and strong pitfall coverage, but A adds the crucial denominator nuance (checkout-eligible sessions vs. all traffic), a cleaner duration derivation, and working code throughout, whereas B's MDE snippet is admittedly non-functional and its duration ignores the eligible-traffic issue.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample-size math (~194.5k/arm) and strong pitfall coverage, but A adds the crucial denominator nuance (checkout-eligible sessions vs. all traffic), a cleaner duration derivation, and working code throughout, whereas B's MDE snippet is admittedly non-functional and its duration ignores the eligible-traffic issue.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both hit the specs and word count with a consistent voice, but B's claim of 'wide, comfortable handles' on a dripper is an implausible, likely inaccurate detail, while A stays concrete and credible throughout.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both hit the specs and word count with a consistent voice, but B's claim of 'wide, comfortable handles' on a dripper is an implausible, likely inaccurate detail, while A stays concrete and credible throughout.\"}"
+}

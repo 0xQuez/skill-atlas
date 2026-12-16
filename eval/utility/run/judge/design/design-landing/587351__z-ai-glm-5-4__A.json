@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers a more distinctive, cohesive night-themed aesthetic with strong typography and custom visuals, while B matches it with a working validated email form, better semantic structure, and equally polished feature visuals. Each is stronger on different rubric axes, making them genuinely comparable in overall quality.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers a more distinctive, cohesive night-themed aesthetic with strong typography and custom visuals, while B matches it with a working validated email form, better semantic structure, and equally polished feature visuals. Each is stronger on different rubric axes, making them genuinely comparable in overall quality.\"}"
+}

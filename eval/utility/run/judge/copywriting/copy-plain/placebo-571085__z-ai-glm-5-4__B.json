@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are clear, plain-English, and under 90 words, but A has a warmer, more consistent voice and translates each technical claim into a concrete benefit (e.g., 'only you and the people you choose can see it'). B is tighter but slightly less specific and persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are clear, plain-English, and under 90 words, but A has a warmer, more consistent voice and translates each technical claim into a concrete benefit (e.g., 'only you and the people you choose can see it'). B is tighter but slightly less specific and persuasive.\"}"
+}

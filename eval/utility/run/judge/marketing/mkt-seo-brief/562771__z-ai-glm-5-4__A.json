@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more actionable and realistic for a low-authority startup: it includes a pre-write checklist with owners, 30/90/180-day review cadence with kill/iterate triggers, and accurate schema guidance (B recommends retired FAQ rich results). B is solid and coherent but slightly less operational and its ranking targets are less grounded in the site's actual authority position.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more actionable and realistic for a low-authority startup: it includes a pre-write checklist with owners, 30/90/180-day review cadence with kill/iterate triggers, and accurate schema guidance (B recommends retired FAQ rich results). B is solid and coherent but slightly less operational and its ranking targets are less grounded in the site's actual authority position.\"}"
+}

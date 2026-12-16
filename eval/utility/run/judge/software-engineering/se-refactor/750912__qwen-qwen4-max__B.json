@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B actually satisfies the stated constraint\u2014keeping loadConfig(path, cb) intact while adding an additive promise API\u2014and backs the parity claim with runnable characterization tests plus honest caveats (cb-throws becoming unhandled rejections, microtask timing); A silently changes the public signature to loadConfig(path) while asserting behavior is preserved, relegating the compatibility shim to an optional rollout note. B's redundant try/rethrow and loose DEP0xxx suggestion are minor blemishes next to A's contract break.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B actually satisfies the stated constraint\u2014keeping loadConfig(path, cb) intact while adding an additive promise API\u2014and backs the parity claim with runnable characterization tests plus honest caveats (cb-throws becoming unhandled rejections, microtask timing); A silently changes the public signature to loadConfig(path) while asserting behavior is preserved, relegating the compatibility shim to an optional rollout note. B's redundant try/rethrow and loose DEP0xxx suggestion are minor blemishes next to A's contract break.\"}"
+}

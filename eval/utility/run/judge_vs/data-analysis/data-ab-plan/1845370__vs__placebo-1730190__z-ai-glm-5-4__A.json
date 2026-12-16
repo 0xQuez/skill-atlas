@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are comprehensive and methodologically sound, but B's sample size arithmetic is more precise (194,523 vs A's ~194,300) and its duration/denominator reasoning (checkout-entry sessions, 60% assumption, 21 days) is more internally consistent. A offers a nice sensitivity table, but B's end-to-end consistency gives it a slight edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are comprehensive and methodologically sound, but B's sample size arithmetic is more precise (194,523 vs A's ~194,300) and its duration/denominator reasoning (checkout-entry sessions, 60% assumption, 21 days) is more internally consistent. A offers a nice sensitivity table, but B's end-to-end consistency gives it a slight edge.\"}"
+}

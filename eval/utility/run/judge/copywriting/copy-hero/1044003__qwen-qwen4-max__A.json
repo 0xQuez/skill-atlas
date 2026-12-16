@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's headlines are sharper and more distinctive (\"Your income is irregular. Your rent isn't.\"), and it earns specificity with concrete mechanisms and real numbers ($6,000 vs $900 months) instead of B's softer, interchangeable phrasing. B is clear and on-brief but leans generic (\"a plan you can count on\"), uses paycheck framing that undercuts the freelancer positioning, invents an unverified \"learns your income patterns\" feature, and has an awkward CTA (\"Start your first Tally\").",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's headlines are sharper and more distinctive (\\\"Your income is irregular. Your rent isn't.\\\"), and it earns specificity with concrete mechanisms and real numbers ($6,000 vs $900 months) instead of B's softer, interchangeable phrasing. B is clear and on-brief but leans generic (\\\"a plan you can count on\\\"), uses paycheck framing that undercuts the freelancer positioning, invents an unverified \\\"learns your income patterns\\\" feature, and has an awkward CTA (\\\"Start your first Tally\\\").\"}"
+}

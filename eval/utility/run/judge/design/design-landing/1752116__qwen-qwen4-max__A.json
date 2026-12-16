@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more cohesive, domain-specific aesthetic (moonlight-on-midnight palette, crescent mark, consistent inline SVG icon set, fluid clamp typography), proper main landmark, and thorough reduced-motion handling, whereas B leans on unicode dingbats for icons, omits <main>, and clips its fixed 300px phone at narrow widths. B's working, labeled email capture with live-region feedback and focus ring is a genuine advantage over A's self-linking CTA and dead #science anchor, but it doesn't outweigh A's stronger craft and hierarchy overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more cohesive, domain-specific aesthetic (moonlight-on-midnight palette, crescent mark, consistent inline SVG icon set, fluid clamp typography), proper main landmark, and thorough reduced-motion handling, whereas B leans on unicode dingbats for icons, omits <main>, and clips its fixed 300px phone at narrow widths. B's working, labeled email capture with live-region feedback and focus ring is a genuine advantage over A's self-linking CTA and dead #science anchor, but it doesn't outweigh A's stronger craft and hierarchy overall.\"}"
+}

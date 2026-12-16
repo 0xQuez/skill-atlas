@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's audience insight is sharper and more accurate\u2014correctly framing Bill.com as SMB-oriented and grounding the mid-market wedge in real AP complexity (multi-entity, PO matching, tiered approvals) with concrete proof points like SOC 2 and integration specifics. A's competitive framing mischaracterizes Bill.com as 'enterprise bloat,' undermining strategic credibility, though both responses lack the rubric's owners/timelines and measurable goals.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's audience insight is sharper and more accurate\u2014correctly framing Bill.com as SMB-oriented and grounding the mid-market wedge in real AP complexity (multi-entity, PO matching, tiered approvals) with concrete proof points like SOC 2 and integration specifics. A's competitive framing mischaracterizes Bill.com as 'enterprise bloat,' undermining strategic credibility, though both responses lack the rubric's owners/timelines and measurable goals.\"}"
+}

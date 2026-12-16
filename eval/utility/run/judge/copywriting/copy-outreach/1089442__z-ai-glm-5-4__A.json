@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1089442",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a sharper, contrarian angle with concrete listener benefit (renting, mortgages without a FICO score) and a distinct voice, while A's takeaways are solid but more generic. Both follow the constraints, but B is more persuasive and specific.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a sharper, contrarian angle with concrete listener benefit (renting, mortgages without a FICO score) and a distinct voice, while A's takeaways are solid but more generic. Both follow the constraints, but B is more persuasive and specific.\"}"
+}

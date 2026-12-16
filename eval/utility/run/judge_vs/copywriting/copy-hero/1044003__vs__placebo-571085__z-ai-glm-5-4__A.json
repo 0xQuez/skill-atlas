@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper, more specific copy with concrete mechanisms and numbers ($6,000 vs $900 months, safe-to-spend) and a consistent voice across all three options. B is solid but less specific, and Option 1's headline is logically muddled (implying the budget shouldn't be steady contradicts the smoothing benefit).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper, more specific copy with concrete mechanisms and numbers ($6,000 vs $900 months, safe-to-spend) and a consistent voice across all three options. B is solid but less specific, and Option 1's headline is logically muddled (implying the budget shouldn't be steady contradicts the smoothing benefit).\"}"
+}

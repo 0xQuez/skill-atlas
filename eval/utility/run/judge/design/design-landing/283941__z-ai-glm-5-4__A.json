@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete accessibility baseline (skip link, global :focus-visible styles, reduced-motion handling, aria-hidden decorative panels) with equally distinctive visuals and clean structure. B is visually rich and adds a working validated form, but lacks a skip link and visible focus states on links/buttons, weakening keyboard accessibility.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete accessibility baseline (skip link, global :focus-visible styles, reduced-motion handling, aria-hidden decorative panels) with equally distinctive visuals and clean structure. B is visually rich and adds a working validated form, but lacks a skip link and visible focus states on links/buttons, weakening keyboard accessibility.\"}"
+}

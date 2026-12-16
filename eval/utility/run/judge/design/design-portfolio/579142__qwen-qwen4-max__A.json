@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both share the same warm-paper/Fraunces direction and the same latent bug (.reveal.in overriding card/button hover transforms) plus missing focus-visible styles, but A delivers a more intentional layout \u2014 asymmetric hero with a meta rail, a dark about panel that breaks the rhythm, real anchor links instead of B's placeholder social links \u2014 and fuller reduced-motion coverage. B wins on grid breakpoints and nav semantics, yet its global inline transition-delay leaks into hover interactions and its accent-on-paper contrast sits right at the 4.5 threshold.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both share the same warm-paper/Fraunces direction and the same latent bug (.reveal.in overriding card/button hover transforms) plus missing focus-visible styles, but A delivers a more intentional layout \u2014 asymmetric hero with a meta rail, a dark about panel that breaks the rhythm, real anchor links instead of B's placeholder social links \u2014 and fuller reduced-motion coverage. B wins on grid breakpoints and nav semantics, yet its global inline transition-delay leaks into hover interactions and its accent-on-paper contrast sits right at the 4.5 threshold.\"}"
+}

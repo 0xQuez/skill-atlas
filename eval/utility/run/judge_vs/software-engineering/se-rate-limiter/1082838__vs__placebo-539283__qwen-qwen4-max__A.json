@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A's `test_concurrent_consumers_respect_rate_over_time` is unsound: busy-spinning workers race a main thread that advances the fake clock 100 times in microseconds, so the `granted >= 40` lower bound is timing-dependent and will usually fail (and burns CPU), undermining the claim of a deterministic, sleep-free suite. B's implementation and tests are fully deterministic and correct (including partial-refill and backwards-clock cases); its only weaknesses are the untested optional `acquire` helper with a dead `rate > 0` branch and `capacity` naming instead of `burst`.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A's `test_concurrent_consumers_respect_rate_over_time` is unsound: busy-spinning workers race a main thread that advances the fake clock 100 times in microseconds, so the `granted >= 40` lower bound is timing-dependent and will usually fail (and burns CPU), undermining the claim of a deterministic, sleep-free suite. B's implementation and tests are fully deterministic and correct (including partial-refill and backwards-clock cases); its only weaknesses are the untested optional `acquire` helper with a dead `rate > 0` branch and `capacity` naming instead of `burst`.\"}"
+}

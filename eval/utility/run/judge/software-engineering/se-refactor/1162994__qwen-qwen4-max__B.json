@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B honors the explicit constraint of unchanged public behavior by keeping loadConfig(path, cb) as a thin adapter over an async core, and backs it with a concrete parity test harness plus a baseline-first staged rollout; A silently changes the exported signature to promise-only (a breaking change it acknowledges but only mitigates optionally) and offers no executable verification. B's only notable slip is asserting fs.stat(undefined) yields identical error semantics, since the callback API throws synchronously on invalid path types while the promise API rejects.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B honors the explicit constraint of unchanged public behavior by keeping loadConfig(path, cb) as a thin adapter over an async core, and backs it with a concrete parity test harness plus a baseline-first staged rollout; A silently changes the exported signature to promise-only (a breaking change it acknowledges but only mitigates optionally) and offers no executable verification. B's only notable slip is asserting fs.stat(undefined) yields identical error semantics, since the callback API throws synchronously on invalid path types while the promise API rejects.\"}"
+}

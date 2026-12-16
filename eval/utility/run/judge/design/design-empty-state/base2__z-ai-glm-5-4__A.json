@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers stronger accessibility (role/aria-checked on steps, visible :focus-visible styles) and cleaner, more maintainable CSS, while B's real task-creation and skip flow are offset by inline styles and missing focus/ARIA states. Overall A is the more polished, rubric-complete implementation by a narrow margin.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers stronger accessibility (role/aria-checked on steps, visible :focus-visible styles) and cleaner, more maintainable CSS, while B's real task-creation and skip flow are offset by inline styles and missing focus/ARIA states. Overall A is the more polished, rubric-complete implementation by a narrow margin.\"}"
+}

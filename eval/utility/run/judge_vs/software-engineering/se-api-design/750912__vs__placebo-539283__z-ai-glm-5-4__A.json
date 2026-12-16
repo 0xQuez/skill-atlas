@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct designs with the same DB-level partial unique index plus row locking, but A gives deeper root-cause reasoning (explicit TOCTOU analysis, layered defense rationale) and more complete edge-case handling (ETag/If-Match on return/renew, hold-shelf borrow rules, links envelope). B is solid and adds auth/security schemes, but is slightly less thorough on failure modes and concurrency trade-offs.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct designs with the same DB-level partial unique index plus row locking, but A gives deeper root-cause reasoning (explicit TOCTOU analysis, layered defense rationale) and more complete edge-case handling (ETag/If-Match on return/renew, hold-shelf borrow rules, links envelope). B is solid and adds auth/security schemes, but is slightly less thorough on failure modes and concurrency trade-offs.\"}"
+}

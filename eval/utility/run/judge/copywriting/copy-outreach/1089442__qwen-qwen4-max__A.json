@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B offers a bookable, contrarian angle with concrete listener payoffs (renting, car, mortgage without FICO; six years of underwriting work; the three numbers lenders weigh), whereas A's takeaways are podcast boilerplate ('three habits,' 'why most budgeting advice fails') with only the 40,000-user figure as real specificity. B's edge is trimmed by a slightly presumptuous dig at the host's episode, an overclaim ('models that prove it works'), and a heavier 30-minute ask; both undercut themselves by appending unrequested self-praise.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B offers a bookable, contrarian angle with concrete listener payoffs (renting, car, mortgage without FICO; six years of underwriting work; the three numbers lenders weigh), whereas A's takeaways are podcast boilerplate ('three habits,' 'why most budgeting advice fails') with only the 40,000-user figure as real specificity. B's edge is trimmed by a slightly presumptuous dig at the host's episode, an overclaim ('models that prove it works'), and a heavier 30-minute ask; both undercut themselves by appending unrequested self-praise.\"}"
+}

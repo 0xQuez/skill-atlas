@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A shows sounder judgment (correctly flags n=9 as too small to optimize, sequences activation before pricing), gives each experiment a kill criterion and a coherent impact model, and avoids B's inflated benchmarks and fabricated social proof ('1,900 makers tried us'), implausible 500\u20131,500 upvotes-in-2-hours claim, and manipulative streak-loss paywall framing. B's explicit numeric targets and instrumentation checklist are a genuine strength, and A's 3,000-visitor A/B requirement is unrealistic against 1,900 launch visitors, but B's accuracy and realism lapses are more damaging.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A shows sounder judgment (correctly flags n=9 as too small to optimize, sequences activation before pricing), gives each experiment a kill criterion and a coherent impact model, and avoids B's inflated benchmarks and fabricated social proof ('1,900 makers tried us'), implausible 500\u20131,500 upvotes-in-2-hours claim, and manipulative streak-loss paywall framing. B's explicit numeric targets and instrumentation checklist are a genuine strength, and A's 3,000-visitor A/B requirement is unrealistic against 1,900 launch visitors, but B's accuracy and realism lapses are more damaging.\"}"
+}

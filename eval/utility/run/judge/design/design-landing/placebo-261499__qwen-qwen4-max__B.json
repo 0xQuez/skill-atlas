@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional, less template-driven layout \u2014 alternating feature rows with bespoke product visuals (sleep curve, shift schedule, recovery ring), a working validated email capture, and a nav CTA that survives mobile \u2014 whereas B falls back on a generic three-icon-card grid, a dead '#' final CTA, and a mobile order that pushes the phone mock above the headline. B is cleaner on semantics and contrast (A's lavender kickers/eyebrow text fall below AA on the paper background), but that doesn't outweigh A's stronger hierarchy, craft, and functional completeness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional, less template-driven layout \u2014 alternating feature rows with bespoke product visuals (sleep curve, shift schedule, recovery ring), a working validated email capture, and a nav CTA that survives mobile \u2014 whereas B falls back on a generic three-icon-card grid, a dead '#' final CTA, and a mobile order that pushes the phone mock above the headline. B is cleaner on semantics and contrast (A's lavender kickers/eyebrow text fall below AA on the paper background), but that doesn't outweigh A's stronger hierarchy, craft, and functional completeness.\"}"
+}

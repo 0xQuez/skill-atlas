@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B matches A's product-specific insight and actionable CTAs but adds explicit success metrics, A/B test candidates, and per-email expectations, better satisfying the measurable-goals criterion. A is strong and coherent but lacks defined metrics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B matches A's product-specific insight and actionable CTAs but adds explicit success metrics, A/B test candidates, and per-email expectations, better satisfying the measurable-goals criterion. A is strong and coherent but lacks defined metrics.\"}"
+}

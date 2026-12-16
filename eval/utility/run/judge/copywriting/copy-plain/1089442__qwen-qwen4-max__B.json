@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A translates every source claim into a plain benefit while keeping the one concrete proof point (SOC 2 Type II, explained in human terms) and stays inside the word limit without inventing anything. B reads punchier and scans well, but it drops the named credential for a generic 'independently audited,' narrows end-to-end encryption to 'everything you send,' and fabricates a free-trial offer and annual-audit cadence the brief never supported.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A translates every source claim into a plain benefit while keeping the one concrete proof point (SOC 2 Type II, explained in human terms) and stays inside the word limit without inventing anything. B reads punchier and scans well, but it drops the named credential for a generic 'independently audited,' narrows end-to-end encryption to 'everything you send,' and fabricates a free-trial offer and annual-audit cadence the brief never supported.\"}"
+}

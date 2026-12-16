@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "358573",
+ "skill_id": "358573",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Homepage Hero Alternatives\n\n## Option 1 \u2014 The Feast-or-Famine Angle\n\n**Headline:** Your income isn't steady. Your budget should be.\n**Subheadline:** Tally builds a budget around irregular freelance pay\u2014smoothing the big months so the slow ones don't sting.\n**CTA:** Get my first budget\n\n## Option 2 \u2014 The Runway Angle\n\n**Headline:** Know exactly how long your money will last.\n**Subheadline:** Tally turns lumpy freelance income into a clear runway, so you always know what's safe to spend and what to set aside.\n**CTA:** See my runway\n\n## Option 3 \u2014 The Control Angle\n\n**Headline:** Freelance income, finally under control.\n**Subheadline:** One budget that flexes with every invoice\u2014no more guessing in the lean months or overspending in the good ones.\n**CTA:** Start budgeting free\n\n---\n\nAll three lead with the freelancer's core pain (unpredictable pay) and use plain, confident language over financial jargon; Option 1 leans on empathy, Option 2 on a concrete outcome, and Option 3 on reassurance for a broader audience. CTAs stay first-person and low-commitment to match a self-serve signup flow.",
+ "prompt_tokens": 1273,
+ "completion_tokens": 268
+}

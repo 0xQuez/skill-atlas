@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's headlines are tighter and more memorable (\"Your income isn't steady. Your budget should be.\"), with a consistent plain-spoken voice and low-friction first-person CTAs, while A's headlines run long and its CTAs wobble in person and clarity (\"Start your first Tally\"). A earns credit for the concrete tax set-aside benefit, but B's runway and feast-or-famine framing delivers sharper, more specific outcomes per word; B's only slips are the generic \"finally under control\" and an unsupported \"free\" claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's headlines are tighter and more memorable (\\\"Your income isn't steady. Your budget should be.\\\"), with a consistent plain-spoken voice and low-friction first-person CTAs, while A's headlines run long and its CTAs wobble in person and clarity (\\\"Start your first Tally\\\"). A earns credit for the concrete tax set-aside benefit, but B's runway and feast-or-famine framing delivers sharper, more specific outcomes per word; B's only slips are the generic \\\"finally under control\\\" and an unsupported \\\"free\\\" claim.\"}"
+}

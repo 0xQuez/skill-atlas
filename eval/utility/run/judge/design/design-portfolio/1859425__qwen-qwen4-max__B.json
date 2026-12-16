@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's hand-built SVG project thumbnails, restrained editorial type scale, and 3\u21922\u21921 card breakpoints read as a crafted designer portfolio, and its palette clears contrast comfortably while leaving native focus rings intact; B's grain-plus-gradient-icon thumbs, logo strip, stat card and dark email-capture box feel closer to a generic SaaS template, and it introduces real accessibility regressions (outline:none replaced by a subtle border tint, unannounced validation/success messages, ~3.3:1 logo text, no 2-column card stage). B's working form and outcome metrics are genuine gains, but not enough to offset those.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's hand-built SVG project thumbnails, restrained editorial type scale, and 3\u21922\u21921 card breakpoints read as a crafted designer portfolio, and its palette clears contrast comfortably while leaving native focus rings intact; B's grain-plus-gradient-icon thumbs, logo strip, stat card and dark email-capture box feel closer to a generic SaaS template, and it introduces real accessibility regressions (outline:none replaced by a subtle border tint, unannounced validation/success messages, ~3.3:1 logo text, no 2-column card stage). B's working form and outcome metrics are genuine gains, but not enough to offset those.\"}"
+}

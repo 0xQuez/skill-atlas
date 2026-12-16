@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more specific (names SOC 2 Type II while explaining it, covers 'heterogeneous workloads' as 'all your tools and systems') and stays under 90 words. A is warm and clear but slightly more generic and its body text runs close to/over the word limit.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more specific (names SOC 2 Type II while explaining it, covers 'heterogeneous workloads' as 'all your tools and systems') and stays under 90 words. A is warm and clear but slightly more generic and its body text runs close to/over the word limit.\"}"
+}

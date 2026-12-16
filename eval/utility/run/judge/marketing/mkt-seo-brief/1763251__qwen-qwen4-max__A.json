@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers more of what the rubric asks for operationally: a named owner and technical reviewer, concrete numeric targets (500 sessions/mo by month 3, >3% CTA CTR, >70% scroll, 3+ referring domains), 30/60/90 checkpoints, real URL paths, and a full on-page/schema checklist, plus sharper category specificity (Productive, freelancer/contractor seats, 2\u201350 person agencies migrating off spreadsheets) and an explicit hands-on testing method that substantiates its 'tested' headline. A's weighted Agency Fit Score, 'when not to switch' section, and cannibalization guard are strategically stronger, but it assigns no owner, leaves metrics as relative benchmarks ('above blog median', '\u2265 category benchmark'), and promises 'Tested Against Real Agency Workflows' while specifying only a desk evaluation with a placeholder methodology.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers more of what the rubric asks for operationally: a named owner and technical reviewer, concrete numeric targets (500 sessions/mo by month 3, >3% CTA CTR, >70% scroll, 3+ referring domains), 30/60/90 checkpoints, real URL paths, and a full on-page/schema checklist, plus sharper category specificity (Productive, freelancer/contractor seats, 2\u201350 person agencies migrating off spreadsheets) and an explicit hands-on testing method that substantiates its 'tested' headline. A's weighted Agency Fit Score, 'when not to switch' section, and cannibalization guard are strategically stronger, but it assigns no owner, leaves metrics as relative benchmarks ('above blog median', '\u2265 category benchmark'), and promises 'Tested Against Real Agency Workflows' while specifying only a desk evaluation with a placeholder methodology.\"}"
+}

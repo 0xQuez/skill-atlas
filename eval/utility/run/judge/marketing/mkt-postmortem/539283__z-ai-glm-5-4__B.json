@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers sharper diagnosis (the #11 visibility-cliff insight, upvote-per-visitor diagnostic) and more rigorous experiments with kill criteria and sample-size notes, while B is strong but slightly more generic in places. Both are product-specific, sequenced, and measurable, so the gap is narrow.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers sharper diagnosis (the #11 visibility-cliff insight, upvote-per-visitor diagnostic) and more rigorous experiments with kill criteria and sample-size notes, while B is strong but slightly more generic in places. Both are product-specific, sequenced, and measurable, so the gap is narrow.\"}"
+}

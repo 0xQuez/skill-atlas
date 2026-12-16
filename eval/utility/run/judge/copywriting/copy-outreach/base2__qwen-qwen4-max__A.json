@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A is coherent and consistently voiced, with credible specifics (Mint/YNAB abandonment, 40,000 users) and a listener-relevant payoff plus a low-friction ask. B offers sharper tactical hooks but undercuts itself with a muddled savings-vs-credit premise, a dubious 'models that prove it works' claim, a needlessly condescending jab at the host's past episode, and a heavier 30-minute ask.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A is coherent and consistently voiced, with credible specifics (Mint/YNAB abandonment, 40,000 users) and a listener-relevant payoff plus a low-friction ask. B offers sharper tactical hooks but undercuts itself with a muddled savings-vs-credit premise, a dubious 'models that prove it works' claim, a needlessly condescending jab at the host's past episode, and a heavier 30-minute ask.\"}"
+}

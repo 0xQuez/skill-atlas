@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B's headlines land a sharper, more consistent voice ('Your income is irregular. Your rent isn't.') and its subheads and CTAs commit to concrete mechanics and outcomes, whereas A leans on softer marketing phrasing and stumbles on the unclear CTA 'Start your first Tally.' B's subheads run slightly long for a hero and invent product specifics, but they still deliver more persuasive, benefit-tied copy than A's largely interchangeable promises.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B's headlines land a sharper, more consistent voice ('Your income is irregular. Your rent isn't.') and its subheads and CTAs commit to concrete mechanics and outcomes, whereas A leans on softer marketing phrasing and stumbles on the unclear CTA 'Start your first Tally.' B's subheads run slightly long for a hero and invent product specifics, but they still deliver more persuasive, benefit-tied copy than A's largely interchangeable promises.\"}"
+}

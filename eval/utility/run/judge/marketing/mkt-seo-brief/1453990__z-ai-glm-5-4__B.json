@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more actionable and resource-realistic: named owners, a publish timeline, GA4/Search Console measurement setup, and a concrete original-data moat, while A's metrics and angle are strong but slightly less operationalized. Both are well-grounded in agency pain points, but B edges out on timelines, owners, and measurement specificity.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more actionable and resource-realistic: named owners, a publish timeline, GA4/Search Console measurement setup, and a concrete original-data moat, while A's metrics and angle are strong but slightly less operationalized. Both are well-grounded in agency pain points, but B edges out on timelines, owners, and measurement specificity.\"}"
+}

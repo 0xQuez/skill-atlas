@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both correctly identify the live-view deletion and the concurrent-put race, but A's tests are deterministic via an injected clock and its claims are all accurate, whereas B relies on sleeps, rejects ttl=0 (a questionable behavior change), and mislabels the original-class repro tests as turning green after the fix. A is slightly more precise and maintainable overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both correctly identify the live-view deletion and the concurrent-put race, but A's tests are deterministic via an injected clock and its claims are all accurate, whereas B relies on sleeps, rejects ttl=0 (a questionable behavior change), and mislabels the original-class repro tests as turning green after the fix. A is slightly more precise and maintainable overall.\"}"
+}

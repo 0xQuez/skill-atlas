@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers the rubric's measurement requirement (primary metric: invite sent within 10 days; secondary: first comment received, plus an A/B test and suppression logic) and sharper, product-specific copy hooks and subject lines, while explicitly flagging the load-bearing assumption that reviewers need no account; B has none of these metrics and blander subject lines. B's conditional CTA for users who haven't created a frame is a real insight A misses, but it doesn't offset the missing measurement and weaker copy specificity.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers the rubric's measurement requirement (primary metric: invite sent within 10 days; secondary: first comment received, plus an A/B test and suppression logic) and sharper, product-specific copy hooks and subject lines, while explicitly flagging the load-bearing assumption that reviewers need no account; B has none of these metrics and blander subject lines. B's conditional CTA for users who haven't created a frame is a real insight A misses, but it doesn't offset the missing measurement and weaker copy specificity.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers deeper audience insight (segmenting by agency type, the 'in-house vs agency' trap), a linkable scoring asset, and realistic open decisions and verification caveats, making it more strategically coherent and executable. A is strong and more concrete on named tools and link URLs, but slightly less differentiated in angle and audience grounding.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers deeper audience insight (segmenting by agency type, the 'in-house vs agency' trap), a linkable scoring asset, and realistic open decisions and verification caveats, making it more strategically coherent and executable. A is strong and more concrete on named tools and link URLs, but slightly less differentiated in angle and audience grounding.\"}"
+}

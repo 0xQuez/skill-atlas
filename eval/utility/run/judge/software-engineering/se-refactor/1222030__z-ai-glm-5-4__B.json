@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1222030",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B actually preserves the public callback contract while adding an async variant, matching the 'without changing its public behavior' requirement; A changes the exported signature to Promise-based, a breaking change it only partially mitigates with a shim. B also gives a stronger parity table and once-only callback verification, though its redundant try/catch rethrow is slightly inelegant.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B actually preserves the public callback contract while adding an async variant, matching the 'without changing its public behavior' requirement; A changes the exported signature to Promise-based, a breaking change it only partially mitigates with a shim. B also gives a stronger parity table and once-only callback verification, though its redundant try/catch rethrow is slightly inelegant.\"}"
+}

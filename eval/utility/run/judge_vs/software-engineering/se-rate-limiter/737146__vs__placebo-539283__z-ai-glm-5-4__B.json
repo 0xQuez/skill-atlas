@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both implementations are correct and idiomatic with injected clocks, but A's tests are stronger (backwards-clock edge case, contention tests that actually exhaust the bucket) while B's first concurrency test admits all callers trivially and proves little. A also documents trade-offs (lock choice, start-full semantics) more thoroughly.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both implementations are correct and idiomatic with injected clocks, but A's tests are stronger (backwards-clock edge case, contention tests that actually exhaust the bucket) while B's first concurrency test admits all callers trivially and proves little. A also documents trade-offs (lock choice, start-full semantics) more thoroughly.\"}"
+}

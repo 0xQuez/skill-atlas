@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "B's subtitle 'Build habits that actually stick' is 32 characters, breaking the 30-char limit despite its claimed 29/30, and its copy leans on category clich\u00e9s ('change everything', 'Why you'll love', 'Day one is the best day') with generic benefit labels. A stays within every limit and sustains a distinct, restrained voice with concrete, skepticism-answering specifics (history survives a reset, no account, on-device data) tied to the real friction of repeating a habit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"B's subtitle 'Build habits that actually stick' is 32 characters, breaking the 30-char limit despite its claimed 29/30, and its copy leans on category clich\u00e9s ('change everything', 'Why you'll love', 'Day one is the best day') with generic benefit labels. A stays within every limit and sustains a distinct, restrained voice with concrete, skepticism-answering specifics (history survives a reset, no account, on-device data) tied to the real friction of repeating a habit.\"}"
+}

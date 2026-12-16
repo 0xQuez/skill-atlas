@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more intentional, finance-specific aesthetic (Space Grotesk/Inter pairing, tabular numerals, struck-through savings, grouped comparison bands, sticky header) plus explicit focus-visible states and reduced-motion handling, whereas B is a stock purple-teal gradient SaaS template with no defined focus styles and a very low-contrast '\u2014' mark color. A's main defect is that the comparison table's annual prices don't update with the toggle, but B's fixed 50% pill also misaligns with unequal button widths and its CTAs point to the FAQ.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more intentional, finance-specific aesthetic (Space Grotesk/Inter pairing, tabular numerals, struck-through savings, grouped comparison bands, sticky header) plus explicit focus-visible states and reduced-motion handling, whereas B is a stock purple-teal gradient SaaS template with no defined focus styles and a very low-contrast '\u2014' mark color. A's main defect is that the comparison table's annual prices don't update with the toggle, but B's fixed 50% pill also misaligns with unequal button widths and its CTAs point to the FAQ.\"}"
+}

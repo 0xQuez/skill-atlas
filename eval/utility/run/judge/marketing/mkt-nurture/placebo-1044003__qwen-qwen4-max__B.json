@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B is the only one that defines success measurement (invite rate, invite-within-48h per send) and explicitly gates risky claims and the concierge-invite offer on what's real and supportable, which hits the metrics and realism criteria A misses entirely. A's objection-handling email and no-frame-created personalization branch are stronger audience work, but B's overall discipline outweighs that, despite its day-13/'2 days left' off-by-one.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B is the only one that defines success measurement (invite rate, invite-within-48h per send) and explicitly gates risky claims and the concierge-invite offer on what's real and supportable, which hits the metrics and realism criteria A misses entirely. A's objection-handling email and no-frame-created personalization branch are stronger audience work, but B's overall discipline outweighs that, despite its day-13/'2 days left' off-by-one.\"}"
+}

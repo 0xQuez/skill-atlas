@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's fix and five tests are internally consistent and actually pass against its implementation, with a broader and mostly accurate latent-bug analysis (its claim that deleting the last key masks the RuntimeError is wrong, since CPython checks ma_used at the top of every next() call). B correctly explains the intermittency and adds a nice injectable clock, but its put() rejects negative TTL while two of its own tests use ttl=-1 (they would error with ValueError), and its expiry-boundary claim is inverted (at exp==now get treats it as expired, cleanup keeps it).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's fix and five tests are internally consistent and actually pass against its implementation, with a broader and mostly accurate latent-bug analysis (its claim that deleting the last key masks the RuntimeError is wrong, since CPython checks ma_used at the top of every next() call). B correctly explains the intermittency and adds a nice injectable clock, but its put() rejects negative TTL while two of its own tests use ttl=-1 (they would error with ValueError), and its expiry-boundary claim is inverted (at exp==now get treats it as expired, cleanup keeps it).\"}"
+}

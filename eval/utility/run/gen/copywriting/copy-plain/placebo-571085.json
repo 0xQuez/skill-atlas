@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "placebo-571085",
+ "skill_id": "571085",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "Our platform keeps your business data safe and always available. Everything is encrypted from start to finish, and we're independently audited (SOC 2 Type II) so you know your information is handled responsibly. Our system is built to grow with you, running many businesses at once without slowing down, whatever kind of work you do.\n\nThis version swaps jargon like \"multi-tenant\" and \"heterogeneous workloads\" for plain benefits (safe, reliable, grows with you). It keeps the SOC 2 audit mention because that's a trust signal small-business owners may recognize.",
+ "prompt_tokens": 3858,
+ "completion_tokens": 115
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver correct sample-size math (~194.5k/arm), sound methodology, pre-registered decision rules, working SQL/Python, and comprehensive pitfalls; each has a minor flaw (A's broken MDE snippet, B's denominator typo and trivial SRM example), making them effectively equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver correct sample-size math (~194.5k/arm), sound methodology, pre-registered decision rules, working SQL/Python, and comprehensive pitfalls; each has a minor flaw (A's broken MDE snippet, B's denominator typo and trivial SRM example), making them effectively equal.\"}"
+}

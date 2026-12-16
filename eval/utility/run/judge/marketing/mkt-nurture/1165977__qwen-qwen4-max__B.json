@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A is tighter and more honest: it handles the real solo/freelancer blocker with concrete workarounds (external client reviewer, guest link, staff-as-reviewer), branches the CTA if no frame exists yet, keeps product mechanics consistent, and reserves Day 14 for expiry \u2014 while B contradicts its own 'No accounts' subject by requiring login to comment, invents proof stats ('20%/80%', 'most teams within 24 hours'), and leaves an unresolved trial-extension offer that needs billing/approval. B's per-email metrics and asset specs are a genuine edge, but not enough to offset ungrounded claims and coherence slips; both omit owners and targets.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A is tighter and more honest: it handles the real solo/freelancer blocker with concrete workarounds (external client reviewer, guest link, staff-as-reviewer), branches the CTA if no frame exists yet, keeps product mechanics consistent, and reserves Day 14 for expiry \u2014 while B contradicts its own 'No accounts' subject by requiring login to comment, invents proof stats ('20%/80%', 'most teams within 24 hours'), and leaves an unresolved trial-extension offer that needs billing/approval. B's per-email metrics and asset specs are a genuine edge, but not enough to offset ungrounded claims and coherence slips; both omit owners and targets.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 9,
+ "reason": "A miscalculates May (active_end 9690, net growth 0 instead of 9680 and \u221210) and builds its headline conclusion (\"growth is exactly zero, 1,000 signups \u2248 break-even\") on that error, while also mislabeling the trend as flat rather than net-negative. B gets every figure right, adds an explicit month-to-month reconciliation check, growth-rate decomposition, and runnable cohort SQL plus the actual CEO chart code.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 9, \"reason\": \"A miscalculates May (active_end 9690, net growth 0 instead of 9680 and \u221210) and builds its headline conclusion (\\\"growth is exactly zero, 1,000 signups \u2248 break-even\\\") on that error, while also mislabeling the trend as flat rather than net-negative. B gets every figure right, adds an explicit month-to-month reconciliation check, growth-rate decomposition, and runnable cohort SQL plus the actual CEO chart code.\"}"
+}

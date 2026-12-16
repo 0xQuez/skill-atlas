@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a brief a writer can execute immediately: named competitive set with specific agency-level weaknesses, a concrete worked pricing scenario (15 seats/40 clients/$150 blended rate), migration timelines, mapped anchors, and numeric conversion targets, plus the genuinely differentiating 'when our tool is wrong' wedge. B is coherent and adds useful authority metrics and gating/legal checks, but leaves the tool list as 'Tool 2\u20137' placeholders and traffic goals as '+X%', shifting core decisions back to the writer.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a brief a writer can execute immediately: named competitive set with specific agency-level weaknesses, a concrete worked pricing scenario (15 seats/40 clients/$150 blended rate), migration timelines, mapped anchors, and numeric conversion targets, plus the genuinely differentiating 'when our tool is wrong' wedge. B is coherent and adds useful authority metrics and gating/legal checks, but leaves the tool list as 'Tool 2\u20137' placeholders and traffic goals as '+X%', shifting core decisions back to the writer.\"}"
+}

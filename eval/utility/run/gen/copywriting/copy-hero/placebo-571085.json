@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "placebo-571085",
+ "skill_id": "571085",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Homepage Hero Options\n\n## Option 1 \u2014 The \"feast or famine\" angle\n\n**Headline:** Your income isn't steady. Your budget shouldn't be either.\n\n**Subheadline:** Tally builds a budget around what you've actually earned \u2014 so a slow month doesn't turn into a panic spiral, and a big invoice doesn't vanish into thin air.\n\n**CTA:** Build my flexible budget\n\n---\n\n## Option 2 \u2014 The \"pay yourself a salary\" angle\n\n**Headline:** Give yourself a paycheck, even when your clients are late.\n\n**Subheadline:** Tally smooths out lumpy freelance income into a predictable monthly number you can actually plan around. Set your salary once; Tally handles the rest.\n\n**CTA:** See what my salary could be\n\n---\n\n## Option 3 \u2014 The \"taxes and dry spells\" angle\n\n**Headline:** Budgeting built for the months you can't predict.\n\n**Subheadline:** Set aside for taxes, cover the gaps between projects, and know exactly what's safe to spend \u2014 all from one number that updates as money comes in.\n\n**CTA:** Start free \u2014 no card needed\n\n---\n\nThese three split the core pain into distinct hooks (volatility, self-paycheck, tax/gap anxiety) so you can test which fear or desire resonates most with freelancers. Option 1 leads with empathy and reframing, Option 2 sells an emotional outcome, and Option 3 leans on concrete features for visitors who want specifics before signing up.",
+ "prompt_tokens": 3838,
+ "completion_tokens": 317
+}

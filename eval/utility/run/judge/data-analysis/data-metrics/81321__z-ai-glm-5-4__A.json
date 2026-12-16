@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "81321",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 9,
+ "reason": "A contains multiple calculation errors (Mar churn 8.01% vs correct 7.70%, Apr 9.92% vs correct 10.03%, May end-active 9,590 vs correct 9,680), undermining its 'fully reconciled' claim. B's calculations are all correct, with sound definitions, reconciliation check, working code/SQL, and equally strong investigation priorities and chart choice.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 9, \"reason\": \"A contains multiple calculation errors (Mar churn 8.01% vs correct 7.70%, Apr 9.92% vs correct 10.03%, May end-active 9,590 vs correct 9,680), undermining its 'fully reconciled' claim. B's calculations are all correct, with sound definitions, reconciliation check, working code/SQL, and equally strong investigation priorities and chart choice.\"}"
+}

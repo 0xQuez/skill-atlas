@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more cohesive, on-theme night aesthetic with stronger accessibility (skip link, focus-visible states, aria labels, reduced-motion handling) and equally concrete feature visuals. B is polished with a working email form, but lacks a skip link and global focus styles, and its light palette is a weaker fit for the overnight brand.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more cohesive, on-theme night aesthetic with stronger accessibility (skip link, focus-visible states, aria labels, reduced-motion handling) and equally concrete feature visuals. B is polished with a working email form, but lacks a skip link and global focus styles, and its light palette is a weaker fit for the overnight brand.\"}"
+}

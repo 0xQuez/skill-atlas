@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers more product- and audience-specific substance (the real 'we already review in Figma + Slack' objection, a numbered 5-minute collab exercise, deep-linked invite modal, activity-based personalization) plus build-ready ops detail \u2014 send times, suppression rules, a named owner for replies \u2014 while A stays cleaner strategically but blander in copy and thinner on execution. Both omit any measurable goals or metrics, and B loses points for internal contradictions (read-only invites vs. reply-in-thread, exit rules) and an invented trial-extension/churn off-ramp.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers more product- and audience-specific substance (the real 'we already review in Figma + Slack' objection, a numbered 5-minute collab exercise, deep-linked invite modal, activity-based personalization) plus build-ready ops detail \u2014 send times, suppression rules, a named owner for replies \u2014 while A stays cleaner strategically but blander in copy and thinner on execution. Both omit any measurable goals or metrics, and B loses points for internal contradictions (read-only invites vs. reply-in-thread, exit rules) and an invented trial-extension/churn off-ramp.\"}"
+}

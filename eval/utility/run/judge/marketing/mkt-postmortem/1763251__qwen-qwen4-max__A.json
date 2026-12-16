@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A reads the funnel more accurately (7.4% visit\u2192signup is healthy) and builds experiments that can actually run now on the existing 131 non-payers (launch offer, activation gating, 5-email nurture) with explicit numeric targets and a coherent fix-conversion-before-traffic sequence. B's activation-first diagnosis and kill criteria are sharper, but most of its plan is unexecutable in the window \u2014 a 3,000-visitor A/B test and n\u2265200 paywall views before any acquisition, plus a referral loop on a tiny activated base \u2014 and it omits any re-engagement sequence for the unpaid signups.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A reads the funnel more accurately (7.4% visit\u2192signup is healthy) and builds experiments that can actually run now on the existing 131 non-payers (launch offer, activation gating, 5-email nurture) with explicit numeric targets and a coherent fix-conversion-before-traffic sequence. B's activation-first diagnosis and kill criteria are sharper, but most of its plan is unexecutable in the window \u2014 a 3,000-visitor A/B test and n\u2265200 paywall views before any acquisition, plus a referral loop on a tiny activated base \u2014 and it omits any re-engagement sequence for the unpaid signups.\"}"
+}

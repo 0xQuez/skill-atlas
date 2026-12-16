@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B ships complete, runnable SQL in both wide and long form with a correct per-user half-open week definition, explicit censoring remedy, and a worked boundary example; A's final long-format SELECT omits the week_n column (so rows are unlabeled) and its wide pivot is an unfinished '...' stub, despite otherwise sound calendar-week logic and good timezone pinning. B's only notable flaw is the incorrect claim that interval '7 days' on timestamptz is DST-independent (it adds calendar days), which slightly mismatches its epoch-based bucketing.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B ships complete, runnable SQL in both wide and long form with a correct per-user half-open week definition, explicit censoring remedy, and a worked boundary example; A's final long-format SELECT omits the week_n column (so rows are unlabeled) and its wide pivot is an unfinished '...' stub, despite otherwise sound calendar-week logic and good timezone pinning. B's only notable flaw is the incorrect claim that interval '7 days' on timestamptz is DST-independent (it adds calendar days), which slightly mismatches its epoch-based bucketing.\"}"
+}

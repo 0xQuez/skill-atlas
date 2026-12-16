@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more distinctive, layered aesthetic (paper/navy duality, serif-italic accents) with three genuinely bespoke feature visuals, a working validated email capture with aria-live feedback, and stronger semantic/ARIA detail; its weaknesses are minor (lavender kicker text ~3.3:1 on paper, nav links simply hidden on mobile). B is competent and adds a nice sticky mobile CTA, but its primary conversion action ends in an alert('this is a design prototype'), relies on inline onclick/styles and emoji icons, and reads closer to a generic dark-neon SaaS template.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more distinctive, layered aesthetic (paper/navy duality, serif-italic accents) with three genuinely bespoke feature visuals, a working validated email capture with aria-live feedback, and stronger semantic/ARIA detail; its weaknesses are minor (lavender kicker text ~3.3:1 on paper, nav links simply hidden on mobile). B is competent and adds a nice sticky mobile CTA, but its primary conversion action ends in an alert('this is a design prototype'), relies on inline onclick/styles and emoji icons, and reads closer to a generic dark-neon SaaS template.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a more intentional, distinctive aesthetic (dark grain surface, mono numerals, glowing dashed drop-zone) with cleaner CSS, semantic toggle buttons with aria-pressed, a proper progressbar, and reduced-motion support, while B reads as a generic light indigo SaaS template and leans on inline styles plus a fragile style-attribute selector for counts. B wins on real interactivity (task creation, auto-completed steps, aria-live toast), but both share contrast and focus-state gaps, and A's stronger hierarchy and craft outweigh B's functional edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a more intentional, distinctive aesthetic (dark grain surface, mono numerals, glowing dashed drop-zone) with cleaner CSS, semantic toggle buttons with aria-pressed, a proper progressbar, and reduced-motion support, while B reads as a generic light indigo SaaS template and leans on inline styles plus a fragile style-attribute selector for counts. B wins on real interactivity (task creation, auto-completed steps, aria-live toast), but both share contrast and focus-state gaps, and A's stronger hierarchy and craft outweigh B's functional edge.\"}"
+}

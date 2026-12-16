@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "A's arithmetic, month alignment, and reconciliation are all correct, and it correctly identifies April as the first month of net loss (-80) with a clean, runnable check. B shifts the net-change column by one month (labeling March's +810 as April and April's -80 as May), then builds wrong conclusions on it ('March was the first bad churn month' when March churn was the lowest at 7.70%, 'May's first net loss of -80'), contradicts its own decomposition (-10 vs -80), opens with a false 'doesn't reconcile' warning, and mixes SQL dialects.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"A's arithmetic, month alignment, and reconciliation are all correct, and it correctly identifies April as the first month of net loss (-80) with a clean, runnable check. B shifts the net-change column by one month (labeling March's +810 as April and April's -80 as May), then builds wrong conclusions on it ('March was the first bad churn month' when March churn was the lowest at 7.70%, 'May's first net loss of -80'), contradicts its own decomposition (-10 vs -80), opens with a false 'doesn't reconcile' warning, and mixes SQL dialects.\"}"
+}

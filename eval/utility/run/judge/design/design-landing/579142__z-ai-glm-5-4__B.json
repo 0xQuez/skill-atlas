@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers richer, purpose-built feature visuals, a working email capture with validation and aria-live feedback, and a more distinctive day/night palette contrast, while B's features are simpler text cards and its CTA is non-functional. Both are accessible and responsive, but A edges out on delivered functionality and visual craft.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers richer, purpose-built feature visuals, a working email capture with validation and aria-live feedback, and a more distinctive day/night palette contrast, while B's features are simpler text cards and its CTA is non-functional. Both are accessible and responsive, but A edges out on delivered functionality and visual craft.\"}"
+}

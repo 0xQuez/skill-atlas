@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both compute the core figures correctly and reconcile the base, but A adds net-growth rates, an explicit alternative churn denominator, a prioritized investigation plan, seasonality/shared-cause hypotheses, and working CEO chart code with a bar+line design that makes the sign flip clearer than B's dual-axis two-line proposal. A's minor flaws (May rounded to 10.43% instead of 10.42%, a mislabeled LAG in SQL, and overclaiming that reconciliation makes figures 'trustworthy') are outweighed by B's thinner analysis, alphabetical ORDER BY month bug, and unsupported assertion that the signup drop is an 'independent' contributor.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both compute the core figures correctly and reconcile the base, but A adds net-growth rates, an explicit alternative churn denominator, a prioritized investigation plan, seasonality/shared-cause hypotheses, and working CEO chart code with a bar+line design that makes the sign flip clearer than B's dual-axis two-line proposal. A's minor flaws (May rounded to 10.43% instead of 10.42%, a mislabeled LAG in SQL, and overclaiming that reconciliation makes figures 'trustworthy') are outweighed by B's thinner analysis, alphabetical ORDER BY month bug, and unsupported assertion that the signup drop is an 'independent' contributor.\"}"
+}

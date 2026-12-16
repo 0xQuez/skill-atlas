@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more concrete and actionable: named competitor tools with specific strengths/weaknesses, a worked pricing example, a 'when our product is wrong' trust section, and quantified metrics with baselines. B is well-structured but stays more generic (placeholder 'Tool 2/3' entries, deferred decisions) and its metrics are less measurable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more concrete and actionable: named competitor tools with specific strengths/weaknesses, a worked pricing example, a 'when our product is wrong' trust section, and quantified metrics with baselines. B is well-structured but stays more generic (placeholder 'Tool 2/3' entries, deferred decisions) and its metrics are less measurable.\"}"
+}

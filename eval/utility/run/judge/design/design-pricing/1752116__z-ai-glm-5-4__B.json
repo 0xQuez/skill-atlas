@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with working toggles, correct annual math, responsive layouts, and comparable dark aesthetics; A has slightly better semantics (scope, labeled nav, working anchors) while B has a nicer grouped comparison table and keyboard arrow support, balancing out.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with working toggles, correct annual math, responsive layouts, and comparable dark aesthetics; A has slightly better semantics (scope, labeled nav, working anchors) while B has a nicer grouped comparison table and keyboard arrow support, balancing out.\"}"
+}

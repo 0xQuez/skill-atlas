@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a more distinctive, brand-appropriate aesthetic (patchwork logo mark, earthy green accent) with richer functional details: two-step inline revoke confirmation, working create-key flow, profile cancel/restore logic, and a sticky topbar. A is polished and accessible but slightly more generic dark-dev-tool styling with marginally less interactive depth.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a more distinctive, brand-appropriate aesthetic (patchwork logo mark, earthy green accent) with richer functional details: two-step inline revoke confirmation, working create-key flow, profile cancel/restore logic, and a sticky topbar. A is polished and accessible but slightly more generic dark-dev-tool styling with marginally less interactive depth.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1222030",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's concurrency test constructs TokenBucket(rate=0, ...), which raises ValueError per its own validation, so the test suite fails as written. A's implementation and tests are correct, deterministic, and cover edge cases including backward clocks and steady-state rate.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's concurrency test constructs TokenBucket(rate=0, ...), which raises ValueError per its own validation, so the test suite fails as written. A's implementation and tests are correct, deterministic, and cover edge cases including backward clocks and steady-state rate.\"}"
+}

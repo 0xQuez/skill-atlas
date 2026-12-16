@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B reads like finished copy: a benefit-led headline, a consistent conversational voice, and a concrete audience anchor (\"a team of two or two hundred\") that makes scale tangible without jargon, in fewer words. A is clear and preserves the SOC 2 proof point, but it's a flatter list of sentences, retains an acronym its audience can't parse, and stretches \"heterogeneous workloads\" into an unsupported \"works across all your tools and systems\" claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B reads like finished copy: a benefit-led headline, a consistent conversational voice, and a concrete audience anchor (\\\"a team of two or two hundred\\\") that makes scale tangible without jargon, in fewer words. A is clear and preserves the SOC 2 proof point, but it's a flatter list of sentences, retains an acronym its audience can't parse, and stretches \\\"heterogeneous workloads\\\" into an unsupported \\\"works across all your tools and systems\\\" claim.\"}"
+}

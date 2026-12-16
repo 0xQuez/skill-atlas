@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's fixed Cache rejects negative ttl in put(), yet its own tests (test_new_cleanup_handles_expired_entries, test_new_get_lazily_evicts) call put with ttl=-1 and would raise ValueError, so the delivered tests are broken. A's analysis, fix, and tests are internally consistent and correct, including the concurrency stress test.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's fixed Cache rejects negative ttl in put(), yet its own tests (test_new_cleanup_handles_expired_entries, test_new_get_lazily_evicts) call put with ttl=-1 and would raise ValueError, so the delivered tests are broken. A's analysis, fix, and tests are internally consistent and correct, including the concurrency stress test.\"}"
+}

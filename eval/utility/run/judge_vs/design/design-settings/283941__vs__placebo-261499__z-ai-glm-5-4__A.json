@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both deliver all sections with strong accessibility and responsive behavior, but B adds richer, more intentional detail (key scopes, one-time key reveal banner, revoke confirmation, dirty-state tracking, dynamic avatar initials) while matching A on focus states, modal focus trap, and reduced-motion support.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both deliver all sections with strong accessibility and responsive behavior, but B adds richer, more intentional detail (key scopes, one-time key reveal banner, revoke confirmation, dirty-state tracking, dynamic avatar initials) while matching A on focus states, modal focus trap, and reduced-motion support.\"}"
+}

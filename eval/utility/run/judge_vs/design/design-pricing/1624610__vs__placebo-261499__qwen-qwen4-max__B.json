@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers stronger table semantics (th scope=row/rowgroup), aria-live price updates, an explicitly measured toggle thumb that survives unequal button widths and resize/font-load, and an annual view that shows the struck-through price plus exact savings, all on a consistent token scale; A's fixed 50% thumb, inverted save-note dim logic, td-only comparison rows, and absence of any intentional focus styling are real defects. B's own flaws (aria-label on role-less spans, FAQ saying $288/yr while the code computes $290) are narrower than A's.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers stronger table semantics (th scope=row/rowgroup), aria-live price updates, an explicitly measured toggle thumb that survives unequal button widths and resize/font-load, and an annual view that shows the struck-through price plus exact savings, all on a consistent token scale; A's fixed 50% thumb, inverted save-note dim logic, td-only comparison rows, and absence of any intentional focus styling are real defects. B's own flaws (aria-label on role-less spans, FAQ saying $288/yr while the code computes $290) are narrower than A's.\"}"
+}

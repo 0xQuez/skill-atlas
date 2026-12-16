@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are specific, audience-grounded, and strategically coherent with strong competitive framing; A edges out slightly with objection handling per pillar and actionable next steps (instrument metrics, confirm STP rate), while B invents unverified customer metrics. The difference is marginal.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are specific, audience-grounded, and strategically coherent with strong competitive framing; A edges out slightly with objection handling per pillar and actionable next steps (instrument metrics, confirm STP rate), while B invents unverified customer metrics. The difference is marginal.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a usable four-part positioning statement, a coherent 'not a payments suite' thread across all three pillars, per-pillar objection handling, and honest proof discipline (name the metric, instrument it, confirm STP rate and deploy time before scaling messaging). B is punchier and more numerically specific, but the specificity is fabricated \u2014 flat pricing, two-week deploy, vendor portal, and 'customers report 70\u201380% reduction' are invented commitments for an early-stage startup \u2014 and it contradicts itself by calling Bill.com enterprise-built in the positioning while listing it as SMB in its own table.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers a usable four-part positioning statement, a coherent 'not a payments suite' thread across all three pillars, per-pillar objection handling, and honest proof discipline (name the metric, instrument it, confirm STP rate and deploy time before scaling messaging). B is punchier and more numerically specific, but the specificity is fabricated \u2014 flat pricing, two-week deploy, vendor portal, and 'customers report 70\u201380% reduction' are invented commitments for an early-stage startup \u2014 and it contradicts itself by calling Bill.com enterprise-built in the positioning while listing it as SMB in its own table.\"}"
+}

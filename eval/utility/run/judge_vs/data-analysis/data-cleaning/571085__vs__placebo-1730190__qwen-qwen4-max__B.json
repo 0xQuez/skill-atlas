@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 6,
+ "reason": "Both ship tests that cannot pass as written \u2014 A's date and phone tests index customer C3 after it was dropped by dedupe (yet claims all six pass), while B's dayfirst test fails because the explicit %m/%d/%Y format is tried before the dayfirst fallback, so the advertised EU switch silently does nothing. B still delivers more working, decision-relevant cleaning (currency/thousands stripping, email validation, nullable Float64, non-mutation test, parameterized columns) with a higher pass rate, though its claim that drop_duplicates treats NaN keys as distinct is wrong and would silently merge customers lacking email.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 6, \"reason\": \"Both ship tests that cannot pass as written \\u2014 A's date and phone tests index customer C3 after it was dropped by dedupe (yet claims all six pass), while B's dayfirst test fails because the explicit %m/%d/%Y format is tried before the dayfirst fallback, so the advertised EU switch silently does nothing. B still delivers more working, decision-relevant cleaning (currency/thousands stripping, email validation, nullable Float64, non-mutation test, parameterized columns) with a higher pass rate, though its claim that drop_duplicates treats NaN keys as distinct is wrong and would silently merge customers lacking email.\"}"
+}

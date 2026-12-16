@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A makes two substantive false claims \u2014 that deleting the last iterated key masks the RuntimeError (CPython checks ma_used at the top of every next() call, so it still raises) and that concurrent put() cannot produce this error (inserting a key mid-iteration raises the identical RuntimeError, which is central to the reported threaded scenario); B correctly identifies both triggers. B also delivers a cleaner fix with an injectable clock and a self-contained test that asserts the exact original exception, whereas A's tests never define/import Cache and its compare-and-delete is dead code under its own lock.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A makes two substantive false claims \\u2014 that deleting the last iterated key masks the RuntimeError (CPython checks ma_used at the top of every next() call, so it still raises) and that concurrent put() cannot produce this error (inserting a key mid-iteration raises the identical RuntimeError, which is central to the reported threaded scenario); B correctly identifies both triggers. B also delivers a cleaner fix with an injectable clock and a self-contained test that asserts the exact original exception, whereas A's tests never define/import Cache and its compare-and-delete is dead code under its own lock.\"}"
+}

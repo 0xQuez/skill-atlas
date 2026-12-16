@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers deeper concurrency reasoning (worked race timeline, failure-to-error mapping, holds interaction on return) and a standards-correct RFC 7807 problem format, while B is solid but slightly less thorough on edge cases and failure-mode analysis.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers deeper concurrency reasoning (worked race timeline, failure-to-error mapping, holds interaction on return) and a standards-correct RFC 7807 problem format, while B is solid but slightly less thorough on edge cases and failure-mode analysis.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more genuinely distinctive spec-sheet aesthetic (mono utility labels, hard offset shadow, case-specific SVG diagrams) with explicit focus-visible states, complete reduced-motion handling, and nav that survives mobile; B is a competent but more templated warm-portfolio look that ships no focus styling, hides Work/About links below 640px with no alternative, leaves the pulsing dot animating under reduced motion, and adds a gimmicky pointer tilt plus a crude cartoon portrait.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more genuinely distinctive spec-sheet aesthetic (mono utility labels, hard offset shadow, case-specific SVG diagrams) with explicit focus-visible states, complete reduced-motion handling, and nav that survives mobile; B is a competent but more templated warm-portfolio look that ships no focus styling, hides Work/About links below 640px with no alternative, leaves the pulsing dot animating under reduced motion, and adds a gimmicky pointer tilt plus a crude cartoon portrait.\"}"
+}

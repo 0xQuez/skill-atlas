@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A carries a single coherent wedge (purpose-built AP, not a payments suite) through positioning, pillars, objection handling and competitive framing, uses a plausible volume threshold (~300 invoices/mo), and names the exact metrics to instrument while flagging the two unverified numbers the claims depend on. B is more vivid but asserts fabricated proof (99%+ accuracy, SOC 2 Type II, two-week go-live) and capabilities the brief never mentions, then undercuts its own anti-Bill.com differentiation by adding ACH/check/card rails and mischaracterizing Bill.com as SMB-only with spreadsheets failing at 'a few dozen' invoices.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A carries a single coherent wedge (purpose-built AP, not a payments suite) through positioning, pillars, objection handling and competitive framing, uses a plausible volume threshold (~300 invoices/mo), and names the exact metrics to instrument while flagging the two unverified numbers the claims depend on. B is more vivid but asserts fabricated proof (99%+ accuracy, SOC 2 Type II, two-week go-live) and capabilities the brief never mentions, then undercuts its own anti-Bill.com differentiation by adding ACH/check/card rails and mischaracterizing Bill.com as SMB-only with spreadsheets failing at 'a few dozen' invoices.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "B correctly identifies that a single expired entry already triggers the RuntimeError (A falsely claims \u22652 are needed), ships the original class verbatim so its reproduction test actually runs and asserts the exact error, and adds a monotonic/injectable clock plus a passing concurrency stress test; A's tests almost all blow up on its own fix (ttl=-1 vs. its new ValueError validation) and it also misstates the falsy-tuple issue. Both share the negative-TTL test inconsistency and some muddled boundary/atomicity claims, but B's delivered verification is materially more sound.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"B correctly identifies that a single expired entry already triggers the RuntimeError (A falsely claims \u22652 are needed), ships the original class verbatim so its reproduction test actually runs and asserts the exact error, and adds a monotonic/injectable clock plus a passing concurrency stress test; A's tests almost all blow up on its own fix (ttl=-1 vs. its new ValueError validation) and it also misstates the falsy-tuple issue. Both share the negative-TTL test inconsistency and some muddled boundary/atomicity claims, but B's delivered verification is materially more sound.\"}"
+}

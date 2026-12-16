@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are methodologically sound with correct dedup, censoring, and timezone discussion, but A delivers a fully working wide-format query plus a complete long-format alternative, while B's wide pivot is left as an incomplete stub. B's extra edge cases (orphan FKs, Sunday weeks) and in-code timezone pinning slightly offset this, but not enough to overcome the incomplete deliverable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are methodologically sound with correct dedup, censoring, and timezone discussion, but A delivers a fully working wide-format query plus a complete long-format alternative, while B's wide pivot is left as an incomplete stub. B's extra edge cases (orphan FKs, Sunday weeks) and in-code timezone pinning slightly offset this, but not enough to overcome the incomplete deliverable.\"}"
+}

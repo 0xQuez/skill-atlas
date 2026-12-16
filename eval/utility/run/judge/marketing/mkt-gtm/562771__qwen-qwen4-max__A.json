@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more executable and honest for the stated resources: day-numbered launch sequence, a concrete Product Hunt playbook (A ignores PH entirely), UTM/CAC attribution, dedicated-send newsletter buying detail, and conversion targets that survive scrutiny, while its privacy claims are framed as things to substantiate. A has sharper strategic framing and a useful channel-level signup forecast, but it instructs the team to publish a completed 'privacy audit' claiming 'nothing leaves your device' \u2014 false for an email client and fatal credibility risk with this exact audience \u2014 plus unbudgeted testimonial targets (30 by Day 21), a 1,500-list/600-signup mismatch, and an irrelevant SEO/AI-citation handoff note.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more executable and honest for the stated resources: day-numbered launch sequence, a concrete Product Hunt playbook (A ignores PH entirely), UTM/CAC attribution, dedicated-send newsletter buying detail, and conversion targets that survive scrutiny, while its privacy claims are framed as things to substantiate. A has sharper strategic framing and a useful channel-level signup forecast, but it instructs the team to publish a completed 'privacy audit' claiming 'nothing leaves your device' \u2014 false for an email client and fatal credibility risk with this exact audience \u2014 plus unbudgeted testimonial targets (30 by Day 21), a 1,500-list/600-signup mismatch, and an irrelevant SEO/AI-citation handoff note.\"}"
+}

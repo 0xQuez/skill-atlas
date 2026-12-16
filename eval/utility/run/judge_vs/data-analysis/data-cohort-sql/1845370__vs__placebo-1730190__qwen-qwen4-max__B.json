@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A's activity CTE omits user_id, so DISTINCT collapses all users in a cohort-week into a single row and every retention cell becomes 100/cohort_size \u2014 a fatal bug that its own worked example (74/200 = 37%) contradicts. B's grid+EXISTS logic correctly counts distinct active users per cohort-week with a sound denominator; its only real weakness is forcing week 0 to 100% (a deviation from 'active = any event'), which it explicitly flags and offers a toggle for.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A's activity CTE omits user_id, so DISTINCT collapses all users in a cohort-week into a single row and every retention cell becomes 100/cohort_size \u2014 a fatal bug that its own worked example (74/200 = 37%) contradicts. B's grid+EXISTS logic correctly counts distinct active users per cohort-week with a sound denominator; its only real weakness is forcing week 0 to 100% (a deviation from 'active = any event'), which it explicitly flags and offers a toggle for.\"}"
+}

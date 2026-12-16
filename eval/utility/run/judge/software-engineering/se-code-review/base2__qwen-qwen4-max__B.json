@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A covers more ground (ordering, money types, single pass) but asserts a demonstrably false failure mode (int + Decimal raising TypeError), misstates MySQL placeholder style, and its rewrite invents a created_at column and a hardcoded status whitelist that can break at runtime. B's findings are accurate and its rewrite is clean and faithful to the driver-agnostic contract, though it under-delivers by narrowing SELECT to amount only and omitting money-precision/ordering concerns.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A covers more ground (ordering, money types, single pass) but asserts a demonstrably false failure mode (int + Decimal raising TypeError), misstates MySQL placeholder style, and its rewrite invents a created_at column and a hardcoded status whitelist that can break at runtime. B's findings are accurate and its rewrite is clean and faithful to the driver-agnostic contract, though it under-delivers by narrowing SELECT to amount only and omitting money-precision/ordering concerns.\"}"
+}

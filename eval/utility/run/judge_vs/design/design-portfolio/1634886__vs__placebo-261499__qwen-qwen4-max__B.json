@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B commits to a single coherent idea (spec-sheet editorial: mono metadata, ruled grid diagrams, hard offset shadows, square corners) and backs it with explicit focus-visible states, hover/focus parity, a global reduced-motion fallback, and nav that survives mobile; A is competent and semantically richer (<main>, better body-text contrast) but leans on stock portfolio tropes (blur sticky bar, marquee, pill buttons, glow gradients, tilt), ships no focus styles, hides Work/About on small screens with no\u66ff\u4ee3 menu, and runs an unpausable marquee plus a pulse animation that ignores reduced motion.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B commits to a single coherent idea (spec-sheet editorial: mono metadata, ruled grid diagrams, hard offset shadows, square corners) and backs it with explicit focus-visible states, hover/focus parity, a global reduced-motion fallback, and nav that survives mobile; A is competent and semantically richer (<main>, better body-text contrast) but leans on stock portfolio tropes (blur sticky bar, marquee, pill buttons, glow gradients, tilt), ships no focus styles, hides Work/About on small screens with no\u66ff\u4ee3 menu, and runs an unpausable marquee plus a pulse animation that ignores reduced motion.\"}"
+}

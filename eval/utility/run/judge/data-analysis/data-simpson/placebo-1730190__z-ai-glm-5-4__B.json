@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are accurate, well-explained, and appropriately caveated; B is marginally stronger because its standardization uses the actual pooled patient mix (51/49) rather than an arbitrary 50/50 split, and its SQL directly computes standardized rates. Otherwise essentially equivalent.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are accurate, well-explained, and appropriately caveated; B is marginally stronger because its standardization uses the actual pooled patient mix (51/49) rather than an arbitrary 50/50 split, and its SQL directly computes standardized rates. Otherwise essentially equivalent.\"}"
+}

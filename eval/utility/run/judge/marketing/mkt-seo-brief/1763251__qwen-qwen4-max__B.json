@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more executable brief: named owners, absolute metric thresholds (500 sessions/mo, >3% CTA CTR, 3+ referring domains, 30/60/90 review), concrete link targets, and a full on-page spec (title, meta, URL, schema), whereas B leaves owners unassigned and leans on relative benchmarks ('above blog median,' 'steady MoM growth') that aren't real targets. B's weighted fit score, hidden-cost and 'when not to switch' sections show slightly deeper agency insight and a more realistic ranking timeline, but that doesn't offset A's advantage on actionability and measurability.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more executable brief: named owners, absolute metric thresholds (500 sessions/mo, >3% CTA CTR, 3+ referring domains, 30/60/90 review), concrete link targets, and a full on-page spec (title, meta, URL, schema), whereas B leaves owners unassigned and leans on relative benchmarks ('above blog median,' 'steady MoM growth') that aren't real targets. B's weighted fit score, hidden-cost and 'when not to switch' sections show slightly deeper agency insight and a more realistic ranking timeline, but that doesn't offset A's advantage on actionability and measurability.\"}"
+}

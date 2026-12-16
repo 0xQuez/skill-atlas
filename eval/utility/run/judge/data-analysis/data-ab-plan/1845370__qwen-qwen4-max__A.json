@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the same correct sample size (~194.5k/arm, ~389k total, ~10 days rounded to 14) with sound pitfall coverage, but A explicitly flags the checkout-entrant vs. all-session denominator ambiguity, frames guardrails as pre-registered non-inferiority tests, gives a cleaner CI-based decision rule and a sensitivity table, and its Python/SQL is runnable. B's core arithmetic is marginally more precise and it rightly notes heavy-tailed revenue metrics, but it ships a broken/unused MDE solver snippet, SQL that filters on a SELECT alias and references a session_start column the CTE never selects, an inconsistent 46k figure for 10% MDE, and a decision rule requiring point-estimate \u22655% without acknowledging the power cost.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the same correct sample size (~194.5k/arm, ~389k total, ~10 days rounded to 14) with sound pitfall coverage, but A explicitly flags the checkout-entrant vs. all-session denominator ambiguity, frames guardrails as pre-registered non-inferiority tests, gives a cleaner CI-based decision rule and a sensitivity table, and its Python/SQL is runnable. B's core arithmetic is marginally more precise and it rightly notes heavy-tailed revenue metrics, but it ships a broken/unused MDE solver snippet, SQL that filters on a SELECT alias and references a session_start column the CTE never selects, an inconsistent 46k figure for 10% MDE, and a decision rule requiring point-estimate \u22655% without acknowledging the power cost.\"}"
+}

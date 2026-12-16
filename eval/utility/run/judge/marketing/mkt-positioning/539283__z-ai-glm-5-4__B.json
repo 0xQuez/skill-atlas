@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A is more specific and strategically accurate \u2014 it correctly frames Bill.com as SMB-oriented and differentiates on mid-market complexity (multi-entity, PO matching), with concrete proof points. B mischaracterizes Bill.com as 'enterprise bloat,' undermining credibility, and its pillars are more generic despite the objection-handling format.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A is more specific and strategically accurate \u2014 it correctly frames Bill.com as SMB-oriented and differentiates on mid-market complexity (multi-entity, PO matching), with concrete proof points. B mischaracterizes Bill.com as 'enterprise bloat,' undermining credibility, and its pillars are more generic despite the objection-handling format.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers three genuinely distinct feature sections with purpose-built mini-UI visuals, a working validated email capture with aria-live feedback and a styled input focus state, and a mobile nav that retains its CTA \u2014 where A collapses to a generic three-icon-card grid, hides all navigation under 640px, and leaves its closing CTA pointing at '#'. A's night-sky aesthetic is more distinctive and its accent contrast is safer (B's lavender kickers/eyebrow sit near 3.3:1 on paper, and it omits a main landmark), but B is the more complete, better-structured page overall.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers three genuinely distinct feature sections with purpose-built mini-UI visuals, a working validated email capture with aria-live feedback and a styled input focus state, and a mobile nav that retains its CTA \u2014 where A collapses to a generic three-icon-card grid, hides all navigation under 640px, and leaves its closing CTA pointing at '#'. A's night-sky aesthetic is more distinctive and its accent contrast is safer (B's lavender kickers/eyebrow sit near 3.3:1 on paper, and it omits a main landmark), but B is the more complete, better-structured page overall.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are strong and rubric-compliant, but B is marginally more actionable: it names specific tools with positioning, adds a decision flow and migration checklist, and includes an on-page SEO checklist with title/meta/URL. A's 'week in the life' scenario and practitioner-review step are good, but B's concrete tool-level guidance gives the writer more to execute.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are strong and rubric-compliant, but B is marginally more actionable: it names specific tools with positioning, adds a decision flow and migration checklist, and includes an on-page SEO checklist with title/meta/URL. A's 'week in the life' scenario and practitioner-review step are good, but B's concrete tool-level guidance gives the writer more to execute.\"}"
+}

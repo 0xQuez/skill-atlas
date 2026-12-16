@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are product-specific, audience-grounded, fully budgeted to $3,000, and realistic for two people; A is stronger on concrete messaging proof points and daily team rhythm, while B is stronger on strategic insight (privacy as trust multiplier, not the wedge) and launch-day runbook detail. The trade-offs balance out.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are product-specific, audience-grounded, fully budgeted to $3,000, and realistic for two people; A is stronger on concrete messaging proof points and daily team rhythm, while B is stronger on strategic insight (privacy as trust multiplier, not the wedge) and launch-day runbook detail. The trade-offs balance out.\"}"
+}

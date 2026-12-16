@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers explicit per-email measurement (invite-dialog opens, invites sent, trial-to-paid) with first invite as primary KPI, plus suppression rules and more concrete product mechanics (pinned comments, version compare, approvals), satisfying rubric lines B omits entirely. B has stronger audience segmentation (solo freelancers, guest links, no-frame fallback) and better subject lines, but no metrics and a slightly dubious 'Frame teammate as your reviewer' offer keep it behind.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers explicit per-email measurement (invite-dialog opens, invites sent, trial-to-paid) with first invite as primary KPI, plus suppression rules and more concrete product mechanics (pinned comments, version compare, approvals), satisfying rubric lines B omits entirely. B has stronger audience segmentation (solo freelancers, guest links, no-frame fallback) and better subject lines, but no metrics and a slightly dubious 'Frame teammate as your reviewer' offer keep it behind.\"}"
+}

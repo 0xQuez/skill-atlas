@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more concrete and specific (unglazed foot, no plastic, filter availability, honest hand-wash caveat) while covering all brief constraints with a consistent warm voice. A is solid but slightly more generic in its claims.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more concrete and specific (unglazed foot, no plastic, filter availability, honest hand-wash caveat) while covering all brief constraints with a consistent warm voice. A is solid but slightly more generic in its claims.\"}"
+}

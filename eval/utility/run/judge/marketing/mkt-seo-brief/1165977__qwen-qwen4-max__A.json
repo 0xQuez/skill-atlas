@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more executable brief: a named, agency-relevant tool set (Teamwork, Productive, Harvest/Forecast), real internal-link paths with link-count rules, a written meta description and URL, a concrete traffic target, and a sharper agency insight (freelancer/client seat costs) with split ownership between content lead and product marketer. A has stronger strategic touches (inbound links from pricing/compare pages, spreadsheet status-quo section, segmentation by agency type) but leaves the core decisions unfilled \u2014 tool categories instead of tools, [X]/[Y] traffic goals, placeholder publish date and meta description \u2014 which undercuts the rubric's specificity and measurability requirements.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more executable brief: a named, agency-relevant tool set (Teamwork, Productive, Harvest/Forecast), real internal-link paths with link-count rules, a written meta description and URL, a concrete traffic target, and a sharper agency insight (freelancer/client seat costs) with split ownership between content lead and product marketer. A has stronger strategic touches (inbound links from pricing/compare pages, spreadsheet status-quo section, segmentation by agency type) but leaves the core decisions unfilled \u2014 tool categories instead of tools, [X]/[Y] traffic goals, placeholder publish date and meta description \u2014 which undercuts the rubric's specificity and measurability requirements.\"}"
+}

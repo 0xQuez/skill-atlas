@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers stronger accessibility (keyboard-operable steps, aria-live toast, focus management) and a more coherent responsive layout, while B's empty state awkwardly sits inside the horizontal column row and its toast lacks live-region semantics despite richer visuals and reduced-motion support.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers stronger accessibility (keyboard-operable steps, aria-live toast, focus management) and a more coherent responsive layout, while B's empty state awkwardly sits inside the horizontal column row and its toast lacks live-region semantics despite richer visuals and reduced-motion support.\"}"
+}

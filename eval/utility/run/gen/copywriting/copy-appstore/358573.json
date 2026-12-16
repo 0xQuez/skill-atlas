@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "358573",
+ "skill_id": "358573",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "I don't have your brand guidelines available, so this is written in a clean, warm, direct voice with no invented claims. If you share your guidelines, I'll revise to match.\n\n# Streak \u2014 App Store Listing\n\n**App Name**\n`Streak: Habit Tracker`\n\n**Subtitle**\n`Build habits that actually stick`\n\n**Promotional Text**\n`Small steps, every day. Track your habits, protect your streak, and watch consistency turn into progress\u2014one check-in at a time.`\n\n**Description**\nMost habit apps ask a lot of you. Streak asks for one thing: show up today.\n\nStreak is a simple, focused habit tracker built around the idea that consistency beats intensity. Add the habits that matter to you, check in when you complete them, and let your streak do the rest.\n\n**Why Streak works**\n- **One-tap check-ins.** Log a habit in a second\u2014no friction, no fuss.\n- **Streaks that motivate.** Watch your streak grow and feel the pull to keep it alive.\n- **A clear view of progress.** See how you're doing at a glance, without digging through menus.\n- **Your habits, your pace.** Daily or weekly, big or small\u2014track what matters to you.\n- **Gentle, not guilt-tripping.** Miss a day? Pick up where you left off.\n\nWhether you're building a morning routine, reading more, drinking water, or finally sticking with the gym, Streak helps you turn intention into habit.\n\nNo clutter. No complicated setup. Just you, your habits, and the quiet satisfaction of another day done.\n\nStart your streak today.",
+ "prompt_tokens": 1282,
+ "completion_tokens": 339
+}

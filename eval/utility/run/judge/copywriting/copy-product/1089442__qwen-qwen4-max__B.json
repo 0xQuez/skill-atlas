@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both hit the word range and cover the required specs, but A converts them into concrete, benefit-linked detail (heat retention through the last sip, wide base sitting securely on most mugs, #2 cone filters, dishwasher-safe) with a consistent warm voice. B is cleaner in tone but wastes its budget restating handmade/small-batch uniqueness three times and closes on a generic 'add to your cart today' push.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both hit the word range and cover the required specs, but A converts them into concrete, benefit-linked detail (heat retention through the last sip, wide base sitting securely on most mugs, #2 cone filters, dishwasher-safe) with a consistent warm voice. B is cleaner in tone but wastes its budget restating handmade/small-batch uniqueness three times and closes on a generic 'add to your cart today' push.\"}"
+}

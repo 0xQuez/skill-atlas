@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "Both correctly identify Simpson's Paradox with accurate subgroup and overall rates, but B contains a factual error, claiming the pooled patient mix is 175 mild / 175 severe (it is actually 357/343), while A standardizes using the correct combined-population weights and provides more complete SQL. A is slightly stronger on correctness and completeness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"Both correctly identify Simpson's Paradox with accurate subgroup and overall rates, but B contains a factual error, claiming the pooled patient mix is 175 mild / 175 severe (it is actually 357/343), while A standardizes using the correct combined-population weights and provides more complete SQL. A is slightly stronger on correctness and completeness.\"}"
+}

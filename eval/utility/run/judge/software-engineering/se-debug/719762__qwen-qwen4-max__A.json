@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B correctly identifies that the RuntimeError is deterministic single-threaded (any deletion during items() iteration raises), while A wrongly claims it only fires with \u22652 expired entries or when the expired key isn't last \u2014 a substantive root-cause error; B's fix is also better engineered (injectable clock, lazy eviction, consistent expiry boundary). Both ship broken tests (B's ttl=-1 cases violate its own validation; A's race test asserts an error that will almost never occur), and B has minor inverted boundary/RMW claims, so the margin is narrow.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B correctly identifies that the RuntimeError is deterministic single-threaded (any deletion during items() iteration raises), while A wrongly claims it only fires with \u22652 expired entries or when the expired key isn't last \u2014 a substantive root-cause error; B's fix is also better engineered (injectable clock, lazy eviction, consistent expiry boundary). Both ship broken tests (B's ttl=-1 cases violate its own validation; A's race test asserts an error that will almost never occur), and B has minor inverted boundary/RMW claims, so the margin is narrow.\"}"
+}

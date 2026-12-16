@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "A misstates CPython semantics (deleting even the last-iterated key raises, since the size check precedes the scan), builds its intermittency explanation on that false premise, and ships a test asserting the opposite behavior that would fail; B correctly identifies the bug as deterministic single-threaded and adds an injectable clock. B is not clean either \u2014 its ttl>=0 validation makes two of its own tests raise ValueError, its boundary-inconsistency claim is reversed, and the 're-check under lock' rationale is redundant \u2014 but its root-cause reasoning and fix are sounder.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"A misstates CPython semantics (deleting even the last-iterated key raises, since the size check precedes the scan), builds its intermittency explanation on that false premise, and ships a test asserting the opposite behavior that would fail; B correctly identifies the bug as deterministic single-threaded and adds an injectable clock. B is not clean either \\u2014 its ttl>=0 validation makes two of its own tests raise ValueError, its boundary-inconsistency claim is reversed, and the 're-check under lock' rationale is redundant \\u2014 but its root-cause reasoning and fix are sounder.\"}"
+}

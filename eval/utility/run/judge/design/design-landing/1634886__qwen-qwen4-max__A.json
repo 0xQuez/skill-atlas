@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a genuinely distinctive editorial night-shift aesthetic (Fraunces/mono microlabels, hairline-ruled feature rows, a shift-clock hero and plain-language recovery log) with stronger semantics (main landmark, aria-hidden decorative visuals, global :focus-visible, reduced-motion coverage), whereas B is a well-executed but template-standard SaaS page (phone mock, floating badges, fake logo strip) lacking a main landmark and explicit focus styling. B's working validated email capture and more consistent text contrast keep it close, and A loses points for several sub-4.5:1 low-opacity mono labels and a CTA that merely scrolls to #top.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a genuinely distinctive editorial night-shift aesthetic (Fraunces/mono microlabels, hairline-ruled feature rows, a shift-clock hero and plain-language recovery log) with stronger semantics (main landmark, aria-hidden decorative visuals, global :focus-visible, reduced-motion coverage), whereas B is a well-executed but template-standard SaaS page (phone mock, floating badges, fake logo strip) lacking a main landmark and explicit focus styling. B's working validated email capture and more consistent text contrast keep it close, and A loses points for several sub-4.5:1 low-opacity mono labels and a CTA that merely scrolls to #top.\"}"
+}

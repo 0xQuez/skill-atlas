@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both deliver a warm editorial aesthetic with all required sections and hand-built SVG card art, but B is stronger on the rubric's accessibility and semantics: skip link, explicit :focus-visible rings (including on cards and dark-panel buttons), aria-labelledby landmarks, darker accent text tokens for contrast, 44px touch targets, and reduced-motion handled in JS as well as CSS. A is polished and has a slightly better 3\u21922\u21921 card breakpoint, yet it ships no intentional focus styling, lighter low-contrast accent text, and content that stays hidden if JS fails without reduced-motion consideration.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both deliver a warm editorial aesthetic with all required sections and hand-built SVG card art, but B is stronger on the rubric's accessibility and semantics: skip link, explicit :focus-visible rings (including on cards and dark-panel buttons), aria-labelledby landmarks, darker accent text tokens for contrast, 44px touch targets, and reduced-motion handled in JS as well as CSS. A is polished and has a slightly better 3\u21922\u21921 card breakpoint, yet it ships no intentional focus styling, lighter low-contrast accent text, and content that stays hidden if JS fails without reduced-motion consideration.\"}"
+}

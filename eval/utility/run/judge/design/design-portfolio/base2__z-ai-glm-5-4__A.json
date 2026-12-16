@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more complete and distinctive composition \u2014 a custom portrait illustration, richer hero meta, staggered card reveals, and a dark inverted contact block that gives the CTA real focal weight. B is solid and slightly better on card aria-labels, but its about section is thinner and the layout more conventional.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more complete and distinctive composition \u2014 a custom portrait illustration, richer hero meta, staggered card reveals, and a dark inverted contact block that gives the CTA real focal weight. B is solid and slightly better on card aria-labels, but its about section is thinner and the layout more conventional.\"}"
+}

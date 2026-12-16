@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a working email capture with inline validation and aria-live feedback plus richer purpose-built feature visuals, while B's CTA is a dead link; B has slightly better focus-visible styling, but A's completeness and equally distinctive aesthetic give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a working email capture with inline validation and aria-live feedback plus richer purpose-built feature visuals, while B's CTA is a dead link; B has slightly better focus-visible styling, but A's completeness and equally distinctive aesthetic give it the edge.\"}"
+}

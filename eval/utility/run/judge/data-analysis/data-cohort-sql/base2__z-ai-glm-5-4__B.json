@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "B's SQL references alias `u` in `e.occurred_at >= u.signup_at` where only `uc` is in scope, so the query fails as written; A's long-format query is fully working, handles timezone pinning, zero-fill grid, and immature cohorts with equal or better edge-case coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"B's SQL references alias `u` in `e.occurred_at >= u.signup_at` where only `uc` is in scope, so the query fails as written; A's long-format query is fully working, handles timezone pinning, zero-fill grid, and immature cohorts with equal or better edge-case coverage.\"}"
+}

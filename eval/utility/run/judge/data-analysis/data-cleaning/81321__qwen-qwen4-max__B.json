@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 8,
+ "reason": "A's test suite is largely broken: dedup drops rows 1 and 4 and resets the index, so assertions keyed to out.loc[1..4] reference the wrong records or raise KeyError (roughly half the tests fail), and its UK-phone assertion enshrines an invalid E.164 value; B's code and tests are almost entirely consistent (only the idempotence assertion dates_parsed == 0 is wrong, since ISO strings re-parse as 'ok'). B also handles the core ambiguity more soundly by flagging MM/DD vs DD/MM rather than silently defaulting, requires an explicit country code, and separates missing sentinels from corrupt values in its report.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 8, \"reason\": \"A's test suite is largely broken: dedup drops rows 1 and 4 and resets the index, so assertions keyed to out.loc[1..4] reference the wrong records or raise KeyError (roughly half the tests fail), and its UK-phone assertion enshrines an invalid E.164 value; B's code and tests are almost entirely consistent (only the idempotence assertion dates_parsed == 0 is wrong, since ISO strings re-parse as 'ok'). B also handles the core ambiguity more soundly by flagging MM/DD vs DD/MM rather than silently defaulting, requires an explicit country code, and separates missing sentinels from corrupt values in its report.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both hit the word count and all required specs, but A sustains a distinct, consistent slow-ritual voice and stays tighter, while B repeats the heat-retention and handmade-small-batch points twice and leans on boilerplate (\"built to last a lifetime,\" \"add to your cart today,\" \"taste the difference\"). B's mug-fit benefit and anti-plastic contrast are sharper, yet the redundancy and generic overclaims cost it more than A's minor \"clean, full-bodied\" wobble.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both hit the word count and all required specs, but A sustains a distinct, consistent slow-ritual voice and stays tighter, while B repeats the heat-retention and handmade-small-batch points twice and leans on boilerplate (\\\"built to last a lifetime,\\\" \\\"add to your cart today,\\\" \\\"taste the difference\\\"). B's mug-fit benefit and anti-plastic contrast are sharper, yet the redundancy and generic overclaims cost it more than A's minor \\\"clean, full-bodied\\\" wobble.\"}"
+}

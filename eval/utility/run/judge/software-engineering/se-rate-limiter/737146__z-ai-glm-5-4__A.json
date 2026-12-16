@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are correct, idiomatic, and sleep-free with injected clocks; B edges out with broader edge-case coverage (backward clock handling, steady-state rate test) while A's first concurrency test is trivially satisfied. Otherwise nearly equivalent implementations.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are correct, idiomatic, and sleep-free with injected clocks; B edges out with broader edge-case coverage (backward clock handling, steady-state rate test) while A's first concurrency test is trivially satisfied. Otherwise nearly equivalent implementations.\"}"
+}

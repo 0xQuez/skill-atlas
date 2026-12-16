@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A actually delivers a reproduction test against a verbatim copy of the buggy class asserting the exact RuntimeError, and correctly notes the failure is deterministic even for a single expired entry; B's tests only instantiate the fixed class (so they never reproduce the original failure despite claiming to) and its core claim that \u22652 expired entries are needed is wrong. Both fixes are sound, and each has a minor analytical slip (A reverses the boundary inconsistency, B's boundary discussion is muddled), but A's injectable clock and genuine regression test outweigh B's cleaner rebuild.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A actually delivers a reproduction test against a verbatim copy of the buggy class asserting the exact RuntimeError, and correctly notes the failure is deterministic even for a single expired entry; B's tests only instantiate the fixed class (so they never reproduce the original failure despite claiming to) and its core claim that \u22652 expired entries are needed is wrong. Both fixes are sound, and each has a minor analytical slip (A reverses the boundary inconsistency, B's boundary discussion is muddled), but A's injectable clock and genuine regression test outweigh B's cleaner rebuild.\"}"
+}

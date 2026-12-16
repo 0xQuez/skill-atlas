@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the same correct ~194.5k/arm (~389k total) with verified arithmetic and code, but A explicitly reconciles the denominator with the randomization unit (checkout-reached sessions) when setting duration, gives concrete pre-registered non-inferiority margins, and covers interference and lagged refund metrics; B computes duration on all 40k sessions while defining the metric on checkout-entering sessions, and contains a real statistical error (claiming a 0.5% relative lift could be significant at n\u2248389k) plus a decision rule requiring the CI lower bound to clear the 5% MDE that contradicts its own 80%-power design. A has its own flaws (post-treatment <1s exclusion, one-sided/two-sided muddle, SQL join fan-out), and B's session-grain SQL and MDE sensitivity table are better, but A's errors are less decision-distorting.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the same correct ~194.5k/arm (~389k total) with verified arithmetic and code, but A explicitly reconciles the denominator with the randomization unit (checkout-reached sessions) when setting duration, gives concrete pre-registered non-inferiority margins, and covers interference and lagged refund metrics; B computes duration on all 40k sessions while defining the metric on checkout-entering sessions, and contains a real statistical error (claiming a 0.5% relative lift could be significant at n\u2248389k) plus a decision rule requiring the CI lower bound to clear the 5% MDE that contradicts its own 80%-power design. A has its own flaws (post-treatment <1s exclusion, one-sided/two-sided muddle, SQL join fan-out), and B's session-grain SQL and MDE sensitivity table are better, but A's errors are less decision-distorting.\"}"
+}

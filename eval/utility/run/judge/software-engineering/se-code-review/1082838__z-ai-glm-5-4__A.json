@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both identify the same core issues with correct fixes, but B contains a false claim (int + Decimal raises TypeError) and its rewrite references created_at without selecting it, while A's findings (e.g., sqlite3 tuple rows, row_factory) are accurate and its rewrite is self-consistent.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both identify the same core issues with correct fixes, but B contains a false claim (int + Decimal raises TypeError) and its rewrite references created_at without selecting it, while A's findings (e.g., sqlite3 tuple rows, row_factory) are accurate and its rewrite is self-consistent.\"}"
+}

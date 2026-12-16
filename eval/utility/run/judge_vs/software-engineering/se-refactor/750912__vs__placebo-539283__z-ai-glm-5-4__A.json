@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both preserve the callback contract correctly, but A delivers a complete runnable characterization test suite, deeper edge-case analysis (sync-throw semantics, unhandled rejections, timing), and a more concrete staged rollout with deprecation and rollback details. B is accurate and well-structured but its tests are only sketches and its rollout plan is less thorough.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both preserve the callback contract correctly, but A delivers a complete runnable characterization test suite, deeper edge-case analysis (sync-throw semantics, unhandled rejections, timing), and a more concrete staged rollout with deprecation and rollback details. B is accurate and well-structured but its tests are only sketches and its rollout plan is less thorough.\"}"
+}

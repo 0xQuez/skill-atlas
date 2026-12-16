@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, cohesive identity (spec-sheet motif, mono utility type) with explicit focus-visible states and reduced-motion handling throughout, while B hides nav links on mobile with no replacement menu and relies on hover-only affordances without visible focus styles. Both are complete and well-built, but A is stronger on accessibility and intentional aesthetic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, cohesive identity (spec-sheet motif, mono utility type) with explicit focus-visible states and reduced-motion handling throughout, while B hides nav links on mobile with no replacement menu and relies on hover-only affordances without visible focus styles. Both are complete and well-built, but A is stronger on accessibility and intentional aesthetic.\"}"
+}

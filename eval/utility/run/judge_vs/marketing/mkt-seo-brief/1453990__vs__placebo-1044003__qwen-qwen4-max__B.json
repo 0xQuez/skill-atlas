@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more executable substance \u2014 a named agency-native competitive set with fit hypotheses (Teamwork, Productive, Scoro), seat-level pricing math including client/contractor seats, the actual five decision questions, and a 'when our product is wrong' trust wedge that coheres with a low-authority startup; B leaves the tool set and buyer questions as [Tool]/'7 questions' placeholders. B is stronger on timelines, numeric targets, GA4 instrumentation and a link-earning plan A omits, but its 50\u2013100-operator survey plus per-tool video walkthroughs and interactive matrix overloads the stated one-writer, 6\u20138-week resource envelope.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more executable substance \\u2014 a named agency-native competitive set with fit hypotheses (Teamwork, Productive, Scoro), seat-level pricing math including client/contractor seats, the actual five decision questions, and a 'when our product is wrong' trust wedge that coheres with a low-authority startup; B leaves the tool set and buyer questions as [Tool]/'7 questions' placeholders. B is stronger on timelines, numeric targets, GA4 instrumentation and a link-earning plan A omits, but its 50\\u2013100-operator survey plus per-tool video walkthroughs and interactive matrix overloads the stated one-writer, 6\\u20138-week resource envelope.\"}"
+}

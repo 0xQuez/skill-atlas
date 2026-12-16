@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1044003",
+ "skill_id": "1044003",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your data stays safe, private, and available \u2014 even as your business grows.**\n\nWe built our platform so you don't have to think about the technical side. Your information is encrypted from start to finish, so only the right people can see it. Independent auditors have verified our security, and our system is designed to keep running smoothly as more customers come on board. Whether you're a team of two or two hundred, it works the same way.\n\n---\n\nThe original packed four technical claims into one sentence; this version keeps the same promises (encryption, verified security, reliability at scale) but states each in plain language a busy owner can act on.",
+ "prompt_tokens": 1228,
+ "completion_tokens": 133
+}

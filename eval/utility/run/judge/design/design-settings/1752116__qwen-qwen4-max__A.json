@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers more complete, honest interaction states (working discard/restore, revoked-key state, full-width mobile key actions, prefers-reduced-motion) and a more intentional brand mark tied to 'Patchwork', while B's semantics (h1, aria-labelledby/describedby, explicit button focus rings) are better but undercut by inline styles/onclick handlers, a 'New API key created' toast that adds nothing, an aria-label on a roleless div, and thinner responsive handling. Both are otherwise near-identical dark card layouts with comparable contrast weaknesses in faint text.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers more complete, honest interaction states (working discard/restore, revoked-key state, full-width mobile key actions, prefers-reduced-motion) and a more intentional brand mark tied to 'Patchwork', while B's semantics (h1, aria-labelledby/describedby, explicit button focus rings) are better but undercut by inline styles/onclick handlers, a 'New API key created' toast that adds nothing, an aria-label on a roleless div, and thinner responsive handling. Both are otherwise near-identical dark card layouts with comparable contrast weaknesses in faint text.\"}"
+}

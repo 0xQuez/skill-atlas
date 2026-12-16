@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B shows deeper audience insight (the 'Privacy Receipts' trust asset, inbox-audit calls, honest voice rules, defensible choice to skip Product Hunt) and includes prioritization guidance for a 2-person team, while A is comprehensive but more templated. Both are actionable and realistic, but B's strategic coherence and grounded specificity edge it out.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B shows deeper audience insight (the 'Privacy Receipts' trust asset, inbox-audit calls, honest voice rules, defensible choice to skip Product Hunt) and includes prioritization guidance for a 2-person team, while A is comprehensive but more templated. Both are actionable and realistic, but B's strategic coherence and grounded specificity edge it out.\"}"
+}

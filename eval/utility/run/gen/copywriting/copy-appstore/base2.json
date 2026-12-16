@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base2",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Streak \u2014 App Store Listing\n\n**App Name** (30 max)\n`Streak: Daily Habit Tracker` (27)\n\n**Subtitle** (30 max)\n`Build habits that actually stick` (31 \u2014 trimmed below)\n`Habits that actually stick` (27)\n\n**Promotional Text** (170 max)\n`New: Streak Freeze protects your chain on sick days and travel. Miss a day without losing weeks of progress. Update now and keep your momentum going.` (154)\n\n**Description** (under 250 words)\nSmall daily actions, repeated, become who you are. Streak makes that repetition effortless.\n\nPick a habit \u2014 read 10 pages, drink water, stretch, journal. Tap once a day to check in. Your streak grows, and so does your motivation to protect it.\n\n**Why Streak works**\n- **One-tap check-ins.** Logging a habit takes a second, so you'll actually do it.\n- **Visual chains.** See your streak stretch across weeks and months. Breaking it hurts \u2014 in a good way.\n- **Streak Freeze.** Life happens. Freeze a day and keep your progress intact.\n- **Smart reminders.** Gentle nudges at the times you're most likely to follow through.\n- **Insights.** Spot patterns in when you succeed and when you slip.\n- **Widgets.** Check in from your Home Screen without opening the app.\n\n**Built for real life**\nNo accounts. No social feed. No guilt trips. Just you, your habits, and a chain worth protecting. Works offline, syncs privately across your devices.\n\nWhether you're building a morning routine, quitting a bad habit, or training for something bigger, Streak keeps you honest and keeps you moving.\n\nStart today. Day one is the hardest \u2014 and the best.\n\n---\n\n*Rationale:* The subtitle was trimmed to fit the 30-character limit, and the copy leads with the one-tap check-in and Streak Freeze as differentiators against generic habit apps. The description stays under 250 words and avoids overpromising features beyond a typical tracker's scope.",
+ "prompt_tokens": 96,
+ "completion_tokens": 436
+}

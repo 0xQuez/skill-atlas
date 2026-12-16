@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are clear, benefit-driven, and under 90 words; A has a slightly more distinct voice and concrete framing ('two employees or two hundred'), while B is equally clean but more generic. The difference is marginal, but A edges out on voice and specificity.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are clear, benefit-driven, and under 90 words; A has a slightly more distinct voice and concrete framing ('two employees or two hundred'), while B is equally clean but more generic. The difference is marginal, but A edges out on voice and specificity.\"}"
+}

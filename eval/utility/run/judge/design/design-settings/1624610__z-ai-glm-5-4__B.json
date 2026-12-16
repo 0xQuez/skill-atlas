@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a more complete, intentional system: sticky topbar with side nav and scrollspy, grouped notification toggles with proper role=switch semantics, a locked security toggle, prefers-reduced-motion support, and a responsive table-to-card key layout. A is strong (focus trap, sr-only label) but slightly less rich in structure and responsive handling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a more complete, intentional system: sticky topbar with side nav and scrollspy, grouped notification toggles with proper role=switch semantics, a locked security toggle, prefers-reduced-motion support, and a responsive table-to-card key layout. A is strong (focus trap, sr-only label) but slightly less rich in structure and responsive handling.\"}"
+}

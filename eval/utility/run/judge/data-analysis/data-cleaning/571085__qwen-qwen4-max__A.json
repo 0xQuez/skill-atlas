@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 6,
+ "b_score": 5,
+ "reason": "Both suites are red, but A fails only one test (dayfirst is silently overridden by the explicit %m/%d/%Y format) while B's post-dedup index reset invalidates ~6 tests that index rows 3/4 and assert NaN on the wrong row; A also delivers richer, configurable cleaning (currency stripping, email validation, non-mutation test). A is penalized for the ignored dayfirst option and its factually wrong claim that drop_duplicates treats NaN keys as distinct (it collapses them, a real data-loss risk B correctly avoids).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 6, \"b_score\": 5, \"reason\": \"Both suites are red, but A fails only one test (dayfirst is silently overridden by the explicit %m/%d/%Y format) while B's post-dedup index reset invalidates ~6 tests that index rows 3/4 and assert NaN on the wrong row; A also delivers richer, configurable cleaning (currency stripping, email validation, non-mutation test). A is penalized for the ignored dayfirst option and its factually wrong claim that drop_duplicates treats NaN keys as distinct (it collapses them, a real data-loss risk B correctly avoids).\"}"
+}

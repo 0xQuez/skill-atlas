@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A catches more genuine failure modes (rows returned as tuples breaking o['amount'], NULL amounts, unbounded result set) and guards NULLs in its rewrite, whereas B asserts a false P1 bug (int 0 + Decimal does not raise TypeError), leaves Decimal(str(None)) crashing on NULL amounts, and hardcodes an invented status whitelist and column names. Both omit tests and both rewrites silently change the API/assume schema, and A's float coercion for money is a real weakness, but B's factual error and missed row-mapping bug tip it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A catches more genuine failure modes (rows returned as tuples breaking o['amount'], NULL amounts, unbounded result set) and guards NULLs in its rewrite, whereas B asserts a false P1 bug (int 0 + Decimal does not raise TypeError), leaves Decimal(str(None)) crashing on NULL amounts, and hardcodes an invented status whitelist and column names. Both omit tests and both rewrites silently change the API/assume schema, and A's float coercion for money is a real weakness, but B's factual error and missed row-mapping bug tip it.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers the idiomatic refactor (correctly dropping the redundant try/catch) with accurate behavior-preservation notes and a sound dual-export/shim rollout plus parity tests; B keeps a pointless catch-and-rethrow and makes several false claims (that fs.stat(undefined) yields ENOENT via callback in the original, that the async version 'throws synchronously', and a fabricated 'no-callback-style' lint rule), while its proposed dataDir guard silently changes error semantics. B's extra rollout detail doesn't offset the correctness and accuracy deficits, though A also omits the non-object/missing-dataDir edge case.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers the idiomatic refactor (correctly dropping the redundant try/catch) with accurate behavior-preservation notes and a sound dual-export/shim rollout plus parity tests; B keeps a pointless catch-and-rethrow and makes several false claims (that fs.stat(undefined) yields ENOENT via callback in the original, that the async version 'throws synchronously', and a fabricated 'no-callback-style' lint rule), while its proposed dataDir guard silently changes error semantics. B's extra rollout detail doesn't offset the correctness and accuracy deficits, though A also omits the non-object/missing-dataDir edge case.\"}"
+}

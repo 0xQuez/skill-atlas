@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a coherent, fully allocated $3k plan with day-level sequencing, named owner roles, a realistic signup\u2192activation\u2192paid funnel, and audience-native tactics (IH reciprocity, dedicated newsletter sends, Reddit promo norms), whereas B burns credibility and budget on misapplied mobile-launch boilerplate (ASO, 'ranking window,' store approval, brand exact-match ads for an unknown brand) and leaves ~65% of budget unassigned while contradicting itself on whether v1 ships Day 1 or Day 15. B's competitive wedge and 'Privacy Report' share artifact are genuinely sharper insight, and A's end-to-end-encryption claim is technically overreaching for a bring-your-own-inbox client, but neither offsets A's clear advantage in execution, coherence, and resource realism.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a coherent, fully allocated $3k plan with day-level sequencing, named owner roles, a realistic signup\u2192activation\u2192paid funnel, and audience-native tactics (IH reciprocity, dedicated newsletter sends, Reddit promo norms), whereas B burns credibility and budget on misapplied mobile-launch boilerplate (ASO, 'ranking window,' store approval, brand exact-match ads for an unknown brand) and leaves ~65% of budget unassigned while contradicting itself on whether v1 ships Day 1 or Day 15. B's competitive wedge and 'Privacy Report' share artifact are genuinely sharper insight, and A's end-to-end-encryption claim is technically overreaching for a bring-your-own-inbox client, but neither offsets A's clear advantage in execution, coherence, and resource realism.\"}"
+}

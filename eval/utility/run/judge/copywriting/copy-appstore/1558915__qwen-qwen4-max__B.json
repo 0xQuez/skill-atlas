@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A's subtitle \"Build habits that actually stick\" is 32 characters, breaking the 30-char limit while falsely labeling itself 29/30, and its body leans on generic feature bullets (\"Beautiful widgets,\" \"Smart reminders\"). B meets every limit, sustains one distinct idea (one tap, showing up again tomorrow) through subtitle, promo, and close, and turns the streak-reset objection into a concrete, credible benefit.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A's subtitle \\\"Build habits that actually stick\\\" is 32 characters, breaking the 30-char limit while falsely labeling itself 29/30, and its body leans on generic feature bullets (\\\"Beautiful widgets,\\\" \\\"Smart reminders\\\"). B meets every limit, sustains one distinct idea (one tap, showing up again tomorrow) through subtitle, promo, and close, and turns the streak-reset objection into a concrete, credible benefit.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, intentional composition (dark contact panel, illustrated portrait with figcaption, availability signal), stronger semantics (labelled navs, figure, explicit card focus-visible) and reduced-motion handling in both CSS and JS, though its --ink-mute small text falls below AA contrast and its card grid jumps straight from 3 to 1 column. B is cleaner on contrast and adds a sensible 2-column breakpoint, but it is visually more template-like, ships no focus styling, and its LinkedIn/Dribbble/Read.cv links are dead anchors to #contact.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, intentional composition (dark contact panel, illustrated portrait with figcaption, availability signal), stronger semantics (labelled navs, figure, explicit card focus-visible) and reduced-motion handling in both CSS and JS, though its --ink-mute small text falls below AA contrast and its card grid jumps straight from 3 to 1 column. B is cleaner on contrast and adds a sensible 2-column breakpoint, but it is visually more template-like, ships no focus styling, and its LinkedIn/Dribbble/Read.cv links are dead anchors to #contact.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B grounds the pillars in a credible buyer insight (one overworked AP clerk plus a controller, approvals living in email threads), maps pillars to economic vs. daily-user buyers, labels proof points as 'to build' rather than inventing customer results, and adds a concrete validation plan (10\u201315 AP-manager interviews, measure onboarding on first 5 customers, honest SOC 2 stance, A/B test of pillar lead) \u2014 hitting the actionability, metrics, and realism criteria. A is crisper copy but asserts fabricated customer outcomes (70\u201380% reduction, 10-day-to-3 close), mischaracterizes Bill.com as enterprise-oriented, and promises multi-entity, four-ERP two-way sync and a vendor portal as shipped facts, which is neither defensible nor realistic for an early startup; B's stray schema note is irrelevant filler but a minor deduction.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B grounds the pillars in a credible buyer insight (one overworked AP clerk plus a controller, approvals living in email threads), maps pillars to economic vs. daily-user buyers, labels proof points as 'to build' rather than inventing customer results, and adds a concrete validation plan (10\u201315 AP-manager interviews, measure onboarding on first 5 customers, honest SOC 2 stance, A/B test of pillar lead) \u2014 hitting the actionability, metrics, and realism criteria. A is crisper copy but asserts fabricated customer outcomes (70\u201380% reduction, 10-day-to-3 close), mischaracterizes Bill.com as enterprise-oriented, and promises multi-entity, four-ERP two-way sync and a vendor portal as shipped facts, which is neither defensible nor realistic for an early startup; B's stray schema note is irrelevant filler but a minor deduction.\"}"
+}

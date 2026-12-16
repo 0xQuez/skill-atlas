@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers the same required elements with materially better craft: a real radio-group toggle with visible focus rings and an aria-live billing note, a captioned/grouped comparison table with labeled icon cells, tabular numerals, and consistent heading structure. B's dark gradient look is no more distinctive and it ships real defects \u2014 no focus-visible styling, low-contrast '\u2014' cells (~2.5:1) and footer text, unlabeled \u2713/\u2014 glyphs, no table caption or live region, and CTAs that link to the FAQ anchor.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers the same required elements with materially better craft: a real radio-group toggle with visible focus rings and an aria-live billing note, a captioned/grouped comparison table with labeled icon cells, tabular numerals, and consistent heading structure. B's dark gradient look is no more distinctive and it ships real defects \u2014 no focus-visible styling, low-contrast '\u2014' cells (~2.5:1) and footer text, unlabeled \u2713/\u2014 glyphs, no table caption or live region, and CTAs that link to the FAQ anchor.\"}"
+}

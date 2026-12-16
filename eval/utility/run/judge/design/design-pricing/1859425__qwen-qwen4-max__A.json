@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a genuinely intentional aesthetic (near-black + acid yellow, IBM Plex Mono micro-labels, grain, tabular figures) with stronger hierarchy details \u2014 grouped/sticky comparison table, strike-through savings, footer CTA \u2014 and a JS-measured toggle thumb that aligns correctly, whereas B is the stock navy/blue-teal gradient SaaS template with a fixed 50% pill that misaligns over the unequal-width buttons. B is slightly better semantically (main/article/th scope) and A has real flaws (the \u221217% pill is dark-on-dark when unselected, faint 12.5px text under 4.5:1, cards nested in header), but these don't outweigh A's clearer craft and distinctiveness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a genuinely intentional aesthetic (near-black + acid yellow, IBM Plex Mono micro-labels, grain, tabular figures) with stronger hierarchy details \u2014 grouped/sticky comparison table, strike-through savings, footer CTA \u2014 and a JS-measured toggle thumb that aligns correctly, whereas B is the stock navy/blue-teal gradient SaaS template with a fixed 50% pill that misaligns over the unequal-width buttons. B is slightly better semantically (main/article/th scope) and A has real flaws (the \u221217% pill is dark-on-dark when unselected, faint 12.5px text under 4.5:1, cards nested in header), but these don't outweigh A's clearer craft and distinctiveness.\"}"
+}

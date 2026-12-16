@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a more habit-app-specific diagnosis (activation defined as first habit/3-day streak, instrumentation of the in-app funnel, streak-based paywall and share mechanics) and pairs every experiment with sample sizes, segmented metrics, and kill criteria under a coherent 'fix activation before buying traffic' thesis. B has plausible traffic benchmarks and a useful payer-interview step, but undermines itself with contradictions (calls conversion 'fine' then runs three conversion tests; warns Tuesday is crowded then relaunches Tuesday), an impossible email nurture of anonymous non-converters, and no kill criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a more habit-app-specific diagnosis (activation defined as first habit/3-day streak, instrumentation of the in-app funnel, streak-based paywall and share mechanics) and pairs every experiment with sample sizes, segmented metrics, and kill criteria under a coherent 'fix activation before buying traffic' thesis. B has plausible traffic benchmarks and a useful payer-interview step, but undermines itself with contradictions (calls conversion 'fine' then runs three conversion tests; warns Tuesday is crowded then relaunches Tuesday), an impossible email nurture of anonymous non-converters, and no kill criteria.\"}"
+}

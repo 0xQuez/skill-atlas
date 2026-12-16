@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers explicit per-email metrics, deep-link and suppression specs, and more concrete objection counters, making it more measurable and actionable. B is coherent and strong but lighter on measurement and owner/timeline detail.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers explicit per-email metrics, deep-link and suppression specs, and more concrete objection counters, making it more measurable and actionable. B is coherent and strong but lighter on measurement and owner/timeline detail.\"}"
+}

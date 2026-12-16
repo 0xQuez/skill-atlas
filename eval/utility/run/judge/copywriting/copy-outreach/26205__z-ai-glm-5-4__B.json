@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a fully realized pitch with a specific, contrarian angle, concrete claims (six years, three numbers), and a distinct voice, while B is a fill-in-the-blank template with placeholders rather than specific claims. B's structure is sound but fails the specificity and voice criteria as delivered.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a fully realized pitch with a specific, contrarian angle, concrete claims (six years, three numbers), and a distinct voice, while B is a fill-in-the-blank template with placeholders rather than specific claims. B's structure is sound but fails the specificity and voice criteria as delivered.\"}"
+}

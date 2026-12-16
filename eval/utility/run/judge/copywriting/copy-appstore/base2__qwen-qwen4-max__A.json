@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "B's subtitle \"Build habits that actually stick\" is 32 characters, breaking the 30-char limit while falsely labeled 29/30; A caught and fixed that line, and its promo text sells a concrete scenario (sick days, travel, weeks of progress) rather than B's generic \"track habits, see your progress\" filler. A also carries a sharper, more consistent voice (\"Breaking it hurts \u2014 in a good way\"), though showing the rejected subtitle draft inline slightly clutters the deliverable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"B's subtitle \\\"Build habits that actually stick\\\" is 32 characters, breaking the 30-char limit while falsely labeled 29/30; A caught and fixed that line, and its promo text sells a concrete scenario (sick days, travel, weeks of progress) rather than B's generic \\\"track habits, see your progress\\\" filler. A also carries a sharper, more consistent voice (\\\"Breaking it hurts \u2014 in a good way\\\"), though showing the rejected subtitle draft inline slightly clutters the deliverable.\"}"
+}

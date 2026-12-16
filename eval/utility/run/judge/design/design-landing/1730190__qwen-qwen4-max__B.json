@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more context-driven aesthetic (low-luminance night palette, dawn amber, Fraunces) with a systematic spacing/token scale and materially better accessibility \u2014 skip link, main landmark, visible focus-visible rings, aria-labelled data and hidden decorative panels, and passing contrast \u2014 whereas A, despite richer custom visuals and a working validated signup form, ships no focus states for links/buttons, no main landmark, and sub-4.5:1 lavender kicker text on paper. B's mislabeled #faq anchor and top-scrolling CTA are real flaws but smaller than A's accessibility gaps.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more context-driven aesthetic (low-luminance night palette, dawn amber, Fraunces) with a systematic spacing/token scale and materially better accessibility \u2014 skip link, main landmark, visible focus-visible rings, aria-labelled data and hidden decorative panels, and passing contrast \u2014 whereas A, despite richer custom visuals and a working validated signup form, ships no focus states for links/buttons, no main landmark, and sub-4.5:1 lavender kicker text on paper. B's mislabeled #faq anchor and top-scrolling CTA are real flaws but smaller than A's accessibility gaps.\"}"
+}

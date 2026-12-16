@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a more complete experience: working create-key flow, toggle change feedback, scrollspy sidebar navigation, reduced-motion support, and a disabled required security toggle, all with equally clean code. A is strong but slightly less functional (create key only shows a toast, toggles give no feedback).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a more complete experience: working create-key flow, toggle change feedback, scrollspy sidebar navigation, reduced-motion support, and a disabled required security toggle, all with equally clean code. A is strong but slightly less functional (create key only shows a toast, toggles give no feedback).\"}"
+}

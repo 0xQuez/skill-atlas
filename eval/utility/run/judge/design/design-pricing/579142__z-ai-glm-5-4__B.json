@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B adds meaningful refinements over A: keyboard arrow-key support on the toggle, grouped comparison rows, sticky nav, a closing CTA band, and clearer annual pricing math ($82.50/mo, $990 vs $1,188). Both are complete, accessible, and well-crafted, but B is slightly more polished and intentional.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B adds meaningful refinements over A: keyboard arrow-key support on the toggle, grouped comparison rows, sticky nav, a closing CTA band, and clearer annual pricing math ($82.50/mo, $990 vs $1,188). Both are complete, accessible, and well-crafted, but B is slightly more polished and intentional.\"}"
+}

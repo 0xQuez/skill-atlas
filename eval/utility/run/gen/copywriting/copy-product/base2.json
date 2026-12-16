@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "base2",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Handmade Stoneware Pour-Over Dripper**\n\nSlow mornings deserve better than a pod. This handmade stoneware dripper turns your daily brew into a small ritual\u2014one that rewards you with a cleaner, sweeter cup every time.\n\nEach dripper is thrown and glazed by hand in small batches in Portland, Oregon, so no two are exactly alike. The thick stoneware walls hold heat beautifully, keeping your coffee hot from first bloom to final drop, while the glazed interior wipes clean in seconds. It fits most standard mugs, and it takes #2 cone filters\u2014no specialty supplies required.\n\nBecause every piece is made by hand, expect subtle variations in glaze and form: tiny proof that a person, not a machine, made yours. Pair it with your favorite mug, a gooseneck kettle, and a bag of freshly roasted beans. It also makes a thoughtful gift for the coffee lover who has everything\u2014except a better morning.\n\n**Rationale:** The copy leads with the everyday benefit (a better cup and a pleasant ritual) before layering in the craft and Portland small-batch story that justify the handmade price. Practical details\u2014mug fit, #2 filters, heat retention\u2014are woven in early so shoppers get answers without scanning a spec list.",
+ "prompt_tokens": 95,
+ "completion_tokens": 262
+}

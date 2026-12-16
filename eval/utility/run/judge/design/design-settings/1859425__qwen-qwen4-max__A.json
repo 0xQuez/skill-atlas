@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A has the more distinctive aesthetic (electric-yellow accent, masked grid, mono detailing) and better small-screen stacking, but it ships real accessibility and code defects: no focus styles on any button, an unlabeled modal input, no focus trap or focus restoration, a div-as-button avatar with Enter-only handling, a 'required' toggle that silently does nothing, and inline onclick handlers throughout. B delivers the same complete feature set with native checkbox switches, labeled/sr-only inputs, aria-describedby, focus-visible rings, a trapped and restored modal, live-region toasts, an empty state after revocation, and event-delegated JS, at the cost of a more generic dark-SaaS look.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A has the more distinctive aesthetic (electric-yellow accent, masked grid, mono detailing) and better small-screen stacking, but it ships real accessibility and code defects: no focus styles on any button, an unlabeled modal input, no focus trap or focus restoration, a div-as-button avatar with Enter-only handling, a 'required' toggle that silently does nothing, and inline onclick handlers throughout. B delivers the same complete feature set with native checkbox switches, labeled/sr-only inputs, aria-describedby, focus-visible rings, a trapped and restored modal, live-region toasts, an empty state after revocation, and event-delegated JS, at the cost of a more generic dark-SaaS look.\"}"
+}

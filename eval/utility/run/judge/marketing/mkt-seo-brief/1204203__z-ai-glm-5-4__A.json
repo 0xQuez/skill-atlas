@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are strongly agency-specific, coherent, and actionable: A excels with pricing-at-scale differentiation, quantified metrics, and a kill/iterate trigger, while B counters with named competitor tools, a transparent methodology, and an on-page SEO checklist. Neither clearly dominates across the rubric dimensions.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are strongly agency-specific, coherent, and actionable: A excels with pricing-at-scale differentiation, quantified metrics, and a kill/iterate trigger, while B counters with named competitor tools, a transparent methodology, and an on-page SEO checklist. Neither clearly dominates across the rubric dimensions.\"}"
+}

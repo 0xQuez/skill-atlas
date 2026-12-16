@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional information architecture (sticky topbar, scrollspy side-nav, card headers with actions) with genuine responsive breakpoints, prefers-reduced-motion support, live save status, working key generation with a one-time token banner, and confirmation-gated revocation, all in delegated, handler-free markup. A is competent and visually similar but flatter, relies on inline onclick/style attributes, and only handles responsiveness with a single field-grid breakpoint.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional information architecture (sticky topbar, scrollspy side-nav, card headers with actions) with genuine responsive breakpoints, prefers-reduced-motion support, live save status, working key generation with a one-time token banner, and confirmation-gated revocation, all in delegated, handler-free markup. A is competent and visually similar but flatter, relies on inline onclick/style attributes, and only handles responsiveness with a single field-grid breakpoint.\"}"
+}

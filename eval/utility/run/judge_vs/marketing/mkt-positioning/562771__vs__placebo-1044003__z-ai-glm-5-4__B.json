@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are specific, audience-grounded, and strategically coherent with concrete proof points; B edges out on actionability with buyer mapping, validation steps, and a next-step test plan, though its stray scope note is noise and A's metrics and competitive table are equally strong.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are specific, audience-grounded, and strategically coherent with concrete proof points; B edges out on actionability with buyer mapping, validation steps, and a next-step test plan, though its stray scope note is noise and A's metrics and competitive table are equally strong.\"}"
+}

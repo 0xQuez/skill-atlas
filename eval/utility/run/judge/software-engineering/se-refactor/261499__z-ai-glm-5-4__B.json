@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B actually preserves the public callback contract as the task requires, with a correct async/await bridge, characterization tests, and a genuinely safe rollout plan. A delivers a clean async version but changes the public signature (a behavior change it only partially mitigates) and offers a thinner verification story.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B actually preserves the public callback contract as the task requires, with a correct async/await bridge, characterization tests, and a genuinely safe rollout plan. A delivers a clean async version but changes the public signature (a behavior change it only partially mitigates) and offers a thinner verification story.\"}"
+}

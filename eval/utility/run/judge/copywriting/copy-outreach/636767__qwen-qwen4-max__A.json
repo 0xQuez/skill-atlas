@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a sharper subject line, a quantified customer benefit (40,000 users, ~$12M in fees avoided), and a tight, consistent voice with a single low-friction ask, all in ~100 words. B names a real founder and offers a useful test clip, but its claims are unquantified and shaky (mortgages without a FICO number), the 'circled but never landed' jab risks insulting the host, and the 'Guest pitch' subject plus stacked asks dilute an otherwise decent angle.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a sharper subject line, a quantified customer benefit (40,000 users, ~$12M in fees avoided), and a tight, consistent voice with a single low-friction ask, all in ~100 words. B names a real founder and offers a useful test clip, but its claims are unquantified and shaky (mortgages without a FICO number), the 'circled but never landed' jab risks insulting the host, and the 'Guest pitch' subject plus stacked asks dilute an otherwise decent angle.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more strategically coherent\u2014its channel math ties to the 600-signup goal, its activation funnel and 'what we're not selling' discipline show deeper audience insight, and its caveat about product readiness is honest about resource limits. B is solid and concrete (Product Hunt tactics, UTM reallocation) but slightly more checklist-like with less grounding in why the audience will care.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more strategically coherent\u2014its channel math ties to the 600-signup goal, its activation funnel and 'what we're not selling' discipline show deeper audience insight, and its caveat about product readiness is honest about resource limits. B is solid and concrete (Product Hunt tactics, UTM reallocation) but slightly more checklist-like with less grounding in why the audience will care.\"}"
+}

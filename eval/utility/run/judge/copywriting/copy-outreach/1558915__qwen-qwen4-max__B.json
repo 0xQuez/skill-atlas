@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 3,
+ "reason": "A actually delivers finished copy: a named founder, a sharp contrarian hook, concrete listener payoffs (renting, buying a car, mortgage without FICO) and a low-friction ask, all inside the word limit with a consistent voice. B is an unfilled template of bracketed placeholders plus commentary, so it demonstrates no voice, no specific claim, and no real customer benefit \u2014 it hands the writing work back to the user.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 3, \"reason\": \"A actually delivers finished copy: a named founder, a sharp contrarian hook, concrete listener payoffs (renting, buying a car, mortgage without FICO) and a low-friction ask, all inside the word limit with a consistent voice. B is an unfilled template of bracketed placeholders plus commentary, so it demonstrates no voice, no specific claim, and no real customer benefit \u2014 it hands the writing work back to the user.\"}"
+}

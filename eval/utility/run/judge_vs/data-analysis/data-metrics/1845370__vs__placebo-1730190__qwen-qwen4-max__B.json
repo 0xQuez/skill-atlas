@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A miscomputes a core requested metric (May net growth shown as 0 and active_end as 9,690 instead of \u221210 and 9,680, contradicting its own code) and picks a dual-axis chart that conflates scales; B gets all churn/growth figures right, adds a reconciliation check and a baseline counterfactual quantifying excess churn, and uses a cleaner shared-axis two-panel chart with working code. B's flaws are minor (a '25% jump over Feb' that is actually 36%, and an inconsistent ~290 excess-churn figure), and A's MRR-churn point is a genuine miss in B, but neither offsets A's arithmetic error.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A miscomputes a core requested metric (May net growth shown as 0 and active_end as 9,690 instead of \u221210 and 9,680, contradicting its own code) and picks a dual-axis chart that conflates scales; B gets all churn/growth figures right, adds a reconciliation check and a baseline counterfactual quantifying excess churn, and uses a cleaner shared-axis two-panel chart with working code. B's flaws are minor (a '25% jump over Feb' that is actually 36%, and an inconsistent ~290 excess-churn figure), and A's MRR-churn point is a genuine miss in B, but neither offsets A's arithmetic error.\"}"
+}

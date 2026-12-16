@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver all requested sections with working interactions, but A shows more polish: prefers-reduced-motion support, visible focus styles on all buttons, a persistent aria-live toast region, and cleaner CSS without inline styles. B is close but relies on inline styles and lacks reduced-motion handling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver all requested sections with working interactions, but A shows more polish: prefers-reduced-motion support, visible focus styles on all buttons, a persistent aria-live toast region, and cleaner CSS without inline styles. B is close but relies on inline styles and lacks reduced-motion handling.\"}"
+}

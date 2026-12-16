@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a sharper, more coherent diagnosis (identifying the unreported activation step as the blind spot, commodity positioning, and a decision rule for which lever to pull), with realistic budget and sequencing. A is strong and includes kill criteria, but its diagnosis is more generic and its benchmark claims less carefully reasoned.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a sharper, more coherent diagnosis (identifying the unreported activation step as the blind spot, commodity positioning, and a decision rule for which lever to pull), with realistic budget and sequencing. A is strong and includes kill criteria, but its diagnosis is more generic and its benchmark claims less carefully reasoned.\"}"
+}

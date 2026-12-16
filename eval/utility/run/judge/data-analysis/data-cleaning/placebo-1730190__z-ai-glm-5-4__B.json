@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A preserves original emails via a non-destructive dedup key, keeps non-US phone numbers instead of discarding them, exposes the dayfirst ambiguity as a parameter, and returns an audit report with broader test coverage. B is solid but destructively lowercases emails and nulls valid international phone numbers, losing information.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A preserves original emails via a non-destructive dedup key, keeps non-US phone numbers instead of discarding them, exposes the dayfirst ambiguity as a parameter, and returns an audit report with broader test coverage. B is solid but destructively lowercases emails and nulls valid international phone numbers, losing information.\"}"
+}

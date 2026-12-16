@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive, intentional dev-console aesthetic (hatched avatar placeholder, mono credential chips, scope badges, quarantined red zone) and more genuinely working behavior \u2014 key creation appends a real row with a one-time token banner, empty state, dirty/saved status, live initials, gated revoke, and a focus-trapped modal \u2014 whereas B's create-key and profile Cancel are inert stubs and its modal lacks a focus trap. B's token scale and semantic key table are cleaner, but both share faint-text contrast failures, and A's opacity-hidden modal remains tabbable, which narrows rather than reverses the gap.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive, intentional dev-console aesthetic (hatched avatar placeholder, mono credential chips, scope badges, quarantined red zone) and more genuinely working behavior \u2014 key creation appends a real row with a one-time token banner, empty state, dirty/saved status, live initials, gated revoke, and a focus-trapped modal \u2014 whereas B's create-key and profile Cancel are inert stubs and its modal lacks a focus trap. B's token scale and semantic key table are cleaner, but both share faint-text contrast failures, and A's opacity-hidden modal remains tabbable, which narrows rather than reverses the gap.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, distinctive visual system (acid-yellow on near-black, mono micro-labels, grain, tabular figures, 44px targets, grouped comparison table, featured-card reordering on mobile) while A, though clean and slightly better semantically (nav/article/scope, explicit $290/$990 annual totals), reads as a stock blue-teal gradient SaaS template. B's minor flaws (h1\u2192h3 heading skip, $82 rounding, no annual total shown, sticky thead inside overflow:hidden) don't outweigh its stronger hierarchy and craft.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional, distinctive visual system (acid-yellow on near-black, mono micro-labels, grain, tabular figures, 44px targets, grouped comparison table, featured-card reordering on mobile) while A, though clean and slightly better semantically (nav/article/scope, explicit $290/$990 annual totals), reads as a stock blue-teal gradient SaaS template. B's minor flaws (h1\u2192h3 heading skip, $82 rounding, no annual total shown, sticky thead inside overflow:hidden) don't outweigh its stronger hierarchy and craft.\"}"
+}

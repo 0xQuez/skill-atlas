@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "skill_id": "1044003",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Streak \u2014 App Store Listing\n\n**App Name**\n`Streak: Daily Habit Tracker` (27)\n\n**Subtitle**\n`Build habits. Don't break the chain.` (35 \u2014 over limit; see trimmed below)\n\n**Subtitle (final, 30 max)**\n`Build habits. Keep the chain.` (27)\n\n**Promotional Text**\n`New: streak repair. Miss a day, spend one repair to keep your chain alive. One per month, so it still stings.` (125)\n\n**Description**\n\nStreak is a habit tracker built around one number: how many days in a row you've done the thing.\n\nAdd a habit. Pick a daily or weekly target. Tap once when you do it. The chain grows. That's the whole loop.\n\n**The chain is the point.** A calendar grid shows every day you showed up. Gaps are visible, which is the honest part.\n\n**Miss a day, lose the chain.** Streaks reset to zero. No streaks frozen at \"best,\" no quiet forgiveness. You get one repair per month if you want it back.\n\n**Reminders that respect you.** Set a time per habit. One notification, no drip campaigns, no guilt copy.\n\n**Your data stays yours.** No account required. Everything lives on your device and syncs only if you turn on iCloud. Export to CSV anytime.\n\n**Built for the long haul.** No ads, no streak leaderboards, no social feed. A tracker, not a network.\n\nStreak is free for up to three habits. Streak Pro unlocks unlimited habits and weekly reviews for a one-time purchase.\n\nStart with one habit. See how long you last.\n\n---\n\nRationale: The copy leads with the mechanic (the chain) and the consequence (reset), since a habit tracker's only real differentiator is whether it enforces honesty. No account, no ads, and a one-time purchase are stated as facts rather than benefits, which fits a skeptical, compressed voice and avoids the \"we're so excited\" register common to this category.",
+ "prompt_tokens": 1217,
+ "completion_tokens": 426
+}

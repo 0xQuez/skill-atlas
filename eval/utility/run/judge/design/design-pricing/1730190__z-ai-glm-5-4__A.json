@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive finance-grade aesthetic, richer comparison table with grouped sections, sticky table headers, focus-visible states, and correct annual math ($24/$82 with strikethrough savings); B is solid but more generic (purple gradient template look), lacks explicit focus styles, and its annual math is slightly off ($83 vs $82.50).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a more distinctive finance-grade aesthetic, richer comparison table with grouped sections, sticky table headers, focus-visible states, and correct annual math ($24/$82 with strikethrough savings); B is solid but more generic (purple gradient template look), lacks explicit focus styles, and its annual math is slightly off ($83 vs $82.50).\"}"
+}

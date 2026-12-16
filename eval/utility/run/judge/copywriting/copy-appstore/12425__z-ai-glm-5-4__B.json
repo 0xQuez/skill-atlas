@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B has a sharper, more consistent voice with a stronger emotional hook and specific, concrete claims (free tier, two seconds, shame-free positioning), while A is solid but slightly more generic. Both follow all length constraints.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B has a sharper, more consistent voice with a stronger emotional hook and specific, concrete claims (free tier, two seconds, shame-free positioning), while A is solid but slightly more generic. Both follow all length constraints.\"}"
+}

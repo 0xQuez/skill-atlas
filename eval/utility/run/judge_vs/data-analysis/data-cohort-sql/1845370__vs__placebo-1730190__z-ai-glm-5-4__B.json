@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "B overrides the task's definition of active by forcing week 0 to 100% regardless of events, producing incorrect week-0 statistics. A computes all weeks correctly per the stated definition, with sound edge-case handling (pre-signup events, censoring, timezones) and a cleaner, more efficient query.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"B overrides the task's definition of active by forcing week 0 to 100% regardless of events, producing incorrect week-0 statistics. A computes all weeks correctly per the stated definition, with sound edge-case handling (pre-signup events, censoring, timezones) and a cleaner, more efficient query.\"}"
+}

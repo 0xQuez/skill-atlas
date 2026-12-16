@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A leads with a concrete owner benefit, keeps a consistent reassuring voice, and directly addresses the audience's fear of technical effort, while B's \"running many businesses at once\" translates multi-tenancy into a feature that reads as a drawback and \"whatever kind of work you do\" is vague filler. A's \"bank-level encryption\" is a stock phrase, but it's anchored by the SOC 2 audit and both versions stay under the word limit.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A leads with a concrete owner benefit, keeps a consistent reassuring voice, and directly addresses the audience's fear of technical effort, while B's \\\"running many businesses at once\\\" translates multi-tenancy into a feature that reads as a drawback and \\\"whatever kind of work you do\\\" is vague filler. A's \\\"bank-level encryption\\\" is a stock phrase, but it's anchored by the SOC 2 audit and both versions stay under the word limit.\"}"
+}

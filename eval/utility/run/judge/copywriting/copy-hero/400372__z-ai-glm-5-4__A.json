@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper, more distinctive headlines (e.g., 'Your income is unpredictable. Your rent isn't.') with concrete, specific mechanisms and benefit-driven CTAs. B is solid but more generic, with weaker CTAs like 'Start your first Tally'.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper, more distinctive headlines (e.g., 'Your income is unpredictable. Your rent isn't.') with concrete, specific mechanisms and benefit-driven CTAs. B is solid but more generic, with weaker CTAs like 'Start your first Tally'.\"}"
+}

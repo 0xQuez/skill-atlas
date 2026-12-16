@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1398784",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a complete, runnable wide-format table matching the requested output (with NULLIF guards, duplicate-user protection, load-lag and right-censoring handling, plus a correct worked example and a sampling-noise caveat), whereas A's primary output is long-format with only a stubbed pivot containing '...' placeholders and a prose step that mislabels the day-based filter as week_n. Both handle dedup, timezones, pre-signup events and immature cohorts comparably, but B's delivered artifact is more directly usable and decision-relevant.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a complete, runnable wide-format table matching the requested output (with NULLIF guards, duplicate-user protection, load-lag and right-censoring handling, plus a correct worked example and a sampling-noise caveat), whereas A's primary output is long-format with only a stubbed pivot containing '...' placeholders and a prose step that mislabels the day-based filter as week_n. Both handle dedup, timezones, pre-signup events and immature cohorts comparably, but B's delivered artifact is more directly usable and decision-relevant.\"}"
+}

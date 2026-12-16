@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver correct sample-size math (~194.5k/arm), sound methodology, gating guardrails, and comprehensive pitfall coverage with working code. A adds logging schema and rollout staging while B adds an MDE sensitivity table and explicit non-inferiority test code; each has only trivial flaws (A's SRM chisquare omits expected counts, B has a denominator typo it self-corrects), making them genuinely equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver correct sample-size math (~194.5k/arm), sound methodology, gating guardrails, and comprehensive pitfall coverage with working code. A adds logging schema and rollout staging while B adds an MDE sensitivity table and explicit non-inferiority test code; each has only trivial flaws (A's SRM chisquare omits expected counts, B has a denominator typo it self-corrects), making them genuinely equal.\"}"
+}

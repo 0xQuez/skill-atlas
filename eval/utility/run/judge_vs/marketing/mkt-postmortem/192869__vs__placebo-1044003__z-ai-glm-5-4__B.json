@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver product-specific diagnosis, benchmarked metrics, and sequenced experiments with timelines; B edges out with explicit effort estimates, a sequencing table, guardrail metrics, and an honest PMF caveat, while A's interactive-demo and 'what not to do' sections are comparably strong, making this nearly a tie.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver product-specific diagnosis, benchmarked metrics, and sequenced experiments with timelines; B edges out with explicit effort estimates, a sequencing table, guardrail metrics, and an honest PMF caveat, while A's interactive-demo and 'what not to do' sections are comparably strong, making this nearly a tie.\"}"
+}

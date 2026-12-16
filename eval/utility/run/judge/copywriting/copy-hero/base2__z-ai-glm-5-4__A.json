@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's headlines are tighter and more distinctive ('Stop budgeting like you have a salary'), with consistent voice and clear benefit framing. B is strong and specific (taxes, invoice learning) but slightly wordier and its CTAs are less action-oriented.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's headlines are tighter and more distinctive ('Stop budgeting like you have a salary'), with consistent voice and clear benefit framing. B is strong and specific (taxes, invoice learning) but slightly wordier and its CTAs are less action-oriented.\"}"
+}

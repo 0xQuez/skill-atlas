@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's copy is sharper and more concrete \u2014 'Your income is irregular. Your rent isn't.' and the $6,000/$900 contrast name a real mechanism and tension, and the voice stays consistently plain and specific across all three. B has one genuinely distinct angle (pay yourself a salary) but leans on clich\u00e9s ('panic spiral', 'vanish into thin air'), a vague 'Tally handles the rest', and an Option 1 headline that promises a less steady budget rather than the stability freelancers actually want.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's copy is sharper and more concrete \u2014 'Your income is irregular. Your rent isn't.' and the $6,000/$900 contrast name a real mechanism and tension, and the voice stays consistently plain and specific across all three. B has one genuinely distinct angle (pay yourself a salary) but leans on clich\u00e9s ('panic spiral', 'vanish into thin air'), a vague 'Tally handles the rest', and an Option 1 headline that promises a less steady budget rather than the stability freelancers actually want.\"}"
+}

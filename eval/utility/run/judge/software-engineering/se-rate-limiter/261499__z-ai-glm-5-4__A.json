@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and well-tested with injected clocks; A goes further with a thread-safe FakeClock, an atomic allow_n, and an extra exact-count concurrency test, while B's FakeClock lacks locking despite being shared across threads.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and well-tested with injected clocks; A goes further with a thread-safe FakeClock, an atomic allow_n, and an extra exact-count concurrency test, while B's FakeClock lacks locking despite being shared across threads.\"}"
+}

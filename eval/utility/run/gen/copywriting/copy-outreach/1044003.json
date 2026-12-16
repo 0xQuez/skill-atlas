@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "skill_id": "1044003",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Your episode on overdraft fees left out the part that actually costs people\n\nHi Dana,\n\nI listened to your overdraft episode twice. You covered the fee mechanics well, but nobody on that episode had actually built the product that prevents the fee from hitting in the first place. I have.\n\nI'm the founder of [Company], a cash-flow tool that flags a shortfall 3\u20135 days before it happens and moves the money automatically. We've run it across 40,000 accounts. Users cut overdraft fees by 61% in the first 90 days. I can walk your listeners through exactly how that works, and where the model still fails.\n\nHappy to send a two-minute clip of me explaining the shortfall logic so you can judge the fit before committing.\n\n[Name]\n[Company] \u00b7 [phone]\n\n**Rationale:** It opens with a specific, verifiable reaction to her actual work rather than flattery, and leads with numbers plus a named failure mode \u2014 the combination that gets podcast hosts to reply. No curiosity-bait, no \"I'd love to share,\" no founder-journey framing.",
+ "prompt_tokens": 1212,
+ "completion_tokens": 232
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both identify the core issues well, but A additionally covers NULL amounts, cursor/resource handling, and concrete test cases without inventing schema details. B's rewrite assumes a 'created_at' column and hardcodes an invented status whitelist, and its Decimal(str(...)) conversion is a questionable blanket change.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both identify the core issues well, but A additionally covers NULL amounts, cursor/resource handling, and concrete test cases without inventing schema details. B's rewrite assumes a 'created_at' column and hardcodes an invented status whitelist, and its Decimal(str(...)) conversion is a questionable blanket change.\"}"
+}

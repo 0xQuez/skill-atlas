@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's main query is valid PostgreSQL (integer day-difference / 7, pinned timezone, correct grid/COALESCE zero-fill) and it flags partial-week-0 exposure bias; its only real gap is the unfinished pivot sketch. B's write-up is thorough, but both of its queries compute week_n as DATE_PART('day', date - date), which passes an integer to date_part and fails to execute, and it leaves week bucketing session-timezone dependent despite discussing the risk.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's main query is valid PostgreSQL (integer day-difference / 7, pinned timezone, correct grid/COALESCE zero-fill) and it flags partial-week-0 exposure bias; its only real gap is the unfinished pivot sketch. B's write-up is thorough, but both of its queries compute week_n as DATE_PART('day', date - date), which passes an integer to date_part and fails to execute, and it leaves week bucketing session-timezone dependent despite discussing the risk.\"}"
+}

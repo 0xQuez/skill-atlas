@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver a distinctive editorial aesthetic with all required elements, but A is stronger on accessibility with a skip link, explicit :focus-visible styles, and reduced-motion fallbacks, while B omits focus styles entirely. A's card links also point to #work rather than B's odd choice of routing case-study cards to #contact.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver a distinctive editorial aesthetic with all required elements, but A is stronger on accessibility with a skip link, explicit :focus-visible styles, and reduced-motion fallbacks, while B omits focus styles entirely. A's card links also point to #work rather than B's odd choice of routing case-study cards to #contact.\"}"
+}

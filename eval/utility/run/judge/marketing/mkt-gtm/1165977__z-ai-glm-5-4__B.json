@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more strategically coherent and realistic: it launches early (Day 8) leaving three weeks to convert, assigns clear owner roles for the two-person team, and includes channel-specific tactics and a referral loop. B is well-structured but delays launch to Day 22, leaving almost no time to hit its own conversion targets, and its metrics table contains errors (newsletter signups target listed as '3 mentions').",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more strategically coherent and realistic: it launches early (Day 8) leaving three weeks to convert, assigns clear owner roles for the two-person team, and includes channel-specific tactics and a referral loop. B is well-structured but delays launch to Day 22, leaving almost no time to hit its own conversion targets, and its metrics table contains errors (newsletter signups target listed as '3 mentions').\"}"
+}

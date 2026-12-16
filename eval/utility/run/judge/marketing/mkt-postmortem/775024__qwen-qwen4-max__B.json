@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers sharper, habit-app-specific audience insight (streak-break resilience for serial app-abandoners, screenshot/emotional-peak share triggers), fixes the actual root cause of #11 by building a 300\u2013500 person launch list rather than just 'find a hunter,' sets measurement thresholds attainable with the traffic on hand, and explicitly flags the missing instrumentation and the possibly-immature paid window. A is analytically sounder in refusing to over-read n=9 and in checking PH relaunch eligibility, but its core tests demand ~3,000 visitors and 200 paywall views weeks before any acquisition work, making the plan infeasible for the stated resources.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers sharper, habit-app-specific audience insight (streak-break resilience for serial app-abandoners, screenshot/emotional-peak share triggers), fixes the actual root cause of #11 by building a 300\u2013500 person launch list rather than just 'find a hunter,' sets measurement thresholds attainable with the traffic on hand, and explicitly flags the missing instrumentation and the possibly-immature paid window. A is analytically sounder in refusing to over-read n=9 and in checking PH relaunch eligibility, but its core tests demand ~3,000 visitors and 200 paywall views weeks before any acquisition work, making the plan infeasible for the stated resources.\"}"
+}

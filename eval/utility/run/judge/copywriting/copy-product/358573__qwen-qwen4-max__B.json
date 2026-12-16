@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both hit the word count and specs, but B's copy is more specific and has a genuinely distinct voice (\"a weight in the hand that feels like it was made by a person, because it was\"; filter availability and glaze-care nuance), while A leans on stock phrases and a generic gift CTA. B loses points for the unrequested brand-guidelines preamble and slash-command noise, which A avoids.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both hit the word count and specs, but B's copy is more specific and has a genuinely distinct voice (\\\"a weight in the hand that feels like it was made by a person, because it was\\\"; filter availability and glaze-care nuance), while A leans on stock phrases and a generic gift CTA. B loses points for the unrequested brand-guidelines preamble and slash-command noise, which A avoids.\"}"
+}

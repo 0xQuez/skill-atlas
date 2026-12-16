@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 6,
+ "reason": "Both suites break because assertions use pre-dedup row indices, but A's fixture collapses to 3 rows and ~7 of its 13 tests fail (KeyErrors and wrong-row assertions), while B has ~3 failures; B also delivers sounder methodology (explicit ordered formats, flagging genuinely ambiguous D/M dates for review, preserving raw phone, per-column null counts). B's headline idempotency claim is nonetheless false \u2014 re-running destroys already-parsed dates since strptime can't read '2026-03-01 00:00:00' \u2014 and its name+DOB fallback can merge distinct blank-key rows, which A handles more safely.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 6, \"reason\": \"Both suites break because assertions use pre-dedup row indices, but A's fixture collapses to 3 rows and ~7 of its 13 tests fail (KeyErrors and wrong-row assertions), while B has ~3 failures; B also delivers sounder methodology (explicit ordered formats, flagging genuinely ambiguous D/M dates for review, preserving raw phone, per-column null counts). B's headline idempotency claim is nonetheless false \u2014 re-running destroys already-parsed dates since strptime can't read '2026-03-01 00:00:00' \u2014 and its name+DOB fallback can merge distinct blank-key rows, which A handles more safely.\"}"
+}

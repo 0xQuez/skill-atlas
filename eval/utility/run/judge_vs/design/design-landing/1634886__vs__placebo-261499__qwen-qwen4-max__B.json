@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, less template-driven layout \u2014 alternating feature rows with three genuinely distinct data visuals (sleep-window bars, wind-down checklist, mono recovery log) plus a shift-clock hero \u2014 and it handles focus-visible, reduced-motion (including scroll-behavior), and mobile better by keeping the primary CTA outside the collapsed nav, whereas A hides all nav including its CTA and floats a decorative phone above the headline on small screens. A's contrast is safer (B's 40%-opacity mono labels fall to ~3.4:1), but A ships no focus styles and leans on a generic starfield + three-card grid, so B's advantages outweigh its one contrast lapse.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional, less template-driven layout \u2014 alternating feature rows with three genuinely distinct data visuals (sleep-window bars, wind-down checklist, mono recovery log) plus a shift-clock hero \u2014 and it handles focus-visible, reduced-motion (including scroll-behavior), and mobile better by keeping the primary CTA outside the collapsed nav, whereas A hides all nav including its CTA and floats a decorative phone above the headline on small screens. A's contrast is safer (B's 40%-opacity mono labels fall to ~3.4:1), but A ships no focus styles and leans on a generic starfield + three-card grid, so B's advantages outweigh its one contrast lapse.\"}"
+}

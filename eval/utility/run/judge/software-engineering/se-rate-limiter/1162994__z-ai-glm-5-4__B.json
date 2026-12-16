@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both implementations are correct and idiomatic, but A's concurrency tests assert deterministic invariants while B's refill-under-concurrency test depends on real thread scheduling and could flake. A also explicitly handles a backwards clock jump by resetting the timestamp.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both implementations are correct and idiomatic, but A's concurrency tests assert deterministic invariants while B's refill-under-concurrency test depends on real thread scheduling and could flake. A also explicitly handles a backwards clock jump by resetting the timestamp.\"}"
+}

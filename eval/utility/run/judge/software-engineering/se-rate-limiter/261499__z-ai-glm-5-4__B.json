@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are correct, well-tested, and sleep-free; B edges out slightly with a thread-safe FakeClock (relevant since concurrent tests read the clock) and an atomic allow_n, while A's steady-state test is a minor offsetting plus.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are correct, well-tested, and sleep-free; B edges out slightly with a thread-safe FakeClock (relevant since concurrent tests read the clock) and an atomic allow_n, while A's steady-state test is a minor offsetting plus.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a sharper, more consistent voice with a concrete differentiator (minimum days) that ties directly to the customer benefit of not quitting, while B is competent but more generic and slightly contradicts its 'no guilt' claim with a hard reset mechanic. Both follow all length constraints.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a sharper, more consistent voice with a concrete differentiator (minimum days) that ties directly to the customer benefit of not quitting, while B is competent but more generic and slightly contradicts its 'no guilt' claim with a hard reset mechanic. Both follow all length constraints.\"}"
+}

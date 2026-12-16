@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both cores are correct and equally well-tested for refill/burst/fractional accumulation, but A encapsulates state in read-only properties, rejects sub-token capacities that would silently never allow, and explicitly handles plus tests clock regression and steady-state rate; B leaves rate/burst as publicly mutable attributes (a real hole in a thread-safety-focused class) and its second concurrency test is a weak invariant check. B's weighted-cost API is a nice, well-tested extra, and A's second thread test is mislabeled/redundant, which keeps the margin narrow.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both cores are correct and equally well-tested for refill/burst/fractional accumulation, but A encapsulates state in read-only properties, rejects sub-token capacities that would silently never allow, and explicitly handles plus tests clock regression and steady-state rate; B leaves rate/burst as publicly mutable attributes (a real hole in a thread-safety-focused class) and its second concurrency test is a weak invariant check. B's weighted-cost API is a nice, well-tested extra, and A's second thread test is mislabeled/redundant, which keeps the margin narrow.\"}"
+}

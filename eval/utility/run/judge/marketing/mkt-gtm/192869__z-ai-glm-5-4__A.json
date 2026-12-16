@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a genuinely day-by-day plan with concrete tactics (PH launch timing, UTM-based reallocation, specific newsletter pricing, founding-member offer) and realistic, tighter metrics, while A pads with generic consulting artifacts (12-month outlook, RACI, scored current-state table) that add little for a 30-day, two-person launch.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a genuinely day-by-day plan with concrete tactics (PH launch timing, UTM-based reallocation, specific newsletter pricing, founding-member offer) and realistic, tighter metrics, while A pads with generic consulting artifacts (12-month outlook, RACI, scored current-state table) that add little for a 30-day, two-person launch.\"}"
+}

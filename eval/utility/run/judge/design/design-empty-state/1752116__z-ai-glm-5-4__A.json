@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (focus-visible styles, aria-pressed, reduced-motion support) and a more distinctive empty-state illustration with keyboard shortcuts, while B has nice auto-completing steps but relies on inline styles and lacks focus/reduced-motion handling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (focus-visible styles, aria-pressed, reduced-motion support) and a more distinctive empty-state illustration with keyboard shortcuts, while B has nice auto-completing steps but relies on inline styles and lacks focus/reduced-motion handling.\"}"
+}

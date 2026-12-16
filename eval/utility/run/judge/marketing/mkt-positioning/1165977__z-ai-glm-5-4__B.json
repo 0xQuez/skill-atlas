@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B offers a sharper differentiated positioning (flat pricing vs. Bill.com's per-seat model), quantified outcomes (60\u201380% time savings, first-quarter payback), and explicit objection handling per pillar, making it more actionable and measurable. A is strong and specific but relies on more generic mid-market framing with fewer measurable claims.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B offers a sharper differentiated positioning (flat pricing vs. Bill.com's per-seat model), quantified outcomes (60\u201380% time savings, first-quarter payback), and explicit objection handling per pillar, making it more actionable and measurable. A is strong and specific but relies on more generic mid-market framing with fewer measurable claims.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "A's fixed Cache rejects negative ttl with ValueError, yet its own tests call put(..., ttl=-1), so its test suite is internally inconsistent and would fail. B is correct, explains the intermittent nature precisely (error only when the deleted key isn't last), and its tests are consistent with its implementation.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"A's fixed Cache rejects negative ttl with ValueError, yet its own tests call put(..., ttl=-1), so its test suite is internally inconsistent and would fail. B is correct, explains the intermittent nature precisely (error only when the deleted key isn't last), and its tests are consistent with its implementation.\"}"
+}

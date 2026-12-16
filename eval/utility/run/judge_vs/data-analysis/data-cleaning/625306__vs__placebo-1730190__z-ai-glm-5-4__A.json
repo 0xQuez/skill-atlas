@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct, tested code with sound assumptions, but A adds a more defensible duplicate-resolution policy (completeness then latest signup), configurable date ambiguity, and broader pitfall coverage. B's worked calculations are excellent but its phone handling discards all international numbers and its dedup is simply keep-first.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct, tested code with sound assumptions, but A adds a more defensible duplicate-resolution policy (completeness then latest signup), configurable date ambiguity, and broader pitfall coverage. B's worked calculations are excellent but its phone handling discards all international numbers and its dedup is simply keep-first.\"}"
+}

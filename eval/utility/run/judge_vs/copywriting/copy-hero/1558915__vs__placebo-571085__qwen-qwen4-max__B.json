@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's headlines are hero-length and its three options stake out genuinely different benefits (flexible budget, self-issued paycheck, tax/dry-spell coverage), with concrete pain scenarios and a standout curiosity CTA in 'See what my salary could be.' B's copy is sharp but two of its three options restate the same smoothing/'safe to spend' promise, its lead headline runs 22 words, and it assumes an unprompted UK currency with invented income figures.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's headlines are hero-length and its three options stake out genuinely different benefits (flexible budget, self-issued paycheck, tax/dry-spell coverage), with concrete pain scenarios and a standout curiosity CTA in 'See what my salary could be.' B's copy is sharp but two of its three options restate the same smoothing/'safe to spend' promise, its lead headline runs 22 words, and it assumes an unprompted UK currency with invented income figures.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B adds kill criteria, sample-size/statistical awareness, realistic impact targets, and a sharper diagnostic (paid conversion likely fine, activation is the lever), making it more rigorous and realistic. A is strong and well-sequenced but slightly more generic in places and less guarded against small-sample misreads.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B adds kill criteria, sample-size/statistical awareness, realistic impact targets, and a sharper diagnostic (paid conversion likely fine, activation is the lever), making it more rigorous and realistic. A is strong and well-sequenced but slightly more generic in places and less guarded against small-sample misreads.\"}"
+}

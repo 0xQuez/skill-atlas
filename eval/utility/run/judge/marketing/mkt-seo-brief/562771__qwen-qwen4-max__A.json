@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more usable differentiation mechanics (agency-shape 'best for' labels, client-portal comparison column, 'skip it if' lines, disclosure rules), a verification/pre-write checklist with a realistic fallback if trial access is unavailable, inbound-link planning, correct schema guidance, and explicit kill/iterate thresholds \u2014 all coherent with a low-authority startup. B is tighter and wins on named owner and numeric KPI targets plus a concrete candidate tool list, but its FAQPage schema recommendation is outdated, its top-3-in-6-months goal is unrealistic against G2/Forbes, and it slots its own product first while claiming neutrality; A's leaked tool-handoff/'validated' artifacts are noise but don't outweigh its substantive edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more usable differentiation mechanics (agency-shape 'best for' labels, client-portal comparison column, 'skip it if' lines, disclosure rules), a verification/pre-write checklist with a realistic fallback if trial access is unavailable, inbound-link planning, correct schema guidance, and explicit kill/iterate thresholds \u2014 all coherent with a low-authority startup. B is tighter and wins on named owner and numeric KPI targets plus a concrete candidate tool list, but its FAQPage schema recommendation is outdated, its top-3-in-6-months goal is unrealistic against G2/Forbes, and it slots its own product first while claiming neutrality; A's leaked tool-handoff/'validated' artifacts are noise but don't outweigh its substantive edge.\"}"
+}

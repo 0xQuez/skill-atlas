@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive day-paper/night-navy concept with three purpose-built feature visuals (sleep curve, shift schedule, recovery ring), alternating layouts, and a genuinely working email CTA with inline validation and an aria-live status; B is well-executed but reads as a standard dark SaaS template with numbered text cards and a dead href=\"#\" primary CTA. B edges A on contrast (A's small lavender kickers on paper fall below AA) and footer list semantics, but not enough to offset A's stronger hierarchy, craft, and functional completeness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive day-paper/night-navy concept with three purpose-built feature visuals (sleep curve, shift schedule, recovery ring), alternating layouts, and a genuinely working email CTA with inline validation and an aria-live status; B is well-executed but reads as a standard dark SaaS template with numbered text cards and a dead href=\\\"#\\\" primary CTA. B edges A on contrast (A's small lavender kickers on paper fall below AA) and footer list semantics, but not enough to offset A's stronger hierarchy, craft, and functional completeness.\"}"
+}

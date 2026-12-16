@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's subtitle is 32 characters (falsely labeled 29/30), breaking a hard constraint, and its copy leans on category clich\u00e9s \u2014 \"beautiful widgets,\" \"smart reminders,\" \"change everything\" \u2014 with vague specifics like \"no subscriptions to start.\" B delivers a distinct, consistent skeptical voice with concrete, differentiating claims (one repair per month, three free habits, one-time Pro purchase, CSV export), and its final subtitle fits the limit, though leaving the rejected 35-char draft in the deliverable is sloppy.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's subtitle is 32 characters (falsely labeled 29/30), breaking a hard constraint, and its copy leans on category clich\u00e9s \u2014 \\\"beautiful widgets,\\\" \\\"smart reminders,\\\" \\\"change everything\\\" \u2014 with vague specifics like \\\"no subscriptions to start.\\\" B delivers a distinct, consistent skeptical voice with concrete, differentiating claims (one repair per month, three free habits, one-time Pro purchase, CSV export), and its final subtitle fits the limit, though leaving the rejected 35-char draft in the deliverable is sloppy.\"}"
+}

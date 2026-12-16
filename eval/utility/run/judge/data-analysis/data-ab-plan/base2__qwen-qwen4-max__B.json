@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both derive the correct ~194.5k/arm sample size and 14-day duration, but A keeps the randomization/analysis unit consistent with the session-based power calculation and explicitly treats session-vs-user clustering, SRM (with an actual chi-square test), contamination, and CI interpretation; B powers on sessions yet analyzes 7-day per-user conversion and equates 560k sessions with 280k users, a unit conflation that undermines its own sizing and metric definition. B's non-inferiority guardrail framing and CI-based ship rule are better than A's double-hurdle rule, and A has minor blemishes (a broken illustrative MDE snippet, ~46k vs ~50k approximation, a SQL column/alias bug), but these are peripheral relative to B's core inconsistency.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both derive the correct ~194.5k/arm sample size and 14-day duration, but A keeps the randomization/analysis unit consistent with the session-based power calculation and explicitly treats session-vs-user clustering, SRM (with an actual chi-square test), contamination, and CI interpretation; B powers on sessions yet analyzes 7-day per-user conversion and equates 560k sessions with 280k users, a unit conflation that undermines its own sizing and metric definition. B's non-inferiority guardrail framing and CI-based ship rule are better than A's double-hurdle rule, and A has minor blemishes (a broken illustrative MDE snippet, ~46k vs ~50k approximation, a SQL column/alias bug), but these are peripheral relative to B's core inconsistency.\"}"
+}

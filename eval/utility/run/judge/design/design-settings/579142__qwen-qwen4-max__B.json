@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers more genuinely working behavior (key generation appends rows and updates the modal's key count, form validation, avatar initials sync, toggle feedback), proper landmarks/nav, display:none modal that stays out of the tab order, and cleaner delegated IIFE JavaScript, plus a brand mark that actually riffs on 'Patchwork'. A's focus trap and slightly better faint-text contrast are real wins, but its closed modal remains keyboard-focusable, it relies on inline onclick handlers, and several controls (generate key, avatar remove, toggles) are toast-only stubs.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers more genuinely working behavior (key generation appends rows and updates the modal's key count, form validation, avatar initials sync, toggle feedback), proper landmarks/nav, display:none modal that stays out of the tab order, and cleaner delegated IIFE JavaScript, plus a brand mark that actually riffs on 'Patchwork'. A's focus trap and slightly better faint-text contrast are real wins, but its closed modal remains keyboard-focusable, it relies on inline onclick handlers, and several controls (generate key, avatar remove, toggles) are toast-only stubs.\"}"
+}

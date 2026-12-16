@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers more executable detail (exact in-product invite paths, a copy-paste invite message, an objection\u2192answer table, suppression/branching rules, and A/B tests) while flagging unverified product claims rather than asserting them as A does. A is cleaner in its single-behavior escalation but stays at the level of framing advice, and its staffed 'we'll be your reviewer' offer is less realistic at trial scale; neither supplies real target metrics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers more executable detail (exact in-product invite paths, a copy-paste invite message, an objection\\u2192answer table, suppression/branching rules, and A/B tests) while flagging unverified product claims rather than asserting them as A does. A is cleaner in its single-behavior escalation but stays at the level of framing advice, and its staffed 'we'll be your reviewer' offer is less realistic at trial scale; neither supplies real target metrics.\"}"
+}

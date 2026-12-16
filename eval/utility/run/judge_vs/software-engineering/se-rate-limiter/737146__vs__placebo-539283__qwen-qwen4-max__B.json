@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both cores are correct and equivalent, but B is tighter and better encapsulated (read-only properties, parametrized validation, thread-safe fake clock, contention tests for both under- and over-subscription) with no untested extras. A adds an untested blocking acquire() that mixes real time.sleep with an injected clock, and labels a duplicate concurrency test as exercising refill when no time ever advances.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both cores are correct and equivalent, but B is tighter and better encapsulated (read-only properties, parametrized validation, thread-safe fake clock, contention tests for both under- and over-subscription) with no untested extras. A adds an untested blocking acquire() that mixes real time.sleep with an injected clock, and labels a duplicate concurrency test as exercising refill when no time ever advances.\"}"
+}

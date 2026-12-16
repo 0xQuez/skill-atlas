@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A actually preserves the public callback contract via a thin adapter over the async core and backs it with concrete characterization tests covering every failure branch, whereas B silently changes the exported signature to promise-only (a breaking change the task forbade) and its rollout snippet exports an undefined `loadConfigCallback` while claiming behavior is preserved. A has minor blemishes (unused `fs` require, an imprecise claim about non-string `dataDir` error parity), but B's core deliverable contradicts the requirement and offers only described, not written, tests.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A actually preserves the public callback contract via a thin adapter over the async core and backs it with concrete characterization tests covering every failure branch, whereas B silently changes the exported signature to promise-only (a breaking change the task forbade) and its rollout snippet exports an undefined `loadConfigCallback` while claiming behavior is preserved. A has minor blemishes (unused `fs` require, an imprecise claim about non-string `dataDir` error parity), but B's core deliverable contradicts the requirement and offers only described, not written, tests.\"}"
+}

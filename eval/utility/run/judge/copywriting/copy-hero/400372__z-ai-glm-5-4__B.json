@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers sharper, more concrete headlines (e.g., 'Your income is unpredictable. Your rent isn't.') and benefit-specific CTAs, while A's copy is competent but more generic. B's minor risk is inventing an unverified claim ('no bank login needed'), but its overall specificity and voice edge out A.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers sharper, more concrete headlines (e.g., 'Your income is unpredictable. Your rent isn't.') and benefit-specific CTAs, while A's copy is competent but more generic. B's minor risk is inventing an unverified claim ('no bank login needed'), but its overall specificity and voice edge out A.\"}"
+}

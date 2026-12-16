@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's subtitle runs 32 characters (misreported as 28), breaking a hard limit, and it leans on generic marketing filler plus an invented App Store testimonial; B's final fields all fit and its copy is sharper and more concrete (one repair per month, three free habits, one-time purchase, CSV export, opt-in iCloud) in a consistently dry, skeptical voice. B's only real flaw is leaving the discarded over-limit subtitle draft visible, which is untidy but not a delivered constraint breach.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's subtitle runs 32 characters (misreported as 28), breaking a hard limit, and it leans on generic marketing filler plus an invented App Store testimonial; B's final fields all fit and its copy is sharper and more concrete (one repair per month, three free habits, one-time purchase, CSV export, opt-in iCloud) in a consistently dry, skeptical voice. B's only real flaw is leaving the discarded over-limit subtitle draft visible, which is untidy but not a delivered constraint breach.\"}"
+}

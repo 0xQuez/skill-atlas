@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's OpenAPI excerpt is a valid 3.0.3 document (A declares 3.1.0 yet uses 3.0-only `nullable`, so null `returnedAt`/`nextCursor` would actually fail validation), and B's concurrency guarantee is self-contained (partial unique index + FOR UPDATE transaction) with correct reasoning that If-Match is only a client courtesy, plus better domain edge cases (reserved-copy checkout blocking, atomic hold promotion on return) and explicit trade-offs. A's primary conditional-UPDATE mechanism depends on an `expectedVersion` never supplied by its own request contract, and it claims If-Match/412 on POST /loans that its spec omits; B's flaws (Idempotency-Key 'required' vs required:false, undocumented `sort`/COPY_RESERVED) are milder.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's OpenAPI excerpt is a valid 3.0.3 document (A declares 3.1.0 yet uses 3.0-only `nullable`, so null `returnedAt`/`nextCursor` would actually fail validation), and B's concurrency guarantee is self-contained (partial unique index + FOR UPDATE transaction) with correct reasoning that If-Match is only a client courtesy, plus better domain edge cases (reserved-copy checkout blocking, atomic hold promotion on return) and explicit trade-offs. A's primary conditional-UPDATE mechanism depends on an `expectedVersion` never supplied by its own request contract, and it claims If-Match/412 on POST /loans that its spec omits; B's flaws (Idempotency-Key 'required' vs required:false, undocumented `sort`/COPY_RESERVED) are milder.\"}"
+}

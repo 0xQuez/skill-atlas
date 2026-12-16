@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A correctly makes the partial unique index the authoritative invariant with FOR UPDATE only for contention shaping, and specifies real idempotency semantics (request-hash conflict, response replay) plus hold-shelf/expiry interactions and a genuinely RFC 9457-conformant problem+json body; B's primary conditional UPDATE depends on an `expectedVersion` that its POST /loans contract never supplies (If-Match is claimed in prose but absent from the OpenAPI), conflates version mismatch with 409 COPY_UNAVAILABLE, misstates that optimistic versioning makes retries safe, and wraps problem details in a non-conformant `error` envelope served as application/json. Both share the OpenAPI 3.1 `nullable` misuse and neither offers tests, so the gap is moderate rather than large.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A correctly makes the partial unique index the authoritative invariant with FOR UPDATE only for contention shaping, and specifies real idempotency semantics (request-hash conflict, response replay) plus hold-shelf/expiry interactions and a genuinely RFC 9457-conformant problem+json body; B's primary conditional UPDATE depends on an `expectedVersion` that its POST /loans contract never supplies (If-Match is claimed in prose but absent from the OpenAPI), conflates version mismatch with 409 COPY_UNAVAILABLE, misstates that optimistic versioning makes retries safe, and wraps problem details in a non-conformant `error` envelope served as application/json. Both share the OpenAPI 3.1 `nullable` misuse and neither offers tests, so the gap is moderate rather than large.\"}"
+}

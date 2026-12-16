@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver the same warm editorial concept with all required elements, but A ships stronger accessibility and craft: skip link, explicit focus-visible rings (including inverted ones on the dark contact panel), 44px targets, aria-labelledby landmarks, a semantic dl for facts, and a darker accent-ink that keeps small uppercase labels above contrast thresholds where B's #c2452d tags sit right at/below 4.5:1. B's 3\u21922\u21921 card grid is a nicer breakpoint progression, but it lacks focus styling and a skip link, hides nav with no fallback, uses inline footer styles, and its social links are dead #contact anchors.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver the same warm editorial concept with all required elements, but A ships stronger accessibility and craft: skip link, explicit focus-visible rings (including inverted ones on the dark contact panel), 44px targets, aria-labelledby landmarks, a semantic dl for facts, and a darker accent-ink that keeps small uppercase labels above contrast thresholds where B's #c2452d tags sit right at/below 4.5:1. B's 3\u21922\u21921 card grid is a nicer breakpoint progression, but it lacks focus styling and a skip link, hides nav with no fallback, uses inline footer styles, and its social links are dead #contact anchors.\"}"
+}

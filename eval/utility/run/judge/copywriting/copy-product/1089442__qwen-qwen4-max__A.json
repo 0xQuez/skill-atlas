@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both hit the word range and required specs, but A burns roughly 25 words restating 'handmade/small batch/no two alike' after already establishing it, and closes on boilerplate cart-pushing; B integrates the specs into concrete benefits (wide base sits securely, heat retention through the last sip, easy cleanup) with a steadier voice. B's dishwasher-safe claim is an invented spec and the gift line is clich\u00e9, which keeps it from scoring higher.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both hit the word range and required specs, but A burns roughly 25 words restating 'handmade/small batch/no two alike' after already establishing it, and closes on boilerplate cart-pushing; B integrates the specs into concrete benefits (wide base sits securely, heat retention through the last sip, easy cleanup) with a steadier voice. B's dishwasher-safe claim is an invented spec and the gift line is clich\u00e9, which keeps it from scoring higher.\"}"
+}

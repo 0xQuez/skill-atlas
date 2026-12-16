@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver correct, idiomatic designs with atomic CAS checkout, DB-level unique indexes, cursor pagination, RFC 9457-style errors, and valid OpenAPI excerpts. A is broader (ETag/412 wiring, security scheme, fuller error catalog) but its partial unique index only covers status='active' despite modeling 'overdue' as a distinct status, whereas B correctly indexes both \u2014 offsetting flaws make them roughly equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver correct, idiomatic designs with atomic CAS checkout, DB-level unique indexes, cursor pagination, RFC 9457-style errors, and valid OpenAPI excerpts. A is broader (ETag/412 wiring, security scheme, fuller error catalog) but its partial unique index only covers status='active' despite modeling 'overdue' as a distinct status, whereas B correctly indexes both \u2014 offsetting flaws make them roughly equal.\"}"
+}

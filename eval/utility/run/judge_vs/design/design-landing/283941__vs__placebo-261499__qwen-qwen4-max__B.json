@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers the same night-shift mood with a more intentional editorial layout (alternating feature sections with mock UI panels, stat strip, clock hero) plus real accessibility work A omits: skip link, visible :focus-visible ring, semantic nav/footer lists, 44\u201352px tap targets, scroll-margin for the sticky header, and a mobile-visible CTA rather than A's nav that simply disappears under 640px. A is polished but leans on a generic three-card grid, has no focus styles or skip link, an aria-label on a generic div, and anchor targets obscured by its sticky header.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers the same night-shift mood with a more intentional editorial layout (alternating feature sections with mock UI panels, stat strip, clock hero) plus real accessibility work A omits: skip link, visible :focus-visible ring, semantic nav/footer lists, 44\u201352px tap targets, scroll-margin for the sticky header, and a mobile-visible CTA rather than A's nav that simply disappears under 640px. A is polished but leans on a generic three-card grid, has no focus styles or skip link, an aria-label on a generic div, and anchor targets obscured by its sticky header.\"}"
+}

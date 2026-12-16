@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 4,
+ "reason": "A's fixture, worked row-by-row calculations, and assertions are internally consistent (dedupe drops C3, indices are looked up by customer_id), so its tests actually pass; B's tests index by original positional labels after drop_duplicates+reset_index, so cleaned.loc[1..4] refer to shifted rows and at least four tests fail or raise KeyError. B also leaves country-code-less phones as '+5551234567' vs '+15551234567', failing the stated normalization goal, whereas A converges them under an explicitly documented US assumption.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 4, \"reason\": \"A's fixture, worked row-by-row calculations, and assertions are internally consistent (dedupe drops C3, indices are looked up by customer_id), so its tests actually pass; B's tests index by original positional labels after drop_duplicates+reset_index, so cleaned.loc[1..4] refer to shifted rows and at least four tests fail or raise KeyError. B also leaves country-code-less phones as '+5551234567' vs '+15551234567', failing the stated normalization goal, whereas A converges them under an explicitly documented US assumption.\"}"
+}

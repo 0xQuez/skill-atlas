@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers the same scope with materially better accessibility and craft \u2014 real buttons per step, a labelled progressbar, designed :focus-visible rings, reduced-motion support, and tighter column/empty-state proportions \u2014 while B's clickable <li> steps have no role or state semantics, its progressbar is unnamed, placeholder text sits near 2.6:1 contrast, and it counts cards via a brittle `div[style*=\"border-radius:9px\"]` selector. B's genuine task-card creation is a real advantage over A's toast-only fake, but not enough to offset the semantic and maintainability gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers the same scope with materially better accessibility and craft \u2014 real buttons per step, a labelled progressbar, designed :focus-visible rings, reduced-motion support, and tighter column/empty-state proportions \u2014 while B's clickable <li> steps have no role or state semantics, its progressbar is unnamed, placeholder text sits near 2.6:1 contrast, and it counts cards via a brittle `div[style*=\\\"border-radius:9px\\\"]` selector. B's genuine task-card creation is a real advantage over A's toast-only fake, but not enough to offset the semantic and maintainability gaps.\"}"
+}

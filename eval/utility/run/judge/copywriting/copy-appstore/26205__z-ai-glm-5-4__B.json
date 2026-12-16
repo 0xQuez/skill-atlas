@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a sharper, more distinctive voice with concrete, non-generic claims (three-second interaction, offline data, no streak-freeze upsell) that speak to a real customer pain point. A is clean and compliant but relies on more generic benefit language.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a sharper, more distinctive voice with concrete, non-generic claims (three-second interaction, offline data, no streak-freeze upsell) that speak to a real customer pain point. A is clean and compliant but relies on more generic benefit language.\"}"
+}

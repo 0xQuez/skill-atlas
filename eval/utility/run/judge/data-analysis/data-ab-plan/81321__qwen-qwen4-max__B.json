@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "Both derive the same correct ~194.5k/arm, but A silently equates 40k site-wide sessions/day with checkout-eligible traffic and concludes a 10\u201314 day test, while its primary metric is orders/checkout sessions \u2014 an internal inconsistency that likely understates duration by 5x; B explicitly surfaces this denominator ambiguity, gives conditional durations and an honest MDE fallback. A's pre-registered guardrail thresholds are a plus, but its MDE code is non-functional and its SQL filters on a SELECT alias; B's SQL also has flaws (unbounded orders window, refund denominator), so the edge is decisive framing rather than execution polish.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"Both derive the same correct ~194.5k/arm, but A silently equates 40k site-wide sessions/day with checkout-eligible traffic and concludes a 10\u201314 day test, while its primary metric is orders/checkout sessions \u2014 an internal inconsistency that likely understates duration by 5x; B explicitly surfaces this denominator ambiguity, gives conditional durations and an honest MDE fallback. A's pre-registered guardrail thresholds are a plus, but its MDE code is non-functional and its SQL filters on a SELECT alias; B's SQL also has flaws (unbounded orders window, refund denominator), so the edge is decisive framing rather than execution polish.\"}"
+}

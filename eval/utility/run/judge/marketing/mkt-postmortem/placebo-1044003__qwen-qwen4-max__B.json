@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A's diagnosis is causally sound (rank drives traffic, not landing-page conversion driving rank) and statistically honest about n=9, with kill criteria and sample-size thresholds on every test; B's central claim that a 7.4% signup rate kept the launch out of the top 10 is wrong, and its 15\u201330% week-1 freemium paid benchmark is fabricated, mislabeling a healthy step as a leak and misdirecting prioritization. B's execution detail (paywall config, day-3 email copy, retroactive cohort send) is genuinely sharper, but it doesn't offset the flawed grounding and the inverted closing diagnosis.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A's diagnosis is causally sound (rank drives traffic, not landing-page conversion driving rank) and statistically honest about n=9, with kill criteria and sample-size thresholds on every test; B's central claim that a 7.4% signup rate kept the launch out of the top 10 is wrong, and its 15\u201330% week-1 freemium paid benchmark is fabricated, mislabeling a healthy step as a leak and misdirecting prioritization. B's execution detail (paywall config, day-3 email copy, retroactive cohort send) is genuinely sharper, but it doesn't offset the flawed grounding and the inverted closing diagnosis.\"}"
+}

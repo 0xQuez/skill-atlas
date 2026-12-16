@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "A has sharper positioning and ICP detail, but its core numbers don't hold together: 120 paying/~$1,500 MRR while the primary launch mechanic is 100 lifetime seats, a CAC<$15 gate that $3k/100 customers can't satisfy, and a stated 'concentrate spend on launch week' strategy that actually spends newsletters and retargeting in week 4. B is internally consistent and executable \u2014 paid sends timed to the launch spike, contingency gated on Day-14 UTM data, activation instrumented Day 1, a sustainable locked-for-life price instead of an MRR-cannibalizing LTD, and a genuinely product-specific proof point (local-first search) that addresses the real objection to encrypted mail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"A has sharper positioning and ICP detail, but its core numbers don't hold together: 120 paying/~$1,500 MRR while the primary launch mechanic is 100 lifetime seats, a CAC<$15 gate that $3k/100 customers can't satisfy, and a stated 'concentrate spend on launch week' strategy that actually spends newsletters and retargeting in week 4. B is internally consistent and executable \u2014 paid sends timed to the launch spike, contingency gated on Day-14 UTM data, activation instrumented Day 1, a sustainable locked-for-life price instead of an MRR-cannibalizing LTD, and a genuinely product-specific proof point (local-first search) that addresses the real objection to encrypted mail.\"}"
+}

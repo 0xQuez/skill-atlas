@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers genuinely product-specific trust assets (a versioned 'privacy receipts' network-call ledger, one-click export demo, inbox-audit research calls) and audience-grounded discipline (HN-skeptic test, explicit channel skips, a cut-if-behind priority list) that A's largely template indie-launch playbook \u2014 PH spike, swag, hashtags, paid social \u2014 doesn't match, and A's core 'servers see ciphertext only' claim contradicts its own 'connect an inbox' activation step. A's funnel math is more coherent (B's 120 activated trials yielding 60\u201390 paying and a 1,200-name list from 300 signups don't reconcile, and its $800 paid tests appear to double-count the buffer), but that single advantage doesn't outweigh B's stronger insight, coherence, and resource realism.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers genuinely product-specific trust assets (a versioned 'privacy receipts' network-call ledger, one-click export demo, inbox-audit research calls) and audience-grounded discipline (HN-skeptic test, explicit channel skips, a cut-if-behind priority list) that A's largely template indie-launch playbook \u2014 PH spike, swag, hashtags, paid social \u2014 doesn't match, and A's core 'servers see ciphertext only' claim contradicts its own 'connect an inbox' activation step. A's funnel math is more coherent (B's 120 activated trials yielding 60\u201390 paying and a 1,200-name list from 300 signups don't reconcile, and its $800 paid tests appear to double-count the buffer), but that single advantage doesn't outweigh B's stronger insight, coherence, and resource realism.\"}"
+}

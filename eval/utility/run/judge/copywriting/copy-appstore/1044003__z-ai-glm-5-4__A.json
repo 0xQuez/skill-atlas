@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a distinct, consistent voice with specific, honest claims (streak resets, one repair per month, one-time purchase) and fully compliant final copy, while B is compliant but generic ('gentle reminders, beautiful widgets'). B's promotional text also contradicts A-style honesty only in tone, but its claims are less differentiated.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a distinct, consistent voice with specific, honest claims (streak resets, one repair per month, one-time purchase) and fully compliant final copy, while B is compliant but generic ('gentle reminders, beautiful widgets'). B's promotional text also contradicts A-style honesty only in tone, but its claims are less differentiated.\"}"
+}

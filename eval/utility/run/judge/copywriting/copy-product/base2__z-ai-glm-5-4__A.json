@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both are clear, on-voice, and hit every brief constraint, but A's claims are more specific and grounded (glazed interior wipes clean, no specialty supplies) while B invents an unsupported dishwasher-safe claim. A's gift angle and 'person, not a machine' line add persuasive specificity without padding.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both are clear, on-voice, and hit every brief constraint, but A's claims are more specific and grounded (glazed interior wipes clean, no specialty supplies) while B invents an unsupported dishwasher-safe claim. A's gift angle and 'person, not a machine' line add persuasive specificity without padding.\"}"
+}

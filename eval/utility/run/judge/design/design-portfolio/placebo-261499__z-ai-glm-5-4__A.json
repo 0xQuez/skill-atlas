@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive composition (dark about section with portrait, marquee strip, hero stats aside) with equally clean code and reduced-motion handling, while B is solid but more conventional. Both meet all requested elements and accessibility basics comparably.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive composition (dark about section with portrait, marquee strip, hero stats aside) with equally clean code and reduced-motion handling, while B is solid but more conventional. Both meet all requested elements and accessibility basics comparably.\"}"
+}

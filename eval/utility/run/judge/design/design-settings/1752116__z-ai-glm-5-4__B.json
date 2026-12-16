@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1752116",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested sections with strong accessibility and working interactions; B edges ahead with prefers-reduced-motion support, a functional discard that reverts values, and richer section iconography, while A's removal animation and empty state are comparable strengths.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested sections with strong accessibility and working interactions; B edges ahead with prefers-reduced-motion support, a functional discard that reverts values, and richer section iconography, while A's removal animation and empty state are comparable strengths.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a genuinely executable 30 days \u2014 day-level tasks through Day 30, explicit founder/generalist ownership, a launch-day runbook, and a Day-25 kill/reallocate gate \u2014 plus the sharper audience insight that privacy alone won't overcome email switching costs. B is cleaner on budget math (A's table sums to $2,700, not $3,000), states actual pricing, and is more coherent on privacy (A's retargeting pixel contradicts its own positioning), but its Days 15\u201330 collapse into vague weekly themes and its targets/proof claims are less operationalized.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a genuinely executable 30 days \u2014 day-level tasks through Day 30, explicit founder/generalist ownership, a launch-day runbook, and a Day-25 kill/reallocate gate \u2014 plus the sharper audience insight that privacy alone won't overcome email switching costs. B is cleaner on budget math (A's table sums to $2,700, not $3,000), states actual pricing, and is more coherent on privacy (A's retargeting pixel contradicts its own positioning), but its Days 15\u201330 collapse into vague weekly themes and its targets/proof claims are less operationalized.\"}"
+}

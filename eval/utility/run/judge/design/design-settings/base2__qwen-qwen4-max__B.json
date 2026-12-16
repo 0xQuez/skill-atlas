@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver a competent dark dev-tool aesthetic with all required sections, but A uses real section headings with aria-labelledby, native checkbox toggles, an aria-live toast region, and aria-describedby on the modal, while B relies on non-heading divs, a silent toast, and lower-contrast faint text (~3.3:1). B's mobile stacking and arm-then-confirm revoke are nicer touches, yet A's stronger semantics and contrast outweigh them despite its cramped danger row on narrow screens.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver a competent dark dev-tool aesthetic with all required sections, but A uses real section headings with aria-labelledby, native checkbox toggles, an aria-live toast region, and aria-describedby on the modal, while B relies on non-heading divs, a silent toast, and lower-contrast faint text (~3.3:1). B's mobile stacking and arm-then-confirm revoke are nicer touches, yet A's stronger semantics and contrast outweigh them despite its cramped danger row on narrow screens.\"}"
+}

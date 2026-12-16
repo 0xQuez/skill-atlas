@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A's findings are factually sound and it covers NULL amounts, the dict-row assumption, and a concrete test list, whereas B asserts a false failure mode (int + Decimal does not raise TypeError), misstates MySQL placeholder syntax, and its rewrite invents schema columns (created_at, id) plus a hardcoded status whitelist while still crashing on NULL amounts. A is not flawless \u2014 its final refactor narrows SELECT to only amount (breaking the returned 'orders' contract) and assumes a context-manager cursor \u2014 but these are lesser defects than B's incorrect claims and unverified schema assumptions.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A's findings are factually sound and it covers NULL amounts, the dict-row assumption, and a concrete test list, whereas B asserts a false failure mode (int + Decimal does not raise TypeError), misstates MySQL placeholder syntax, and its rewrite invents schema columns (created_at, id) plus a hardcoded status whitelist while still crashing on NULL amounts. A is not flawless \\u2014 its final refactor narrows SELECT to only amount (breaking the returned 'orders' contract) and assumes a context-manager cursor \\u2014 but these are lesser defects than B's incorrect claims and unverified schema assumptions.\"}"
+}

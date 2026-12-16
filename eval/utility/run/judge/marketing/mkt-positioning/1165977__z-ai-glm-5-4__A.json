@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both are specific, audience-grounded, and strategically coherent with realistic claims; A edges out slightly on measurable outcomes (60\u201380% time reduction, first-quarter payback) and explicit objection handling, though neither fully delivers owner/timeline action steps the rubric asks for.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both are specific, audience-grounded, and strategically coherent with realistic claims; A edges out slightly on measurable outcomes (60\u201380% time reduction, first-quarter payback) and explicit objection handling, though neither fully delivers owner/timeline action steps the rubric asks for.\"}"
+}

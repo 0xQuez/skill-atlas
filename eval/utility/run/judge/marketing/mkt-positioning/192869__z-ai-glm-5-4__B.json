@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more actionable, rubric-aligned content: objection handling per pillar, honest guidance to instrument real metrics rather than inventing them, and a competitive framing table. A is strong and specific but leans on unverified proof-point numbers and offers less operational guidance.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more actionable, rubric-aligned content: objection handling per pillar, honest guidance to instrument real metrics rather than inventing them, and a competitive framing table. A is strong and specific but leans on unverified proof-point numbers and offers less operational guidance.\"}"
+}

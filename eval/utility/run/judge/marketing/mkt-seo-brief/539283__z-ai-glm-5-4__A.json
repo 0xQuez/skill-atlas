@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more actionable and measurable: named owner, word counts per section, a worked 15-seat cost example listicles skip, and time-bound 30/60/90-day metric targets. B is coherent and well-grounded but slightly less specific on ownership, timelines, and quantified goals.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more actionable and measurable: named owner, word counts per section, a worked 15-seat cost example listicles skip, and time-bound 30/60/90-day metric targets. B is coherent and well-grounded but slightly less specific on ownership, timelines, and quantified goals.\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "skill_id": "1558915",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your business data stays safe and online.** Our system keeps your information private with bank-level encryption, and an independent auditor has confirmed our security practices (SOC 2 Type II). It's built to grow with you\u2014handling more customers and more work without slowing down or going offline. No tech skills needed: we manage the complexity, so you can focus on running your business.\n\nRationale: I swapped jargon for the owner's concerns (data safety, uptime, growth) and moved the SOC 2 proof to where skepticism about \"bank-level\" claims arises. The closing line removes the fear that the tool requires technical effort.",
+ "prompt_tokens": 1796,
+ "completion_tokens": 129
+}

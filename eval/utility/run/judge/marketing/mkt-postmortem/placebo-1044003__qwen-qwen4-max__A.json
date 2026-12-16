@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A is more concretely habit-app-specific and executable (paywall trigger config, day-3 email copy, named events, retroactive re-engagement of the 131 non-payers \u2014 the only cheap lever available with no live traffic), and its dependency ordering is coherent; its invented benchmarks and the false claim that signup rate drives PH rank are real flaws. B is better calibrated on n=9 and adds kill criteria, but its weeks 1\u20132 A/B test (3,000 visitors) and 3-variant paywall test (600 paywall views) cannot reach sample before the week 4\u20135 relaunch, and it never mines the existing signup cohort.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A is more concretely habit-app-specific and executable (paywall trigger config, day-3 email copy, named events, retroactive re-engagement of the 131 non-payers \u2014 the only cheap lever available with no live traffic), and its dependency ordering is coherent; its invented benchmarks and the false claim that signup rate drives PH rank are real flaws. B is better calibrated on n=9 and adds kill criteria, but its weeks 1\u20132 A/B test (3,000 visitors) and 3-variant paywall test (600 paywall views) cannot reach sample before the week 4\u20135 relaunch, and it never mines the existing signup cohort.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more concrete, product-specific execution (exact paywall triggers, a fully written 5-email sequence, retroactive re-engagement of the 140-signup cohort, event-level instrumentation) with clear sequencing rationale. B is analytically sharper in places (small-sample caveat on n=9, kill criteria), but its experiments are somewhat less specified and its referral loop is a weaker fit for the diagnosed problems.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more concrete, product-specific execution (exact paywall triggers, a fully written 5-email sequence, retroactive re-engagement of the 140-signup cohort, event-level instrumentation) with clear sequencing rationale. B is analytically sharper in places (small-sample caveat on n=9, kill criteria), but its experiments are somewhat less specified and its referral loop is a weaker fit for the diagnosed problems.\"}"
+}

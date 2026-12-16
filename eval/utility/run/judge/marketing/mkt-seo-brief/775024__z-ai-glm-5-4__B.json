@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are strong, agency-specific, and strategically coherent; A edges out with a named owner, concrete internal link URLs, and clearer review cadence, while B counters with seat-count pricing math and a pre-writing gaps section, making them nearly equal.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are strong, agency-specific, and strategically coherent; A edges out with a named owner, concrete internal link URLs, and clearer review cadence, while B counters with seat-count pricing math and a pre-writing gaps section, making them nearly equal.\"}"
+}

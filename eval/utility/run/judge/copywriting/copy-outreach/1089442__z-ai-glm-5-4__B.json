@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1089442",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a sharper, more distinct contrarian angle with a concrete customer benefit (renting/buying without a credit score) and specific proof points, while B's takeaways are more generic despite one credible stat. Both follow constraints, but A is more persuasive and specific.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a sharper, more distinct contrarian angle with a concrete customer benefit (renting/buying without a credit score) and specific proof points, while B's takeaways are more generic despite one credible stat. Both follow constraints, but A is more persuasive and specific.\"}"
+}

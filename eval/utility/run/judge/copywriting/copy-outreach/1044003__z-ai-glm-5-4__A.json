@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A pairs a specific episode reference with hard, verifiable-sounding metrics (61% fee reduction, 40,000 accounts) and a named limitation, making its customer benefit concrete. B's angle is compelling but leans on curiosity-bait ('the three numbers lenders actually care about') without evidence, weakening its specificity.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A pairs a specific episode reference with hard, verifiable-sounding metrics (61% fee reduction, 40,000 accounts) and a named limitation, making its customer benefit concrete. B's angle is compelling but leans on curiosity-bait ('the three numbers lenders actually care about') without evidence, weakening its specificity.\"}"
+}

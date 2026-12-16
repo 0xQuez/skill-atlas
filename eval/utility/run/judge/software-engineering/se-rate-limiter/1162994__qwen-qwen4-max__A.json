@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A's `test_concurrent_allow_with_refill` is genuinely nondeterministic: busy-spinning workers can be starved while the main thread advances the fake clock in one GIL slice (capping tokens at burst), so the `granted >= 100` lower bound can fail, contradicting its claim of full CI reproducibility; A also accepts burst < 1, yielding a limiter that can never allow. B's suite is fully deterministic, validates capacity >= 1, and both handles and verifies recovery from a backwards clock, though its second concurrency test is misnamed (it never advances the clock, duplicating the first).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A's `test_concurrent_allow_with_refill` is genuinely nondeterministic: busy-spinning workers can be starved while the main thread advances the fake clock in one GIL slice (capping tokens at burst), so the `granted >= 100` lower bound can fail, contradicting its claim of full CI reproducibility; A also accepts burst < 1, yielding a limiter that can never allow. B's suite is fully deterministic, validates capacity >= 1, and both handles and verifies recovery from a backwards clock, though its second concurrency test is misnamed (it never advances the clock, duplicating the first).\"}"
+}

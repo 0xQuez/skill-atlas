@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's headlines are sharper and more persuasive ('Your income isn't steady. Your budget can be.'; 'not a salary you don't have'), its voice is consistently plainspoken, and its three angles are genuinely distinct, whereas A's options 1 and 3 both land on the same safe-to-spend/tax promise and its 'Start your first Tally' CTA is vague. B loses a little for the unsupported 'free' claim and a slightly generic Option 2 subhead, but delivers stronger copy overall.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's headlines are sharper and more persuasive ('Your income isn't steady. Your budget can be.'; 'not a salary you don't have'), its voice is consistently plainspoken, and its three angles are genuinely distinct, whereas A's options 1 and 3 both land on the same safe-to-spend/tax promise and its 'Start your first Tally' CTA is vague. B loses a little for the unsupported 'free' claim and a slightly generic Option 2 subhead, but delivers stronger copy overall.\"}"
+}

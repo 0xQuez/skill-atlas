@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "skill_id": "1558915",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Homepage Hero: Three Alternatives\n\n---\n\n## Option A \u2014 Problem-led (for freelancers who haven't named the pain yet)\n\n**Headline:** Some months you earn \u00a38,000. Some months you earn \u00a3900. Your budget shouldn't fall apart either way.\n\n**Subheadline:** Tally smooths your income across the year, so you always know what you can safely spend this month \u2014 even when you don't know what's landing next.\n\n**CTA:** See how Tally handles a lumpy month \u2192\n\n---\n\n## Option B \u2014 Outcome-led (for freelancers who know the problem and want relief)\n\n**Headline:** Budget like your income is steady. Even though it isn't.\n\n**Subheadline:** Set aside tax, cover the quiet months, and get a clear \"safe to spend\" number every week \u2014 built for freelancers paid in bursts, not paycheques.\n\n**CTA:** Get my safe-to-spend number \u2192\n\n---\n\n## Option C \u2014 Identity-led (for freelancers who are proud of the way they work)\n\n**Headline:** Built for the way freelancers actually get paid.\n\n**Subheadline:** Irregular invoices, quarterly tax bills, and months that swing wildly \u2014 Tally is the budgeting app designed around all three, not retrofitted from one built for salaries.\n\n**CTA:** Start your first month free \u2192\n\n---\n\n**Rationale:** A leads with problem agitation for unaware readers, B leads with the desired end-state and a concrete \"safe to spend\" promise for problem-aware readers, and C leads with identity and differentiation for readers comparing tools. Each CTA is a low-friction, specific next step rather than a generic \"Sign up,\" and no option claims a measured outcome (e.g. \"save 20%\") that would need verified customer data behind it.",
+ "prompt_tokens": 1776,
+ "completion_tokens": 373
+}

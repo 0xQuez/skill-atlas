@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a sharper, product-specific diagnosis with concrete hypotheses, owners/timelines, and measurable success bars per experiment, plus a coherent 'fix conversion before relaunch' strategy. B is competent but its diagnosis is more generic, includes irrelevant boilerplate handoffs, and its relaunch-first plan is less grounded in the funnel math.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a sharper, product-specific diagnosis with concrete hypotheses, owners/timelines, and measurable success bars per experiment, plus a coherent 'fix conversion before relaunch' strategy. B is competent but its diagnosis is more generic, includes irrelevant boilerplate handoffs, and its relaunch-first plan is less grounded in the funnel math.\"}"
+}

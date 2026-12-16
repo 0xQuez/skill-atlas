@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's concurrency design is internally coherent (row lock + status check, partial unique index as the real backstop, optional If-Match mapped to 412, idempotency-key retry semantics explained with concrete client-visible outcomes) and its error format is genuinely idiomatic RFC 7807 with the correct media type; B's primary conditional UPDATE requires an expectedVersion even though If-Match is documented as optional and collapses version mismatch into 409, contradicting its own 412 rule, and its {\"error\":{...}} envelope served as application/json is not RFC 9457 problem details. B is better on spec-level auth, deterministic cursor sort with tie-break, and strict input schemas, but both share the invalid nullable-in-3.1 usage and neither offers tests, so the core correctness and failure-mode reasoning tip it to A.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's concurrency design is internally coherent (row lock + status check, partial unique index as the real backstop, optional If-Match mapped to 412, idempotency-key retry semantics explained with concrete client-visible outcomes) and its error format is genuinely idiomatic RFC 7807 with the correct media type; B's primary conditional UPDATE requires an expectedVersion even though If-Match is documented as optional and collapses version mismatch into 409, contradicting its own 412 rule, and its {\\\"error\\\":{...}} envelope served as application/json is not RFC 9457 problem details. B is better on spec-level auth, deterministic cursor sort with tie-break, and strict input schemas, but both share the invalid nullable-in-3.1 usage and neither offers tests, so the core correctness and failure-mode reasoning tip it to A.\"}"
+}

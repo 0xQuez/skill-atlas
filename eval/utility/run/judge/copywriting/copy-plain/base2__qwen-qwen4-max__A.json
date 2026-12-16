@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B translates each claim into a felt benefit ('only you and the people you choose can see it,' 'so you don't have to take our word for it'), giving it clearer meaning for non-technical readers and a warmer, more consistent voice within the word limit. A leaves 'encrypted end to end' unexplained, invents an unsupported 'thousands of businesses' claim while foregrounding shared-platform risk, and its rationale misstates the word count.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B translates each claim into a felt benefit ('only you and the people you choose can see it,' 'so you don't have to take our word for it'), giving it clearer meaning for non-technical readers and a warmer, more consistent voice within the word limit. A leaves 'encrypted end to end' unexplained, invents an unsupported 'thousands of businesses' claim while foregrounding shared-platform risk, and its rationale misstates the word count.\"}"
+}

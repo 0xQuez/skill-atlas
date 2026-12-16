@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more intentional aesthetic (mono numerals, finance-grade palette), a grouped/scannable comparison table with an always-available scroll wrapper, exact annual math ($82.50 vs B's rounded $83), plus aria-labelledby sections, arrow-key toggle support, and mobile reordering of the featured card. B is competent but more template-generic, uses innerHTML swaps from data attributes, only enables table scrolling below 640px, and its prose overclaims 'automatically calculated' prices that are hardcoded.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more intentional aesthetic (mono numerals, finance-grade palette), a grouped/scannable comparison table with an always-available scroll wrapper, exact annual math ($82.50 vs B's rounded $83), plus aria-labelledby sections, arrow-key toggle support, and mobile reordering of the featured card. B is competent but more template-generic, uses innerHTML swaps from data attributes, only enables table scrolling below 640px, and its prose overclaims 'automatically calculated' prices that are hardcoded.\"}"
+}

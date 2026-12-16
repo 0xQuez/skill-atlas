@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete, working experience: a functional email capture with inline validation and aria-live status, richer purpose-built feature visuals, and stronger accessibility details (input focus rings, labeled form, social aria-labels). B is visually distinctive with its starfield and light testimonial band, but its CTAs are dead links and it lacks comparable interactive/accessibility polish.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete, working experience: a functional email capture with inline validation and aria-live status, richer purpose-built feature visuals, and stronger accessibility details (input focus rings, labeled form, social aria-labels). B is visually distinctive with its starfield and light testimonial band, but its CTAs are dead links and it lacks comparable interactive/accessibility polish.\"}"
+}

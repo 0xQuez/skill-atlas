@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "992225",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete and rigorous package: an atomic conditional UPDATE as the primary concurrency guard backed by a partial unique index, plus a fuller OpenAPI excerpt with reusable components, security scheme, and error examples. B is also strong (correct problem+json media type, good design rationale), but its OpenAPI is thinner and its concurrency section leans on row locks with the index as backstop rather than the tighter check-and-set predicate.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete and rigorous package: an atomic conditional UPDATE as the primary concurrency guard backed by a partial unique index, plus a fuller OpenAPI excerpt with reusable components, security scheme, and error examples. B is also strong (correct problem+json media type, good design rationale), but its OpenAPI is thinner and its concurrency section leans on row locks with the index as backstop rather than the tighter check-and-set predicate.\"}"
+}

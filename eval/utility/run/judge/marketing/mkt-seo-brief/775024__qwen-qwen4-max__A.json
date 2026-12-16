@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "775024",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's angle is genuinely harder to copy \u2014 published scoring rubric, cost math at 5/15/30 seats, segment-specific picks, and a lightweight original-data option \u2014 plus a pre-writing feasibility section that names who tests, pricing verification, and go/no-go decisions; B's comparison table defaults to 'starting price' (the exact listicle trap it critiques) and ranks its own product first, weakening its credibility claim. B's named owner, 30/60/90 cadence, and on-page/schema checklist are real advantages, but they don't offset the weaker differentiation and less agency-native shortlist logic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's angle is genuinely harder to copy \u2014 published scoring rubric, cost math at 5/15/30 seats, segment-specific picks, and a lightweight original-data option \u2014 plus a pre-writing feasibility section that names who tests, pricing verification, and go/no-go decisions; B's comparison table defaults to 'starting price' (the exact listicle trap it critiques) and ranks its own product first, weakening its credibility claim. B's named owner, 30/60/90 cadence, and on-page/schema checklist are real advantages, but they don't offset the weaker differentiation and less agency-native shortlist logic.\"}"
+}

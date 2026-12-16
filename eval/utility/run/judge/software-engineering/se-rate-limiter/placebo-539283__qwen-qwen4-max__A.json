@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both cores are correct and near-identical, but B adds parametrized validation and steady-state rate tests, keeps rate/capacity encapsulated, and avoids A's silently truncating int(capacity) cast and the untested, buggy 'acquire' helper (real sleep against an injectable clock can spin/never time out, plus a dead rate>0 branch). A's backwards-clock handling is marginally safer than B's resync (which can double-credit), and both share the same misnamed 'refill' concurrency test that never advances the clock.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both cores are correct and near-identical, but B adds parametrized validation and steady-state rate tests, keeps rate/capacity encapsulated, and avoids A's silently truncating int(capacity) cast and the untested, buggy 'acquire' helper (real sleep against an injectable clock can spin/never time out, plus a dead rate>0 branch). A's backwards-clock handling is marginally safer than B's resync (which can double-credit), and both share the same misnamed 'refill' concurrency test that never advances the clock.\"}"
+}

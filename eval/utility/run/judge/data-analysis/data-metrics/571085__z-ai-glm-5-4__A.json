@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both compute identical, correct metrics with sound reconciliation, strong investigation plans, and reasonable CEO charts. B is marginally cleaner (no self-contradicting caveat about data inconsistency, computes May end-active, adds data-integrity check), while A's slightly deeper analysis offsets little; essentially a near-tie.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both compute identical, correct metrics with sound reconciliation, strong investigation plans, and reasonable CEO charts. B is marginally cleaner (no self-contradicting caveat about data inconsistency, computes May end-active, adds data-integrity check), while A's slightly deeper analysis offsets little; essentially a near-tie.\"}"
+}

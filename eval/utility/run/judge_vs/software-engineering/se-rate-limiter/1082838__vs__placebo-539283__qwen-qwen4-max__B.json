@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "Both implementations are correct and idiomatic (lazy refill under a single lock, injectable monotonic clock), but A's entire suite is deterministic, whereas B's final concurrency test busy-spins workers while the main thread advances the fake clock and asserts granted >= 40 \u2014 an assertion that depends on real GIL scheduling and can plausibly fail, contradicting its claim of a fully deterministic, millisecond suite. A's only wart is the untested optional acquire() helper that mixes real sleep with the injected clock, plus a misleadingly named duplicate concurrency test; B's allow(n) extension is nice but doesn't offset the flaky verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"Both implementations are correct and idiomatic (lazy refill under a single lock, injectable monotonic clock), but A's entire suite is deterministic, whereas B's final concurrency test busy-spins workers while the main thread advances the fake clock and asserts granted >= 40 \u2014 an assertion that depends on real GIL scheduling and can plausibly fail, contradicting its claim of a fully deterministic, millisecond suite. A's only wart is the untested optional acquire() helper that mixes real sleep with the injected clock, plus a misleadingly named duplicate concurrency test; B's allow(n) extension is nice but doesn't offset the flaky verification.\"}"
+}

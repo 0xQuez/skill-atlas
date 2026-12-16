@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1089442",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's headlines are punchier and more distinct in angle (feast-or-famine, tax, confidence) with tighter, more specific subheads. B is solid but slightly wordier and its options overlap more in message.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's headlines are punchier and more distinct in angle (feast-or-famine, tax, confidence) with tighter, more specific subheads. B is solid but slightly wordier and its options overlap more in message.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "12425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A translates every original claim faithfully into plain-English benefits without inventing facts. B is punchier but fabricates specifics (free trial, setup in minutes, 'thousands of businesses') not supported by the source, undermining accuracy.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A translates every original claim faithfully into plain-English benefits without inventing facts. B is punchier but fabricates specifics (free trial, setup in minutes, 'thousands of businesses') not supported by the source, undermining accuracy.\"}"
+}

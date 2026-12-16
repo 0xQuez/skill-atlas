@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is stronger on the rubric's measurable-goals and grounded-insight criteria: it names a primary metric (invite within 10 days), proposes subject-line testing, and flags data assumptions to validate before shipping. A is solid and coherent but lighter on measurement and verification.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is stronger on the rubric's measurable-goals and grounded-insight criteria: it names a primary metric (invite within 10 days), proposes subject-line testing, and flags data assumptions to validate before shipping. A is solid and coherent but lighter on measurement and verification.\"}"
+}

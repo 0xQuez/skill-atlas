@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers a more distinctive aesthetic (yellow accent, mono labels, grain) and a better-structured comparison table with category group rows, plus a toggle thumb that measures actual button widths, whereas A's pill assumes equal-width buttons and can misalign. Both are accessible and complete, but B edges out on intentional design and robustness.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers a more distinctive aesthetic (yellow accent, mono labels, grain) and a better-structured comparison table with category group rows, plus a toggle thumb that measures actual button widths, whereas A's pill assumes equal-width buttons and can misalign. Both are accessible and complete, but B edges out on intentional design and robustness.\"}"
+}

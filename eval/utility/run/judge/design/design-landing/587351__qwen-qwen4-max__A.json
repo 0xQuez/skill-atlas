@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both are polished and on-brief, but B delivers a genuinely working CTA (email capture with validation, aria-label, role=status live region), better semantics (nav/article, aria-hidden decorative SVGs), an explicit input focus state, and keeps the headline first on mobile; A's terminal CTA is a dead href=\"#\", its phone jumps above the hero copy on small screens, and several footer/label greys sit near or below 4.5:1. A's midnight aesthetic is arguably more distinctive, but that doesn't outweigh B's functional and accessibility completeness.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both are polished and on-brief, but B delivers a genuinely working CTA (email capture with validation, aria-label, role=status live region), better semantics (nav/article, aria-hidden decorative SVGs), an explicit input focus state, and keeps the headline first on mobile; A's terminal CTA is a dead href=\\\"#\\\", its phone jumps above the hero copy on small screens, and several footer/label greys sit near or below 4.5:1. A's midnight aesthetic is arguably more distinctive, but that doesn't outweigh B's functional and accessibility completeness.\"}"
+}

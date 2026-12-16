@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both derive the same correct ~194.5k/arm sample size and ~10-day floor, but B is stronger on decision-relevant methodology: guardrails framed as non-inferiority with tolerances and CI-based inconclusiveness, server-side instrumentation/differential event loss, refund-tail power check, honest power/MDE caveats, and a nuanced ship rule (A rigidly requires point estimate \u22655% plus p<0.05, effectively undercutting its own power). Both SQL snippets are flawed (A references an unselected column and a SELECT alias in WHERE; B uses MIN instead of MAX for event flags), but A additionally ships a nonsensical MDE code stub and a guardrail query whose denominator is payment attempts, not sessions.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both derive the same correct ~194.5k/arm sample size and ~10-day floor, but B is stronger on decision-relevant methodology: guardrails framed as non-inferiority with tolerances and CI-based inconclusiveness, server-side instrumentation/differential event loss, refund-tail power check, honest power/MDE caveats, and a nuanced ship rule (A rigidly requires point estimate \u22655% plus p<0.05, effectively undercutting its own power). Both SQL snippets are flawed (A references an unselected column and a SELECT alias in WHERE; B uses MIN instead of MAX for event flags), but A additionally ships a nonsensical MDE code stub and a guardrail query whose denominator is payment attempts, not sessions.\"}"
+}

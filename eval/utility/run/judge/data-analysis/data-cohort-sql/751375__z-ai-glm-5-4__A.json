@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both compute retention correctly with sound edge-case handling, but A delivers a fully working wide pivot query and a concrete worked example, while B's wide version is left as an incomplete stub. A's edge-case discussion is also marginally more complete (divide-by-zero guard, pre-signup event options).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both compute retention correctly with sound edge-case handling, but A delivers a fully working wide pivot query and a concrete worked example, while B's wide version is left as an incomplete stub. A's edge-case discussion is also marginally more complete (divide-by-zero guard, pre-signup event options).\"}"
+}

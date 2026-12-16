@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "A miscalculates May (1000 \u2212 1010 = \u221210, not 0) and carries the error into its active_end and headline claim that growth is exactly flat, while its own code would output the correct \u221210; B's arithmetic is correct throughout and adds a start/end reconciliation check plus a data-integrity/definitional-change caveat. Both offer similar, sound investigation plans and the same dual-axis chart, so correctness and validation decide it.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"A miscalculates May (1000 \u2212 1010 = \u221210, not 0) and carries the error into its active_end and headline claim that growth is exactly flat, while its own code would output the correct \u221210; B's arithmetic is correct throughout and adds a start/end reconciliation check plus a data-integrity/definitional-change caveat. Both offer similar, sound investigation plans and the same dual-axis chart, so correctness and validation decide it.\"}"
+}

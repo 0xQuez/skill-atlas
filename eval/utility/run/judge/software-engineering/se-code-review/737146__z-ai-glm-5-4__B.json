@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B identifies a real correctness bug A missed (total computed over caller-supplied orders) and the tuple-vs-dict row access issue, while A contains a false claim that int + Decimal raises TypeError. Both cover the P0s equally well.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B identifies a real correctness bug A missed (total computed over caller-supplied orders) and the tuple-vs-dict row access issue, while A contains a false claim that int + Decimal raises TypeError. Both cover the P0s equally well.\"}"
+}

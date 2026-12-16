@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A's diagnosis is more defensible (correctly flags 7.4% visitor\u2192signup as healthy and pinpoints the unreported activation step as the blind spot), with coherent sequencing and realistic benchmarks. B is also strong and actionable but rests on a dubious 20\u201335% signup benchmark and a relaunch plan that strains a small team's resources.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A's diagnosis is more defensible (correctly flags 7.4% visitor\u2192signup as healthy and pinpoints the unreported activation step as the blind spot), with coherent sequencing and realistic benchmarks. B is also strong and actionable but rests on a dubious 20\u201335% signup benchmark and a relaunch plan that strains a small team's resources.\"}"
+}

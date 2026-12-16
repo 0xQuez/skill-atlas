@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, brand-appropriate aesthetic (mono numerals/eyebrow, tabular figures, grouped comparison rows with a highlighted Growth column) and materially better accessibility semantics \u2014 labeled icon-only cells, a table caption, keyboard support on the toggle \u2014 plus tighter responsive handling (featured card reordering, earlier table scroll). A is clean and fully functional but leans on a generic dark blue/teal gradient template, leaves \u2713/\u2014 glyphs unlabeled with a sub-3:1 'not included' color, and its comparison table is flat by comparison; both omit explicit focus-visible styles.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more intentional, brand-appropriate aesthetic (mono numerals/eyebrow, tabular figures, grouped comparison rows with a highlighted Growth column) and materially better accessibility semantics \u2014 labeled icon-only cells, a table caption, keyboard support on the toggle \u2014 plus tighter responsive handling (featured card reordering, earlier table scroll). A is clean and fully functional but leans on a generic dark blue/teal gradient template, leaves \u2713/\u2014 glyphs unlabeled with a sub-3:1 'not included' color, and its comparison table is flat by comparison; both omit explicit focus-visible styles.\"}"
+}

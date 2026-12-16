@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's options are more distinct in angle and voice, with sharper, more specific copy (e.g., 'pay yourself a paycheck', 'a slow month doesn't turn into a panic spiral'). B is solid but slightly more generic, and its Option 3 CTA ('Get my free tax buffer') promises a feature the brief doesn't confirm.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's options are more distinct in angle and voice, with sharper, more specific copy (e.g., 'pay yourself a paycheck', 'a slow month doesn't turn into a panic spiral'). B is solid but slightly more generic, and its Option 3 CTA ('Get my free tax buffer') promises a feature the brief doesn't confirm.\"}"
+}

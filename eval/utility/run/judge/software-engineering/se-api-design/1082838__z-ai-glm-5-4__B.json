@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1082838",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B covers more edge cases (required idempotency keys with key-reuse detection, hold lifecycle with claim/expiry, invalid-cursor handling, check-in mirror transaction) and its OpenAPI 3.0.3 excerpt is internally consistent, whereas A mixes 3.1 with 3.0-style nullable. Both give a sound double-borrow design (row lock + partial unique index), but B's rationale and failure-mode coverage are more complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B covers more edge cases (required idempotency keys with key-reuse detection, hold lifecycle with claim/expiry, invalid-cursor handling, check-in mirror transaction) and its OpenAPI 3.0.3 excerpt is internally consistent, whereas A mixes 3.1 with 3.0-style nullable. Both give a sound double-borrow design (row lock + partial unique index), but B's rationale and failure-mode coverage are more complete.\"}"
+}

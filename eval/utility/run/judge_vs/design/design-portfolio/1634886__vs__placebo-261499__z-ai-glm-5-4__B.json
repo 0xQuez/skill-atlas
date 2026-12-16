@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B's spec-sheet aesthetic (mono utility type, hard-shadow specimen card, grid-based SVG diagrams) feels more intentional and distinctive, and it includes explicit :focus-visible styles, whereas A is more feature-rich but closer to a polished editorial template with default focus outlines. Both deliver all required elements with solid responsive and reduced-motion handling.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B's spec-sheet aesthetic (mono utility type, hard-shadow specimen card, grid-based SVG diagrams) feels more intentional and distinctive, and it includes explicit :focus-visible styles, whereas A is more feature-rich but closer to a polished editorial template with default focus outlines. Both deliver all required elements with solid responsive and reduced-motion handling.\"}"
+}

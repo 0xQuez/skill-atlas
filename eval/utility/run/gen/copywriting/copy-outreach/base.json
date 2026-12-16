@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Guest pitch: the fintech founder who says \"no\" to your credit score\n\nHi [Host name],\n\nI'm Maya Chen, founder of Ledgerly. We help people build savings without touching a credit score \u2014 a topic your episode with [recent guest] circled but never landed.\n\nYour listeners hear \"build credit\" as the only path to financial health. I'd like to offer the contrarian, practical alternative: how to rent an apartment, buy a car, and get a mortgage with cash reserves instead of a FICO number. I've spent six years building underwriting models that prove it works, and I can share the three numbers lenders actually care about.\n\nHappy to send a one-page outline or record a 10-minute test clip. Would a 30-minute conversation in the next few weeks work?\n\nMaya Chen\nFounder, Ledgerly\n[email] \u00b7 [phone]\n\n---\n\nThe pitch leads with a specific, contrarian angle tied to the host's existing content rather than a generic bio, and closes with a low-friction ask (outline or test clip) that respects a mid-sized host's time.",
+ "prompt_tokens": 91,
+ "completion_tokens": 236
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more differentiated angle (profitability lens with original data moat), more specific measurable targets, and fuller production/ownership detail, while B is strong but slightly thinner on metrics and differentiation. Both are grounded and coherent; A edges out on rubric depth.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more differentiated angle (profitability lens with original data moat), more specific measurable targets, and fuller production/ownership detail, while B is strong but slightly thinner on metrics and differentiation. Both are grounded and coherent; A edges out on rubric depth.\"}"
+}

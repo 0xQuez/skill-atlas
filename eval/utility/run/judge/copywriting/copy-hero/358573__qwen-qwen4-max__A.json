@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's headlines are tighter and more memorable (\"Your income isn't steady. Your budget should be.\") with a consistent plain-spoken voice and clean, low-friction CTAs, while B leans on flatter descriptive lines and generic phrasing (\"a plan you can count on\") plus the confusing \"Start your first Tally.\" B earns credit for the concrete tax set-aside benefit A omits, but its longer headlines, employee-flavored \"paychecks,\" and invented pattern-learning claim weaken it overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's headlines are tighter and more memorable (\\\"Your income isn't steady. Your budget should be.\\\") with a consistent plain-spoken voice and clean, low-friction CTAs, while B leans on flatter descriptive lines and generic phrasing (\\\"a plan you can count on\\\") plus the confusing \\\"Start your first Tally.\\\" B earns credit for the concrete tax set-aside benefit A omits, but its longer headlines, employee-flavored \\\"paychecks,\\\" and invented pattern-learning claim weaken it overall.\"}"
+}

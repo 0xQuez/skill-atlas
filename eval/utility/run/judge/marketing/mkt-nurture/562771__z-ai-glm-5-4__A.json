@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A covers the full rubric including explicit measurement (invite rate per email, cohort conversion, secondary-link clicks) and clear exit rules, while B delivers equally specific, product-grounded emails but omits metrics. Both are strategically coherent and audience-specific, so the gap is small.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A covers the full rubric including explicit measurement (invite rate per email, cohort conversion, secondary-link clicks) and clear exit rules, while B delivers equally specific, product-grounded emails but omits metrics. Both are strategically coherent and audience-specific, so the gap is small.\"}"
+}

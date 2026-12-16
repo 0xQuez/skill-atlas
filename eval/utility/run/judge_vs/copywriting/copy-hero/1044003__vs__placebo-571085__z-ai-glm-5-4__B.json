@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A offers three genuinely distinct angles (reframing, self-paycheck, tax/gap) with a consistent empathetic voice, while B's options overlap heavily on the same pain despite sharper specifics like the $6,000/$900 contrast.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A offers three genuinely distinct angles (reframing, self-paycheck, tax/gap) with a consistent empathetic voice, while B's options overlap heavily on the same pain despite sharper specifics like the $6,000/$900 contrast.\"}"
+}

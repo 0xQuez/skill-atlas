@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver a similar warm editorial aesthetic with all required elements, but A adds explicit :focus-visible styles, reduced-motion handling in its JS, and a richer about section with a portrait figure. B is clean but slightly weaker on accessibility details (no focus styles) and its about section is text-only.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver a similar warm editorial aesthetic with all required elements, but A adds explicit :focus-visible styles, reduced-motion handling in its JS, and a richer about section with a portrait figure. B is clean but slightly weaker on accessibility details (no focus styles) and its about section is text-only.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's headlines are tighter and more distinctive (\"Your income isn't steady. Your budget can be.\" / \"Stop budgeting like you have a salary.\"), and it sustains one plain-spoken, punchy voice across all three with clear, low-friction CTAs. A earns points for the concrete tax set-aside benefit but undercuts itself with wordier headlines and two muddled CTAs (\"Start your first Tally,\" \"Get your flexible budget\") that don't tell the user what happens next.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's headlines are tighter and more distinctive (\\\"Your income isn't steady. Your budget can be.\\\" / \\\"Stop budgeting like you have a salary.\\\"), and it sustains one plain-spoken, punchy voice across all three with clear, low-friction CTAs. A earns points for the concrete tax set-aside benefit but undercuts itself with wordier headlines and two muddled CTAs (\\\"Start your first Tally,\\\" \\\"Get your flexible budget\\\") that don't tell the user what happens next.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B covers the rubric more completely: it defines primary/secondary metrics (invite rate within 24h, invited vs. non-invited trial\u2192paid cohorts), suppression triggers, sender ownership, and an A/B priority, while A offers no measurement or test plan at all. A's objection-handling insight is slightly sharper, but B matches it on product specificity and adds concrete send timing and step-level instructions, with only minor hedging about the already-stated 14-day trial.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B covers the rubric more completely: it defines primary/secondary metrics (invite rate within 24h, invited vs. non-invited trial\u2192paid cohorts), suppression triggers, sender ownership, and an A/B priority, while A offers no measurement or test plan at all. A's objection-handling insight is slightly sharper, but B matches it on product specificity and adds concrete send timing and step-level instructions, with only minor hedging about the already-stated 14-day trial.\"}"
+}

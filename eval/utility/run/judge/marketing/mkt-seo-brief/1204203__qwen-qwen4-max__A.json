@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more executable brief for a startup: a named, agency-native competitor set (Teamwork, Productive, Harvest/Forecast), explicit secondary keywords, a full on-page/schema/E-E-A-T checklist, and calibrated targets (top 10 at 90 days, ~500 sessions/mo, trial signups as the primary business KPI) with a quarterly pricing-refresh cadence. A's pricing-at-5/15/50-seats asset and day-60 iterate trigger are genuinely stronger differentiators, but its top-3-in-90-days / 2,000-sessions-by-month-3 goals against G2/Forbes are unrealistic for a startup blog, its tool slots remain placeholders, and it omits title/meta/URL/schema specifics; B's only real defects are minor (7 vs. 8 tools inconsistency, no publish date).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more executable brief for a startup: a named, agency-native competitor set (Teamwork, Productive, Harvest/Forecast), explicit secondary keywords, a full on-page/schema/E-E-A-T checklist, and calibrated targets (top 10 at 90 days, ~500 sessions/mo, trial signups as the primary business KPI) with a quarterly pricing-refresh cadence. A's pricing-at-5/15/50-seats asset and day-60 iterate trigger are genuinely stronger differentiators, but its top-3-in-90-days / 2,000-sessions-by-month-3 goals against G2/Forbes are unrealistic for a startup blog, its tool slots remain placeholders, and it omits title/meta/URL/schema specifics; B's only real defects are minor (7 vs. 8 tools inconsistency, no publish date).\"}"
+}

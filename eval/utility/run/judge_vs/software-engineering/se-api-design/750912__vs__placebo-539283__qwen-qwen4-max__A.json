@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver the same correct core guarantee (partial unique index on active loans plus SELECT ... FOR UPDATE in one transaction), consistent error envelopes, cursor pagination, and valid, self-consistent OpenAPI excerpts; A adds explicit TOCTOU reasoning and ETag guards on return/renew, while B adds auth/security schemes, Location headers, signed cursors, and idempotency-conflict semantics. Each has minor internal slips (A's 422 type missing from its enum and no securityScheme; B's COPY_RESERVED absent from its code table and 'requires Idempotency-Key' vs required:false), and neither includes tests, leaving them effectively equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver the same correct core guarantee (partial unique index on active loans plus SELECT ... FOR UPDATE in one transaction), consistent error envelopes, cursor pagination, and valid, self-consistent OpenAPI excerpts; A adds explicit TOCTOU reasoning and ETag guards on return/renew, while B adds auth/security schemes, Location headers, signed cursors, and idempotency-conflict semantics. Each has minor internal slips (A's 422 type missing from its enum and no securityScheme; B's COPY_RESERVED absent from its code table and 'requires Idempotency-Key' vs required:false), and neither includes tests, leaving them effectively equal.\"}"
+}

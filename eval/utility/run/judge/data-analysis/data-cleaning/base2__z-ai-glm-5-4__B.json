@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct, tested code with sound reasoning, but A is less destructive (dedupes on a normalized key while preserving the original email), exposes the ambiguous MM/DD vs DD/MM choice as a parameter, and returns an audit report of counts. B is solid but lowercases the stored email permanently and hardcodes the US date assumption without an escape hatch.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct, tested code with sound reasoning, but A is less destructive (dedupes on a normalized key while preserving the original email), exposes the ambiguous MM/DD vs DD/MM choice as a parameter, and returns an audit report of counts. B is solid but lowercases the stored email permanently and hardcodes the US date assumption without an escape hatch.\"}"
+}

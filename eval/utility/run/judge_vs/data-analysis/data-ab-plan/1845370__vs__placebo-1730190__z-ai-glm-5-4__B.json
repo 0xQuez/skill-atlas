@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are statistically correct (n\u2248194.5k/arm, proper two-proportion formula, sound guardrails and pitfalls); A edges out with a more complete decision framework, SRM code, rollout plan, and explicit handling of the checkout-eligible traffic assumption.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are statistically correct (n\u2248194.5k/arm, proper two-proportion formula, sound guardrails and pitfalls); A edges out with a more complete decision framework, SRM code, rollout plan, and explicit handling of the checkout-eligible traffic assumption.\"}"
+}

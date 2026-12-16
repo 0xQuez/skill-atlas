@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1222030",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both correctly identify the del-during-iteration root cause, the missing locking, lazy-eviction leak, and monotonic-clock issues, with sound locked fixes and a deterministic repro test. Each has minor flaws (A overstates determinism and its refreshed-key test doesn't exercise the race; B has a flaky 'assert errors' concurrency test and a muddled boundary discussion), leaving them roughly equal.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both correctly identify the del-during-iteration root cause, the missing locking, lazy-eviction leak, and monotonic-clock issues, with sound locked fixes and a deterministic repro test. Each has minor flaws (A overstates determinism and its refreshed-key test doesn't exercise the race; B has a flaky 'assert errors' concurrency test and a muddled boundary discussion), leaving them roughly equal.\"}"
+}

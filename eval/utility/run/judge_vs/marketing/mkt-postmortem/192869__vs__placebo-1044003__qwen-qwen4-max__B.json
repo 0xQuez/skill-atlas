@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's causal model is sounder (ranking drives visibility; conversion is a separate leak), its benchmarks are more defensible, and it adds effort sizing, a retention guardrail on the paywall test, explicit dependency sequencing, and a PMF canary with a fallback to interviewing the 131 non-payers. A has sharper habit-specific copy and a good interactive-demo idea, but asserts that landing-page signup conversion drove the #11 rank, uses inflated benchmarks (15\u201330% signup\u2192paid in week 1), assumes 2,000 A/B visitors in 7 days it doesn't have, and ends with a self-contradicting 'traffic problem disguised as a conversion problem' summary.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's causal model is sounder (ranking drives visibility; conversion is a separate leak), its benchmarks are more defensible, and it adds effort sizing, a retention guardrail on the paywall test, explicit dependency sequencing, and a PMF canary with a fallback to interviewing the 131 non-payers. A has sharper habit-specific copy and a good interactive-demo idea, but asserts that landing-page signup conversion drove the #11 rank, uses inflated benchmarks (15\u201330% signup\u2192paid in week 1), assumes 2,000 A/B visitors in 7 days it doesn't have, and ends with a self-contradicting 'traffic problem disguised as a conversion problem' summary.\"}"
+}

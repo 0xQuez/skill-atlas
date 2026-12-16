@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both cores are correct and deterministically tested, but A matches the requested `burst` API, covers weighted-cost atomicity and cost>burst without draining, and its ignore-negative-elapsed refill avoids double-crediting time; B's backwards-clock reset re-grants tokens for the same interval (enshrined in a test) and its second concurrency test is mislabeled as 'advancing clock' while being a near-duplicate of the first. B's capacity>=1 guard and steady-state test are real pluses, but not enough to offset these.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both cores are correct and deterministically tested, but A matches the requested `burst` API, covers weighted-cost atomicity and cost>burst without draining, and its ignore-negative-elapsed refill avoids double-crediting time; B's backwards-clock reset re-grants tokens for the same interval (enshrined in a test) and its second concurrency test is mislabeled as 'advancing clock' while being a near-duplicate of the first. B's capacity>=1 guard and steady-state test are real pluses, but not enough to offset these.\"}"
+}

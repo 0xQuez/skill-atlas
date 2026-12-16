@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both are correct and thorough, but A forces week 0 to 100% by construction, contradicting the task's definition of active = any event, whereas B computes week 0 from actual events and still explains the alternative. B also handles pre-signup events and sparse weeks cleanly with equally strong edge-case coverage.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both are correct and thorough, but A forces week 0 to 100% by construction, contradicting the task's definition of active = any event, whereas B computes week 0 from actual events and still explains the alternative. B also handles pre-signup events and sparse weeks cleanly with equally strong edge-case coverage.\"}"
+}

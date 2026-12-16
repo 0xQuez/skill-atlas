@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "Both blow the 30-character subtitle limit with the identical 32-character line, but B earns its place with a sharper, consistent voice and a concrete differentiator (the \"minimum day\" \u2014 five minutes of reading still counts) aimed at a real pain point, while A leans on generic app-store filler like \"beautiful widgets\" and \"smart reminders\" plus fabricated character counts.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"Both blow the 30-character subtitle limit with the identical 32-character line, but B earns its place with a sharper, consistent voice and a concrete differentiator (the \\\"minimum day\\\" \u2014 five minutes of reading still counts) aimed at a real pain point, while A leans on generic app-store filler like \\\"beautiful widgets\\\" and \\\"smart reminders\\\" plus fabricated character counts.\"}"
+}

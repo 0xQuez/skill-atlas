@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers sharper, more specific copy \u2014 \"Your income is irregular. Your rent isn't.\" plus concrete mechanics (baseline, last 12 months, one safe-to-spend number) and outcome-led CTAs \u2014 while B leans on softer abstractions (\"a plan you can count on,\" \"Start your first Tally\") and longer, flatter headlines. A's subheadlines run slightly long, but its distinct voice and specificity outweigh B's competent genericness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers sharper, more specific copy \u2014 \\\"Your income is irregular. Your rent isn't.\\\" plus concrete mechanics (baseline, last 12 months, one safe-to-spend number) and outcome-led CTAs \u2014 while B leans on softer abstractions (\\\"a plan you can count on,\\\" \\\"Start your first Tally\\\") and longer, flatter headlines. A's subheadlines run slightly long, but its distinct voice and specificity outweigh B's competent genericness.\"}"
+}

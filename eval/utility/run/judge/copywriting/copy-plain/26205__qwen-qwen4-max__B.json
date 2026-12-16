@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A keeps the one hard proof point\u2014an independent audit, named and plainly glossed\u2014and directly addresses the reader's non-technical anxiety, while B dissolves that specificity into vague 'audits trusted by large companies' (plural, unsupported) and ends on the generic 'focus on running your business' filler. B's benefit-led headline and 'team of two or two hundred' give it a warmer hook, but not enough to offset the lost credibility and softer claims like 'only the right people.'",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A keeps the one hard proof point\u2014an independent audit, named and plainly glossed\u2014and directly addresses the reader's non-technical anxiety, while B dissolves that specificity into vague 'audits trusted by large companies' (plural, unsupported) and ends on the generic 'focus on running your business' filler. B's benefit-led headline and 'team of two or two hundred' give it a warmer hook, but not enough to offset the lost credibility and softer claims like 'only the right people.'\"}"
+}

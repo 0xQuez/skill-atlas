@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "579142",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer, purpose-built feature visuals (sleep curve, shift schedule, recovery ring), a working email form with validation and aria-live feedback, and stronger input focus states, while A is polished but simpler. Both meet all requested elements with clean, responsive code, but B edges out on functionality and depth.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer, purpose-built feature visuals (sleep curve, shift schedule, recovery ring), a working email form with validation and aria-live feedback, and stronger input focus states, while A is polished but simpler. Both meet all requested elements with clean, responsive code, but B edges out on functionality and depth.\"}"
+}

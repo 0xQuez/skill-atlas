@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with clean code, but A has stronger accessibility fundamentals (native radio toggle, aria-live price announcements, explicit focus-visible rings, table caption) while B defines no visible focus styles. B's aesthetic is slightly more distinctive, but not enough to offset the accessibility gap.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with clean code, but A has stronger accessibility fundamentals (native radio toggle, aria-live price announcements, explicit focus-visible rings, table caption) while B defines no visible focus styles. B's aesthetic is slightly more distinctive, but not enough to offset the accessibility gap.\"}"
+}

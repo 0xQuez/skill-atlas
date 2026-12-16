@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a genuinely working conversion path (labeled email field, inline validation, aria-live status, explicit focus ring, aria-hidden decorative SVGs, semantic nav/article structure) alongside equally purpose-built feature visuals and a coherent day-paper/night-navy system; A's aesthetic is bolder and its contrast is safer, but its primary CTA only fires an alert('prototype'), it has no form or nav, and decorative SVGs/emoji go unlabeled. B's small lavender labels fall below 4.5:1 on paper and the fixed 300px phone can overflow at 320px, which keeps it from scoring higher.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a genuinely working conversion path (labeled email field, inline validation, aria-live status, explicit focus ring, aria-hidden decorative SVGs, semantic nav/article structure) alongside equally purpose-built feature visuals and a coherent day-paper/night-navy system; A's aesthetic is bolder and its contrast is safer, but its primary CTA only fires an alert('prototype'), it has no form or nav, and decorative SVGs/emoji go unlabeled. B's small lavender labels fall below 4.5:1 on paper and the fixed 300px phone can overflow at 320px, which keeps it from scoring higher.\"}"
+}

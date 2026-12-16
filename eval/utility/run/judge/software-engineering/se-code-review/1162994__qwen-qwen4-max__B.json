@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "A contains concrete false claims (int + Decimal does not raise TypeError; MySQL DB-API uses %s, not ?) and bakes invented schema/domain assumptions (ORDER BY created_at, a hardcoded status whitelist) into its rewrite, while B's findings are accurate and add real failure modes A missed (dict-style row assumption, NULL amounts). B's flaws are minor (redundant item 4, float annotation vs Decimal result, inflated severity for empty-string status), and neither supplies tests.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"A contains concrete false claims (int + Decimal does not raise TypeError; MySQL DB-API uses %s, not ?) and bakes invented schema/domain assumptions (ORDER BY created_at, a hardcoded status whitelist) into its rewrite, while B's findings are accurate and add real failure modes A missed (dict-style row assumption, NULL amounts). B's flaws are minor (redundant item 4, float annotation vs Decimal result, inflated severity for empty-string status), and neither supplies tests.\"}"
+}

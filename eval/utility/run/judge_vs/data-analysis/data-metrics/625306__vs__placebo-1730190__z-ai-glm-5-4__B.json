@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B's calculations are fully correct (May net growth \u221210, with reconciliation checks), while A misstates May net growth as 0 and its 'active_end' of 9690 is arithmetically wrong. B also adds sounder methodology (reconciliation, seasonality, cohort SQL) and a working chart.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B's calculations are fully correct (May net growth \u221210, with reconciliation checks), while A misstates May net growth as 0 and its 'active_end' of 9690 is arithmetically wrong. B also adds sounder methodology (reconciliation, seasonality, cohort SQL) and a working chart.\"}"
+}

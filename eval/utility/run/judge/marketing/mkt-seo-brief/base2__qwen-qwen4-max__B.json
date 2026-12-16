@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a single named framework ('agency-fit test') that threads coherently through outline, internal-link anchors, title/meta and metrics, and it actually names the agency-relevant competitors (Teamwork, Productive, Harvest/Forecast) rather than leaving '[tool]' placeholders a writer must fill. B's segmentation and workflow-walkthrough ideas are good, but its targets (top 3 in 90\u2013120 days, 1,500 sessions/mo) and extra asks (survey, practitioner quote, diagram) are less realistic for a startup blog, and neither brief assigns real owners/timelines beyond a cadence.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a single named framework ('agency-fit test') that threads coherently through outline, internal-link anchors, title/meta and metrics, and it actually names the agency-relevant competitors (Teamwork, Productive, Harvest/Forecast) rather than leaving '[tool]' placeholders a writer must fill. B's segmentation and workflow-walkthrough ideas are good, but its targets (top 3 in 90\u2013120 days, 1,500 sessions/mo) and extra asks (survey, practitioner quote, diagram) are less realistic for a startup blog, and neither brief assigns real owners/timelines beyond a cadence.\"}"
+}

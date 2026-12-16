@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A delivers cleaner, more specific copy with a genuine differentiator (Streak Shields), concrete features (widgets, iCloud sync, no accounts/ads) and a consistent warm voice, while B leans on generic filler ('Insights that help,' 'Your future self will thank you') and clutters the deliverable with non-compliant options and meta-notes. Both miscount and breach a limit \u2014 A's subtitle is 32 chars, B's promo text is 175 \u2014 but A's single slip is outweighed by B's uncorrected promo overrun plus weaker, less distinctive copy.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A delivers cleaner, more specific copy with a genuine differentiator (Streak Shields), concrete features (widgets, iCloud sync, no accounts/ads) and a consistent warm voice, while B leans on generic filler ('Insights that help,' 'Your future self will thank you') and clutters the deliverable with non-compliant options and meta-notes. Both miscount and breach a limit \u2014 A's subtitle is 32 chars, B's promo text is 175 \u2014 but A's single slip is outweighed by B's uncorrected promo overrun plus weaker, less distinctive copy.\"}"
+}

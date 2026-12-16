@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both deliver a distinctive editorial aesthetic with all required elements, but B adds a skip link, explicit :focus-visible styles, semantic dl facts, and a working copy-email control with aria-live feedback, giving it stronger accessibility and interaction. A's intermediate two-column card breakpoint is slightly better responsive behavior, but not enough to offset B's accessibility edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both deliver a distinctive editorial aesthetic with all required elements, but B adds a skip link, explicit :focus-visible styles, semantic dl facts, and a working copy-email control with aria-live feedback, giving it stronger accessibility and interaction. A's intermediate two-column card breakpoint is slightly better responsive behavior, but not enough to offset B's accessibility edge.\"}"
+}

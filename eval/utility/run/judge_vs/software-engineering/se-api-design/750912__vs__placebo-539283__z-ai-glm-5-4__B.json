@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver correct concurrency handling (partial unique index + FOR UPDATE + idempotency) and valid OpenAPI excerpts, but A is more complete on edge cases (hold-vs-checkout conflicts, 412 on checkout, idempotency-conflict handling, explicit trade-off reasoning). B is nearly equal but slightly thinner on failure-mode coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver correct concurrency handling (partial unique index + FOR UPDATE + idempotency) and valid OpenAPI excerpts, but A is more complete on edge cases (hold-vs-checkout conflicts, 412 on checkout, idempotency-conflict handling, explicit trade-off reasoning). B is nearly equal but slightly thinner on failure-mode coverage.\"}"
+}

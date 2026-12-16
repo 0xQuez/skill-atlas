@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "26205",
+ "skill_id": "26205",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## Cold Email\n\n**Subject:** Your episode on emergency funds \u2014 a follow-up your listeners might need\n\nHi [Host Name],\n\nI listened to your episode on emergency funds. The part about people knowing they *should* save but not knowing *where* to put it stuck with me \u2014 that gap is what my company builds for.\n\nI'm the founder of [Company], a fintech that helps people put idle cash into [one-line description, e.g., a high-yield account with no minimums]. I've spent [X years] working on [specific credential \u2014 e.g., consumer savings products at Y].\n\nI'd love to come on and walk your listeners through a practical framework for deciding where their emergency fund should live \u2014 fees, access, and trade-offs, explained without the sales pitch.\n\nHappy to send a short outline or a sample of how I'd handle the segment. Would a 20-minute call work?\n\nBest,\n[Name]\n[Title, Company]\n\n---\n\n**Rationale:** Leading with a specific moment from the show and a listener problem \u2014 rather than the founder's credentials \u2014 shows genuine familiarity and gives the host a clear reason his audience benefits. The offer of an outline and a low-commitment ask lowers the cost of saying yes.",
+ "prompt_tokens": 4051,
+ "completion_tokens": 257
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B has a sharper, more distinct voice and a genuinely specific differentiator (minimum days) carried consistently from promo text through description, while A is solid but more conventional with a generic feature list. Both follow all length constraints.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B has a sharper, more distinct voice and a genuinely specific differentiator (minimum days) carried consistently from promo text through description, while A is solid but more conventional with a generic feature list. Both follow all length constraints.\"}"
+}

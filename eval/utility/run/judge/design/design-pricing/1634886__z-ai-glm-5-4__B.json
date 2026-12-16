@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 9,
+ "reason": "B delivers a distinctive, intentional 'printed rate card' aesthetic with serif numerals, mono labels, and a grouped comparison table whose header prices also update with the toggle, while A is a competent but generic dark-gradient SaaS template. Both are complete, accessible, and responsive, but B is clearly more crafted.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 9, \"reason\": \"B delivers a distinctive, intentional 'printed rate card' aesthetic with serif numerals, mono labels, and a grouped comparison table whose header prices also update with the toggle, while A is a competent but generic dark-gradient SaaS template. Both are complete, accessible, and responsive, but B is clearly more crafted.\"}"
+}

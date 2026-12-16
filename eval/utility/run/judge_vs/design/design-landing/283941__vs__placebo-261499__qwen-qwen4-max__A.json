@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more distinctive editorial layout (clock hero, stat strip, alternating feature rows with mock UI panels) plus stronger accessibility fundamentals \u2014 skip link, explicit :focus-visible ring, 44\u201352px tap targets, reduced-motion handled in both CSS and JS \u2014 while B falls back on a generic three-card icon grid, thin 300-weight body copy, no skip link or custom focus states, an aria-label on a roleless div, and a dead href=\"#\" primary CTA. Both are competent and on-brief, but A's hierarchy, content depth, and maintainable token system are a notch ahead.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more distinctive editorial layout (clock hero, stat strip, alternating feature rows with mock UI panels) plus stronger accessibility fundamentals \u2014 skip link, explicit :focus-visible ring, 44\u201352px tap targets, reduced-motion handled in both CSS and JS \u2014 while B falls back on a generic three-card icon grid, thin 300-weight body copy, no skip link or custom focus states, an aria-label on a roleless div, and a dead href=\\\"#\\\" primary CTA. Both are competent and on-brief, but A's hierarchy, content depth, and maintainable token system are a notch ahead.\"}"
+}

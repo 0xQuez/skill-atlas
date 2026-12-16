@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1089442",
+ "skill_id": "1089442",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Hero Section Alternatives\n\n## Option 1: The Feast-or-Famine Angle\n\n**Headline:** Your income is unpredictable. Your budget shouldn't be.\n\n**Subheadline:** Tally smooths out the highs and lows, so you always know what you can safely spend \u2014 even in a slow month.\n\n**CTA:** Start budgeting for real life\n\n---\n\n## Option 2: The Tax-Safe Angle\n\n**Headline:** Set aside taxes and savings before you spend a cent.\n\n**Subheadline:** Tally splits every payment as it arrives. You'll know your true take-home pay in seconds.\n\n**CTA:** See your real income\n\n---\n\n## Option 3: The Confidence Angle\n\n**Headline:** Stop guessing what you can afford.\n\n**Subheadline:** Tally builds a budget around your actual income \u2014 irregular, seasonal, or all over the place. You get one clear number to spend.\n\n**CTA:** Try Tally free\n\n---\n\nEach option leads with a specific pain point freelancers recognize, since generic \"budgeting made easy\" copy blends in and irregular income is the real differentiator. Option 1 and 3 work best for cold traffic; Option 2 suits audiences already thinking about taxes.",
+ "prompt_tokens": 683,
+ "completion_tokens": 254
+}

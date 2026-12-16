@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both derive the same correct sample size (~194.5k/arm) and duration logic, but A's inferential reporting is sound (CI correctly labeled as absolute difference, explicit cluster-robust/delta-method fix for user-randomized session analysis), whereas B prints an absolute-difference CI as a 'relative lift' CI, states the non-inferiority bound direction backwards, and includes a fabricated statsmodels import. A's own flaws (invalid SQL alias/column references, a meaningless MDE snippet, ~46k vs ~50k for the 10% MDE) are real but less consequential to the decision than B's mislabeled interval; B's extra 90%-power calc and timeline only partly offset this.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both derive the same correct sample size (~194.5k/arm) and duration logic, but A's inferential reporting is sound (CI correctly labeled as absolute difference, explicit cluster-robust/delta-method fix for user-randomized session analysis), whereas B prints an absolute-difference CI as a 'relative lift' CI, states the non-inferiority bound direction backwards, and includes a fabricated statsmodels import. A's own flaws (invalid SQL alias/column references, a meaningless MDE snippet, ~46k vs ~50k for the 10% MDE) are real but less consequential to the decision than B's mislabeled interval; B's extra 90%-power calc and timeline only partly offset this.\"}"
+}

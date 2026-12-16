@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A pairs each experiment with kill criteria and statistically honest benchmarks (correctly flagging that 6.4% signup-to-paid is plausibly fine and n=9 is too small), while B overstates the paid-conversion leak with inflated benchmarks. Both are specific and well-sequenced, but A's rigor and realistic sample-size guidance give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A pairs each experiment with kill criteria and statistically honest benchmarks (correctly flagging that 6.4% signup-to-paid is plausibly fine and n=9 is too small), while B overstates the paid-conversion leak with inflated benchmarks. Both are specific and well-sequenced, but A's rigor and realistic sample-size guidance give it the edge.\"}"
+}

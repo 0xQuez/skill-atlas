@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "26205",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "A is a fill-in-the-blank scaffold \u2014 company, product, tenure, and credential are all placeholders, so it delivers no specific claims and no distinct voice, only a polite structure. B ships finished copy with a named founder, a genuinely contrarian listener benefit, and concrete hooks (six years of underwriting models, 'the three numbers lenders actually care about'), despite one leftover placeholder, a mildly confusing subject line, and a claim that borders on overpromising.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"A is a fill-in-the-blank scaffold \u2014 company, product, tenure, and credential are all placeholders, so it delivers no specific claims and no distinct voice, only a polite structure. B ships finished copy with a named founder, a genuinely contrarian listener benefit, and concrete hooks (six years of underwriting models, 'the three numbers lenders actually care about'), despite one leftover placeholder, a mildly confusing subject line, and a claim that borders on overpromising.\"}"
+}

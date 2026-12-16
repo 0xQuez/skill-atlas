@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's headlines land a clearer, more consistent promise (steady budget, safe-to-spend number, automatic tax buffer) and its subheads name concrete mechanisms, whereas A's Option 1 tells freelancers their budget shouldn't be steady \u2014 undercutting the predictability A itself sells in Option 2 \u2014 and its Option 3 headline is generic. A has slightly punchier voice and more consistent first-person CTAs, but that doesn't offset the muddled core claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's headlines land a clearer, more consistent promise (steady budget, safe-to-spend number, automatic tax buffer) and its subheads name concrete mechanisms, whereas A's Option 1 tells freelancers their budget shouldn't be steady \\u2014 undercutting the predictability A itself sells in Option 2 \\u2014 and its Option 3 headline is generic. A has slightly punchier voice and more consistent first-person CTAs, but that doesn't offset the muddled core claim.\"}"
+}

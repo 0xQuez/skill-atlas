@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more actionable execution detail (pre-write checklist, kill/iterate triggers, inbound link planning, accurate schema guidance) and a sharper intent breakdown, while A's advantages (named owners, review cadence) are narrower. Both are specific and strategically coherent, but B is more complete against the rubric's actionable-steps and measurable-metrics criteria.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more actionable execution detail (pre-write checklist, kill/iterate triggers, inbound link planning, accurate schema guidance) and a sharper intent breakdown, while A's advantages (named owners, review cadence) are narrower. Both are specific and strategically coherent, but B is more complete against the rubric's actionable-steps and measurable-metrics criteria.\"}"
+}

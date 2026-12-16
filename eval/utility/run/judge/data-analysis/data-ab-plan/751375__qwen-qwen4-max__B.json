@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "751375",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "Both derive the correct ~194.5k/arm, but A carries it through coherently (390k total \u2192 ~10 days, rounded to 14 for weekly cycles), while B contradicts its own math by inflating to 296k/arm on vague 'conservative variance' grounds, mislabels 15 days as '3 full weeks,' and its second SQL block references an undefined CTE. A's SQL/MDE snippets have minor bugs too, but its sizing, duration, and decision logic are internally consistent and decision-ready.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"Both derive the correct ~194.5k/arm, but A carries it through coherently (390k total \u2192 ~10 days, rounded to 14 for weekly cycles), while B contradicts its own math by inflating to 296k/arm on vague 'conservative variance' grounds, mislabels 15 days as '3 full weeks,' and its second SQL block references an undefined CTE. A's SQL/MDE snippets have minor bugs too, but its sizing, duration, and decision logic are internally consistent and decision-ready.\"}"
+}

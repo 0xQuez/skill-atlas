@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B's competitive framing is accurate and internally consistent, and it covers the mid-market realities that actually decide this purchase (PO matching, multi-entity approval chains, SOC 2/audit controls), with per-pillar contrasts, a named buyer, and a usable wedge; A is more vivid and metric-rich but mischaracterizes Bill.com as enterprise-built while its own table says SMB, invents a flat-pricing model and 'customers report' results a startup can't substantiate, omits PO matching, and delivers a 140-word run-on as the positioning statement. Neither supplies owners, timelines, or marketing-side goals, so both fall short of the rubric's actionability bar.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B's competitive framing is accurate and internally consistent, and it covers the mid-market realities that actually decide this purchase (PO matching, multi-entity approval chains, SOC 2/audit controls), with per-pillar contrasts, a named buyer, and a usable wedge; A is more vivid and metric-rich but mischaracterizes Bill.com as enterprise-built while its own table says SMB, invents a flat-pricing model and 'customers report' results a startup can't substantiate, omits PO matching, and delivers a 140-word run-on as the positioning statement. Neither supplies owners, timelines, or marketing-side goals, so both fall short of the rubric's actionability bar.\"}"
+}

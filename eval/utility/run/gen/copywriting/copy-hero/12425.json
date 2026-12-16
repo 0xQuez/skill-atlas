@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "12425",
+ "skill_id": "12425",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Three Homepage Hero Alternatives\n\n### Option 1: The Feast-or-Famine Angle\n- **Headline:** Your income is irregular. Your bills aren't.\n- **Subheadline:** Tally smooths out freelance income into a steady monthly number, so you know exactly what's safe to spend \u2014 even in a slow month. Set up in 10 minutes, no bank login required.\n- **CTA:** See my safe-to-spend number\n\n### Option 2: The Runway Angle\n- **Headline:** Know how many months of runway you've got \u2014 before you need to.\n- **Subheadline:** Tally turns lumpy client payments into a real runway forecast, so you can say yes to the slow season, the sabbatical, or the risky project. Built for freelancers, not salaried budgets.\n- **CTA:** Calculate my runway \u2014 free\n\n### Option 3: The Pay-Yourself Angle\n- **Headline:** Pay yourself a salary, even when clients pay late.\n- **Subheadline:** Tally holds back taxes, sets aside a buffer, and tells you what to transfer to yourself every month \u2014 so a $9,000 month and a $2,000 month both feel the same. 4,000+ freelancers use it to stop guessing.\n- **CTA:** Start my first payday\n\nThese work because each option leads with the emotional pain (unpredictable cash flow) rather than app features, and the CTAs promise a specific, low-friction first step instead of a vague \"Get started.\" Options 1\u20133 also pre-empt the main objections \u2014 setup effort, bank-data anxiety, and \"will it work for *my* weird income\" \u2014 inside the subheadline itself.",
+ "prompt_tokens": 314,
+ "completion_tokens": 368
+}

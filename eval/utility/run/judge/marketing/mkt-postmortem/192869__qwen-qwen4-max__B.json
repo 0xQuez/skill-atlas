@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more executable plan: instrumentation as a Week-1 gate, effort sizing, explicit dependency logic (no paywall test before activation is fixed), a value-gated vs. time-gated test that reflects how habit apps actually demonstrate value, and a win-back experiment that monetizes the 140 existing signups rather than requiring traffic they don't have. A is analytically more honest about n=9 and adds useful kill criteria, but its plan is internally incoherent on volume \u2014 demanding ~3,000 visitors and 200 paywall views in weeks 1\u20134 with no acquisition source before the week-4 relaunch \u2014 and it never sizes effort; B's inflated signup\u2192paid benchmark and unguarded '50% off for life' offer are real flaws but less damaging than A's unrunnable tests.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more executable plan: instrumentation as a Week-1 gate, effort sizing, explicit dependency logic (no paywall test before activation is fixed), a value-gated vs. time-gated test that reflects how habit apps actually demonstrate value, and a win-back experiment that monetizes the 140 existing signups rather than requiring traffic they don't have. A is analytically more honest about n=9 and adds useful kill criteria, but its plan is internally incoherent on volume \\u2014 demanding ~3,000 visitors and 200 paywall views in weeks 1\\u20134 with no acquisition source before the week-4 relaunch \\u2014 and it never sizes effort; B's inflated signup\\u2192paid benchmark and unguarded '50% off for life' offer are real flaws but less damaging than A's unrunnable tests.\"}"
+}

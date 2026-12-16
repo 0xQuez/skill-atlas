@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "Both deliver near-identical positioning and fail the rubric's owners/timelines and marketing-metric requirements, but B is more usable: it names the buyer, states a wedge, and separates fit/automation/control into cleaner pillars with concrete workflow detail (Slack approvals, payment rails, GL coding). A's hedged 'proof points to build around' is more honest about unverified claims, yet leaves the marketer with less finished copy; B's invented 99% accuracy and SOC 2 assertions are its main liability.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"Both deliver near-identical positioning and fail the rubric's owners/timelines and marketing-metric requirements, but B is more usable: it names the buyer, states a wedge, and separates fit/automation/control into cleaner pillars with concrete workflow detail (Slack approvals, payment rails, GL coding). A's hedged 'proof points to build around' is more honest about unverified claims, yet leaves the marketer with less finished copy; B's invented 99% accuracy and SOC 2 assertions are its main liability.\"}"
+}

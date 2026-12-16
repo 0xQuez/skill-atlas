@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A keeps the core invariant sound (loan state is only active/returned, with 'overdue' as a derived filter) and is more precise about the transaction, hold-shelf exclusivity, renewal limits, and versioning; B persists an 'overdue' status while its partial unique index only guards status='active', which silently breaks the one-active-loan-per-copy guarantee, plus it contradicts itself on Idempotency-Key being required and uses an undocumented COPY_RESERVED code. A's own defects (nullable in a declared 3.1 doc, no security scheme) are real but narrower than B's invariant hole.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A keeps the core invariant sound (loan state is only active/returned, with 'overdue' as a derived filter) and is more precise about the transaction, hold-shelf exclusivity, renewal limits, and versioning; B persists an 'overdue' status while its partial unique index only guards status='active', which silently breaks the one-active-loan-per-copy guarantee, plus it contradicts itself on Idempotency-Key being required and uses an undocumented COPY_RESERVED code. A's own defects (nullable in a declared 3.1 doc, no security scheme) are real but narrower than B's invariant hole.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1763251",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a more build-ready spec \u2014 send times, suppression/exit rules, personalization tokens, deep-linked CTAs, and a concrete numbered 5-minute collab exercise \u2014 with sharper, product-specific subject lines and copy (version-tied threads, approve/request-changes, Figma+Slack objection). B has the better friction insight (guest link, no-account commenting, the solo-freelancer blocker) and a tighter single-ask escalation, but is thinner on execution detail; both omit measurable targets and explicit owners, and A's promised trial extension is an unverified policy assumption.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a more build-ready spec \u2014 send times, suppression/exit rules, personalization tokens, deep-linked CTAs, and a concrete numbered 5-minute collab exercise \u2014 with sharper, product-specific subject lines and copy (version-tied threads, approve/request-changes, Figma+Slack objection). B has the better friction insight (guest link, no-account commenting, the solo-freelancer blocker) and a tighter single-ask escalation, but is thinner on execution detail; both omit measurable targets and explicit owners, and A's promised trial extension is an unverified policy assumption.\"}"
+}

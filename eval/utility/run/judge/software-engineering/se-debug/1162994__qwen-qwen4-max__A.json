@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A's fix and tests are internally consistent and actually run (expired-key test reproduces the RuntimeError against the original, plus a real cross-thread stress test), whereas B's put() rejects negative TTLs yet two of its own tests use ttl=-1 and would error with ValueError, its 'refreshed key' test doesn't exercise the race it claims, and its re-check-under-lock rationale is false since the lock is held throughout. B also states the expiry-boundary inconsistency backwards; A's slips (empty-tuple hedge, DST affecting epoch time) are milder.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A's fix and tests are internally consistent and actually run (expired-key test reproduces the RuntimeError against the original, plus a real cross-thread stress test), whereas B's put() rejects negative TTLs yet two of its own tests use ttl=-1 and would error with ValueError, its 'refreshed key' test doesn't exercise the race it claims, and its re-check-under-lock rationale is false since the lock is held throughout. B also states the expiry-boundary inconsistency backwards; A's slips (empty-tuple hedge, DST affecting epoch time) are milder.\"}"
+}

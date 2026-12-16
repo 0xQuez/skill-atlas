@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a fully realized pitch with a named founder, a concrete contrarian angle, and a listener benefit stated in specifics (renting, buying a car, mortgage without FICO; 'three numbers lenders actually care about'), all inside the word limit. B leaves the core identity and value proposition as unfilled placeholders, promises 'real numbers' without giving any, and opens with an irrelevant brand-guidelines disclaimer, so its specificity and persuasiveness are weaker despite a competent tone.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers a fully realized pitch with a named founder, a concrete contrarian angle, and a listener benefit stated in specifics (renting, buying a car, mortgage without FICO; 'three numbers lenders actually care about'), all inside the word limit. B leaves the core identity and value proposition as unfilled placeholders, promises 'real numbers' without giving any, and opens with an irrelevant brand-guidelines disclaimer, so its specificity and persuasiveness are weaker despite a competent tone.\"}"
+}

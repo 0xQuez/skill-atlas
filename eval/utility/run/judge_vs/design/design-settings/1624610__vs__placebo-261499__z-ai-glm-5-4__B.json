@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both deliver all sections with solid hierarchy, responsive layouts, and gated deletion, but A goes further on accessibility and functionality: focus trapping in the modal, keyboard handlers on switches, dirty-state tracking, key creation with a copy-once banner, and revoke confirmation. B is clean and well-tokened but its modal lacks a focus trap and its interactions are shallower.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both deliver all sections with solid hierarchy, responsive layouts, and gated deletion, but A goes further on accessibility and functionality: focus trapping in the modal, keyboard handlers on switches, dirty-state tracking, key creation with a copy-once banner, and revoke confirmation. B is clean and well-tokened but its modal lacks a focus trap and its interactions are shallower.\"}"
+}

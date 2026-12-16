@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "Both implementations are essentially the same correct lock-guarded lazy-refill bucket, but A explicitly resyncs the timestamp on a backwards clock jump (and tests recovery), while B silently forfeits refill for the regression interval despite its test claiming tokens are neither created nor destroyed. B's second concurrency test busy-spins workers against a main-thread clock loop and asserts a lower bound of 100 grants that depends entirely on GIL scheduling, making it flaky/likely failing; A's tests are all deterministic, though its second concurrency test is mislabeled since it never advances the clock.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"Both implementations are essentially the same correct lock-guarded lazy-refill bucket, but A explicitly resyncs the timestamp on a backwards clock jump (and tests recovery), while B silently forfeits refill for the regression interval despite its test claiming tokens are neither created nor destroyed. B's second concurrency test busy-spins workers against a main-thread clock loop and asserts a lower bound of 100 grants that depends entirely on GIL scheduling, making it flaky/likely failing; A's tests are all deterministic, though its second concurrency test is mislabeled since it never advances the clock.\"}"
+}

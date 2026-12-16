@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers three genuinely distinct angles with sharp, tension-driven headlines and concrete benefit mechanics (safe-to-spend number, runway months, self-payday) plus CTAs that promise a specific first outcome, while B's headlines and CTAs ('Start your first Tally', 'Get your flexible budget') are softer and more interchangeable. A's subheads run slightly long and lean on unverified numbers, but the specificity and voice outweigh B's safer, more generic phrasing.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers three genuinely distinct angles with sharp, tension-driven headlines and concrete benefit mechanics (safe-to-spend number, runway months, self-payday) plus CTAs that promise a specific first outcome, while B's headlines and CTAs ('Start your first Tally', 'Get your flexible budget') are softer and more interchangeable. A's subheads run slightly long and lean on unverified numbers, but the specificity and voice outweigh B's safer, more generic phrasing.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both queries are correct, but B structurally distinguishes immature (not-yet-observable) weeks as NULL from true 0% weeks and densifies the grid via generate_series, whereas A's main query reports misleading 0.0 for censored weeks and only mentions the fix as an aside. B also states assumptions and definitions more explicitly while covering the same pitfalls (pre-signup events, duplicates, timezones, nulls).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both queries are correct, but B structurally distinguishes immature (not-yet-observable) weeks as NULL from true 0% weeks and densifies the grid via generate_series, whereas A's main query reports misleading 0.0 for censored weeks and only mentions the fix as an aside. B also states assumptions and definitions more explicitly while covering the same pitfalls (pre-signup events, duplicates, timezones, nulls).\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more product-specific, day-level execution \u2014 a versioned 'privacy receipts' network-call log, one-click export demo, inbox-audit research calls, explicit skip list and a 'what to cut if you slip' priority order \u2014 which is exactly what a two-person team needs, and its voice rules show real insight into a skeptical HN/indie audience. B has cleaner funnel math and a defined activation gate, but its trust assets are generic, its targets (30+ testimonials, 5 coverage pieces, duplicate buffers) strain the resources, and claims like 'end-to-end encrypted' and 'what leaves your device: nothing' are overclaims that would fail the very audience it targets; A's own activated-to-paid conversion is optimistic but less damaging.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more product-specific, day-level execution \u2014 a versioned 'privacy receipts' network-call log, one-click export demo, inbox-audit research calls, explicit skip list and a 'what to cut if you slip' priority order \u2014 which is exactly what a two-person team needs, and its voice rules show real insight into a skeptical HN/indie audience. B has cleaner funnel math and a defined activation gate, but its trust assets are generic, its targets (30+ testimonials, 5 coverage pieces, duplicate buffers) strain the resources, and claims like 'end-to-end encrypted' and 'what leaves your device: nothing' are overclaims that would fail the very audience it targets; A's own activated-to-paid conversion is optimistic but less damaging.\"}"
+}

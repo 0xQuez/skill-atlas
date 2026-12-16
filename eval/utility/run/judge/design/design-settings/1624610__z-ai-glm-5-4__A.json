@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete settings experience \u2014 sticky side navigation with scrollspy, grouped notification toggles, a responsive key table, and a locked security toggle \u2014 with equally solid accessibility and confirmation flow. B is polished and adds a focus trap and native checkbox toggles, but its layout is simpler and less distinctive in hierarchy.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete settings experience \u2014 sticky side navigation with scrollspy, grouped notification toggles, a responsive key table, and a locked security toggle \u2014 with equally solid accessibility and confirmation flow. B is polished and adds a focus trap and native checkbox toggles, but its layout is simpler and less distinctive in hierarchy.\"}"
+}

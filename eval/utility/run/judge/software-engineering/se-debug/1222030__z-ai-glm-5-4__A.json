@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1222030",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 6,
+ "b_score": 5,
+ "reason": "Both correctly identify the mutate-during-iteration root cause and ship a locked, snapshot-based fix, but B's fixed Cache rejects negative ttl while its own tests use ttl=-1, so its test suite would fail against its own code. A has one incorrect claim/test (asserting a trailing expired key deletes safely, which actually still raises), but its delivered code and remaining tests are coherent and its concurrency analysis is sound.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 6, \"b_score\": 5, \"reason\": \"Both correctly identify the mutate-during-iteration root cause and ship a locked, snapshot-based fix, but B's fixed Cache rejects negative ttl while its own tests use ttl=-1, so its test suite would fail against its own code. A has one incorrect claim/test (asserting a trailing expired key deletes safely, which actually still raises), but its delivered code and remaining tests are coherent and its concurrency analysis is sound.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both compute identical, correct metrics with reconciliation checks, but B contains small factual slips (claiming churn climbed every month since February despite March's dip, and misstating the March\u2013April jump as ~2.7pp when it is ~2.3pp). A is fully accurate with equally strong investigation and chart recommendations.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both compute identical, correct metrics with reconciliation checks, but B contains small factual slips (claiming churn climbed every month since February despite March's dip, and misstating the March\u2013April jump as ~2.7pp when it is ~2.3pp). A is fully accurate with equally strong investigation and chart recommendations.\"}"
+}

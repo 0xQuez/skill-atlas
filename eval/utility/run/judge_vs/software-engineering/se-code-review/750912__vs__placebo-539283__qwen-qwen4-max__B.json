@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A catches the mislabeled total-vs-average semantics, keeps the function's contract intact, and stays within the API the snippet actually uses, while B's final refactor silently drops all order columns except amount (breaking callers) and assumes a `with db.cursor()` context manager that the implied sqlite3-style `db.execute` adapter doesn't support. B's test checklist is a genuine plus, but it doesn't offset delivering a regression in the headline fix.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A catches the mislabeled total-vs-average semantics, keeps the function's contract intact, and stays within the API the snippet actually uses, while B's final refactor silently drops all order columns except amount (breaking callers) and assumes a `with db.cursor()` context manager that the implied sqlite3-style `db.execute` adapter doesn't support. B's test checklist is a genuine plus, but it doesn't offset delivering a regression in the headline fix.\"}"
+}

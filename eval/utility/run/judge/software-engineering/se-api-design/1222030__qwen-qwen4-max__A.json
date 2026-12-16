@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's core concurrency answer is cleaner (unconditional atomic claim on status, with ETag/version as an optional layer) and it covers materially more failure modes \u2014 hold-queue checks inside the checkout transaction, the mirrored return path with hold promotion/expiry, idempotency-key scoping and TTL, plus explicit trade-off reasoning; B folds a client-supplied version into the checkout UPDATE (making a stale-but-available copy fail as 409 rather than 412, contradicting its own ETag claim), mislabels an `error`-wrapped envelope as RFC 9457, and omits 401/403 on most loan operations. Both share the OpenAPI 3.1 `nullable` misuse and neither offers tests, and A has small slips (invalid `SELECT count(*) ... FOR UPDATE`, sort default mismatch), but these are less central than B's gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's core concurrency answer is cleaner (unconditional atomic claim on status, with ETag/version as an optional layer) and it covers materially more failure modes \\u2014 hold-queue checks inside the checkout transaction, the mirrored return path with hold promotion/expiry, idempotency-key scoping and TTL, plus explicit trade-off reasoning; B folds a client-supplied version into the checkout UPDATE (making a stale-but-available copy fail as 409 rather than 412, contradicting its own ETag claim), mislabels an `error`-wrapped envelope as RFC 9457, and omits 401/403 on most loan operations. Both share the OpenAPI 3.1 `nullable` misuse and neither offers tests, and A has small slips (invalid `SELECT count(*) ... FOR UPDATE`, sort default mismatch), but these are less central than B's gaps.\"}"
+}

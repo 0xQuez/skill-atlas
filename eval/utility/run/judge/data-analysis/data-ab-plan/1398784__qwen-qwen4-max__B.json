@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1398784",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both derive the same correct ~194.5k/arm and 14-day duration, but B's hypothesis/test framing is internally consistent, it distinguishes practical from statistical significance, specifies ITT and non-inferiority margins for revenue guardrails, and its code is clean; A adds useful pre-registered thresholds and SQL but its decision rule double-hurdles (point lift \u22655% AND p<0.05, silently gutting the 80% power), its MDE snippet is non-functional, and the SQL references columns/aliases not defined in the CTE.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both derive the same correct ~194.5k/arm and 14-day duration, but B's hypothesis/test framing is internally consistent, it distinguishes practical from statistical significance, specifies ITT and non-inferiority margins for revenue guardrails, and its code is clean; A adds useful pre-registered thresholds and SQL but its decision rule double-hurdles (point lift \u22655% AND p<0.05, silently gutting the 80% power), its MDE snippet is non-functional, and the SQL references columns/aliases not defined in the CTE.\"}"
+}

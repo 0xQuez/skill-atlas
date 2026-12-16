@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "B grounds the wedge in an accurate read of the competitive set (Bill.com as SMB/accounting-firm oriented, leaving multi-entity, PO-matched mid-market AP underserved) and names the buyer, integrations, and a concrete displacement wedge, whereas A builds its entire differentiation on the false premise that Bill.com is an enterprise product with enterprise implementation cycles \u2014 a claim any Controller would reject on contact. Both omit owners, timelines, and marketing metrics, and B overreaches by asserting unverified proof (99%+ accuracy, SOC 2 Type II) as fact, but A's inverted competitive framing is the more damaging strategic flaw.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"B grounds the wedge in an accurate read of the competitive set (Bill.com as SMB/accounting-firm oriented, leaving multi-entity, PO-matched mid-market AP underserved) and names the buyer, integrations, and a concrete displacement wedge, whereas A builds its entire differentiation on the false premise that Bill.com is an enterprise product with enterprise implementation cycles \u2014 a claim any Controller would reject on contact. Both omit owners, timelines, and marketing metrics, and B overreaches by asserting unverified proof (99%+ accuracy, SOC 2 Type II) as fact, but A's inverted competitive framing is the more damaging strategic flaw.\"}"
+}

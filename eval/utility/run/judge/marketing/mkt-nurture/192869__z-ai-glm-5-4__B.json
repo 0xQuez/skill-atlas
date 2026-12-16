@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more complete against the rubric: it includes measurable goals/metrics (invite rate within 24h, cohort conversion), A/B priorities, suppression logic, and explicit assumptions, while both are equally product-specific and strategically coherent. A is strong but lacks explicit measurement and owner/timeline detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more complete against the rubric: it includes measurable goals/metrics (invite rate within 24h, cohort conversion), A/B priorities, suppression logic, and explicit assumptions, while both are equally product-specific and strategically coherent. A is strong but lacks explicit measurement and owner/timeline detail.\"}"
+}

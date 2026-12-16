@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's fixed put() rejects negative TTLs yet two of its own tests call put(..., ttl=-1), so they'd error rather than pass, and its boundary-inconsistency claim is inverted (at exp == now cleanup keeps the entry while get treats it as expired); its 'refreshed key' test also simulates no race at all. B delivers an equivalent, correct fix with accurate reasoning and a deterministic reproduction that actually runs, marred only by leftover dead code in the stress test.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's fixed put() rejects negative TTLs yet two of its own tests call put(..., ttl=-1), so they'd error rather than pass, and its boundary-inconsistency claim is inverted (at exp == now cleanup keeps the entry while get treats it as expired); its 'refreshed key' test also simulates no race at all. B delivers an equivalent, correct fix with accurate reasoning and a deterministic reproduction that actually runs, marred only by leftover dead code in the stress test.\"}"
+}

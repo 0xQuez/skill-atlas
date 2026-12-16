@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both have correct sample-size math (~194.5k/arm) and thorough pitfall coverage; B is marginally stronger for flagging that the denominator should be checkout-eligible sessions (affecting duration) and for lagged refund metrics, while A had a minor notation slip in the denominator. Overall nearly equal in quality.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both have correct sample-size math (~194.5k/arm) and thorough pitfall coverage; B is marginally stronger for flagging that the denominator should be checkout-eligible sessions (affecting duration) and for lagged refund metrics, while A had a minor notation slip in the denominator. Overall nearly equal in quality.\"}"
+}

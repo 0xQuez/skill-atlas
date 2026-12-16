@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A's headlines are tighter and more distinctive (\"Your income isn't steady. Your budget can be.\"), its subheads name concrete freelancer pains (tax set-asides, slow months, no phantom salary), and every CTA is a clear action; B leans on flatter phrasing (\"a plan you can count on\"), an unclear CTA (\"Start your first Tally\"), and an invented capability claim (\"learns your income patterns\"). A's only slip is the unsupported \"free\" in one CTA.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A's headlines are tighter and more distinctive (\\\"Your income isn't steady. Your budget can be.\\\"), its subheads name concrete freelancer pains (tax set-asides, slow months, no phantom salary), and every CTA is a clear action; B leans on flatter phrasing (\\\"a plan you can count on\\\"), an unclear CTA (\\\"Start your first Tally\\\"), and an invented capability claim (\\\"learns your income patterns\\\"). A's only slip is the unsupported \\\"free\\\" in one CTA.\"}"
+}

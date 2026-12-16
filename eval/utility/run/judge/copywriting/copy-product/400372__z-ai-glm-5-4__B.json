@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A stays within the 120\u2013160 word limit while covering all required specs with a consistent voice; B is engaging but runs well past the word cap, violating a hard constraint.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A stays within the 120\u2013160 word limit while covering all required specs with a consistent voice; B is engaging but runs well past the word cap, violating a hard constraint.\"}"
+}

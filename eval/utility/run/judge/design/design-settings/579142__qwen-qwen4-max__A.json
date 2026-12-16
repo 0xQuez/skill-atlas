@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "579142",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more working behavior (validated profile save that updates avatar/initials, delegated revoke plus real key generation, live key count in the confirm dialog), cleaner JS with no inline handlers, and broader responsive handling (sidebar collapse, wrapping danger row), while correctly hiding its modal with display:none. B's focus trap and slightly better faint-text contrast are real gains, but its closed modal stays in the tab order/accessibility tree, its save and 'generate key' actions only fire a toast without doing anything, and its danger row can crowd on narrow screens.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more working behavior (validated profile save that updates avatar/initials, delegated revoke plus real key generation, live key count in the confirm dialog), cleaner JS with no inline handlers, and broader responsive handling (sidebar collapse, wrapping danger row), while correctly hiding its modal with display:none. B's focus trap and slightly better faint-text contrast are real gains, but its closed modal stays in the tab order/accessibility tree, its save and 'generate key' actions only fire a toast without doing anything, and its danger row can crowd on narrow screens.\"}"
+}

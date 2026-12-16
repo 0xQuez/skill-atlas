@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "base",
+ "skill_id": null,
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## App Store Listing \u2014 Streak\n\n**App Name** (28/30)\nStreak: Daily Habit Tracker\n\n**Subtitle** (29/30)\nBuild habits that actually stick\n\n**Promotional Text** (166/170)\nNew: Streak Shields protect your streak on a missed day. Track habits, see your progress, and stay motivated with gentle reminders and beautiful widgets.\n\n**Description** (231 words)\n\nSmall habits, done daily, change everything. Streak makes it easy to start \u2014 and even easier to keep going.\n\nPick a habit. Set a reminder. Check in each day. That's it. No clutter, no complicated setup, no guilt trips. Just a simple, satisfying way to build the routines that matter to you.\n\n**Why you'll love Streak:**\n\n- **One-tap check-ins** \u2014 Log a habit in under a second, from the app or your home screen widget.\n- **Streaks that motivate** \u2014 Watch your streak grow and feel the pull to keep it alive.\n- **Streak Shields** \u2014 Life happens. Shield a missed day so one slip doesn't erase your progress.\n- **Smart reminders** \u2014 Gentle nudges at the right time, never nagging.\n- **Beautiful widgets** \u2014 See your streaks at a glance without opening the app.\n- **Progress you can see** \u2014 Weekly and monthly views show how far you've come.\n- **iCloud sync** \u2014 Your habits stay with you across all your devices.\n\nWhether you're drinking more water, reading ten pages, meditating, or finally learning that language, Streak keeps you honest and keeps you moving.\n\nNo accounts. No ads. No subscriptions to start. Just you, your habits, and the quiet satisfaction of a streak that keeps growing.\n\nStart today. Day one is the best day.\n\n---\n\n*Rationale:* The copy leads with the core loop and differentiators (one-tap check-ins, Streak Shields) in scannable bullets, since habit apps are judged in seconds. The name and subtitle front-load the keyword \"habit tracker\" for search, while the closing line gives a clear, low-friction call to action.",
+ "prompt_tokens": 96,
+ "completion_tokens": 443
+}

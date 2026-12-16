@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A explicitly defines a primary success metric (invite-within-48h per send) and suppression logic, satisfying the measurable-goals criterion B omits; both are product-specific and strategically coherent, but A's cross-email rules and honest conditional offers give it the edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A explicitly defines a primary success metric (invite-within-48h per send) and suppression logic, satisfying the measurable-goals criterion B omits; both are product-specific and strategically coherent, but A's cross-email rules and honest conditional offers give it the edge.\"}"
+}

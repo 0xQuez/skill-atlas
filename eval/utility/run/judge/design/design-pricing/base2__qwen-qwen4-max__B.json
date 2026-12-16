@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both deliver the same competent dark-gradient SaaS template with all required elements working, but A is more accessible and semantic: native details/summary FAQ, scope=\"col\" headers, and a prefers-reduced-motion block, plus annual totals shown per card. B's grouped table and sticky nav are nicer touches, yet its custom accordion leaves collapsed answers in the accessibility tree without aria-controls, omits th scope and reduced-motion handling, and its heading/price-rounding details are no stronger overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both deliver the same competent dark-gradient SaaS template with all required elements working, but A is more accessible and semantic: native details/summary FAQ, scope=\\\"col\\\" headers, and a prefers-reduced-motion block, plus annual totals shown per card. B's grouped table and sticky nav are nicer touches, yet its custom accordion leaves collapsed answers in the accessibility tree without aria-controls, omits th scope and reduced-motion handling, and its heading/price-rounding details are no stronger overall.\"}"
+}

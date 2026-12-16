@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "placebo-571085",
+ "skill_id": "571085",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Your listeners keep asking why their budget app lies to them\n\nHi [Host name],\n\nI'm Maya Chen, founder of Ledgerline. We build a budgeting app for people whose income changes every month \u2014 freelancers, gig workers, commission earners. About 40% of US workers now fall into that bucket, and most finance content still assumes a predictable paycheck.\n\nI'd love to come on [Podcast name] and talk about why traditional budgeting advice breaks for variable income, the \"feast or famine\" cash-flow trap, and the simple forecasting habit that helps people stop guessing. No pitch, just practical tactics your audience can try this week.\n\nI've done 20+ podcast interviews and can send clips. Happy to work around your schedule.\n\nThanks for considering,\nMaya Chen\nFounder, Ledgerline\nmaya@ledgerline.com\n\n---\n\n*The pitch leads with a specific, listener-relevant problem rather than the founder's credentials, which tends to earn replies from hosts. The single concrete stat and the \"no pitch\" promise lower the host's perceived risk of booking her.*",
+ "prompt_tokens": 3842,
+ "completion_tokens": 229
+}

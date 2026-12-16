@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B catches the real dict-row-factory failure mode that A misses, handles falsy status and NULL amounts correctly, and avoids inventing schema; A asserts a false crash (int + Decimal raises TypeError \u2014 it does not) as a P1 bug and its rewrite hardcodes an assumed created_at column and status whitelist that could break working queries. B's 'misnamed total' framing and slightly overstated injection impact are minor imprecisions by comparison.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B catches the real dict-row-factory failure mode that A misses, handles falsy status and NULL amounts correctly, and avoids inventing schema; A asserts a false crash (int + Decimal raises TypeError \u2014 it does not) as a P1 bug and its rewrite hardcodes an assumed created_at column and status whitelist that could break working queries. B's 'misnamed total' framing and slightly overstated injection impact are minor imprecisions by comparison.\"}"
+}

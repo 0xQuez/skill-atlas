@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B translates each technical claim into a concrete customer payoff (only you and the people you choose can see it; stays fast when you're busy; you don't have to take our word for it) in a consistent, reassuring voice, while staying under 90 words. A is shorter but leaks a confusing, non-benefit detail\u2014'running many businesses at once'\u2014and settles for vague filler like 'handled responsibly' and 'whatever kind of work you do.'",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B translates each technical claim into a concrete customer payoff (only you and the people you choose can see it; stays fast when you're busy; you don't have to take our word for it) in a consistent, reassuring voice, while staying under 90 words. A is shorter but leaks a confusing, non-benefit detail\u2014'running many businesses at once'\u2014and settles for vague filler like 'handled responsibly' and 'whatever kind of work you do.'\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers sharper product-specific copy, explicit success metrics (invite within 10 days, first comment), subject-line testing, and pre-build assumptions to validate, exceeding B on the measurable-goals and grounded-insight criteria. B is coherent and well-structured but lighter on metrics and verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers sharper product-specific copy, explicit success metrics (invite within 10 days, first comment), subject-line testing, and pre-build assumptions to validate, exceeding B on the measurable-goals and grounded-insight criteria. B is coherent and well-structured but lighter on metrics and verification.\"}"
+}

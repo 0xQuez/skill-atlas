@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a sharper, more consistent plainspoken voice and genuinely distinct angles (volatility reframe, self-paid salary, tax/gap coverage) anchored in concrete freelancer realities like late-paying clients and invoices vanishing, with clear first-person CTAs. A is competent but blander and repetitive\u2014options 1 and 3 recycle the same 'safe to spend plus taxes' promise\u2014and 'Start your first Tally' is a vague, awkward CTA; B's only real slip is the unsupported 'no card needed' offer claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a sharper, more consistent plainspoken voice and genuinely distinct angles (volatility reframe, self-paid salary, tax/gap coverage) anchored in concrete freelancer realities like late-paying clients and invoices vanishing, with clear first-person CTAs. A is competent but blander and repetitive\u2014options 1 and 3 recycle the same 'safe to spend plus taxes' promise\u2014and 'Start your first Tally' is a vague, awkward CTA; B's only real slip is the unsupported 'no card needed' offer claim.\"}"
+}

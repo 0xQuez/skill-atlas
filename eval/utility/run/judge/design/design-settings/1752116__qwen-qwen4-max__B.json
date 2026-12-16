@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more cohesive system (consistent card head/body/foot rhythm, tokenized motion, a patchwork-grid logo tied to the brand), genuinely working save/discard state, thorough mobile breakpoints including full-width key actions, a visible type-to-confirm label, and prefers-reduced-motion support, with no inline styles or onclick handlers. A has slightly better section/modal ARIA labelling and explicit button focus-visible rings, but its non-wrapping danger/key rows, inline styles, and generic 'P' mark make it the weaker overall deliverable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more cohesive system (consistent card head/body/foot rhythm, tokenized motion, a patchwork-grid logo tied to the brand), genuinely working save/discard state, thorough mobile breakpoints including full-width key actions, a visible type-to-confirm label, and prefers-reduced-motion support, with no inline styles or onclick handlers. A has slightly better section/modal ARIA labelling and explicit button focus-visible rings, but its non-wrapping danger/key rows, inline styles, and generic 'P' mark make it the weaker overall deliverable.\"}"
+}

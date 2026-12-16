@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1089442",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "B delivers a single clean listing with concrete differentiators (Streak Shields, widgets, iCloud sync, no accounts/ads) and a sharper voice, while A leans on generic filler (\"Insights that help,\" \"Your future self will thank you\") and clutters the deliverable with non-compliant options and a self-flagged note. Both miscount characters and break a limit \u2014 A's promo text runs ~175 chars, B's subtitle is 32 \u2014 but B's copy is more specific and persuasive overall.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"B delivers a single clean listing with concrete differentiators (Streak Shields, widgets, iCloud sync, no accounts/ads) and a sharper voice, while A leans on generic filler (\\\"Insights that help,\\\" \\\"Your future self will thank you\\\") and clutters the deliverable with non-compliant options and a self-flagged note. Both miscount characters and break a limit \u2014 A's promo text runs ~175 chars, B's subtitle is 32 \u2014 but B's copy is more specific and persuasive overall.\"}"
+}

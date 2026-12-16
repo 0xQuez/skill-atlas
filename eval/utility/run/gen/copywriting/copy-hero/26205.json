@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "26205",
+ "skill_id": "26205",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "# Tally \u2014 Homepage Hero (3 alternatives)\n\n## Option 1 \u2014 The \"feast or famine\" angle\n\n**Headline:** Your income is irregular. Your rent isn't.\n**Subheadline:** Tally turns unpredictable freelance pay into a steady budget \u2014 so a slow month doesn't become a late payment. Set your baseline once, and every invoice that lands tells you exactly what's safe to spend.\n**CTA:** Build my baseline budget\n\n---\n\n## Option 2 \u2014 The \"one number\" angle\n\n**Headline:** Stop guessing what you can afford this month.\n**Subheadline:** Tally reads your last 12 months of freelance income and gives you one number: what you can safely spend before your next invoice clears. No spreadsheets, no mental math, no surprises.\n**CTA:** See my safe-to-spend number\n\n---\n\n## Option 3 \u2014 The \"taxes and dry spells\" angle\n\n**Headline:** Budgeting built for the months you don't get paid.\n**Subheadline:** Tally sets aside tax, builds a buffer for dry spells, and shows what's left to live on \u2014 automatically, every time money comes in. Designed for freelancers, not salaried employees.\n**CTA:** Start with my last invoice\n\n---\n\n**Rationale:** Each hero targets a different core pain \u2014 income volatility, decision paralysis, and tax/runway anxiety \u2014 while keeping the CTA concrete and outcome-specific rather than generic (\"Get started\"). Option 1 leads on the emotional sting, Option 2 on the product's single clearest mechanic, and Option 3 on the underserved tax-and-buffer job that generic budgeting apps ignore.",
+ "prompt_tokens": 4047,
+ "completion_tokens": 342
+}

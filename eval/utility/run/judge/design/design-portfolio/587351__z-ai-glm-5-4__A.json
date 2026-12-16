@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a richer, more distinctive composition (two-column hero with stats, illustrated portrait, dark high-contrast CTA block) with equally clean semantics and reduced-motion support. B is solid but more conventional, with a weaker hero and a lighter contact section; both share the same minor flaw of hiding nav links on mobile without a replacement.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a richer, more distinctive composition (two-column hero with stats, illustrated portrait, dark high-contrast CTA block) with equally clean semantics and reduced-motion support. B is solid but more conventional, with a weaker hero and a lighter contact section; both share the same minor flaw of hiding nav links on mobile without a replacement.\"}"
+}

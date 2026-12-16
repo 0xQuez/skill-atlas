@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers everything A does plus an audit report, a dayfirst option for the ambiguous date, non-destructive email dedup preserving originals, and handling of non-US phone numbers and missing-email rows, with equally thorough tests. A is solid but slightly less flexible and auditable.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers everything A does plus an audit report, a dayfirst option for the ambiguous date, non-destructive email dedup preserving originals, and handling of non-US phone numbers and missing-email rows, with equally thorough tests. A is solid but slightly less flexible and auditable.\"}"
+}

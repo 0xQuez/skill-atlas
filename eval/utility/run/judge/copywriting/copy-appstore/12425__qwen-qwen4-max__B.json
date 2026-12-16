@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both subtitles break the 30-char cap (A=32, B=31, and A's stated counts are wrong), but A delivers more concrete, differentiating substance \u2014 Streak Shields, home-screen widgets, iCloud sync, no accounts/ads \u2014 plus specific habit examples, while B pads with a generic 'track anything' bullet and unverifiable 'thousands of people' social proof. B's opening hook and guilt-objection handling are stronger, yet A's copy is more specific and consistently voiced overall.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both subtitles break the 30-char cap (A=32, B=31, and A's stated counts are wrong), but A delivers more concrete, differentiating substance \u2014 Streak Shields, home-screen widgets, iCloud sync, no accounts/ads \u2014 plus specific habit examples, while B pads with a generic 'track anything' bullet and unverifiable 'thousands of people' social proof. B's opening hook and guilt-objection handling are stronger, yet A's copy is more specific and consistently voiced overall.\"}"
+}

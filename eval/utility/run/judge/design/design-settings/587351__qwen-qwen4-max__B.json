@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a stronger layout system (sticky topbar, scrollspy sidenav, card head/body/foot rhythm) and genuinely thorough responsive rules, plus more considered states (revoked-key history, email validation, discard reset) and proper landmarks; its modal is correctly display:none when closed, whereas A's opacity-only overlay leaves a hidden dialog and its buttons in the tab/AT order. A is cleaner in places (form semantics, aria-labelled toggles, focus trap, better button contrast), but B's overall hierarchy, responsiveness, and interaction completeness outweigh those, despite its unlabelled switch inputs and faint meta-text contrast.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a stronger layout system (sticky topbar, scrollspy sidenav, card head/body/foot rhythm) and genuinely thorough responsive rules, plus more considered states (revoked-key history, email validation, discard reset) and proper landmarks; its modal is correctly display:none when closed, whereas A's opacity-only overlay leaves a hidden dialog and its buttons in the tab/AT order. A is cleaner in places (form semantics, aria-labelled toggles, focus trap, better button contrast), but B's overall hierarchy, responsiveness, and interaction completeness outweigh those, despite its unlabelled switch inputs and faint meta-text contrast.\"}"
+}

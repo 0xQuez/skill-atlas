@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 7,
+ "reason": "A is the more distinctive composition (portrait illustration, inverted dark contact block), but its prefers-reduced-motion rule kills the hero's `rise` animations while leaving `.eyebrow, h1, .hero-sub, .hero-actions, .hero-meta` at opacity:0 \u2014 the entire hero, name and positioning included, disappears for those users; it also lacks a main landmark and jumps 3-col straight to 1-col. B delivers the same editorial aesthetic with sound semantics (main, nav list, labelled cards), a proper 3\u21922\u21921 grid, and a reduced-motion path that keeps all content visible, despite minor dings like inline footer styles and placeholder hrefs.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 7, \"reason\": \"A is the more distinctive composition (portrait illustration, inverted dark contact block), but its prefers-reduced-motion rule kills the hero's `rise` animations while leaving `.eyebrow, h1, .hero-sub, .hero-actions, .hero-meta` at opacity:0 \u2014 the entire hero, name and positioning included, disappears for those users; it also lacks a main landmark and jumps 3-col straight to 1-col. B delivers the same editorial aesthetic with sound semantics (main, nav list, labelled cards), a proper 3\u21922\u21921 grid, and a reduced-motion path that keeps all content visible, despite minor dings like inline footer styles and placeholder hrefs.\"}"
+}

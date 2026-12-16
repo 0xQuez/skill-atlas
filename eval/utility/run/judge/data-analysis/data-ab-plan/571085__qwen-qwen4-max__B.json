@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both nail the core math (~194.5k/arm, ~389k total, ~10 days, run 14) and cover the major pitfalls, but B adds an accurate MDE/duration sensitivity table, correct non-inferiority framing and code for guardrails, CUPED, and a clean decision table, with runnable code throughout. A's deliverables are defect-prone: a dead/incorrect MDE solver snippet, SQL referencing a non-existent column (a.session_start) and a SELECT alias in WHERE, and a pre-registered rule requiring both \u22655% observed lift and p<0.05 that undercuts its own 80% power claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both nail the core math (~194.5k/arm, ~389k total, ~10 days, run 14) and cover the major pitfalls, but B adds an accurate MDE/duration sensitivity table, correct non-inferiority framing and code for guardrails, CUPED, and a clean decision table, with runnable code throughout. A's deliverables are defect-prone: a dead/incorrect MDE solver snippet, SQL referencing a non-existent column (a.session_start) and a SELECT alias in WHERE, and a pre-registered rule requiring both \u22655% observed lift and p<0.05 that undercuts its own 80% power claim.\"}"
+}

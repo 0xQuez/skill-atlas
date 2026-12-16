@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1624189",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver correct sample-size math (~194.5k/arm), sound 14-day duration rationale, guardrails with thresholds, pre-registered decision rules, and comprehensive pitfalls; A is marginally deeper on pitfalls/SRM while B adds 90% power and a timeline, netting out even.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver correct sample-size math (~194.5k/arm), sound 14-day duration rationale, guardrails with thresholds, pre-registered decision rules, and comprehensive pitfalls; A is marginally deeper on pitfalls/SRM while B adds 90% power and a timeline, netting out even.\"}"
+}

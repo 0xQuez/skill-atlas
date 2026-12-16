@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A builds the whole listing around one concrete, differentiating benefit (a 'minimum day' so five minutes of reading still counts) in a sharp, consistent no-guilt voice, while B leans on generic chain-keeping copy, a contradictory reset-then-freeze pitch, and an invented App Store testimonial. Both blow the subtitle limit ('Build habits that actually stick' is 32 chars), but B compounds it with false compliance counts (28/30, 168/170 for a 149-char line).",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A builds the whole listing around one concrete, differentiating benefit (a 'minimum day' so five minutes of reading still counts) in a sharp, consistent no-guilt voice, while B leans on generic chain-keeping copy, a contradictory reset-then-freeze pitch, and an invented App Store testimonial. Both blow the subtitle limit ('Build habits that actually stick' is 32 chars), but B compounds it with false compliance counts (28/30, 168/170 for a 149-char line).\"}"
+}

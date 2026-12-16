@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more product-specific, audience-grounded tactics (the 'Privacy Receipts' page, Inbox Audit calls, honest-limitation outreach) with realistic targets, explicit cut priorities, and channel-by-channel reasoning tailored to skeptical indie hackers. B is well-structured and coherent but slightly more generic, its 600-signup/1,500-list targets are optimistic for the resources, and it ends with an irrelevant SEO handoff note.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more product-specific, audience-grounded tactics (the 'Privacy Receipts' page, Inbox Audit calls, honest-limitation outreach) with realistic targets, explicit cut priorities, and channel-by-channel reasoning tailored to skeptical indie hackers. B is well-structured and coherent but slightly more generic, its 600-signup/1,500-list targets are optimistic for the resources, and it ends with an irrelevant SEO handoff note.\"}"
+}

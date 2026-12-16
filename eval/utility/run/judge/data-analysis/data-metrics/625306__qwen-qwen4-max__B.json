@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "625306",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both compute identical, correct churn/net-growth figures and give sound April-inflection conclusions, but A's reconciliation code is correct while B's shift logic is inverted (implied_next.shift(-1) == active_start yields all False, contradicting its own \u2713 table), and B misstates the ending base as 9690/+21.1% instead of 9680/+21.0%. B's broader confounder list (revenue vs logo churn, seasonality, win-backs) and chart code add value, but its cohort SQL omits cohort-size denominators and hardcodes an arbitrary year, so the extra breadth doesn't offset the accuracy defects.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both compute identical, correct churn/net-growth figures and give sound April-inflection conclusions, but A's reconciliation code is correct while B's shift logic is inverted (implied_next.shift(-1) == active_start yields all False, contradicting its own \u2713 table), and B misstates the ending base as 9690/+21.1% instead of 9680/+21.0%. B's broader confounder list (revenue vs logo churn, seasonality, win-backs) and chart code add value, but its cohort SQL omits cohort-size denominators and hardcodes an arbitrary year, so the extra breadth doesn't offset the accuracy defects.\"}"
+}

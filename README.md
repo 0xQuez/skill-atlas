@@ -17,6 +17,15 @@ Skill Atlas helps an AI agent choose which skills (`SKILL.md` files) to use. It 
 
 The caveats matter. There is one AI judge, not people, and 24 judged tasks give wide intervals. Popularity is part of the API's ranking, and popularity isn't utility. That is why the next step is a **with-vs-without utility eval**: run an agent on real tasks with and without each candidate skill, judge the outputs blind, and only call a skill `proven` when it wins. The full write-up is in [`eval/README.md`](eval/README.md).
 
+### Utility pilot: with vs without the skill
+
+The atlas now measures utility directly ([eval/utility](eval/utility/README.md)). It runs the same agent on realistic
+tasks with and without a skill, and blind judges compare the outputs in both orders. Every skill also has to beat
+an off-topic skill. On a 40-skill pilot, three design skills were **proven**: frontend-design, web-design-guidelines
+and a long-tail dsn-design-system that the atlas ranked 1.1M. Outside design, most of the apparent lift came from
+having *any* long system prompt; the off-topic placebo won 55–90% of the time. Leaderboards and screenshots:
+[eval/utility/REPORT.md](eval/utility/REPORT.md).
+
 ## Tiers
 
 Each skill gets a **tier**. The tier says what an agent should do with it:

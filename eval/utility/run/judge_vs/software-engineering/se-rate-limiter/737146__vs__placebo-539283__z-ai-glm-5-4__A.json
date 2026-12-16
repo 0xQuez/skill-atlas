@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both implementations are correct and idiomatic, but B's tests are stronger: it covers a non-monotonic clock edge case and its concurrency tests assert exact admission under contention, whereas A's first thread test trivially admits all callers. B also documents trade-offs (lock choice, full-start default) more thoroughly without false claims.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both implementations are correct and idiomatic, but B's tests are stronger: it covers a non-monotonic clock edge case and its concurrency tests assert exact admission under contention, whereas A's first thread test trivially admits all callers. B also documents trade-offs (lock choice, full-start default) more thoroughly without false claims.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers named owners, concrete numeric targets (rankings, CTR, conversion rates), a worked pricing example, and a fully specified internal-link plan, making it more actionable and measurable. B is strong but includes process filler (agent hand-offs, 'Mode: Generate') and fewer quantified goals or ownership assignments.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers named owners, concrete numeric targets (rankings, CTR, conversion rates), a worked pricing example, and a fully specified internal-link plan, making it more actionable and measurable. B is strong but includes process filler (agent hand-offs, 'Mode: Generate') and fewer quantified goals or ownership assignments.\"}"
+}

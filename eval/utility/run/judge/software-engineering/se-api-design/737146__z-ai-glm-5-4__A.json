@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A gives a more complete concurrency design (row lock plus partial unique index, idempotency-key replay/conflict semantics, hold-shelf interaction, and ETag guards on status edits) with equally correct OpenAPI. B is solid and adds a nice conditional-UPDATE pattern, but covers fewer failure modes such as idempotency conflicts and hold fulfillment races.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A gives a more complete concurrency design (row lock plus partial unique index, idempotency-key replay/conflict semantics, hold-shelf interaction, and ETag guards on status edits) with equally correct OpenAPI. B is solid and adds a nice conditional-UPDATE pattern, but covers fewer failure modes such as idempotency conflicts and hold fulfillment races.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1204203",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are specific, well-budgeted, and realistic for two people; B edges out with a distinctive lead magnet (Inbox Privacy Audit), staged waitlist rollout, and per-channel expected outcomes, while A counters with a clearer team operating rhythm. The difference is marginal, but B's audience insight (investor inbox sensitivity, audit-as-proof) is slightly sharper.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are specific, well-budgeted, and realistic for two people; B edges out with a distinctive lead magnet (Inbox Privacy Audit), staged waitlist rollout, and per-channel expected outcomes, while A counters with a clearer team operating rhythm. The difference is marginal, but B's audience insight (investor inbox sensitivity, audit-as-proof) is slightly sharper.\"}"
+}

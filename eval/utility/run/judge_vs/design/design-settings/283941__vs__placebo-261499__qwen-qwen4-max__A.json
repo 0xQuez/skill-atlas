@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "Both deliver the same competent dark dev-console aesthetic with all sections working, but A's dialog is properly removed from the tab order and accessibility tree when closed (visibility:hidden), uses native labeled checkboxes, and has more readable type, whereas B leaves an aria-modal dialog with focusable controls permanently exposed to keyboard and screen-reader users. B's better heading hierarchy, scroll-margin offset, and richer states (empty list, dirty form, key reveal) narrow the gap but don't outweigh that failure plus the native window.confirm and 10\u201311px labels.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"Both deliver the same competent dark dev-console aesthetic with all sections working, but A's dialog is properly removed from the tab order and accessibility tree when closed (visibility:hidden), uses native labeled checkboxes, and has more readable type, whereas B leaves an aria-modal dialog with focusable controls permanently exposed to keyboard and screen-reader users. B's better heading hierarchy, scroll-margin offset, and richer states (empty list, dirty form, key reveal) narrow the gap but don't outweigh that failure plus the native window.confirm and 10\u201311px labels.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a richer, more cohesive experience: keyboard-operable checklist steps with aria-pressed, animated progress, demo tasks populating the board, and a confetti celebration, all with strong hierarchy and polish. B is clean and adds focus-visible and reduced-motion support, but its steps aren't directly keyboard-focusable and the overall design is more generic with less functional payoff.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a richer, more cohesive experience: keyboard-operable checklist steps with aria-pressed, animated progress, demo tasks populating the board, and a confetti celebration, all with strong hierarchy and polish. B is clean and adds focus-visible and reduced-motion support, but its steps aren't directly keyboard-focusable and the overall design is more generic with less functional payoff.\"}"
+}

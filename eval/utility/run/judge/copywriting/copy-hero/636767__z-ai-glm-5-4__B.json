@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "636767",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B's headlines are tighter and more distinctive (e.g., 'Your income isn't steady. Your budget can be.') with sharper, more specific hooks like tax-season panic. A is clear and solid but slightly wordier and less punchy.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B's headlines are tighter and more distinctive (e.g., 'Your income isn't steady. Your budget can be.') with sharper, more specific hooks like tax-season panic. A is clear and solid but slightly wordier and less punchy.\"}"
+}

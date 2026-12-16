@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1089442",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A follows every constraint cleanly with specific, differentiated features (Streak Shields, widgets, iCloud sync) and a consistent voice, while B presents non-compliant name/subtitle options and more generic claims.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A follows every constraint cleanly with specific, differentiated features (Streak Shields, widgets, iCloud sync) and a consistent voice, while B presents non-compliant name/subtitle options and more generic claims.\"}"
+}

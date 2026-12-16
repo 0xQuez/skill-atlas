@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a sharper objection ladder with distinctive subject lines, concrete in-product steps and assets, explicit exit/cadence logic, and per-email metrics (invite rate, CTR, reply rate), whereas B never defines any measurable goal or metric and leans on softer, more generic subject lines. B's solo-freelancer/guest-reviewer insight and frame-created conditional are genuinely good, but A wins on specificity, actionability, and measurability despite its unverified proof stat and unresolved 'choose one' offer.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a sharper objection ladder with distinctive subject lines, concrete in-product steps and assets, explicit exit/cadence logic, and per-email metrics (invite rate, CTR, reply rate), whereas B never defines any measurable goal or metric and leans on softer, more generic subject lines. B's solo-freelancer/guest-reviewer insight and frame-created conditional are genuinely good, but A wins on specificity, actionability, and measurability despite its unverified proof stat and unresolved 'choose one' offer.\"}"
+}

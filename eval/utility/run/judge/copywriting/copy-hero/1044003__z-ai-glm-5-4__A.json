@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A's headlines are sharper and more concrete (e.g., 'Your income is irregular. Your rent isn't.' and the $6,000/$900 specificity), with consistent voice and specific mechanisms. B is solid but more generic in places ('a plan you can count on') and its CTAs are weaker.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A's headlines are sharper and more concrete (e.g., 'Your income is irregular. Your rent isn't.' and the $6,000/$900 specificity), with consistent voice and specific mechanisms. B is solid but more generic in places ('a plan you can count on') and its CTAs are weaker.\"}"
+}

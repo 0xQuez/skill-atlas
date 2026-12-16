@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both share the same correct lock-guarded lazy-refill core and deterministic fake-clock tests, but A covers more meaningful edge cases (weighted cost, atomic failed spend, cost > burst without draining, fractional burst, parameterized validation) and stays within scope. B adds an untested blocking acquire() that mixes a fake-clock deadline with real time.sleep and contains a dead rate>0 branch, silently truncates fractional capacity via int(), and labels a concurrency test 'with refill' while never advancing the clock.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both share the same correct lock-guarded lazy-refill core and deterministic fake-clock tests, but A covers more meaningful edge cases (weighted cost, atomic failed spend, cost > burst without draining, fractional burst, parameterized validation) and stays within scope. B adds an untested blocking acquire() that mixes a fake-clock deadline with real time.sleep and contains a dead rate>0 branch, silently truncates fractional capacity via int(), and labels a concurrency test 'with refill' while never advancing the clock.\"}"
+}

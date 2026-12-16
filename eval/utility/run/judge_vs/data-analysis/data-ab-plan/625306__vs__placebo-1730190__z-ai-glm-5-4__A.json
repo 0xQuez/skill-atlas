@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "625306",
+ "vs": "placebo-1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample-size math (~194.5k/arm) and strong pitfall coverage, but A is more internally consistent (two-sided throughout, explicit MDE/power sensitivity, refund-tail sample check, unit-of-analysis discussion), while B mixes a one-sided hypothesis with two-sided math and bases duration on an assumed 60% checkout-reach rate. A's decision rules and guardrail non-inferiority framing are also slightly more decision-relevant.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample-size math (~194.5k/arm) and strong pitfall coverage, but A is more internally consistent (two-sided throughout, explicit MDE/power sensitivity, refund-tail sample check, unit-of-analysis discussion), while B mixes a one-sided hypothesis with two-sided math and bases duration on an assumed 60% checkout-reach rate. A's decision rules and guardrail non-inferiority framing are also slightly more decision-relevant.\"}"
+}

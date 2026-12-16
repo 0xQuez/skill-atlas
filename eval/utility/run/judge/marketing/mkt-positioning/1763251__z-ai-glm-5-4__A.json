@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers stronger strategic coherence and measurability \u2014 a competitive frame table, guidance on which pillar to lead with per channel, and target metrics (70% processing-time cut, sub-week onboarding). B is solid and specific but offers less actionable prioritization and fewer measurable targets.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers stronger strategic coherence and measurability \u2014 a competitive frame table, guidance on which pillar to lead with per channel, and target metrics (70% processing-time cut, sub-week onboarding). B is solid and specific but offers less actionable prioritization and fewer measurable targets.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more distinctive, purpose-built page: alternating feature sections with bespoke, on-brand visuals (shift timeline, recovery chart, 3am coach thread) instead of B's generic three-icon-card row, plus explicit :focus-visible styling, a labeled phone mock, a mobile-retained nav CTA, and copy-first mobile ordering (B hides the nav CTA on small screens and floats the mockup above the headline). B is competent and atmospheric but has no focus states, thin 300-weight body text, and a more template-like structure.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more distinctive, purpose-built page: alternating feature sections with bespoke, on-brand visuals (shift timeline, recovery chart, 3am coach thread) instead of B's generic three-icon-card row, plus explicit :focus-visible styling, a labeled phone mock, a mobile-retained nav CTA, and copy-first mobile ordering (B hides the nav CTA on small screens and floats the mockup above the headline). B is competent and atmospheric but has no focus states, thin 300-weight body text, and a more template-like structure.\"}"
+}

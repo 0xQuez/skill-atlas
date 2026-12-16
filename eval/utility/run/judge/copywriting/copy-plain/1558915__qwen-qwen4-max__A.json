@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B translates every source claim into concrete plain English\u2014especially end-to-end encryption ('only you and the people you choose can see it') and cross-system reliability\u2014while staying under the limit and adding a genuine trust beat ('you don't have to take our word for it'). A is punchier and tighter, but 'bank-level encryption' is exactly the generic marketing filler the rubric penalizes, and it silently drops the heterogeneous-workloads claim.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B translates every source claim into concrete plain English\u2014especially end-to-end encryption ('only you and the people you choose can see it') and cross-system reliability\u2014while staying under the limit and adding a genuine trust beat ('you don't have to take our word for it'). A is punchier and tighter, but 'bank-level encryption' is exactly the generic marketing filler the rubric penalizes, and it silently drops the heterogeneous-workloads claim.\"}"
+}

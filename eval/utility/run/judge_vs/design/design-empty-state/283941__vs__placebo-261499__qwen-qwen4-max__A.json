@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more crafted, distinctive first-run (custom SVG board illustration, step connectors/time pills, and a board that actually populates task cards and updates counts as steps complete), whereas A's \"Add your first task\" only toasts \"check your board\" while the board stays empty. A is stronger on accessibility (custom focus-visible, reduced-motion, named progressbar) and both share weak faint-text contrast and cramped mobile top bars, but B's working behavior and richer empty-state hierarchy outweigh that edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more crafted, distinctive first-run (custom SVG board illustration, step connectors/time pills, and a board that actually populates task cards and updates counts as steps complete), whereas A's \\\"Add your first task\\\" only toasts \\\"check your board\\\" while the board stays empty. A is stronger on accessibility (custom focus-visible, reduced-motion, named progressbar) and both share weak faint-text contrast and cramped mobile top bars, but B's working behavior and richer empty-state hierarchy outweigh that edge.\"}"
+}

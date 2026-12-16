@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more differentiated and actionable: the worked pricing math, 'when our product is the wrong choice' section, weighted scoring, and lead-magnet conversion metrics go beyond A's solid but more conventional framework. Both are strong, but B shows deeper audience insight (migration anxiety, validation intent) and more concrete, testable tactics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more differentiated and actionable: the worked pricing math, 'when our product is the wrong choice' section, weighted scoring, and lead-magnet conversion metrics go beyond A's solid but more conventional framework. Both are strong, but B shows deeper audience insight (migration anxiety, validation intent) and more concrete, testable tactics.\"}"
+}

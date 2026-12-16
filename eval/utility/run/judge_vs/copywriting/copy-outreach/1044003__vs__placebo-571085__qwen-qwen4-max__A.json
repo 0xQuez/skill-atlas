@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A earns its credibility with concrete, checkable specifics (3\u20135 day shortfall flags, 40,000 accounts, 61% fee reduction, an admitted failure mode) and a blunt, unmistakable voice, while B leans on a dubious 40% stat, credential-counting, and template phrasing like \"I'd love to come on\" with only a vague listener payoff. Both fit the word limit and both tack on unrequested rationale; A's placeholders and slightly accusatory subject are minor dings against B's presumptuous claim about what the host's listeners ask.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A earns its credibility with concrete, checkable specifics (3\u20135 day shortfall flags, 40,000 accounts, 61% fee reduction, an admitted failure mode) and a blunt, unmistakable voice, while B leans on a dubious 40% stat, credential-counting, and template phrasing like \\\"I'd love to come on\\\" with only a vague listener payoff. Both fit the word limit and both tack on unrequested rationale; A's placeholders and slightly accusatory subject are minor dings against B's presumptuous claim about what the host's listeners ask.\"}"
+}

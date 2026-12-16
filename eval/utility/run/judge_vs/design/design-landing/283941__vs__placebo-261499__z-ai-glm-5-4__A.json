@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers stronger accessibility (skip link, :focus-visible styles, aria-hidden decorative panels) and richer, more concrete feature visuals with working anchor targets, while B lacks focus styles and uses dead '#' links. Both have distinctive night-themed aesthetics and solid responsive behavior, but A is more complete against the rubric.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers stronger accessibility (skip link, :focus-visible styles, aria-hidden decorative panels) and richer, more concrete feature visuals with working anchor targets, while B lacks focus styles and uses dead '#' links. Both have distinctive night-themed aesthetics and solid responsive behavior, but A is more complete against the rubric.\"}"
+}

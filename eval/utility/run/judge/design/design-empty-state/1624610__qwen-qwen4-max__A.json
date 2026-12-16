@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a coherent token system, semantic landmarks, real toggle buttons with aria-pressed, visible focus rings, and a labeled progressbar in clean, handler-free JS, whereas B's checklist rows are non-semantic tabindex'd <li>s with no role/aria-checked state, no focus styling, inline onclick handlers, and a brittle style-string selector for counting cards. B's layout avoids overlap and actually renders task cards, but A's stronger accessibility and maintainability outweigh that, despite its fixed checklist covering the rightmost board columns and toasts that claim tasks were added without any board change.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a coherent token system, semantic landmarks, real toggle buttons with aria-pressed, visible focus rings, and a labeled progressbar in clean, handler-free JS, whereas B's checklist rows are non-semantic tabindex'd <li>s with no role/aria-checked state, no focus styling, inline onclick handlers, and a brittle style-string selector for counting cards. B's layout avoids overlap and actually renders task cards, but A's stronger accessibility and maintainability outweigh that, despite its fixed checklist covering the rightmost board columns and toasts that claim tasks were added without any board change.\"}"
+}

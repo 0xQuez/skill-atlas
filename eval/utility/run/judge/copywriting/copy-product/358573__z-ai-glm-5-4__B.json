@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "358573",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B's copy has a more distinct, consistent voice with sharper specific lines ('a weight in the hand... because it was') while still covering every brief constraint; A is solid but leans on generic closers like 'Treat yourself or gift it.'",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B's copy has a more distinct, consistent voice with sharper specific lines ('a weight in the hand... because it was') while still covering every brief constraint; A is solid but leans on generic closers like 'Treat yourself or gift it.'\"}"
+}

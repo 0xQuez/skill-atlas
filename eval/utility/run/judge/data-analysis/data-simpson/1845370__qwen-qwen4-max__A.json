@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "1845370",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both get the core figures and the confounding story right, but B actually reconstructs the 78% and 82.6% as weighted averages of the subgroup rates (the clearest executive-level explanation of the mechanism), rounds the severe gap correctly (4.3 vs A's 4.2), shows verified output, and flags unmeasured confounders explicitly. B's mislabeling of the pooled mix as 175/175 (it's 357/343) and its schema-dependent SQL are minor dings against A's runnable SQL, and both miss that neither subgroup difference is statistically significant.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both get the core figures and the confounding story right, but B actually reconstructs the 78% and 82.6% as weighted averages of the subgroup rates (the clearest executive-level explanation of the mechanism), rounds the severe gap correctly (4.3 vs A's 4.2), shows verified output, and flags unmeasured confounders explicitly. B's mislabeling of the pooled mix as 175/175 (it's 357/343) and its schema-dependent SQL are minor dings against A's runnable SQL, and both miss that neither subgroup difference is statistically significant.\"}"
+}

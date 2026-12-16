@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer, more varied feature sections (timeline, chart, coach chat) with explicit :focus-visible styles and an aria-labeled phone mock, while A's three-card feature grid is more template-like and lacks visible focus states. Both are polished and complete, but B edges out on distinctiveness and accessibility detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer, more varied feature sections (timeline, chart, coach chat) with explicit :focus-visible styles and an aria-labeled phone mock, while A's three-card feature grid is more template-like and lacks visible focus states. Both are polished and complete, but B edges out on distinctiveness and accessibility detail.\"}"
+}

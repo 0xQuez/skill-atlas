@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B ships more usable execution assets \u2014 a copy-paste invite note, a 'who to invite first' decision tree, a numbered 10-minute playbook, a two-option exit survey, send times, named-human sender, and subject variants \u2014 while matching A's strategic arc and flagging the trial-extension offer as conditional rather than assumed. A is coherent and slightly sharper on seat/guest mechanics, but its outlines stay at the level of intent ('show the payoff', 'give workarounds') and neither response supplies numeric targets or owners, so B's concrete friction-removal copy is the deciding margin.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B ships more usable execution assets \u2014 a copy-paste invite note, a 'who to invite first' decision tree, a numbered 10-minute playbook, a two-option exit survey, send times, named-human sender, and subject variants \u2014 while matching A's strategic arc and flagging the trial-extension offer as conditional rather than assumed. A is coherent and slightly sharper on seat/guest mechanics, but its outlines stay at the level of intent ('show the payoff', 'give workarounds') and neither response supplies numeric targets or owners, so B's concrete friction-removal copy is the deciding margin.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1634886",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more complete, working behavior (functional key creation with one-time token banner, modal with focus trap and Escape handling, empty states) while matching B on hierarchy, responsiveness, and accessibility. B's aesthetic is arguably more distinctive, but its key creation and avatar actions are stubs and its inline confirmation lacks A's focus management.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more complete, working behavior (functional key creation with one-time token banner, modal with focus trap and Escape handling, empty states) while matching B on hierarchy, responsiveness, and accessibility. B's aesthetic is arguably more distinctive, but its key creation and avatar actions are stubs and its inline confirmation lacks A's focus management.\"}"
+}

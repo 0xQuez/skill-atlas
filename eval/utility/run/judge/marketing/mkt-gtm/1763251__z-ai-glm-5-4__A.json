@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1763251",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A is more strategically coherent and resource-grounded: a phased budget with a no-paid-before-Day-12 rule, clearer owner assignments, launch-week sub-goals, and a Day-30 decision rule tied to CAC. B is also strong with realistic targets and a good channel playbook, but its plan is slightly less specific on timelines and conversion mechanics.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A is more strategically coherent and resource-grounded: a phased budget with a no-paid-before-Day-12 rule, clearer owner assignments, launch-week sub-goals, and a Day-30 decision rule tied to CAC. B is also strong with realistic targets and a good channel playbook, but its plan is slightly less specific on timelines and conversion mechanics.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1082838",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's `test_concurrent_consumers_respect_rate_over_time` is effectively broken/flaky: the main thread advances the fake clock 100 times in microseconds and sets the stop event before the busy-spinning workers can consume the refill, so `granted >= 40` will usually fail, contradicting the claim of a fast deterministic suite; A also leaves `_last` stale after a backwards clock jump, stalling refill until the clock catches up. B's implementation handles the backwards-clock case explicitly and every test is deterministic and invariant-based, with only a minor mislabeled 'refill' concurrency test that never advances the clock.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's `test_concurrent_consumers_respect_rate_over_time` is effectively broken/flaky: the main thread advances the fake clock 100 times in microseconds and sets the stop event before the busy-spinning workers can consume the refill, so `granted >= 40` will usually fail, contradicting the claim of a fast deterministic suite; A also leaves `_last` stale after a backwards clock jump, stalling refill until the clock catches up. B's implementation handles the backwards-clock case explicitly and every test is deterministic and invariant-based, with only a minor mislabeled 'refill' concurrency test that never advances the clock.\"}"
+}

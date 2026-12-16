@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both are methodologically sound, but B delivers a fully working wide-format query with correct percentages, while A's wide pivot is left as a stub and its retention filter uses BETWEEN 0 AND 56 on a week count (sloppy, though masked by the grid). B also clearly distinguishes absolute vs rolling retention and handles right-censoring with concrete code.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both are methodologically sound, but B delivers a fully working wide-format query with correct percentages, while A's wide pivot is left as a stub and its retention filter uses BETWEEN 0 AND 56 on a week count (sloppy, though masked by the grid). B also clearly distinguishes absolute vs rolling retention and handles right-censoring with concrete code.\"}"
+}

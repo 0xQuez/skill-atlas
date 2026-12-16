@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B maps each email to a distinct objection, includes concrete in-product steps, per-email metrics, and a specific trial-extension offer, making it more actionable and measurable. A is coherent and well-targeted but lacks explicit metrics and owner-level specificity.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B maps each email to a distinct objection, includes concrete in-product steps, per-email metrics, and a specific trial-extension offer, making it more actionable and measurable. A is coherent and well-targeted but lacks explicit metrics and owner-level specificity.\"}"
+}

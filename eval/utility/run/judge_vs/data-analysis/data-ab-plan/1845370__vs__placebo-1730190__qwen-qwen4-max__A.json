@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1845370",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver the correct ~194.5k/arm calculation, guardrails with non-inferiority margins, and broad pitfall coverage, but A is statistically cleaner (consistent two-sided framing, explicit randomization/analysis-unit mismatch with cluster-robust SEs, sensitivity table) and keeps the stated 3.2%/40k baseline internally consistent, whereas B misstates H\u2080 ('no lift or lift smaller than 5%'), labels the hypothesis one-sided while sizing two-sided, and invents a 60%-reach-checkout assumption that silently contradicts the given baseline. B's edge in executable SRM code, logging schema, and rollout plan is real but doesn't offset those conceptual slips.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver the correct ~194.5k/arm calculation, guardrails with non-inferiority margins, and broad pitfall coverage, but A is statistically cleaner (consistent two-sided framing, explicit randomization/analysis-unit mismatch with cluster-robust SEs, sensitivity table) and keeps the stated 3.2%/40k baseline internally consistent, whereas B misstates H\u2080 ('no lift or lift smaller than 5%'), labels the hypothesis one-sided while sizing two-sided, and invents a 60%-reach-checkout assumption that silently contradicts the given baseline. B's edge in executable SRM code, logging schema, and rollout plan is real but doesn't offset those conceptual slips.\"}"
+}

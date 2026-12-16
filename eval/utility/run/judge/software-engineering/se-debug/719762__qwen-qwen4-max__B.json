@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "719762",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 6,
+ "b_score": 5,
+ "reason": "A correctly identifies that the RuntimeError is deterministic single-threaded (any deletion poisons the iterator) and ships a more capable fix (injectable clock, lazy eviction, TTL validation), whereas B falsely claims cleanup 'works' with \u22641 expired entry and asserts a race test that will almost certainly not raise; both ship unrun tests (A's ttl=-1 hits its own ValueError, B's concurrency assert is bogus), and A's inverted expiry-boundary note and redundant under-lock re-check are lesser errors.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 6, \"b_score\": 5, \"reason\": \"A correctly identifies that the RuntimeError is deterministic single-threaded (any deletion poisons the iterator) and ships a more capable fix (injectable clock, lazy eviction, TTL validation), whereas B falsely claims cleanup 'works' with \u22641 expired entry and asserts a race test that will almost certainly not raise; both ship unrun tests (A's ttl=-1 hits its own ValueError, B's concurrency assert is bogus), and A's inverted expiry-boundary note and redundant under-lock re-check are lesser errors.\"}"
+}

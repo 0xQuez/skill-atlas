@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a more crafted empty state (custom board illustration, tag-styled task cards that appear as steps complete, confetti payoff) with cleaner class-based CSS/JS and proper role=\"button\"/aria-pressed on the checklist steps, whereas A relies on a generic icon-in-a-rounded-square, inline onclick handlers, and a brittle style-string selector for task counts. Both share the same generic indigo/Inter aesthetic, missing focus-visible styles, and low-contrast small text, and B's non-wrapping hero row is a real narrow-viewport flaw, so the margin is modest.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a more crafted empty state (custom board illustration, tag-styled task cards that appear as steps complete, confetti payoff) with cleaner class-based CSS/JS and proper role=\\\"button\\\"/aria-pressed on the checklist steps, whereas A relies on a generic icon-in-a-rounded-square, inline onclick handlers, and a brittle style-string selector for task counts. Both share the same generic indigo/Inter aesthetic, missing focus-visible styles, and low-contrast small text, and B's non-wrapping hero row is a real narrow-viewport flaw, so the margin is modest.\"}"
+}

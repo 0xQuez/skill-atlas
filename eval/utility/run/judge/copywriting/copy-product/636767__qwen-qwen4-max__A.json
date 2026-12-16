@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A opens with a sharp, specific hook (\"better than a button\") and sustains a consistent, unsentimental voice while tying features to concrete benefits (heat held through the brew, widely available #2 filters, daily-use durability); B leans on interchangeable ritual clich\u00e9s and a boilerplate gift-shop close, plus the muddled \"clean, full-bodied cup\" claim. Both hit the word range and specs, but A is tighter and more distinctive, marred only by a redundant closing tagline and an invented handle detail.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A opens with a sharp, specific hook (\\\"better than a button\\\") and sustains a consistent, unsentimental voice while tying features to concrete benefits (heat held through the brew, widely available #2 filters, daily-use durability); B leans on interchangeable ritual clich\u00e9s and a boilerplate gift-shop close, plus the muddled \\\"clean, full-bodied cup\\\" claim. Both hit the word range and specs, but A is tighter and more distinctive, marred only by a redundant closing tagline and an invented handle detail.\"}"
+}

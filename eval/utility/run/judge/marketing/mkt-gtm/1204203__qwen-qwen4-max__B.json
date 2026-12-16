@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's funnel math holds together (500 signups \u2192 150 activated \u2192 30 paying), its targets and $1,200 newsletter bet are plausible for two people and $3k, and it assigns clear daily owners while explicitly avoiding vote rings; B's sharper audience hooks (inbox privacy audit, tracker-catch Loom) are offset by contradictory numbers (channel estimates total ~2\u20135k visitors against an 8k goal, 150 staggered invites yielding 150 activated, <$15 CAC against $40 implied), an implausible 'peer-to-peer, not through our servers' email claim, and briefing 20 supporters to upvote in the first two hours.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's funnel math holds together (500 signups \u2192 150 activated \u2192 30 paying), its targets and $1,200 newsletter bet are plausible for two people and $3k, and it assigns clear daily owners while explicitly avoiding vote rings; B's sharper audience hooks (inbox privacy audit, tracker-catch Loom) are offset by contradictory numbers (channel estimates total ~2\u20135k visitors against an 8k goal, 150 staggered invites yielding 150 activated, <$15 CAC against $40 implied), an implausible 'peer-to-peer, not through our servers' email claim, and briefing 20 supporters to upvote in the first two hours.\"}"
+}

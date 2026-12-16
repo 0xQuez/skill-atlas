@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1558915",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A has a more distinct, consistent voice and specific, honest claims (history retained after reset, local data) tied to a real benefit, while B is solid but leans on generic habit-app phrasing. Both follow all constraints.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A has a more distinct, consistent voice and specific, honest claims (history retained after reset, local data) tied to a real benefit, while B is solid but leans on generic habit-app phrasing. Both follow all constraints.\"}"
+}

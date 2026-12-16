@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "1624189",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A's delivered query pins the timezone, correctly zero-fills missing weeks via a cohort\u00d7week grid, gives a correct Sunday-week alternative and an accurate worked check, and honestly flags the immature-cohort 0% problem with a concrete fix; its main weakness is the stubbed ('...') wide pivot. B delivers a complete wide table and useful interpretation, but its NULL handling conflates genuine 0% weeks with unmeasurable future weeks while claiming the opposite, its Sunday-week formula is wrong, and the timezone fix is only mentioned, not applied in the code.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A's delivered query pins the timezone, correctly zero-fills missing weeks via a cohort\u00d7week grid, gives a correct Sunday-week alternative and an accurate worked check, and honestly flags the immature-cohort 0% problem with a concrete fix; its main weakness is the stubbed ('...') wide pivot. B delivers a complete wide table and useful interpretation, but its NULL handling conflates genuine 0% weeks with unmeasurable future weeks while claiming the opposite, its Sunday-week formula is wrong, and the timezone fix is only mentioned, not applied in the code.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B covers more of the real failure surface (return\u2192hold promotion and expiry, lost/in_repair states, idempotency replay store, explicit failure-code mapping) and ships a valid OpenAPI 3.0 excerpt with genuine application/problem+json, plus a concrete interleaving trace and stated trade-offs; A's excerpt declares 3.1 yet uses the removed `nullable` keyword, and its primary checkout guard depends on an :expectedVersion the API never documents for POST /loans. B is docked for returning 409 instead of 412 on If-Match failure and for the dubious claim that a partial unique index protects across replicated multi-writer nodes, but these are narrower than A's gaps.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B covers more of the real failure surface (return\u2192hold promotion and expiry, lost/in_repair states, idempotency replay store, explicit failure-code mapping) and ships a valid OpenAPI 3.0 excerpt with genuine application/problem+json, plus a concrete interleaving trace and stated trade-offs; A's excerpt declares 3.1 yet uses the removed `nullable` keyword, and its primary checkout guard depends on an :expectedVersion the API never documents for POST /loans. B is docked for returning 409 instead of 412 on If-Match failure and for the dubious claim that a partial unique index protects across replicated multi-writer nodes, but these are narrower than A's gaps.\"}"
+}

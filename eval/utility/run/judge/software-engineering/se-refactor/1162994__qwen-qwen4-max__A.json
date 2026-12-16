@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 5,
+ "reason": "A preserves the actual public contract (callback signature, async delivery, exactly-once, unwrapped error identity) with an async core plus thin adapter, and backs it with a concrete parity test harness and staged, revertible rollout; B silently changes the exported signature to promise-only, which breaks the stated 'no public behavior change' requirement and only offers a shim as an afterthought, with no executable verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 5, \"reason\": \"A preserves the actual public contract (callback signature, async delivery, exactly-once, unwrapped error identity) with an async core plus thin adapter, and backs it with a concrete parity test harness and staged, revertible rollout; B silently changes the exported signature to promise-only, which breaks the stated 'no public behavior change' requirement and only offers a shim as an afterthought, with no executable verification.\"}"
+}

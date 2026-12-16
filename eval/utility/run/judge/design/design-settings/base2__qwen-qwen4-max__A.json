@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers more considered craft \u2014 masked mono tokens, dirty/saved state tracking, arm-then-confirm revoke with a persisted revoked state, explicit small-screen rules for rows/keys, and a modal correctly removed from the tab order via display:none \u2014 while B's opacity-only overlay leaves the closed dialog focusable and exposed to AT, and it leans on inline onclick/styles. B is stronger on semantics (h2 + aria-labelledby, native checkbox switches, focus-visible rings, aria-live toasts), which keeps the gap narrow, but A's overall completeness and interaction polish edge it out.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers more considered craft \u2014 masked mono tokens, dirty/saved state tracking, arm-then-confirm revoke with a persisted revoked state, explicit small-screen rules for rows/keys, and a modal correctly removed from the tab order via display:none \u2014 while B's opacity-only overlay leaves the closed dialog focusable and exposed to AT, and it leans on inline onclick/styles. B is stronger on semantics (h2 + aria-labelledby, native checkbox switches, focus-visible rings, aria-live toasts), which keeps the gap narrow, but A's overall completeness and interaction polish edge it out.\"}"
+}

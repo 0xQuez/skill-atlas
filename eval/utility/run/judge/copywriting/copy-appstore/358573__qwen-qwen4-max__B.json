@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "358573",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 5,
+ "reason": "A sells concrete, differentiating benefits (Streak Shields, widget check-ins, iCloud sync, no accounts/ads) and uses the promotional text for an actual hook, whereas B's bullets and promo drift into generic consistency platitudes and open with unnecessary hedging about guidelines it wasn't asked for. Both share the same 32-character subtitle that breaches the 30-char cap, and A's self-reported character counts are inaccurate, which keeps it from scoring higher.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 5, \"reason\": \"A sells concrete, differentiating benefits (Streak Shields, widget check-ins, iCloud sync, no accounts/ads) and uses the promotional text for an actual hook, whereas B's bullets and promo drift into generic consistency platitudes and open with unnecessary hedging about guidelines it wasn't asked for. Both share the same 32-character subtitle that breaches the 30-char cap, and A's self-reported character counts are inaccurate, which keeps it from scoring higher.\"}"
+}

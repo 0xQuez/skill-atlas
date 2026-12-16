@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 4,
+ "b_score": 7,
+ "reason": "A ships a fill-in-the-blank scaffold \u2014 every persuasive element (audience, outcome, proof point, angle) is a bracketed instruction rather than written copy, so it delivers no specific claim and no actual voice. B delivers a real email with a sharp contrarian hook and concrete listener payoffs (renting, car, mortgage without FICO), despite a clunky subject line and a slightly presumptuous jab at the host's prior episode.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 4, \"b_score\": 7, \"reason\": \"A ships a fill-in-the-blank scaffold \u2014 every persuasive element (audience, outcome, proof point, angle) is a bracketed instruction rather than written copy, so it delivers no specific claim and no actual voice. B delivers a real email with a sharp contrarian hook and concrete listener payoffs (renting, car, mortgage without FICO), despite a clunky subject line and a slightly presumptuous jab at the host's prior episode.\"}"
+}

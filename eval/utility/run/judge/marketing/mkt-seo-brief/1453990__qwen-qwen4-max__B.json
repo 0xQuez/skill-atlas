@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a concrete, agency-native shortlist (Teamwork, Productive, Harvest/Forecast), an explicit strategy for including its own product honestly, and targets that a small content team can plausibly hit; B's angle is sharp but leaves tools as [Tool] placeholders and stacks a 50\u2013100-operator survey, per-tool video walkthroughs, an interactive matrix, and a lead magnet onto one writer plus a guest reviewer in 6\u20138 weeks, with traffic/link goals that outrun a startup's authority.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a concrete, agency-native shortlist (Teamwork, Productive, Harvest/Forecast), an explicit strategy for including its own product honestly, and targets that a small content team can plausibly hit; B's angle is sharp but leaves tools as [Tool] placeholders and stacks a 50\u2013100-operator survey, per-tool video walkthroughs, an interactive matrix, and a lead magnet onto one writer plus a guest reviewer in 6\u20138 weeks, with traffic/link goals that outrun a startup's authority.\"}"
+}

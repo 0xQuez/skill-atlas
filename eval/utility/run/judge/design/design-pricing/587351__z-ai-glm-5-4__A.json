@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers a more polished hierarchy and richer comparison table (grouped rows, SVG icons, sticky header) with an animated, keyboard-navigable toggle, while B counters with a more semantic interactive FAQ (details/summary) and correct aria-pressed usage; overall A's craft edges out slightly despite its static FAQ.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers a more polished hierarchy and richer comparison table (grouped rows, SVG icons, sticky header) with an animated, keyboard-navigable toggle, while B counters with a more semantic interactive FAQ (details/summary) and correct aria-pressed usage; overall A's craft edges out slightly despite its static FAQ.\"}"
+}

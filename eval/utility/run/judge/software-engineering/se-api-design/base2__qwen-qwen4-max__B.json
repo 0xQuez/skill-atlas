@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's partial unique index covers both 'active' and 'overdue' (A's index only covers 'active', so an overdue loan silently frees the copy for a second loan \u2014 a hole in the exact invariant asked about), and B correctly handles hold-shelf vs. checkout conflicts, uses genuine RFC 9457 problem+json, and valid 3.1 null typing where A uses the removed `nullable` keyword. A is broader (security scheme, ETag headers, error-code table, money handling) but its concurrency guarantee and OpenAPI 3.1 excerpt are less correct; B's only notable flaw is the 409-vs-412 inconsistency for stale If-Match.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's partial unique index covers both 'active' and 'overdue' (A's index only covers 'active', so an overdue loan silently frees the copy for a second loan \u2014 a hole in the exact invariant asked about), and B correctly handles hold-shelf vs. checkout conflicts, uses genuine RFC 9457 problem+json, and valid 3.1 null typing where A uses the removed `nullable` keyword. A is broader (security scheme, ETag headers, error-code table, money handling) but its concurrency guarantee and OpenAPI 3.1 excerpt are less correct; B's only notable flaw is the 409-vs-412 inconsistency for stale If-Match.\"}"
+}

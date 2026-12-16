@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1752116",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "A has richer table grouping and mono/tabular numerals, but its annual math is wrong and self-contradictory ($288/yr yet \"save $58\"; $984 vs the correct $990), its sticky thead can't work inside an overflow:hidden shell, and the price-swap ternary is dead duplicated code. B delivers exact 2-months-free totals ($290/$990) reinforced in the FAQ, scoped table headers, working in-page nav, and cleaner toggle JS, at only a marginal cost in visual detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"A has richer table grouping and mono/tabular numerals, but its annual math is wrong and self-contradictory ($288/yr yet \\\"save $58\\\"; $984 vs the correct $990), its sticky thead can't work inside an overflow:hidden shell, and the price-swap ternary is dead duplicated code. B delivers exact 2-months-free totals ($290/$990) reinforced in the FAQ, scoped table headers, working in-page nav, and cleaner toggle JS, at only a marginal cost in visual detail.\"}"
+}

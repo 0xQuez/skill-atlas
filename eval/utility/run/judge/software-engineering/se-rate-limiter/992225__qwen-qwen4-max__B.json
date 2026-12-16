@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both implementations are essentially the same correct lock-guarded lazy-refill bucket with injected clocks and deterministic, non-sleeping tests, but A additionally covers non-monotonic clock behavior (with an explicit test), parametrized validation of rate/capacity, and a steady-state rate assertion. B is marginally cleaner and matches the task's 'burst' naming, yet its edge-case coverage is thinner; both share the same mislabeled 'with refill' concurrency test that never advances the clock.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both implementations are essentially the same correct lock-guarded lazy-refill bucket with injected clocks and deterministic, non-sleeping tests, but A additionally covers non-monotonic clock behavior (with an explicit test), parametrized validation of rate/capacity, and a steady-state rate assertion. B is marginally cleaner and matches the task's 'burst' naming, yet its edge-case coverage is thinner; both share the same mislabeled 'with refill' concurrency test that never advances the clock.\"}"
+}

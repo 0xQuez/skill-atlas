@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B translates each technical claim into a concrete customer benefit without inventing facts, while A adds an unsupported 'thousands of businesses' claim. Both are clear, concise, and within the word limit, but B is more faithful and benefit-driven.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B translates each technical claim into a concrete customer benefit without inventing facts, while A adds an unsupported 'thousands of businesses' claim. Both are clear, concise, and within the word limit, but B is more faithful and benefit-driven.\"}"
+}

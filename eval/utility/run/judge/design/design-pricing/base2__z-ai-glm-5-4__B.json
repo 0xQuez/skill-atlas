@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver all requested elements with a similar dark gradient aesthetic, working toggle, comparison table, and FAQ. A edges out with native details/summary semantics and prefers-reduced-motion support, while B's custom accordion and grouped table are comparable but lack those accessibility touches.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver all requested elements with a similar dark gradient aesthetic, working toggle, comparison table, and FAQ. A edges out with native details/summary semantics and prefers-reduced-motion support, while B's custom accordion and grouped table are comparable but lack those accessibility touches.\"}"
+}

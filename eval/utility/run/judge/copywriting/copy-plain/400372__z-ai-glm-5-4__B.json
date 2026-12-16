@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "400372",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A keeps the specific SOC 2 Type II audit name while explaining it plainly, making its security claim more concrete than B's generic 'independently audited'; both are clear, concise, and on-voice, but A is more specific.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A keeps the specific SOC 2 Type II audit name while explaining it plainly, making its security claim more concrete than B's generic 'independently audited'; both are clear, concise, and on-voice, but A is more specific.\"}"
+}

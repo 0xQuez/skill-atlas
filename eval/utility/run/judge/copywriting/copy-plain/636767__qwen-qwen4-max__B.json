@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A translates every original claim into a plain benefit while keeping the concrete proof point (named SOC 2 Type II audit, explained in everyday words) and lands comfortably under the limit at ~81 words. B has a slightly warmer close but flattens the audit into generic 'strict security standards,' drops the cross-system reliability claim, and sits at 89\u201390 words \u2014 right on the constraint's edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A translates every original claim into a plain benefit while keeping the concrete proof point (named SOC 2 Type II audit, explained in everyday words) and lands comfortably under the limit at ~81 words. B has a slightly warmer close but flattens the audit into generic 'strict security standards,' drops the cross-system reliability claim, and sits at 89\u201390 words \u2014 right on the constraint's edge.\"}"
+}

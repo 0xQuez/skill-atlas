@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "A delivers a day-by-day plan with owners, specific metrics, budget rules, and product-specific tactics (privacy receipts page, inbox audits) tailored to indie hackers, while B is largely generic framework filler with vague two-week blocks, unresolved open decisions, and a contradictory Product Hunt bet. A is far more actionable and grounded despite being shorter.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"A delivers a day-by-day plan with owners, specific metrics, budget rules, and product-specific tactics (privacy receipts page, inbox audits) tailored to indie hackers, while B is largely generic framework filler with vague two-week blocks, unresolved open decisions, and a contradictory Product Hunt bet. A is far more actionable and grounded despite being shorter.\"}"
+}

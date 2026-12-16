@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers an actual day-by-day plan with named owners, concrete channel mechanics (PH timing/gallery, dedicated newsletter sends, HN technical-post-not-landing-page, UTM-based reallocation at Day 14), an itemized budget that sums correctly, and a coherent funnel (500 signups \u2192 150 activated \u2192 30 paying via a capped founding-member offer). A has sound strategic reasoning on trust verification and channel exclusion, but pads it with invented 'current state' scores, a 12-month outlook, RACI and open-decision deferrals, while its 30-day roadmap stays at week-level bullets and its targets contradict themselves (50\u2013100 paying, then 25\u201350 floor).",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers an actual day-by-day plan with named owners, concrete channel mechanics (PH timing/gallery, dedicated newsletter sends, HN technical-post-not-landing-page, UTM-based reallocation at Day 14), an itemized budget that sums correctly, and a coherent funnel (500 signups \u2192 150 activated \u2192 30 paying via a capped founding-member offer). A has sound strategic reasoning on trust verification and channel exclusion, but pads it with invented 'current state' scores, a 12-month outlook, RACI and open-decision deferrals, while its 30-day roadmap stays at week-level bullets and its targets contradict themselves (50\u2013100 paying, then 25\u201350 floor).\"}"
+}

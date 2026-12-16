@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A correctly reads 7.4% visitor\u2192signup as healthy for low-intent Product Hunt traffic, spots the unreported activation step as the real diagnostic gap, and grounds fixes in product-specific realities (desktop PH traffic vs. mobile habit logging, streak-based paywall timing) with a coherent sequence and a branch-logic decision rule. B builds its whole diagnosis on invented causality (claiming landing-page conversion drove the #11 rank), implausible benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-1 freemium paid), a wrong mobile-traffic assumption, a self-contradictory 'traffic problem' conclusion, and a 2,000-visitor A/B test it has no traffic source for while forbidding paid acquisition.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A correctly reads 7.4% visitor\u2192signup as healthy for low-intent Product Hunt traffic, spots the unreported activation step as the real diagnostic gap, and grounds fixes in product-specific realities (desktop PH traffic vs. mobile habit logging, streak-based paywall timing) with a coherent sequence and a branch-logic decision rule. B builds its whole diagnosis on invented causality (claiming landing-page conversion drove the #11 rank), implausible benchmarks (20\u201335% visitor\u2192signup, 15\u201330% week-1 freemium paid), a wrong mobile-traffic assumption, a self-contradictory 'traffic problem' conclusion, and a 2,000-visitor A/B test it has no traffic source for while forbidding paid acquisition.\"}"
+}

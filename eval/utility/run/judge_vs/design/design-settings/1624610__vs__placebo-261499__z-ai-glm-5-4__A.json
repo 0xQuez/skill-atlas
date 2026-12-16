@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers richer working behavior (focus trap in the modal, create-key flow with copyable token, dirty-state tracking, revoke confirmation) and a more distinctive dark developer aesthetic, while matching A on accessibility, responsive design, and structure. A is polished but slightly less complete functionally.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers richer working behavior (focus trap in the modal, create-key flow with copyable token, dirty-state tracking, revoke confirmation) and a more distinctive dark developer aesthetic, while matching A on accessibility, responsive design, and structure. A is polished but slightly less complete functionally.\"}"
+}

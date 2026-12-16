@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers the same product-specific, single-CTA invite logic as B but adds what the rubric explicitly demands and B omits entirely: measurement (24h invite rate, invited vs. non-invited trial\u2192paid cohorts), A/B priorities, suppression rules, sender/reply-to ownership, and flagged assumptions about seat/card and trial mechanics. B's objection handling (solo freelancer, guest link, no-frame-created branch) is marginally sharper audience insight, but it asserts unverified product capabilities and leaves a Day-13 send with only one day to act, with no metrics or test plan to judge success.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers the same product-specific, single-CTA invite logic as B but adds what the rubric explicitly demands and B omits entirely: measurement (24h invite rate, invited vs. non-invited trial\u2192paid cohorts), A/B priorities, suppression rules, sender/reply-to ownership, and flagged assumptions about seat/card and trial mechanics. B's objection handling (solo freelancer, guest link, no-frame-created branch) is marginally sharper audience insight, but it asserts unverified product capabilities and leaves a Day-13 send with only one day to act, with no metrics or test plan to judge success.\"}"
+}

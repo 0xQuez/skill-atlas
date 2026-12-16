@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B preserves the specific SOC 2 Type II credential and covers all source claims (including heterogeneous workloads) in plain language, while A drops the audit name and the workload point. Both are clear and concise, but B is more specific and complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B preserves the specific SOC 2 Type II credential and covers all source claims (including heterogeneous workloads) in plain language, while A drops the audit name and the workload point. Both are clear and concise, but B is more specific and complete.\"}"
+}

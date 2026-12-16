@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more complete, working behavior (revoke confirmation, new-key banner with copyable token, empty state, live avatar initials, scroll-margin for anchors) with equally strong accessibility and responsive handling. B is close and uses native checkbox toggles, but its interactions are thinner (no revoke confirmation, no key reveal) and its layout is slightly less refined.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more complete, working behavior (revoke confirmation, new-key banner with copyable token, empty state, live avatar initials, scroll-margin for anchors) with equally strong accessibility and responsive handling. B is close and uses native checkbox toggles, but its interactions are thinner (no revoke confirmation, no key reveal) and its layout is slightly less refined.\"}"
+}

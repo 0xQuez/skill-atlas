@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 5,
+ "reason": "A delivers day-level actions with named owners, a product-specific trust asset (the versioned network-call 'privacy receipts' page), audience-true channel calls (skip Product Hunt, write for the skeptical HN reader), a disciplined budget with a held buffer, and explicit cut/risk rules; its only real flaws are slightly optimistic conversion math and an email-list target that doesn't reconcile with signups. B is consultant scaffolding that invents a scored audit of nonexistent materials, defers the pivotal decisions (pricing, activation definition, trust assets) to 'open questions,' burns half the month on foundation, and pads with a 12-month outlook and vague $1,200 'tools' line.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 5, \"reason\": \"A delivers day-level actions with named owners, a product-specific trust asset (the versioned network-call 'privacy receipts' page), audience-true channel calls (skip Product Hunt, write for the skeptical HN reader), a disciplined budget with a held buffer, and explicit cut/risk rules; its only real flaws are slightly optimistic conversion math and an email-list target that doesn't reconcile with signups. B is consultant scaffolding that invents a scored audit of nonexistent materials, defers the pivotal decisions (pricing, activation definition, trust assets) to 'open questions,' burns half the month on foundation, and pads with a 12-month outlook and vague $1,200 'tools' line.\"}"
+}

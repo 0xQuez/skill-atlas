@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more executable and grounded: it names the actual tool set (including agency-native options like Teamwork and Productive), specifies title/meta/URL/schema deliverables, sets baseline-relative traffic and ranking targets realistic for a startup blog, and ties success to trial signups with 30/60/90 checkpoints. A has a sharper differentiation idea (workflow walkthrough, practitioner SME, segmented picks) but leaves the tool list as placeholders, omits on-page basics, and sets aggressive top-3/1,500-session targets without baseline justification.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more executable and grounded: it names the actual tool set (including agency-native options like Teamwork and Productive), specifies title/meta/URL/schema deliverables, sets baseline-relative traffic and ranking targets realistic for a startup blog, and ties success to trial signups with 30/60/90 checkpoints. A has a sharper differentiation idea (workflow walkthrough, practitioner SME, segmented picks) but leaves the tool list as placeholders, omits on-page basics, and sets aggressive top-3/1,500-session targets without baseline justification.\"}"
+}

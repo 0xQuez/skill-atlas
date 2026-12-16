@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more actionable, measurable content \u2014 per-pillar objections, audience/job mapping, a proof hierarchy, and explicit validation steps with metrics \u2014 while B is coherent but makes more unverified claims (99% accuracy, SOC 2) without flagging them. Both are specific and strategically coherent, but A better satisfies the rubric's actionability and measurability criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more actionable, measurable content \u2014 per-pillar objections, audience/job mapping, a proof hierarchy, and explicit validation steps with metrics \u2014 while B is coherent but makes more unverified claims (99% accuracy, SOC 2) without flagging them. Both are specific and strategically coherent, but A better satisfies the rubric's actionability and measurability criteria.\"}"
+}

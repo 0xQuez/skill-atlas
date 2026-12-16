@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "636767",
+ "skill_id": "636767",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "## Streak \u2014 App Store Listing\n\n**App Name** (30 chars max)\n`Streak: Habit Tracker`\n\n**Subtitle** (30 chars max)\n`Build habits that actually stick`\n\n**Promotional Text** (170 chars max)\n`New: Streak now protects your streak on your worst days. One tap logs a \"minimum day\" so a bad week never wipes out three months of progress.`\n\n**Description** (under 250 words)\n\nMost habit apps are streak counters with a guilt complex. Miss a day, watch the number reset to zero, feel like you failed. So you quit.\n\nStreak is built for the days you don't feel like it.\n\nLog a habit in one tap. Set a \"minimum day\" for the days life gets in the way \u2014 five minutes of reading still counts as reading. Your streak survives. You keep going.\n\n**What's inside:**\n- One-tap logging, no menus, no friction\n- Minimum days, so a rough week doesn't erase your progress\n- Real streaks, not perfect ones \u2014 see your consistency over months, not just today\n- Gentle reminders you can actually tolerate\n- Widgets for your home and lock screen\n- Works offline, syncs when you're back\n- No ads. No upsells mid-habit. No guilt.\n\n**Built for:**\n- People who've abandoned three habit apps already\n- Anyone rebuilding after burnout, injury, or a bad month\n- The reader, the runner, the meditator who keeps starting over\n\nHabits aren't built on perfect weeks. They're built on the days you show up anyway.\n\nDownload Streak and log day one. It's the only one that matters right now.\n\n---\n\nRationale: The copy leads with the differentiator (minimum days that protect streaks) instead of feature-listing, since that's the one claim competitors can't copy in a sentence. Short sentences, contractions, and specifics over adjectives keep it in a direct, no-guilt voice rather than generic app-store polish.",
+ "prompt_tokens": 963,
+ "completion_tokens": 421
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "192869",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers sharper funnel benchmarks, a distinct win-back experiment leveraging the existing 140 signups, explicit sequencing dependencies, and a PMF canary, making it more actionable and strategically coherent. A is strong (kill criteria, realistic targets) but slightly less grounded in the specific cohort and resources.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers sharper funnel benchmarks, a distinct win-back experiment leveraging the existing 140 signups, explicit sequencing dependencies, and a PMF canary, making it more actionable and strategically coherent. A is strong (kill criteria, realistic targets) but slightly less grounded in the specific cohort and resources.\"}"
+}

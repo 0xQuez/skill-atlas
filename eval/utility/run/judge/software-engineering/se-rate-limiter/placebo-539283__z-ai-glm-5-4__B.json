@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct, idiomatic, and sleep-free, but A's test suite is more thorough (parametrized validation, steady-state rate check, fractional accumulation, backward-clock reset handling) and its backward-clock handling explicitly resyncs the timestamp. B is solid but slightly less comprehensive in edge-case coverage.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct, idiomatic, and sleep-free, but A's test suite is more thorough (parametrized validation, steady-state rate check, fractional accumulation, backward-clock reset handling) and its backward-clock handling explicitly resyncs the timestamp. B is solid but slightly less comprehensive in edge-case coverage.\"}"
+}

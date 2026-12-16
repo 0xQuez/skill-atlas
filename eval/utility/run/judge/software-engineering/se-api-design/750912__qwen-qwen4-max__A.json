@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "750912",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A's concurrency story is coherent and self-consistent (FOR UPDATE + partial unique index + idempotency replay semantics + hold-shelf/expiry interaction), and its OpenAPI 3.0.3 excerpt is spec-valid and matches the prose; B's primary mechanism relies on an expectedVersion that the documented LoanCreate schema (additionalProperties: false, no If-Match on POST /loans) provides no way to supply, and it contradicts itself by mapping rowcount=0 to 409 while claiming stale retries yield 412. B also declares OpenAPI 3.1 while using the removed `nullable` keyword throughout and labels a non-conformant wrapped envelope 'RFC 9457 style', though its security scheme, Location/ETag headers, and renewal/duplicate-hold edge cases are genuine strengths.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A's concurrency story is coherent and self-consistent (FOR UPDATE + partial unique index + idempotency replay semantics + hold-shelf/expiry interaction), and its OpenAPI 3.0.3 excerpt is spec-valid and matches the prose; B's primary mechanism relies on an expectedVersion that the documented LoanCreate schema (additionalProperties: false, no If-Match on POST /loans) provides no way to supply, and it contradicts itself by mapping rowcount=0 to 409 while claiming stale retries yield 412. B also declares OpenAPI 3.1 while using the removed `nullable` keyword throughout and labels a non-conformant wrapped envelope 'RFC 9457 style', though its security scheme, Location/ETag headers, and renewal/duplicate-hold edge cases are genuine strengths.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both implementations are correct and lock-protected with deterministic fake-clock tests, but B validates capacity >= 1 (A silently accepts burst=0.5, a config that can never allow a request), explicitly handles and tests a backwards clock jump (A would stall refill until the old timestamp is caught up), reads the clock inside the lock avoiding stale-timestamp subtleties, and exposes read-only config instead of A's mutable public rate/burst. B's contention tests also use 20 threads x 20 calls rather than A's 200-thread barrier, and cover steady-state rate and fractional accumulation; A's only real edges are the spec-matching `burst` kwarg and an unnecessary epsilon fudge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both implementations are correct and lock-protected with deterministic fake-clock tests, but B validates capacity >= 1 (A silently accepts burst=0.5, a config that can never allow a request), explicitly handles and tests a backwards clock jump (A would stall refill until the old timestamp is caught up), reads the clock inside the lock avoiding stale-timestamp subtleties, and exposes read-only config instead of A's mutable public rate/burst. B's contention tests also use 20 threads x 20 calls rather than A's 200-thread barrier, and cover steady-state rate and fractional accumulation; A's only real edges are the spec-matching `burst` kwarg and an unnecessary epsilon fudge.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A ties checklist progress to real actions (creating a task or inviting completes steps), includes keyboard handlers, focus management, and a percentage progressbar, making the onboarding feel functional rather than decorative. B is polished with good semantics and reduced-motion support, but its steps only toggle on click, its hero empty state sits oddly below the columns, and several buttons are toast-only stubs.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A ties checklist progress to real actions (creating a task or inviting completes steps), includes keyboard handlers, focus management, and a percentage progressbar, making the onboarding feel functional rather than decorative. B is polished with good semantics and reduced-motion support, but its steps only toggle on click, its hero empty state sits oddly below the columns, and several buttons are toast-only stubs.\"}"
+}

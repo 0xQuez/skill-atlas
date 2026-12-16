@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete, product-specific execution detail (exact paywall triggers, day-by-day email copy, event names, retroactive re-engagement of the 131 non-payers) with equally clear metrics and sequencing. A is strong and adds kill criteria, but B's diagnosis-to-experiment coherence and actionable specificity give it the edge.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete, product-specific execution detail (exact paywall triggers, day-by-day email copy, event names, retroactive re-engagement of the 131 non-payers) with equally clear metrics and sequencing. A is strong and adds kill criteria, but B's diagnosis-to-experiment coherence and actionable specificity give it the edge.\"}"
+}

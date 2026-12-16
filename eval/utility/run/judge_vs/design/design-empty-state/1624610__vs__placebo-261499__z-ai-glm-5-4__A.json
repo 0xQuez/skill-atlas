@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1624610",
+ "vs": "placebo-261499",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility (focus-visible styles, proper button semantics, aria-pressed labels, dialog handling) and more complete interactions (collapsible checklist, keyboard shortcut, celebration modal) with equally clean code. B has a pleasant aesthetic and nice confetti, but relies on inline onclick handlers, role=\"button\" list items without visible focus states, and a less robust structure.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility (focus-visible styles, proper button semantics, aria-pressed labels, dialog handling) and more complete interactions (collapsible checklist, keyboard shortcut, celebration modal) with equally clean code. B has a pleasant aesthetic and nice confetti, but relies on inline onclick handlers, role=\\\"button\\\" list items without visible focus states, and a less robust structure.\"}"
+}

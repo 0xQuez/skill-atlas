@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "1859425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers the more rigorous, complete implementation: labeled modal input, focus trap with Escape and focus restoration, consistent :focus-visible rings, real checkbox switches, and a revoke flow that animates removal and renders an empty state. B has the more distinctive visual identity and slightly better mobile rules, but its confirmation input is unlabeled, the modal lacks focus trapping/restoration, most buttons have no designed focus state, and revoke falls back to a native confirm() that breaks the crafted aesthetic.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers the more rigorous, complete implementation: labeled modal input, focus trap with Escape and focus restoration, consistent :focus-visible rings, real checkbox switches, and a revoke flow that animates removal and renders an empty state. B has the more distinctive visual identity and slightly better mobile rules, but its confirmation input is unlabeled, the modal lacks focus trapping/restoration, most buttons have no designed focus state, and revoke falls back to a native confirm() that breaks the crafted aesthetic.\"}"
+}

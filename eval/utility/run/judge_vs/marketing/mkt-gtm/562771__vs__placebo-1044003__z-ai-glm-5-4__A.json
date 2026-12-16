@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are specific, audience-grounded, and resource-realistic, but B edges out with day-level actions, a distinctive trust asset (the 'Privacy Receipts' page), and a cut-list for falling behind. A is nearly equal but slightly more template-like in places and ends with an irrelevant SEO handoff note.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are specific, audience-grounded, and resource-realistic, but B edges out with day-level actions, a distinctive trust asset (the 'Privacy Receipts' page), and a cut-list for falling behind. A is nearly equal but slightly more template-like in places and ends with an irrelevant SEO handoff note.\"}"
+}

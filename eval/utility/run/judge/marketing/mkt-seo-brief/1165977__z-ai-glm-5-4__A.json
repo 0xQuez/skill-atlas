@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1165977",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B is more concrete and immediately actionable: it names actual competitor tools with positioning, uses real internal-link URLs, and adds a decision guide and common-mistakes section, whereas A relies on placeholders like [X] and [date]. Both are strategically coherent and well-metriced, but B's specificity better satisfies the rubric's demand for product- and audience-specific, actionable content.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B is more concrete and immediately actionable: it names actual competitor tools with positioning, uses real internal-link URLs, and adds a decision guide and common-mistakes section, whereas A relies on placeholders like [X] and [date]. Both are strategically coherent and well-metriced, but B's specificity better satisfies the rubric's demand for product- and audience-specific, actionable content.\"}"
+}

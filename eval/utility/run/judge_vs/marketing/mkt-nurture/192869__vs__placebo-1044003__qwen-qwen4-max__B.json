@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "192869",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both share the same correct activation insight and product-specific detail, but B delivers more of what the rubric asks: precise send timing, sender/reply-to ownership, personalization and suppression triggers, a layered measurement plan (24h invite rate plus invited-vs-non-invited paid conversion) and a prioritized A/B agenda, with assumptions flagged. A is tighter in copy discipline and CTA purity, yet is thinner on metrics and operations, hedges its UI paths, and stumbles on an off-by-one Day 13/'2 days left' claim and a clunky final subject line; B's shared-link shortcut and unverified 30-day retention promise are its main coherence flaws.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both share the same correct activation insight and product-specific detail, but B delivers more of what the rubric asks: precise send timing, sender/reply-to ownership, personalization and suppression triggers, a layered measurement plan (24h invite rate plus invited-vs-non-invited paid conversion) and a prioritized A/B agenda, with assumptions flagged. A is tighter in copy discipline and CTA purity, yet is thinner on metrics and operations, hedges its UI paths, and stumbles on an off-by-one Day 13/'2 days left' claim and a clunky final subject line; B's shared-link shortcut and unverified 30-day retention promise are its main coherence flaws.\"}"
+}

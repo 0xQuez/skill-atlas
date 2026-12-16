@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both compute the correct sample size (~194.5k/arm) with sound methodology, but A delivers a more complete and decision-relevant plan (non-inferiority guardrail testing code, MDE sensitivity table, explicit decision table) with fewer flaws; B includes a broken/illustrative MDE code block and a slightly muddled decision rule.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both compute the correct sample size (~194.5k/arm) with sound methodology, but A delivers a more complete and decision-relevant plan (non-inferiority guardrail testing code, MDE sensitivity table, explicit decision table) with fewer flaws; B includes a broken/illustrative MDE code block and a slightly muddled decision rule.\"}"
+}

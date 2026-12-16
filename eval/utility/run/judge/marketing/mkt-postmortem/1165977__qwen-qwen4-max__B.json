@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A reads the funnel more accurately (6.4% signup\u2192paid is normal for freemium, n=9 too small to 'fix'), gives per-experiment kill criteria and diagnostics, and sets a credible ~2x target; B's inflated benchmarks (15\u201330% signup\u2192paid, 10% cold-traffic signup) mislabel a healthy step as a leak, contradict themselves on rank-driven traffic, and promise 4x via a 6-cell paywall/price test the traffic can't power. B's cheap win-back on the existing 131 and habit-specific onboarding detail are genuine advantages A misses, but not enough to offset the weaker diagnosis.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A reads the funnel more accurately (6.4% signup\u2192paid is normal for freemium, n=9 too small to 'fix'), gives per-experiment kill criteria and diagnostics, and sets a credible ~2x target; B's inflated benchmarks (15\u201330% signup\u2192paid, 10% cold-traffic signup) mislabel a healthy step as a leak, contradict themselves on rank-driven traffic, and promise 4x via a 6-cell paywall/price test the traffic can't power. B's cheap win-back on the existing 131 and habit-specific onboarding detail are genuine advantages A misses, but not enough to offset the weaker diagnosis.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both deliver complete, correct designs with the same core concurrency guarantee (partial unique index + FOR UPDATE + idempotency), cursor pagination, and valid OpenAPI excerpts. A's OpenAPI 3.0.3 nullable usage is spec-correct while B cites the newer RFC 9457 and adds version/ETag reasoning; the differences are stylistic, not substantive.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both deliver complete, correct designs with the same core concurrency guarantee (partial unique index + FOR UPDATE + idempotency), cursor pagination, and valid OpenAPI excerpts. A's OpenAPI 3.0.3 nullable usage is spec-correct while B cites the newer RFC 9457 and adds version/ETag reasoning; the differences are stylistic, not substantive.\"}"
+}

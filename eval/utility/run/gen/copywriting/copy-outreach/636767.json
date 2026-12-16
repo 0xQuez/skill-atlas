@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "skill_id": "636767",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Subject:** Your episode on overdraft fees \u2014 I have the receipts\n\nHi [Host name],\n\nYour episode on overdraft fees stuck with me. You asked why banks still get away with $35 charges on a $4 coffee \u2014 and I've spent four years building the answer.\n\nI'm the founder of [Company], a fintech that's helped 40,000 people avoid roughly $12M in overdraft fees. I can share what the data shows about who gets hit hardest, the tricks banks use to keep the money flowing, and what actually changes customer behavior.\n\nHappy to bring real numbers, no pitch deck.\n\nWorth a 20-minute call?\n\n[Name]\n[Title, Company]\n[Link]\n\n**Rationale:** The hook references a specific episode detail to prove she actually listens, and the concrete stats ($12M, 40,000 users) establish credibility in fewer words than any bio would. The \"no pitch deck\" line preempts the host's biggest fear about founder guests.",
+ "prompt_tokens": 958,
+ "completion_tokens": 207
+}

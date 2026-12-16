@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-positioning",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B grounds each pillar in a real buyer insight and objection, names the actual metrics to prove the claims (STP rate, approval cycle time, hours saved, close days), and flags the two numbers that must be verified before scaling \u2014 while its wedge against BILL's payments/banking bundle and migration lock-in is sharper and more defensible than A's generic 'SMB-shaped workflows' jab. A reads as finished copy but asserts unverified proof (99%+ accuracy, SOC 2 Type II, sub-two-week go-live) as fact for an early-stage startup, and offers no measurement plan or next action.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B grounds each pillar in a real buyer insight and objection, names the actual metrics to prove the claims (STP rate, approval cycle time, hours saved, close days), and flags the two numbers that must be verified before scaling \u2014 while its wedge against BILL's payments/banking bundle and migration lock-in is sharper and more defensible than A's generic 'SMB-shaped workflows' jab. A reads as finished copy but asserts unverified proof (99%+ accuracy, SOC 2 Type II, sub-two-week go-live) as fact for an early-stage startup, and offers no measurement plan or next action.\"}"
+}

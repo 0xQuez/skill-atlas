@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is internally coherent and executable: the budget sums to exactly $3,000 with a gated contingency, the funnel math ties to a stated MRR, activation is concretely defined (inbox connected + first email sent), owners are split across two named roles, and newsletters are booked Days 5\u20137 for a Day 12\u201318 run. B has sharper channel discipline (no paid ads) and adds retention, but its headline goal contradicts its own Week 2 deliverable (300\u2013500 'activated' vs. 'signups'), the <$30 CAC target doesn't reconcile with $3k/30 customers, 45% of budget sits in a vague reserve, and newsletters are pitched Day 16 for placements by Day 21 \u2014 unrealistic lead time.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is internally coherent and executable: the budget sums to exactly $3,000 with a gated contingency, the funnel math ties to a stated MRR, activation is concretely defined (inbox connected + first email sent), owners are split across two named roles, and newsletters are booked Days 5\u20137 for a Day 12\u201318 run. B has sharper channel discipline (no paid ads) and adds retention, but its headline goal contradicts its own Week 2 deliverable (300\u2013500 'activated' vs. 'signups'), the <$30 CAC target doesn't reconcile with $3k/30 customers, 45% of budget sits in a vague reserve, and newsletters are pitched Day 16 for placements by Day 21 \u2014 unrealistic lead time.\"}"
+}

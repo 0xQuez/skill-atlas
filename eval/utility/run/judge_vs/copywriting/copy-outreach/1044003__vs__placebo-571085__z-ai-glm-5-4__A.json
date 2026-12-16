@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a sharper, more specific hook tied to the host's actual episode, concrete product results (61% fee reduction, 40,000 accounts), and a low-risk offer, all in a distinct voice. B is solid and concise but its claims are more generic (variable-income advice) and the customer benefit is less concretely proven.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a sharper, more specific hook tied to the host's actual episode, concrete product results (61% fee reduction, 40,000 accounts), and a low-risk offer, all in a distinct voice. B is solid and concise but its claims are more generic (variable-income advice) and the customer benefit is less concretely proven.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "1859425",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more distinctive aesthetic (yellow accent, monospace details, grain) with a richer grouped comparison table, sticky header, and dynamic billing notes, while B is a competent but more generic gradient-SaaS look. Both are accessible and complete, but A shows stronger hierarchy and craft.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more distinctive aesthetic (yellow accent, monospace details, grain) with a richer grouped comparison table, sticky header, and dynamic billing notes, while B is a competent but more generic gradient-SaaS look. Both are accessible and complete, but A shows stronger hierarchy and craft.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more complete package: sticky section nav with scrollspy, prefers-reduced-motion support, aria-labelledby toggle labels, and cleaner separation of concerns (no inline styles or onclick handlers as in B). Both meet the rubric well, but A edges out on maintainability and accessibility polish.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more complete package: sticky section nav with scrollspy, prefers-reduced-motion support, aria-labelledby toggle labels, and cleaner separation of concerns (no inline styles or onclick handlers as in B). Both meet the rubric well, but A edges out on maintainability and accessibility polish.\"}"
+}

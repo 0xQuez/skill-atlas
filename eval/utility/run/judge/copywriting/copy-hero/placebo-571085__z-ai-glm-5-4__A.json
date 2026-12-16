@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A's options are more distinct in angle and voice, with sharper, more specific copy (e.g., 'Give yourself a paycheck, even when your clients are late') and stronger CTAs. B's three options overlap heavily on the same smoothing/safe-to-spend promise, reducing differentiation.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A's options are more distinct in angle and voice, with sharper, more specific copy (e.g., 'Give yourself a paycheck, even when your clients are late') and stronger CTAs. B's three options overlap heavily on the same smoothing/safe-to-spend promise, reducing differentiation.\"}"
+}

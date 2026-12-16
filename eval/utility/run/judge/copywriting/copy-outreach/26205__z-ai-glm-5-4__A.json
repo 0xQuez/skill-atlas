@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "26205",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 9,
+ "reason": "B delivers a fully realized pitch with a named founder, a specific contrarian angle, and a concrete listener benefit, while A relies heavily on bracketed placeholders, making its claims generic. Both follow the word limit and structure, but B is more persuasive and specific as actually delivered.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 9, \"reason\": \"B delivers a fully realized pitch with a named founder, a specific contrarian angle, and a concrete listener benefit, while A relies heavily on bracketed placeholders, making its claims generic. Both follow the word limit and structure, but B is more persuasive and specific as actually delivered.\"}"
+}

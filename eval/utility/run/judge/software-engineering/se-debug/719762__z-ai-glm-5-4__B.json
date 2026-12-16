@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "719762",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both correctly identify the del-during-iteration root cause and the concurrency race, apply the same sound fix (snapshot keys + RLock + monotonic clock), and include a verbatim reproduction test. A adds clock injection, ttl validation, and lazy eviction but contains a misleading 're-check' test that doesn't exercise the claimed race; B's concurrent repro test is inherently flaky and its get() checks expiry outside the lock, so the flaws roughly balance out.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both correctly identify the del-during-iteration root cause and the concurrency race, apply the same sound fix (snapshot keys + RLock + monotonic clock), and include a verbatim reproduction test. A adds clock injection, ttl validation, and lazy eviction but contains a misleading 're-check' test that doesn't exercise the claimed race; B's concurrent repro test is inherently flaky and its get() checks expiry outside the lock, so the flaws roughly balance out.\"}"
+}

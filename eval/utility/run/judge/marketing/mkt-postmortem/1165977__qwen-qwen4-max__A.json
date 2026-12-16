@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1165977",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more habit-app-specific, executable tactics (no-signup demo, pre-loaded habit + instant streak, segmented win-back of the existing 131 non-payers, $200\u2013300 message test in r/getdisciplined) with explicit numeric success bars and a dependency-logical sequence that fits a tiny team and no traffic; B is better calibrated on the 6.4% paid rate and adds kill criteria, but its plan requires ~3,000 visitors for a weeks-1\u20132 A/B it has no traffic to feed, bets a slot on a possibly ineligible PH relaunch with an outdated 'hunter,' and builds a referral loop on a ~140-user base. A's inflated signup\u2192paid benchmark (15\u201330%) and 4x projection are real flaws, but not enough to outweigh B's feasibility gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more habit-app-specific, executable tactics (no-signup demo, pre-loaded habit + instant streak, segmented win-back of the existing 131 non-payers, $200\u2013300 message test in r/getdisciplined) with explicit numeric success bars and a dependency-logical sequence that fits a tiny team and no traffic; B is better calibrated on the 6.4% paid rate and adds kill criteria, but its plan requires ~3,000 visitors for a weeks-1\u20132 A/B it has no traffic to feed, bets a slot on a possibly ineligible PH relaunch with an outdated 'hunter,' and builds a referral loop on a ~140-user base. A's inflated signup\u2192paid benchmark (15\u201330%) and 4x projection are real flaws, but not enough to outweigh B's feasibility gaps.\"}"
+}

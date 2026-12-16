@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are strong and rubric-aligned, but A delivers more concrete, executable specifics (worked 15-seat pricing math, honest 'when our product is wrong' section, per-tool scorecards against six defined agency jobs, link placement per section). B's original-survey data and measurement setup are valuable but slightly less realistic for a startup's resources, and its outline is a bit more conventional.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are strong and rubric-aligned, but A delivers more concrete, executable specifics (worked 15-seat pricing math, honest 'when our product is wrong' section, per-tool scorecards against six defined agency jobs, link placement per section). B's original-survey data and measurement setup are valuable but slightly less realistic for a startup's resources, and its outline is a bit more conventional.\"}"
+}

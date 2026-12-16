@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "Both deliver a distinctive editorial aesthetic with all required elements, but B is stronger on accessibility (skip link, visible :focus-visible styles, aria-labelledby sections, semantic dl facts) and cleaner responsive behavior. A omits explicit focus styles and a skip link, which the rubric explicitly requires.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"Both deliver a distinctive editorial aesthetic with all required elements, but B is stronger on accessibility (skip link, visible :focus-visible styles, aria-labelledby sections, semantic dl facts) and cleaner responsive behavior. A omits explicit focus styles and a skip link, which the rubric explicitly requires.\"}"
+}

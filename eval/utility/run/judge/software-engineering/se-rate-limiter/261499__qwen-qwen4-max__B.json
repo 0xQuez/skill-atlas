@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "Both deliver the same correct lock-guarded lazy-refill bucket with an injected monotonic clock, equivalent validation, backwards-clock handling, and barrier-based contention tests asserting exactly burst successes with a frozen fake clock; neither has a real defect. A adds a steady-state rate and zero-elapsed test but pokes the clock's private field, while B adds a tested allow_n and a thread-safe fake clock but includes a vacuous real-clock assertion and an overclaim that a test 'proves' over-issuance impossible \u2014 offsetting minor differences.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"Both deliver the same correct lock-guarded lazy-refill bucket with an injected monotonic clock, equivalent validation, backwards-clock handling, and barrier-based contention tests asserting exactly burst successes with a frozen fake clock; neither has a real defect. A adds a steady-state rate and zero-elapsed test but pokes the clock's private field, while B adds a tested allow_n and a thread-safe fake clock but includes a vacuous real-clock assertion and an overclaim that a test 'proves' over-issuance impossible \u2014 offsetting minor differences.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "192869",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers a dated, owner-assigned plan with a line-item budget, concrete channel tactics tailored to indie hackers, and internally consistent targets (500 signups \u2192 150 activated \u2192 30 paying), whereas B burns half the month on 'foundation,' leaves pricing and the activation definition as unresolved open decisions, invents a scored audit of materials that don't exist, and pads with a 12-month outlook and vague $1,200 'tools' line plus off-ICP newsletter examples (Lenny's, Bytes). B's activation-as-north-star and verifiable-trust-asset points are sound, but A actually executes the assignment.",
+ "raw": "{\"winner\": \"A\", \"b_score\": 5, \"a_score\": 8, \"reason\": \"A delivers a dated, owner-assigned plan with a line-item budget, concrete channel tactics tailored to indie hackers, and internally consistent targets (500 signups \u2192 150 activated \u2192 30 paying), whereas B burns half the month on 'foundation,' leaves pricing and the activation definition as unresolved open decisions, invents a scored audit of materials that don't exist, and pads with a 12-month outlook and vague $1,200 'tools' line plus off-ICP newsletter examples (Lenny's, Bytes). B's activation-as-north-star and verifiable-trust-asset points are sound, but A actually executes the assignment.\"}"
+}

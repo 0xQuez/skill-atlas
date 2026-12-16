@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a tighter, more usable sequence: an objection-specific email (seats, spamming the team, guest/external reviewer as a low-risk first invite), testable alt subject lines, explicit exit/suppression and unsubscribe rules, and a Day 11 send that actually leaves three days to run a real shared review \u2014 whereas B's Day 13 send leaves ~1 day, undercutting its own 'run one review end to end' goal. B's 48-hour invite metric and collaborative-only feature list are marginally sharper, but its voice/style rules are meta-commentary rather than delivered work, and neither assigns owners or targets.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a tighter, more usable sequence: an objection-specific email (seats, spamming the team, guest/external reviewer as a low-risk first invite), testable alt subject lines, explicit exit/suppression and unsubscribe rules, and a Day 11 send that actually leaves three days to run a real shared review \u2014 whereas B's Day 13 send leaves ~1 day, undercutting its own 'run one review end to end' goal. B's 48-hour invite metric and collaborative-only feature list are marginally sharper, but its voice/style rules are meta-commentary rather than delivered work, and neither assigns owners or targets.\"}"
+}

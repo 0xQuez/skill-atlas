@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "562771",
+ "vs": "placebo-1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers more concrete objection handling, explicit exit/suppression rules, per-email measurement, and realistic caveats about validating pricing/guest capabilities, while A is strong but slightly thinner on metrics and actionable specifics.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers more concrete objection handling, explicit exit/suppression rules, per-email measurement, and realistic caveats about validating pricing/guest capabilities, while A is strong but slightly thinner on metrics and actionable specifics.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "design",
+ "task": "design-pricing",
+ "arm": "283941",
+ "vs": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a more intentional, distinctive system (mono/Inter pairing, gradient-bordered featured card, grouped mono-value comparison table, in-page nav that actually resolves, price cross-fade with reserved heights) and labels icon-only cells correctly with role=\"img\", whereas B is a cleaner but more generic template whose aria-labels sit on unlabeled generic spans. B's explicit focus-visible rings, radio-group toggle and live region are genuine advantages, but A's default outlines are never suppressed and its overall hierarchy, responsive handling, and content depth are stronger; A's inverted save-note dim logic is a minor blemish.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a more intentional, distinctive system (mono/Inter pairing, gradient-bordered featured card, grouped mono-value comparison table, in-page nav that actually resolves, price cross-fade with reserved heights) and labels icon-only cells correctly with role=\\\"img\\\", whereas B is a cleaner but more generic template whose aria-labels sit on unlabeled generic spans. B's explicit focus-visible rings, radio-group toggle and live region are genuine advantages, but A's default outlines are never suppressed and its overall hierarchy, responsive handling, and content depth are stronger; A's inverted save-note dim logic is a minor blemish.\"}"
+}

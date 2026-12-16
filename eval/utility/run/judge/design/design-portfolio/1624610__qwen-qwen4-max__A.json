@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "1624610",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both deliver the same warm editorial aesthetic with hand-built SVG thumbnails, but A adds real accessibility affordances (skip link, custom :focus-visible, reduced-motion-aware JS, aria-live copy status, semantic dl) and a genuinely working copy-email interaction, plus a fluid type scale. B's body contrast and 3\u21922\u21921 grid are slightly better, yet it has no focus styling, no skip link, and cards/social links that point back at the same page as dead ends; A's muted gray small text is its main contrast weakness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both deliver the same warm editorial aesthetic with hand-built SVG thumbnails, but A adds real accessibility affordances (skip link, custom :focus-visible, reduced-motion-aware JS, aria-live copy status, semantic dl) and a genuinely working copy-email interaction, plus a fluid type scale. B's body contrast and 3\u21922\u21921 grid are slightly better, yet it has no focus styling, no skip link, and cards/social links that point back at the same page as dead ends; A's muted gray small text is its main contrast weakness.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both are correct and behavior-preserving, but A's rollout is more rigorous (parity tests per branch, callback-invoked-once check, deprecation lifecycle) and its dual-export wrapper is fully worked out. B is cleaner but its rollout sketch is slightly less complete.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both are correct and behavior-preserving, but A's rollout is more rigorous (parity tests per branch, callback-invoked-once check, deprecation lifecycle) and its dual-export wrapper is fully worked out. B is cleaner but its rollout sketch is slightly less complete.\"}"
+}

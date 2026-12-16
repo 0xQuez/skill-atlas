@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more rigorous, measurable experiments (kill criteria, sample sizes, sequencing table, realistic impact targets) and a coherent activation-first strategy, while B's relaunch experiment contradicts its own 6-week timeline by citing PH's ~6-month relaunch rule. Both are product-specific and well-diagnosed, but A is more actionable and internally consistent.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more rigorous, measurable experiments (kill criteria, sample sizes, sequencing table, realistic impact targets) and a coherent activation-first strategy, while B's relaunch experiment contradicts its own 6-week timeline by citing PH's ~6-month relaunch rule. Both are product-specific and well-diagnosed, but A is more actionable and internally consistent.\"}"
+}

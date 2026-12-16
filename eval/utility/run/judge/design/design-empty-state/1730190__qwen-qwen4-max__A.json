@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A delivers a more disciplined build: design tokens, three responsive breakpoints, reduced-motion support, real button semantics with aria-pressed and a correctly-valued progressbar, and a hand-built empty-state illustration; B's interactive steps are bare tabindex list items with no role or state announcement, no reduced-motion handling, and fragile inline-style card counting. B earns credit for genuinely wired task creation and action-driven progress, but both share weak faint-text contrast and a generic indigo/Inter aesthetic, so A's craft and accessibility edge decides it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A delivers a more disciplined build: design tokens, three responsive breakpoints, reduced-motion support, real button semantics with aria-pressed and a correctly-valued progressbar, and a hand-built empty-state illustration; B's interactive steps are bare tabindex list items with no role or state announcement, no reduced-motion handling, and fragile inline-style card counting. B earns credit for genuinely wired task creation and action-driven progress, but both share weak faint-text contrast and a generic indigo/Inter aesthetic, so A's craft and accessibility edge decides it.\"}"
+}

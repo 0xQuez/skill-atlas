@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B delivers deeper audience insight (curiosity vs. need, cold-start diagnosis), concrete pricing/tier specifics, and an honest gaps-and-assumptions section that flags missing instrumentation and the paid-conversion window. A is strong and well-sequenced but slightly more generic in its diagnosis and experiment detail.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B delivers deeper audience insight (curiosity vs. need, cold-start diagnosis), concrete pricing/tier specifics, and an honest gaps-and-assumptions section that flags missing instrumentation and the paid-conversion window. A is strong and well-sequenced but slightly more generic in its diagnosis and experiment detail.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-settings",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a stronger, more intentional layout (sticky topbar, scrollspy side-nav, quarantined danger card) with genuinely working interactions \u2014 key creation with a one-time token banner, revoke confirmation and revoked/empty states, live avatar initials and dirty-state save feedback \u2014 plus reduced-motion support and no inline handlers. B is competent but more template-like, with inline onclick/styles, a 'Generate new key' button that only fires a toast, unconfirmed revocation, and no reduced-motion handling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a stronger, more intentional layout (sticky topbar, scrollspy side-nav, quarantined danger card) with genuinely working interactions \u2014 key creation with a one-time token banner, revoke confirmation and revoked/empty states, live avatar initials and dirty-state save feedback \u2014 plus reduced-motion support and no inline handlers. B is competent but more template-like, with inline onclick/styles, a 'Generate new key' button that only fires a toast, unconfirmed revocation, and no reduced-motion handling.\"}"
+}

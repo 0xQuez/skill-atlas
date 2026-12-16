@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1044003",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A uses concrete, mechanism-level specifics (60-degree cone, drain hole, heat retention from bloom to final pour) and a consistent voice, while B leans on generic phrases like 'moment worth savoring' and 'quietly beautiful.' Both meet the brief's constraints and word count, but A's claims are more specific and persuasive.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A uses concrete, mechanism-level specifics (60-degree cone, drain hole, heat retention from bloom to final pour) and a consistent voice, while B leans on generic phrases like 'moment worth savoring' and 'quietly beautiful.' Both meet the brief's constraints and word count, but A's claims are more specific and persuasive.\"}"
+}

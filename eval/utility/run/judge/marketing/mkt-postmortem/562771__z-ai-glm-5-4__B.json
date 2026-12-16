@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "562771",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers sharper funnel diagnosis (activation as the real paid-conversion lever, message-match, mobile friction) with kill criteria, sample-size caveats, and quantified targets per experiment. B is coherent but contains irrelevant boilerplate handoff notes, mislabels the 7.4% signup rate as healthy without justification, and offers less specific product-level fixes.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers sharper funnel diagnosis (activation as the real paid-conversion lever, message-match, mobile friction) with kill criteria, sample-size caveats, and quantified targets per experiment. B is coherent but contains irrelevant boilerplate handoff notes, mislabels the 7.4% signup rate as healthy without justification, and offers less specific product-level fixes.\"}"
+}

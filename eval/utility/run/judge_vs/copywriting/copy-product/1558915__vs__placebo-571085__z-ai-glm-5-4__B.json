@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B has a more distinct, consistent voice with concrete sensory detail while still covering every brief constraint concisely. A is solid and specific but more conventional, with a generic gifting close.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B has a more distinct, consistent voice with concrete sensory detail while still covering every brief constraint concisely. A is solid and specific but more conventional, with a generic gifting close.\"}"
+}

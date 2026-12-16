@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B actually delivers a drop-in module that preserves the original callback contract alongside the promise API, and its rollout separates the additive implementation change from the breaking signature change with concrete parity tests (including callback-invoked-once/never-synchronously); A's shim snippet references an undefined `loadConfigCallback` and leaves the public signature broken by default. B's redundant try/catch and the imprecise 'Node \u2265 14' claim are minor blemishes that don't outweigh the better behavior preservation and verification plan.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B actually delivers a drop-in module that preserves the original callback contract alongside the promise API, and its rollout separates the additive implementation change from the breaking signature change with concrete parity tests (including callback-invoked-once/never-synchronously); A's shim snippet references an undefined `loadConfigCallback` and leaves the public signature broken by default. B's redundant try/catch and the imprecise 'Node \u2265 14' claim are minor blemishes that don't outweigh the better behavior preservation and verification plan.\"}"
+}

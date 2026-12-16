@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cleaning",
+ "arm": "1053727",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A explicitly flags ambiguous MM/DD vs DD/MM dates for human review, preserves raw phone values, uses a priority dedupe key, and tests idempotency \u2014 stronger pitfall awareness than B's dayfirst flag alone. B is solid but its phone handling produces incorrect E.164 for non-US numbers (leading zero retained) and dedupes on email only.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A explicitly flags ambiguous MM/DD vs DD/MM dates for human review, preserves raw phone values, uses a priority dedupe key, and tests idempotency \u2014 stronger pitfall awareness than B's dayfirst flag alone. B is solid but its phone handling produces incorrect E.164 for non-US numbers (leading zero retained) and dedupes on email only.\"}"
+}

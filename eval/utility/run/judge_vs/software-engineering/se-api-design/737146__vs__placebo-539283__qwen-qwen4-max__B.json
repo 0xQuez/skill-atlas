@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "737146",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B keeps loan state binary (active/returned) so its partial unique index actually covers every open loan, uses proper application/problem+json with fuller status coverage, and handles hold expiry/eligibility inside the transaction; A persists 'overdue' as a loan status, which would fall outside its WHERE status='active' index and quietly break the one-active-loan-per-copy guarantee, and it also contradicts itself on required Idempotency-Key and an unlisted COPY_RESERVED code. B's use of `nullable` under OpenAPI 3.1 and its overdue filter/schema mismatch are real but lesser defects.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B keeps loan state binary (active/returned) so its partial unique index actually covers every open loan, uses proper application/problem+json with fuller status coverage, and handles hold expiry/eligibility inside the transaction; A persists 'overdue' as a loan status, which would fall outside its WHERE status='active' index and quietly break the one-active-loan-per-copy guarantee, and it also contradicts itself on required Idempotency-Key and an unlisted COPY_RESERVED code. B's use of `nullable` under OpenAPI 3.1 and its overdue filter/schema mismatch are real but lesser defects.\"}"
+}

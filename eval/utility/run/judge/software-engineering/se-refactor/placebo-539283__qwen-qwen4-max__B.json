@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-refactor",
+ "arm": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "B honors the explicit constraint of unchanged public behavior by keeping the callback signature as an adapter over an internal async implementation, and backs it with a branch-by-branch parity checklist, concrete tests (call-once, no sync throw, error codes), and a staged rollout; A's primary deliverable silently changes the API to promise-only, breaking every caller, and only mentions compatibility as an afterthought. B's redundant try/catch and slightly overstated 'never throws synchronously' claim are minor blemishes it largely flags itself.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"B honors the explicit constraint of unchanged public behavior by keeping the callback signature as an adapter over an internal async implementation, and backs it with a branch-by-branch parity checklist, concrete tests (call-once, no sync throw, error codes), and a staged rollout; A's primary deliverable silently changes the API to promise-only, breaking every caller, and only mentions compatibility as an afterthought. B's redundant try/catch and slightly overstated 'never throws synchronously' claim are minor blemishes it largely flags itself.\"}"
+}

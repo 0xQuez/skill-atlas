@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A's findings are accurate and well-scoped (injection, empty-result division, shared mutable default, summing the wrong list, row-access and NULL/Decimal caveats) with a rewrite that invents no schema; B asserts a false TypeError for int + Decimal, invents a created_at column and a status whitelist not present in the code, and keeps the ambiguous `if status:` check in its final rewrite.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A's findings are accurate and well-scoped (injection, empty-result division, shared mutable default, summing the wrong list, row-access and NULL/Decimal caveats) with a rewrite that invents no schema; B asserts a false TypeError for int + Decimal, invents a created_at column and a status whitelist not present in the code, and keeps the ambiguous `if status:` check in its final rewrite.\"}"
+}

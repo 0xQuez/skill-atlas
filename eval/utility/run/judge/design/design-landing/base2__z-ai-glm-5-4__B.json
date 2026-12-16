@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-landing",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a more distinctive day/night aesthetic with serif accents, a working validated email capture with aria-live feedback, explicit focus styles, and prefers-reduced-motion support, while B's dark theme is polished but its CTAs are dead links and it lacks focus/reduced-motion handling.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a more distinctive day/night aesthetic with serif accents, a working validated email capture with aria-live feedback, explicit focus styles, and prefers-reduced-motion support, while B's dark theme is polished but its CTAs are dead links and it lacks focus/reduced-motion handling.\"}"
+}

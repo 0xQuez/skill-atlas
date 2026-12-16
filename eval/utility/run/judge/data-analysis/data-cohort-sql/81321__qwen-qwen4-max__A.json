@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-cohort-sql",
+ "arm": "81321",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A ships complete, runnable wide and long queries, explicitly filters pre-signup events, and uses per-user 7-day windows that avoid the partial-week-0 bias B only flags; B's pivot is left as an ellipsis stub and its claim that week_n >= 0 excludes pre-signup events is false under calendar-week alignment (same-week earlier events still count). Both handle dedup, zero-activity weeks, censoring and timezones reasonably, and A's DST/interval equivalence claim and trivially-true validation query are minor dings that don't offset B's gaps.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A ships complete, runnable wide and long queries, explicitly filters pre-signup events, and uses per-user 7-day windows that avoid the partial-week-0 bias B only flags; B's pivot is left as an ellipsis stub and its claim that week_n >= 0 excludes pre-signup events is false under calendar-week alignment (same-week earlier events still count). Both handle dedup, zero-activity weeks, censoring and timezones reasonably, and A's DST/interval equivalence claim and trivially-true validation query are minor dings that don't offset B's gaps.\"}"
+}

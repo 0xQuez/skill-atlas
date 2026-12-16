@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B earns its persuasion with concrete mechanism-to-benefit links (cone geometry and drain hole \u2192 even extraction, no stalled bitter brew; standard #2 filters \u2192 no proprietary paper) and a sharper, more distinctive voice, while A leans on gift-shop filler like \"moment worth savoring,\" \"quietly beautiful,\" and \"treat yourself or gift it.\" Both hit the word range and specs and both tack on unrequested meta commentary, but B's copy is denser and more specific per word.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B earns its persuasion with concrete mechanism-to-benefit links (cone geometry and drain hole \u2192 even extraction, no stalled bitter brew; standard #2 filters \u2192 no proprietary paper) and a sharper, more distinctive voice, while A leans on gift-shop filler like \\\"moment worth savoring,\\\" \\\"quietly beautiful,\\\" and \\\"treat yourself or gift it.\\\" Both hit the word range and specs and both tack on unrequested meta commentary, but B's copy is denser and more specific per word.\"}"
+}

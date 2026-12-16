@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A is internally consistent and spec-correct: true RFC 9457 problem+json with the right media type, valid 3.0.3 `nullable` usage, required Idempotency-Key/If-Match matched by 428/412 responses, a purely status-guarded atomic UPDATE, and explicit reasoning about TOCTOU and why locks/read-then-write are insufficient. B declares OpenAPI 3.1 yet uses the removed `nullable` keyword, wraps problem details in a non-RFC `error` envelope served as application/json, and its checkout SQL depends on an `expectedVersion`/412 path that its own POST /loans spec never accepts or returns; both share the overdue-status vs. partial-unique-index gap and neither offers verification.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A is internally consistent and spec-correct: true RFC 9457 problem+json with the right media type, valid 3.0.3 `nullable` usage, required Idempotency-Key/If-Match matched by 428/412 responses, a purely status-guarded atomic UPDATE, and explicit reasoning about TOCTOU and why locks/read-then-write are insufficient. B declares OpenAPI 3.1 yet uses the removed `nullable` keyword, wraps problem details in a non-RFC `error` envelope served as application/json, and its checkout SQL depends on an `expectedVersion`/412 path that its own POST /loans spec never accepts or returns; both share the overdue-status vs. partial-unique-index gap and neither offers verification.\"}"
+}

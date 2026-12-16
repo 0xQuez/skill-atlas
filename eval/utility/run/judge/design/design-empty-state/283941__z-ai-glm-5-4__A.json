@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers stronger accessibility and polish (visible focus styles, prefers-reduced-motion support, labeled progressbar, keyboard shortcut, completion banner) with cleaner structure, while B relies on inline styles in JS and lacks focus-visible/reduced-motion handling. Both fulfill all requested elements, but A's attention to detail edges it ahead.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers stronger accessibility and polish (visible focus styles, prefers-reduced-motion support, labeled progressbar, keyboard shortcut, completion banner) with cleaner structure, while B relies on inline styles in JS and lacks focus-visible/reduced-motion handling. Both fulfill all requested elements, but A's attention to detail edges it ahead.\"}"
+}

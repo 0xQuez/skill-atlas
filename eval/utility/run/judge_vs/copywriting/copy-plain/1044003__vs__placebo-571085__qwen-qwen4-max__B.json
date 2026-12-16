@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "B delivers a clearer benefit chain (encryption explained as \"only the right people can see it,\" a concrete \"two or two hundred\" scale image) with a warmer, more consistent owner-facing voice, while A leaks the multi-tenant concept as \"running many businesses at once\" and drops in an unexplained SOC 2 label. Both undercut themselves with appended process commentary, and B loses points for genericizing the audit claim, but its actual copy is the stronger work.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"B delivers a clearer benefit chain (encryption explained as \\\"only the right people can see it,\\\" a concrete \\\"two or two hundred\\\" scale image) with a warmer, more consistent owner-facing voice, while A leaks the multi-tenant concept as \\\"running many businesses at once\\\" and drops in an unexplained SOC 2 label. Both undercut themselves with appended process commentary, and B loses points for genericizing the audit claim, but its actual copy is the stronger work.\"}"
+}

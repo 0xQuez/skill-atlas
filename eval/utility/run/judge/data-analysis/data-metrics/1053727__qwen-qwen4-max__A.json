@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "1053727",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "Both compute the same correct churn/net-growth figures, but A adds net growth rates, annualized churn context, correctly ordered SQL, and working chart code, while B's SQL ORDER BY month sorts alphabetically and its claim that churn was the 'bigger effect' misattributes the March\u2192April swing (signups fell 600 vs churn +290). A's weaknesses (tautological assert, no explicit driver decomposition, dual-axis mixing rates and counts) are milder than B's attribution error and ordering bug.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"Both compute the same correct churn/net-growth figures, but A adds net growth rates, annualized churn context, correctly ordered SQL, and working chart code, while B's SQL ORDER BY month sorts alphabetically and its claim that churn was the 'bigger effect' misattributes the March\u2192April swing (signups fell 600 vs churn +290). A's weaknesses (tautological assert, no explicit driver decomposition, dual-axis mixing rates and counts) are milder than B's attribution error and ordering bug.\"}"
+}

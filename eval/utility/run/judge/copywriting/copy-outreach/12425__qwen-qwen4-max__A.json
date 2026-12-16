@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "12425",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A ties a concrete listener benefit to specific, credible-sounding numbers and a single low-friction ask, in a tight, consistent voice; B's premise is muddled (savings don't touch a credit score, and \"get a mortgage without a FICO number\" is a dubious claim), its \"circled but never landed\" jab risks insulting the host, and it stacks two competing asks. Both pad the deliverable with unrequested meta-commentary, and A's placeholders are a minor ding, but A's clarity and specificity carry it.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A ties a concrete listener benefit to specific, credible-sounding numbers and a single low-friction ask, in a tight, consistent voice; B's premise is muddled (savings don't touch a credit score, and \\\"get a mortgage without a FICO number\\\" is a dubious claim), its \\\"circled but never landed\\\" jab risks insulting the host, and it stacks two competing asks. Both pad the deliverable with unrequested meta-commentary, and A's placeholders are a minor ding, but A's clarity and specificity carry it.\"}"
+}

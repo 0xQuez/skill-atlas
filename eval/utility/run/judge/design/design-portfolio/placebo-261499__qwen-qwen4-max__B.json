@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-portfolio",
+ "arm": "placebo-261499",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B delivers a more deliberate editorial composition \u2014 asymmetric hero with a stat rail, a dark tonal-shift about section with portrait and principles, and a framed contact panel \u2014 plus consistently fluid clamp-based spacing/type and thorough reduced-motion handling (marquee, reveals, pointer tilt). A is competent and slightly cleaner semantically (nav list, no !important hacks), but its layout is more template-like, its social/case-study links are dead self-anchors, and it carries an inline-styled footer; both share the missing focus-visible styles and borderline accent contrast.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B delivers a more deliberate editorial composition \u2014 asymmetric hero with a stat rail, a dark tonal-shift about section with portrait and principles, and a framed contact panel \u2014 plus consistently fluid clamp-based spacing/type and thorough reduced-motion handling (marquee, reveals, pointer tilt). A is competent and slightly cleaner semantically (nav list, no !important hacks), but its layout is more template-like, its social/case-study links are dead self-anchors, and it carries an inline-styled footer; both share the missing focus-visible styles and borderline accent contrast.\"}"
+}

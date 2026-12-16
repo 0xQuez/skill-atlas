@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both use the same 32-character subtitle (over the 30 limit) and misstate their counts, but B delivers a sharper, more distinctive hook (\"graveyards of abandoned goals\") and tighter copy without padding. A's benefits are solid and specific, yet it appends unrequested rationale and leans on more generic bullets (\"Beautiful widgets,\" \"Progress you can see\") plus a clich\u00e9d sign-off.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both use the same 32-character subtitle (over the 30 limit) and misstate their counts, but B delivers a sharper, more distinctive hook (\\\"graveyards of abandoned goals\\\") and tighter copy without padding. A's benefits are solid and specific, yet it appends unrequested rationale and leans on more generic bullets (\\\"Beautiful widgets,\\\" \\\"Progress you can see\\\") plus a clich\u00e9d sign-off.\"}"
+}

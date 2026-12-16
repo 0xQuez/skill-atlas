@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers a named, agency-credible tool shortlist (Teamwork, Productive, Harvest), a linkable 'agency-fit test' framework, a full on-page/schema checklist, and targets (top 10 in 90 days, ~500 sessions/mo, trial signups as the business KPI) that are plausible for a startup blog. B adds a useful publish date, kill/iterate trigger, and pricing-at-5/15/50-seats idea, but undercuts itself by promising top-3 in 90 days and 2,000 sessions/mo against the G2/Forbes SERP it just described, leaves tools as placeholders, and misframes the startup's own blog as a sponsored/affiliate placement.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers a named, agency-credible tool shortlist (Teamwork, Productive, Harvest), a linkable 'agency-fit test' framework, a full on-page/schema checklist, and targets (top 10 in 90 days, ~500 sessions/mo, trial signups as the business KPI) that are plausible for a startup blog. B adds a useful publish date, kill/iterate trigger, and pricing-at-5/15/50-seats idea, but undercuts itself by promising top-3 in 90 days and 2,000 sessions/mo against the G2/Forbes SERP it just described, leaves tools as placeholders, and misframes the startup's own blog as a sponsored/affiliate placement.\"}"
+}

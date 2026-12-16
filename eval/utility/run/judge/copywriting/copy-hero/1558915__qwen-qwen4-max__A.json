@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-hero",
+ "arm": "1558915",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 6,
+ "reason": "A delivers a more distinct, consistent voice and concrete specifics (the \u00a38,000/\u00a3900 swing, a weekly 'safe to spend' number, 'not retrofitted from one built for salaries'), with CTAs that are genuinely low-friction and on-brand, though Option A's headline is bloated and 'first month free' invents an offer. B is clear and competent but leans on generic SaaS phrasing ('feast-or-famine', 'a plan you can count on') and weaker CTAs \u2014 'Start your first Tally' and 'Get your flexible budget' are vague \u2014 while also inventing features like automatic tax set-aside.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 6, \"reason\": \"A delivers a more distinct, consistent voice and concrete specifics (the \u00a38,000/\u00a3900 swing, a weekly 'safe to spend' number, 'not retrofitted from one built for salaries'), with CTAs that are genuinely low-friction and on-brand, though Option A's headline is bloated and 'first month free' invents an offer. B is clear and competent but leans on generic SaaS phrasing ('feast-or-famine', 'a plan you can count on') and weaker CTAs \u2014 'Start your first Tally' and 'Get your flexible budget' are vague \u2014 while also inventing features like automatic tax set-aside.\"}"
+}

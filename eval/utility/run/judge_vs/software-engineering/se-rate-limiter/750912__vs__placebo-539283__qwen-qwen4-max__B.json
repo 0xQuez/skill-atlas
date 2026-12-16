@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "Both cores are correct and identically lock-guarded with injectable clocks, but B stays in scope and tests more meaningfully (parametrized validation, fractional burst, atomic failed weighted spend, cost>burst non-draining), while A bolts on an untested, fragmentary blocking acquire() that busy-sleeps and mislabels a 'with refill' concurrency test that never advances the clock. A's backwards-clock test is a genuine plus, but doesn't offset the extra unverified surface and silently truncating int capacity.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"Both cores are correct and identically lock-guarded with injectable clocks, but B stays in scope and tests more meaningfully (parametrized validation, fractional burst, atomic failed weighted spend, cost>burst non-draining), while A bolts on an untested, fragmentary blocking acquire() that busy-sleeps and mislabels a 'with refill' concurrency test that never advances the clock. A's backwards-clock test is a genuine plus, but doesn't offset the extra unverified surface and silently truncating int capacity.\"}"
+}

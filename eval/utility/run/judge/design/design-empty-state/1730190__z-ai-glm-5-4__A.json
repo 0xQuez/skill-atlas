@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1730190",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "A delivers a richer, more polished app shell with a stronger hero empty state and native button semantics, while B counters with keyboard-operable steps, checklist progress tied to real actions (task creation, invites), and a well-integrated sticky panel. Both share the same generic Inter/indigo aesthetic and both omit visible focus styles, making them genuinely comparable in quality.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"A delivers a richer, more polished app shell with a stronger hero empty state and native button semantics, while B counters with keyboard-operable steps, checklist progress tied to real actions (task creation, invites), and a well-integrated sticky panel. Both share the same generic Inter/indigo aesthetic and both omit visible focus styles, making them genuinely comparable in quality.\"}"
+}

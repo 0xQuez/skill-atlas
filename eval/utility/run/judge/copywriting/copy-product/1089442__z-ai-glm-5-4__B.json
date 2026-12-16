@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-product",
+ "arm": "1089442",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers more concrete, benefit-linked specifics (heat retention, secure base, dishwasher-safe) in a consistent warm voice while hitting every brief constraint. B is clean and compliant but slightly thinner on persuasive detail.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers more concrete, benefit-linked specifics (heat retention, secure base, dishwasher-safe) in a consistent warm voice while hitting every brief constraint. B is clean and compliant but slightly thinner on persuasive detail.\"}"
+}

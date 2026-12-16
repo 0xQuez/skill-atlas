@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "1053727",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample-size math (~194.5k/arm), sound methodology, and thorough pitfall coverage, but A is more complete and decision-relevant (ramp-up plan, A/A check, explicit non-inferiority guardrail bands, working end-to-end SQL/analysis code). B contains a broken/illustrative MDE code snippet and a questionable SRM example, giving A a slight edge.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample-size math (~194.5k/arm), sound methodology, and thorough pitfall coverage, but A is more complete and decision-relevant (ramp-up plan, A/A check, explicit non-inferiority guardrail bands, working end-to-end SQL/analysis code). B contains a broken/illustrative MDE code snippet and a questionable SRM example, giving A a slight edge.\"}"
+}

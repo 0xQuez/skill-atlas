@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "1082838",
+ "vs": "placebo-539283",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "tie",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both correctly identify and fix the SQL injection, mutable default, and division-by-zero with accurate parameterized-query guidance and clean rewrites. A adds pagination/dataclass design while B adds DB-side aggregation and input validation; neither has false claims, so they are equally strong.",
+ "raw": "{\"winner\": \"tie\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both correctly identify and fix the SQL injection, mutable default, and division-by-zero with accurate parameterized-query guidance and clean rewrites. A adds pagination/dataclass design while B adds DB-side aggregation and input validation; neither has false claims, so they are equally strong.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-metrics",
+ "arm": "751375",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 9,
+ "b_score": 9,
+ "reason": "Both are accurate, well-reconciled, and decision-relevant; B adds a second churn definition, net growth rate, cumulative context, a caveat on denominator choice, and working chart code, making it marginally more complete.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 9, \"b_score\": 9, \"reason\": \"Both are accurate, well-reconciled, and decision-relevant; B adds a second churn definition, net growth rate, cumulative context, a caveat on denominator choice, and working chart code, making it marginally more complete.\"}"
+}

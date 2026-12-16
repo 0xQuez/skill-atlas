@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "base2",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a fully day-by-day sequenced plan with per-week deliverables, channel ROI ranking, and a budget that explicitly holds spend until data justifies it\u2014more actionable and resource-realistic. B is strong (notably the team role split and channel playbook) but its Weeks 3\u20134 are less concretely scheduled and its budget commits more upfront despite the tiny team.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a fully day-by-day sequenced plan with per-week deliverables, channel ROI ranking, and a budget that explicitly holds spend until data justifies it\u2014more actionable and resource-realistic. B is strong (notably the team role split and channel playbook) but its Weeks 3\u20134 are less concretely scheduled and its budget commits more upfront despite the tiny team.\"}"
+}

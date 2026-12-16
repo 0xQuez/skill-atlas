@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "12425",
+ "skill_id": "12425",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "**Your data stays safe, and your business never goes down.**\n\nOur platform is built to handle thousands of businesses at once, so busy days don't slow you down. Everything you store is encrypted from start to finish\u2014only you and the people you choose can see it. And we've passed an independent SOC 2 Type II audit, the same security check large companies trust. No IT team required: set up in minutes, and we handle the technical side.\n\n**Start your free 30-day trial today\u2014no credit card, no setup fees.**\n\nWe dropped the jargon and led with what owners care about (safety, uptime, ease), while naming the audit and free trial to make the claims concrete and the next step risk-free.",
+ "prompt_tokens": 334,
+ "completion_tokens": 151
+}

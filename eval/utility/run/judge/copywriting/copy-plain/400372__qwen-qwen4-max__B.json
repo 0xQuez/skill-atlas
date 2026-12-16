@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "400372",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A preserves the one genuinely specific, verifiable claim (SOC 2 Type II) while translating it into a trust benefit ('so you don't have to take our word for it'), covers the cross-system reliability point B drops, and frames encryption accurately for a business with staff rather than B's 'only you can see it.' B has a warmer voice and a strong 'No IT team required' hook, but its audit claim is generic and its headline plus 'fast, reliable, and protected' repeat benefits already stated, spending words without adding information.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A preserves the one genuinely specific, verifiable claim (SOC 2 Type II) while translating it into a trust benefit ('so you don't have to take our word for it'), covers the cross-system reliability point B drops, and frames encryption accurately for a business with staff rather than B's 'only you can see it.' B has a warmer voice and a strong 'No IT team required' hook, but its audit claim is generic and its headline plus 'fast, reliable, and protected' repeat benefits already stated, spending words without adding information.\"}"
+}

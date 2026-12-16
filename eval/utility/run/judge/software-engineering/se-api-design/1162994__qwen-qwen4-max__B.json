@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-api-design",
+ "arm": "1162994",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more internally consistent and correct on the details that matter: proper RFC 9457 problem+json (A wraps a non-standard 'error' envelope while claiming RFC style), valid 3.0.3 use of nullable (A declares 3.1.0 yet uses the removed nullable keyword), required If-Match/Idempotency-Key backed by 428, and explicit handling of hold-shelf ownership, loan-limit enforcement in-transaction, key-reuse conflicts, and derived queue position/overdue. B also reasons about root causes (TOCTOU read-then-write, distributed locks) whereas A's checkout relies on an expectedVersion/If-Match that never appears in its POST /loans spec; A's only edges are auth/429 coverage in the YAML, and neither supplies concurrency tests.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more internally consistent and correct on the details that matter: proper RFC 9457 problem+json (A wraps a non-standard 'error' envelope while claiming RFC style), valid 3.0.3 use of nullable (A declares 3.1.0 yet uses the removed nullable keyword), required If-Match/Idempotency-Key backed by 428, and explicit handling of hold-shelf ownership, loan-limit enforcement in-transaction, key-reuse conflicts, and derived queue position/overdue. B also reasons about root causes (TOCTOU read-then-write, distributed locks) whereas A's checkout relies on an expectedVersion/If-Match that never appears in its POST /loans spec; A's only edges are auth/429 coverage in the YAML, and neither supplies concurrency tests.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "587351",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 7,
+ "b_score": 6,
+ "reason": "A actually delivers a working first-run loop \u2014 creating a task inserts a card, clears the empty state, updates the column count and auto-completes step 1, with keyboard-operable steps, role=progressbar/aria-valuenow and an aria-live toast \u2014 whereas B's board buttons only fire toasts and its clickable steps aren't focusable or semantically exposed. B's CSS is tidier and its card-stack illustration more crafted, but A's integrated empty state, per-column copy and real interaction outweigh A's hacky inline-style card counting.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 7, \"b_score\": 6, \"reason\": \"A actually delivers a working first-run loop \u2014 creating a task inserts a card, clears the empty state, updates the column count and auto-completes step 1, with keyboard-operable steps, role=progressbar/aria-valuenow and an aria-live toast \u2014 whereas B's board buttons only fire toasts and its clickable steps aren't focusable or semantically exposed. B's CSS is tidier and its card-stack illustration more crafted, but A's integrated empty state, per-column copy and real interaction outweigh A's hacky inline-style card counting.\"}"
+}

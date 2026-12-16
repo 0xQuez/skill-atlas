@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-gtm",
+ "arm": "775024",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a fully actionable, resource-realistic plan with day-by-day steps, owners, channel tactics, and a fully allocated budget, all tightly tied to the indie-hacker audience. B is thoughtful but includes an off-brief ASO section, delays launch to Day 15, and leaves nearly a third of the budget unspent, making it less actionable.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a fully actionable, resource-realistic plan with day-by-day steps, owners, channel tactics, and a fully allocated budget, all tightly tied to the indie-hacker audience. B is thoughtful but includes an off-brief ASO section, delays launch to Day 15, and leaves nearly a third of the budget unspent, making it less actionable.\"}"
+}

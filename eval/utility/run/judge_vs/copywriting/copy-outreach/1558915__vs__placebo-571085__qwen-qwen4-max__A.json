@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 3,
+ "b_score": 8,
+ "reason": "A delivers a fill-in-the-blank scaffold with bracketed placeholders instead of an actual email, so it has no real claims, no customer benefit, and no voice \u2014 plus an unrequested rationale section. B ships a finished, in-voice pitch under the word limit with a named audience, a concrete listener problem, and specific talking points, marred only by a slightly presumptuous subject line and a loosely sourced stat.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 3, \"b_score\": 8, \"reason\": \"A delivers a fill-in-the-blank scaffold with bracketed placeholders instead of an actual email, so it has no real claims, no customer benefit, and no voice \u2014 plus an unrequested rationale section. B ships a finished, in-voice pitch under the word limit with a named audience, a concrete listener problem, and specific talking points, marred only by a slightly presumptuous subject line and a loosely sourced stat.\"}"
+}

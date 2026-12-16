@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "base2",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a coherent, credible hook with a concrete audience payoff (why listeners abandon budgeting apps, backed by 40,000 users) and a consistent, unpretentious voice; A's premise is muddled and factually overreaching (savings don't touch credit scores; mortgages without FICO), and its 'circled but never landed' jab at the host's episode is a needless risk in a cold pitch. Both meet the word limit and subject-line constraint, and both tack on unrequested rationale.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a coherent, credible hook with a concrete audience payoff (why listeners abandon budgeting apps, backed by 40,000 users) and a consistent, unpretentious voice; A's premise is muddled and factually overreaching (savings don't touch credit scores; mortgages without FICO), and its 'circled but never landed' jab at the host's episode is a needless risk in a cold pitch. Both meet the word limit and subject-line constraint, and both tack on unrequested rationale.\"}"
+}

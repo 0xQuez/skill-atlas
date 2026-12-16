@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-postmortem",
+ "arm": "1204203",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a sharper, habit-app-specific diagnosis (activation/3-day-streak aha as the real constraint on the 6.4% paid rate, in-app funnel instrumentation, device/upvote-per-visitor diagnostics) and pairs every experiment with a metric, sample-size thinking, and a kill criterion, while noting PH relaunch eligibility. A is polished but internally inconsistent (calls Tue/Wed crowded then relaunches Tuesday; ranks the landing page #1 yet calls relaunch highest-leverage), proposes emailing 1,760 anonymous non-converters, and leans on an explicit coordinated upvote push that violates PH norms.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a sharper, habit-app-specific diagnosis (activation/3-day-streak aha as the real constraint on the 6.4% paid rate, in-app funnel instrumentation, device/upvote-per-visitor diagnostics) and pairs every experiment with a metric, sample-size thinking, and a kill criterion, while noting PH relaunch eligibility. A is polished but internally inconsistent (calls Tue/Wed crowded then relaunches Tuesday; ranks the landing page #1 yet calls relaunch highest-leverage), proposes emailing 1,760 anonymous non-converters, and leans on an explicit coordinated upvote push that violates PH norms.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1558915",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 4,
+ "reason": "A delivers a complete, specific email with a distinct voice, concrete audience and benefit, meeting every constraint. B is a fill-in-the-blank template with placeholders, not an actual email, failing specificity and the brief.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 4, \"reason\": \"A delivers a complete, specific email with a distinct voice, concrete audience and benefit, meeting every constraint. B is a fill-in-the-blank template with placeholders, not an actual email, failing specificity and the brief.\"}"
+}

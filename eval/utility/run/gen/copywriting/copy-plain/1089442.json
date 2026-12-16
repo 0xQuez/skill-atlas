@@ -1,0 +1,10 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "1089442",
+ "skill_id": "1089442",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "text": "Your data stays safe and online\u2014even as you grow.\n\nWe built our platform to keep your business running smoothly:\n\n- **Your information is protected.** Everything you send is encrypted, so only you and your team can see it.\n- **It keeps up with you.** Whether you have 2 employees or 200, the platform handles the load.\n- **It's independently audited.** A third party checks our security every year, so you don't have to take our word for it.\n\nReady to see it in action? Start your free trial today.\n\n---\n\nThe rewrite replaces technical terms with plain benefits and leads with value, and the short bullets keep it scannable for owners who won't read a dense paragraph.",
+ "prompt_tokens": 703,
+ "completion_tokens": 146
+}

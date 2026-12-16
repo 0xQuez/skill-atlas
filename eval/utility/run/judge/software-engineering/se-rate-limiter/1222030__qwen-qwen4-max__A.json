@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-rate-limiter",
+ "arm": "1222030",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 5,
+ "b_score": 8,
+ "reason": "A's headline concurrency test constructs TokenBucket(rate=0, ...), which its own validator rejects with ValueError, so the delivered suite fails outright; its second concurrency test is also a GIL-hogging busy-spin with only a loose bound. B's implementation and tests are internally consistent and actually pass (including backwards-clock handling and steady-state rate), with only the minor flaw that its 'concurrent refill' test never advances the clock and thus duplicates the capacity test.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 5, \"b_score\": 8, \"reason\": \"A's headline concurrency test constructs TokenBucket(rate=0, ...), which its own validator rejects with ValueError, so the delivered suite fails outright; its second concurrency test is also a GIL-hogging busy-spin with only a loose bound. B's implementation and tests are internally consistent and actually pass (including backwards-clock handling and steady-state rate), with only the minor flaw that its 'concurrent refill' test never advances the clock and thus duplicates the capacity test.\"}"
+}

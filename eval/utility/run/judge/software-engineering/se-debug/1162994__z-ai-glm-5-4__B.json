@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "1162994",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both correctly identify the delete-during-iteration root cause and thread-safety issues with essentially the same fix, but A adds an injectable clock for deterministic tests, ttl validation, a re-check before deletion, and a test that directly asserts the original code raises the RuntimeError. B relies on sleeps and only demonstrates the old-code failure manually rather than in the test suite.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both correctly identify the delete-during-iteration root cause and thread-safety issues with essentially the same fix, but A adds an injectable clock for deterministic tests, ttl validation, a re-check before deletion, and a test that directly asserts the original code raises the RuntimeError. B relies on sleeps and only demonstrates the old-code failure manually rather than in the test suite.\"}"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "1634886",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 7,
+ "reason": "A delivers a distinctive warm aesthetic, richer empty-state design, better accessibility (aria-pressed, reduced-motion, focus styles) and keyboard shortcuts, while B is a competent but generic indigo template with inline-styled injected cards. B's real task-adding interaction is a plus, but A is stronger across most rubric criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 7, \"reason\": \"A delivers a distinctive warm aesthetic, richer empty-state design, better accessibility (aria-pressed, reduced-motion, focus styles) and keyboard shortcuts, while B is a competent but generic indigo template with inline-styled injected cards. B's real task-adding interaction is a plus, but A is stronger across most rubric criteria.\"}"
+}

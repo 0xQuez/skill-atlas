@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "992225",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 7,
+ "reason": "A asserts a false bug (int + Decimal raising TypeError) as a P1 finding, misstates MySQL placeholder style, and its rewrite invents a status whitelist and crashes on NULL amounts via Decimal(str(None)); B's root-cause analysis is more accurate and covers real edge cases A misses (caller-supplied list contaminating the aggregate, tuple rows, NULL amounts, unbounded result sets). B's rewrite is more invasive than warranted (silent LIMIT=100 truncation changes the average's meaning, dataclass breaks the tuple contract, and Decimal(\"0\") can still mix with floats), which keeps it from scoring higher.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 7, \"reason\": \"A asserts a false bug (int + Decimal raising TypeError) as a P1 finding, misstates MySQL placeholder style, and its rewrite invents a status whitelist and crashes on NULL amounts via Decimal(str(None)); B's root-cause analysis is more accurate and covers real edge cases A misses (caller-supplied list contaminating the aggregate, tuple rows, NULL amounts, unbounded result sets). B's rewrite is more invasive than warranted (silent LIMIT=100 truncation changes the average's meaning, dataclass breaks the tuple contract, and Decimal(\\\"0\\\") can still mix with floats), which keeps it from scoring higher.\"}"
+}

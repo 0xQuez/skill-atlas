@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-plain",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B translates each technical claim into a felt owner benefit (privacy control, growth spurts, 'No IT team required') with a consistent, warm voice and lands at 89 words; A is tauter but flat, and 'running many businesses at once' leaks the multi-tenant concept in a way that confuses rather than reassures. B's only real loss is dropping the named SOC 2 attestation for generic 'strict security standards'; both pad the deliverable with unrequested rationale.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B translates each technical claim into a felt owner benefit (privacy control, growth spurts, 'No IT team required') with a consistent, warm voice and lands at 89 words; A is tauter but flat, and 'running many businesses at once' leaks the multi-tenant concept in a way that confuses rather than reassures. B's only real loss is dropping the named SOC 2 attestation for generic 'strict security standards'; both pad the deliverable with unrequested rationale.\"}"
+}

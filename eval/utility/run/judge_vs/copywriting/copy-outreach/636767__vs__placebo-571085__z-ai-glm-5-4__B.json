@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "636767",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "A delivers a fully realized pitch with a named founder, product, distinct voice, and a specific audience benefit, while B's stronger hook is undercut by unfilled placeholders ([Company], [Name]) that make it feel generic. Both are concise and persuasive, but A better satisfies the specificity and completeness criteria.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"A delivers a fully realized pitch with a named founder, product, distinct voice, and a specific audience benefit, while B's stronger hook is undercut by unfilled placeholders ([Company], [Name]) that make it feel generic. Both are concise and persuasive, but A better satisfies the specificity and completeness criteria.\"}"
+}

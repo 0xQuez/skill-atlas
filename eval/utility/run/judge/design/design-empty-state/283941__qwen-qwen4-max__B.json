@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "283941",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 6,
+ "b_score": 8,
+ "reason": "B delivers a more intentional, product-authentic empty state (dashed drop zone with a crafted card-stack illustration inside the To do column) plus materially better accessibility and code hygiene: real buttons for step actions, global :focus-visible, prefers-reduced-motion, labelled progressbar/aside, and Set-based state instead of A's inline-style card injection and `div[style*=\"border-radius:9px\"]` counting. A's task creation genuinely renders a card (B only toasts a false 'task created'), but A's checklist rows are focusable <li>s with no role or state semantics, no focus styling, weaker faint-text contrast, and a redundant hero empty state stacked above three more empty columns.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 6, \"b_score\": 8, \"reason\": \"B delivers a more intentional, product-authentic empty state (dashed drop zone with a crafted card-stack illustration inside the To do column) plus materially better accessibility and code hygiene: real buttons for step actions, global :focus-visible, prefers-reduced-motion, labelled progressbar/aside, and Set-based state instead of A's inline-style card injection and `div[style*=\\\"border-radius:9px\\\"]` counting. A's task creation genuinely renders a card (B only toasts a false 'task created'), but A's checklist rows are focusable <li>s with no role or state semantics, no focus styling, weaker faint-text contrast, and a redundant hero empty state stacked above three more empty columns.\"}"
+}

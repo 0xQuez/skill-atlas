@@ -1,0 +1,13 @@
+{
+ "category": "data-analysis",
+ "task": "data-simpson",
+ "arm": "571085",
+ "vs": "placebo-1730190",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "Both compute the rates correctly and diagnose Simpson's paradox with appropriate confounding caveats, but A's standardization uses the actual combined mix (51/49) rather than B's loosely-labeled 50/50, its weighted-average decomposition shows exactly why the reversal occurs, and its salesperson analogy is directionally correct whereas B's school/test analogy is muddled. A also supplies correct, verifiable Python and SQL; neither addresses sampling uncertainty in the modest subgroup gaps, which caps both scores.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"Both compute the rates correctly and diagnose Simpson's paradox with appropriate confounding caveats, but A's standardization uses the actual combined mix (51/49) rather than B's loosely-labeled 50/50, its weighted-average decomposition shows exactly why the reversal occurs, and its salesperson analogy is directionally correct whereas B's school/test analogy is muddled. A also supplies correct, verifiable Python and SQL; neither addresses sampling uncertainty in the modest subgroup gaps, which caps both scores.\"}"
+}

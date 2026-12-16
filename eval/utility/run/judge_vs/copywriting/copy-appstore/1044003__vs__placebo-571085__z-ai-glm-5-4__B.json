@@ -1,0 +1,13 @@
+{
+ "category": "copywriting",
+ "task": "copy-appstore",
+ "arm": "1044003",
+ "vs": "placebo-571085",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 8,
+ "reason": "B delivers a sharper, more distinct voice with concrete, specific claims (one repair per month, CSV export, one-time purchase) versus A's more conventional category copy. Both meet all length constraints in their final versions, though B's inclusion of an over-limit draft is a minor presentation flaw.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 8, \"reason\": \"B delivers a sharper, more distinct voice with concrete, specific claims (one repair per month, CSV export, one-time purchase) versus A's more conventional category copy. Both meet all length constraints in their final versions, though B's inclusion of an over-limit draft is a minor presentation flaw.\"}"
+}

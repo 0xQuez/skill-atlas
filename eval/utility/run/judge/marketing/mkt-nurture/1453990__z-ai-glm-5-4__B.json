@@ -1,0 +1,12 @@
+{
+ "category": "marketing",
+ "task": "mkt-nurture",
+ "arm": "1453990",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "B",
+ "a_score": 8,
+ "b_score": 9,
+ "reason": "B explicitly defines measurement (invite-dialog opens, invites sent, first-invite as primary KPI) and deep-link mechanics, better satisfying the rubric's metrics and actionability criteria, while both are equally product-specific and strategically coherent.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 8, \"b_score\": 9, \"reason\": \"B explicitly defines measurement (invite-dialog opens, invites sent, first-invite as primary KPI) and deep-link mechanics, better satisfying the rubric's metrics and actionability criteria, while both are equally product-specific and strategically coherent.\"}"
+}

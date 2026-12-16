@@ -1,0 +1,12 @@
+{
+ "category": "data-analysis",
+ "task": "data-ab-plan",
+ "arm": "625306",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 8,
+ "reason": "Both have correct sample-size math (~194.5k/arm) and sound methodology, but A adds non-inferiority framing for guardrails, a working MDE solver, refund-tail planning, and more rigorous decision rules, while B's MDE code is admittedly broken/illustrative.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 8, \"reason\": \"Both have correct sample-size math (~194.5k/arm) and sound methodology, but A adds non-inferiority framing for guardrails, a working MDE solver, refund-tail planning, and more rigorous decision rules, while B's MDE code is admittedly broken/illustrative.\"}"
+}

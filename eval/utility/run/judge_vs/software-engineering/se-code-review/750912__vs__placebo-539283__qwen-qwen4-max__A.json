@@ -1,0 +1,13 @@
+{
+ "category": "software-engineering",
+ "task": "se-code-review",
+ "arm": "750912",
+ "vs": "placebo-539283",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B's cleaned-up implementation preserves the function's contract (returns full order rows plus average) and stays within the original db.execute API, whereas A's final refactor selects only `amount`\u2014silently stripping the order data the function exists to return\u2014and assumes a context-managed `db.cursor()` that the given API never exposed (and sqlite3 cursors don't support). A's explicit test checklist is a genuine advantage, but it doesn't offset a delivered fix that regresses behavior; B's inflated 'misnamed total' finding and missing tests are lesser flaws.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B's cleaned-up implementation preserves the function's contract (returns full order rows plus average) and stays within the original db.execute API, whereas A's final refactor selects only `amount`\u2014silently stripping the order data the function exists to return\u2014and assumes a context-managed `db.cursor()` that the given API never exposed (and sqlite3 cursors don't support). A's explicit test checklist is a genuine advantage, but it doesn't offset a delivered fix that regresses behavior; B's inflated 'misnamed total' finding and missing tests are lesser flaws.\"}"
+}

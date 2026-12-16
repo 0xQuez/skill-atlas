@@ -1,0 +1,13 @@
+{
+ "category": "marketing",
+ "task": "mkt-seo-brief",
+ "arm": "1453990",
+ "vs": "placebo-1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "B",
+ "a_score": 7,
+ "b_score": 8,
+ "reason": "B is more specific to the actual competitive set and buyer reality (naming Teamwork/Productive/Scoro with their agency weaknesses, the 6 agency jobs including change orders and account\u2192creative\u2192delivery handoff, seat-level pricing math for internal/client/contractor seats) and strategically coherent for a startup vendor publishing a 'best' page \u2014 up-front disclosure, same-rubric self-scoring, a 'when we're the wrong choice' section, and trial-to-paid quality checks; its asset list is also lighter and more realistic. A has better production timelines, instrumentation, and hub-and-spoke link rules, but leaves the startup's own product and vendor-bias problem unaddressed and stacks a 50\u2013100-operator survey, per-tool video walkthroughs, and an interactive matrix onto one writer in 6\u20138 weeks, with an internally inconsistent 300 downloads on 2,000 sessions.",
+ "raw": "{\"winner\": \"B\", \"a_score\": 7, \"b_score\": 8, \"reason\": \"B is more specific to the actual competitive set and buyer reality (naming Teamwork/Productive/Scoro with their agency weaknesses, the 6 agency jobs including change orders and account\u2192creative\u2192delivery handoff, seat-level pricing math for internal/client/contractor seats) and strategically coherent for a startup vendor publishing a 'best' page \u2014 up-front disclosure, same-rubric self-scoring, a 'when we're the wrong choice' section, and trial-to-paid quality checks; its asset list is also lighter and more realistic. A has better production timelines, instrumentation, and hub-and-spoke link rules, but leaves the startup's own product and vendor-bias problem unaddressed and stacks a 50\u2013100-operator survey, per-tool video walkthroughs, and an interactive matrix onto one writer in 6\u20138 weeks, with an internally inconsistent 300 downloads on 2,000 sessions.\"}"
+}

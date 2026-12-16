@@ -1,0 +1,12 @@
+{
+ "category": "copywriting",
+ "task": "copy-outreach",
+ "arm": "1044003",
+ "judge": "qwen/qwen4-max",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 5,
+ "reason": "A delivers concrete, checkable specifics (3\u20135 day shortfall flag, 40,000 accounts, 61% fee reduction), a clear listener benefit, and a blunt, consistent voice with a genuinely low-friction ask; B leans on curiosity-bait (\"the three numbers lenders actually care about\"), an unnamed guest placeholder, and an overreaching claim about getting a mortgage without a FICO score that undermines credibility. Both tack on unrequested rationale, so that cancels out.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 5, \"reason\": \"A delivers concrete, checkable specifics (3\u20135 day shortfall flag, 40,000 accounts, 61% fee reduction), a clear listener benefit, and a blunt, consistent voice with a genuinely low-friction ask; B leans on curiosity-bait (\\\"the three numbers lenders actually care about\\\"), an unnamed guest placeholder, and an overreaching claim about getting a mortgage without a FICO score that undermines credibility. Both tack on unrequested rationale, so that cancels out.\"}"
+}

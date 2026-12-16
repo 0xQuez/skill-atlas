@@ -1,0 +1,12 @@
+{
+ "category": "software-engineering",
+ "task": "se-debug",
+ "arm": "737146",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "A",
+ "winner": "A",
+ "a_score": 9,
+ "b_score": 6,
+ "reason": "B's fixed Cache rejects negative ttl with ValueError, yet its own tests use ttl=-1, so the delivered tests would fail against the delivered code. A's fix and tests are internally consistent, with a correct deterministic reproduction and sound root-cause analysis.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 9, \"b_score\": 6, \"reason\": \"B's fixed Cache rejects negative ttl with ValueError, yet its own tests use ttl=-1, so the delivered tests would fail against the delivered code. A's fix and tests are internally consistent, with a correct deterministic reproduction and sound root-cause analysis.\"}"
+}

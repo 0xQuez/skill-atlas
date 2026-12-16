@@ -1,0 +1,12 @@
+{
+ "category": "design",
+ "task": "design-empty-state",
+ "arm": "587351",
+ "judge": "z-ai/glm-5.4",
+ "skill_position": "B",
+ "winner": "A",
+ "a_score": 8,
+ "b_score": 7,
+ "reason": "A delivers more working functionality (real task creation that auto-completes step 1, invite completing step 2, keyboard-accessible steps with tabindex/Enter/Space, progressbar ARIA attributes), while B's buttons only fire toasts and its steps lack keyboard access. Both are visually competent and responsive, but A is stronger on accessibility and functional completeness.",
+ "raw": "{\"winner\": \"A\", \"a_score\": 8, \"b_score\": 7, \"reason\": \"A delivers more working functionality (real task creation that auto-completes step 1, invite completing step 2, keyboard-accessible steps with tabindex/Enter/Space, progressbar ARIA attributes), while B's buttons only fire toasts and its steps lack keyboard access. Both are visually competent and responsive, but A is stronger on accessibility and functional completeness.\"}"
+}
