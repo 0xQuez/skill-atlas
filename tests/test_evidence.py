@@ -48,7 +48,7 @@ def test_measured_evidence_changes_the_tier_an_agent_sees(tmp_path):
     ev = _ev(tmp_path, {"10": _e("design", 0.9, 0.6, 0.99, "proven", "f" * 40), "11": _e("design", 0.1, 0.01, 0.4, "hurts")})
     # same static signals; only the measurement differs
     assert tier("use", 90, True, False, ev.status(10))[0] == "proven"
-    assert tier("use", 90, True, False, ev.status(11))[0] == "caution"
+    assert tier("use", 90, True, False, ev.status(11))[0] == "slop"   # measured harm is its own tier
     assert tier("use", 90, True, False, ev.status(12))[0] == "promising"   # not evaluated -> static signals
     assert ev.by_sha["f" * 40] == 10
 

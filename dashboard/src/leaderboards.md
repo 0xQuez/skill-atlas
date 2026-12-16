@@ -18,7 +18,7 @@ const ctrl = (c, k) => arms.find((a) => a.category === c && a.kind === k);
 ```
 
 <div class="card answer">
-  <p>Each skill's SKILL.md was given to the same agent (<code>${S.agent_model}</code>) on realistic tasks in its category. Two blind judges (${S.judge_models.join(", ")}) compared the output with and without the skill, in both orders. <b>Win rate</b> is the share of tasks the skill made better. A skill is <b>proven</b> only when the whole 90% interval is above 0.5 <i>and</i> it beats an off-topic skill (the placebo) head-to-head at least half the time. It <b>hurts</b> when the interval is entirely below 0.5. Stars and downloads play no part.</p>
+  <p>Each skill's SKILL.md was given to the same agent (<code>${S.agent_model}</code>) on realistic tasks in its category. Two blind judges (${S.judge_models.join(", ")}) compared the output with and without the skill, in both orders. <b>Win rate</b> is the share of tasks the skill made better. A skill is <b>proven</b> only when the whole 90% interval is above 0.5 <i>and</i> it beats an off-topic skill (the placebo) head-to-head at least half the time. It is <b>slop</b> when the interval is entirely below 0.5, meaning it was <i>measured</i> to make the agent's work worse. That is not the same as the mass-produced "slop-skill" tag elsewhere on this site. Stars and downloads play no part.</p>
 </div>
 
 ```js
@@ -36,10 +36,10 @@ display(Plot.plot({
     Plot.ruleY(rows, {y: "name", x1: "ci_low", x2: "ci_high", stroke: (d) => d.status, strokeWidth: 3}),
     Plot.dot(rows, {y: "name", x: "win_rate", fill: (d) => d.status, r: 5, tip: true}),
   ],
-  color: {domain: ["proven", "no_lift", "hurts"], range: ["#2ca25f", "#999", "#d7301f"], legend: true},
+  color: {domain: ["proven", "no_lift", "hurts"], range: ["#2ca25f", "#999", "#d7301f"], legend: true, tickFormat: (s) => s === "hurts" ? "slop (measured worse)" : s},
   y: {domain: rows.map((d) => d.name), label: null},
 }));
-display(Inputs.table(rows.map((d) => ({skill: d.name, status: d.status, "vs no skill": fmt(d), "vs placebo": d.vs_placebo ? fmt(d.vs_placebo) : "not run", stratum: d.stratum, "atlas rank": d.rank, link: d.github_url})),
+display(Inputs.table(rows.map((d) => ({skill: d.name, status: d.status === "hurts" ? "slop (measured worse)" : d.status, "vs no skill": fmt(d), "vs placebo": d.vs_placebo ? fmt(d.vs_placebo) : "not run", stratum: d.stratum, "atlas rank": d.rank, link: d.github_url})),
   {format: {link: (u) => html`<a href=${u} target=_blank>GitHub</a>`}}));
 ```
 
@@ -57,4 +57,4 @@ if (cat === "design" && pick) {
 }
 ```
 
-<p class="muted">Judge agreement (Cohen's kappa) ${S.judge_agreement.cohen_kappa}; position consistency ${S.position_consistency.consistent}. Pilot sample: 5 tasks per category, so only large effects can be proven. Full method: <a href="https://github.com/0xQuez/skill-atlas/tree/main/eval/utility">eval/utility</a>.</p>
+<p class="muted">Judge agreement (Cohen's kappa) ${S.judge_agreement.cohen_kappa}; position consistency ${S.position_consistency.consistent}. Pilot sample: 5 tasks per category, deliberately small, so only large effects can be proven; the bar stays strict and a bigger run is future work. Design screenshots below are for people to judge: design is subjective taste, and there is deliberately no automated judge of screenshots. Full method: <a href="https://github.com/0xQuez/skill-atlas/tree/main/eval/utility">eval/utility</a>.</p>

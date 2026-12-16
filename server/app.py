@@ -170,6 +170,7 @@ def leaderboards(category: str | None = None, limit: int = 20):
                          "samples": e.get("artifacts", {})})
         out[c] = rows
     return {"ranking": "measured lift: share of tasks where the agent did better WITH the skill than without it, blind-judged",
+            "tiers": "proven = measured lift; slop = measured to make the agent's work worse (eval status hurts); no_lift = unproven. Tier slop is not the mass-produced slop-skill tag.",
             "note": "Only skills the utility eval has run appear here. Unlisted skills are not worse, just unmeasured.", "categories": out}
 
 def stats():
